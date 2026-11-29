@@ -40,7 +40,7 @@ $$
 (gp)_{m+n} = b_m a_n = 0.
 $$
 
-So then $a_n g=0$ or has degree less than $m$.  By minimality of $g$, it must be zero.  Because $a_n g=0$, we have that 
+Note that $a_n g(x)p(x)=0$.  But then $a_n g=0$ or has degree less than $m$.  By minimality of $g$, it must be zero.  Because $a_n g=0$, we have that 
 $$
 g(x)(a_{n-1}x^{n-1}+\cdots+a_1x+a_0)=0.
 $$

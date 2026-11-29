@@ -1,0 +1,1 @@
+The units of an integral domain are the units of the scalars.  So if they were isomorphic, there is an isomorphism between $Z^\times$ and $\Q^\times$.  $\Z$ only has units $\set{-1, 1}$ whereas every non-zero element in $\Q$ is a unit.  Because isomorphism preserves units, $\Z[x]$ is not isomorphic to $\Q[x]$.

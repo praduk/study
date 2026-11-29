@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d0c443ea53f940e5a74eee1c349c549d",
+  "title": "Hierarchy and Examples",
+  "rank": 4611686018427387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f2ab7204c2ee43989dd720f17de2bef5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f2ab7204c2ee43989dd720f17de2bef5.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": true,
+  "created_at": "2026-11-20T12:49:17.367448+00:00",
+  "updated_at": "2026-11-20T13:34:55.562094+00:00"
+}

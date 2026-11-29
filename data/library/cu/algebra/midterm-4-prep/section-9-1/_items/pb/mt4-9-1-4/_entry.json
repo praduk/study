@@ -20,13 +20,21 @@
       "id": "ff3696d86e194cc38dd932e6501439d6",
       "kind": "sl",
       "label": "Solution",
-      "subtag": null,
+      "subtag": "standard",
       "file": "solution.ff3696d86e194cc38dd932e6501439d6.md",
+      "main": false
+    },
+    {
+      "id": "6e663e0b1b55484f8e12df6037791848",
+      "kind": "sl",
+      "label": "Main",
+      "subtag": null,
+      "file": "solution.6e663e0b1b55484f8e12df6037791848.md",
       "main": true
     }
   ],
   "assets": [],
-  "review_enabled": false,
+  "review_enabled": true,
   "created_at": "2026-11-20T02:20:32.647827+00:00",
-  "updated_at": "2026-11-20T02:51:45.801546+00:00"
+  "updated_at": "2026-11-20T14:43:45.231609+00:00"
 }
