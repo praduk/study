@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Derived series]cu:algebra:midterm-3:foundations:df:mt3-derived-series; @[Characteristic terms and functoriality of the three series]cu:algebra:midterm-3:foundations:th:mt3-series-functorial; @[Subgroups, quotients, and extensions of solvable groups]cu:algebra:midterm-3:central:th:mt3-solvable; @[Unique, normal, and characteristic Sylow subgroups]cu:algebra:midterm-3:sylow:th:mt3-sylow-normality; @[Frattini argument: lift conjugacy from a normal subgroup]cu:algebra:midterm-3:sylow:th:mt3-frattini-argument; @[Characteristic subgroups and normality]cu:algebra:midterm-3:foundations:th:mt3-characteristic-normal; @[Subgroup correspondence for a quotient]cu:algebra:midterm-3:foundations:th:mt3-quotient-correspondence.
-
-**Technique:** Induct through an abelian normal subgroup; use Frattini to preserve self-normalization in the quotient.
+**Strategy.** Induct through an abelian normal subgroup; use Frattini to preserve self-normalization in the quotient.
 
 Induct on $|G|$. If $m=1$, use the trivial subgroup. Suppose $m>1$.
 
@@ -17,3 +15,5 @@ because $N_M(P)\le N_G(P)=P$. Consequently $N_{\overline G}(\overline P)=\overli
 The smaller solvable group $\overline G$ therefore has, by induction, a normal subgroup $\overline H$ of order $m/|A|$. Its inverse image $H$ is normal in $G$ and has order $m$.
 
 **Where solvability enters:** it supplies $A\ne1$ abelian and ensures $G/A$ is solvable. Notice that the hypothesis is $|G|=pm$, with only one factor of $p$.
+
+**Sources** · @[the derived series]cu:algebra:final-exam-prep:s6-1:df:derived · @[Characteristic terms and functoriality of the three series]cu:algebra:midterm-3:foundations:th:mt3-series-functorial · @[Derived length, subgroups, quotients and extensions]cu:algebra:final-exam-prep:s6-1:th:solvable-series · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[Frattini’s argument and maximal subgroups in a nilpotent group]cu:algebra:final-exam-prep:s6-1:th:frattini · @[Characteristic subgroups and normality]cu:algebra:midterm-3:foundations:th:mt3-characteristic-normal · @[the correspondence theorem]cu:algebra:final-exam-prep:s3-3:th:fourth-iso.

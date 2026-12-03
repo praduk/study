@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "7da2faa2eea44cbbaf3625a2952873d3",
+  "title": "Rational-root divisibility test",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "164e05d8b8e64dc4a5a0236047cfafaf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.164e05d8b8e64dc4a5a0236047cfafaf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9a7dd5d898f242289ed62d6d6b2e5d4c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.9a7dd5d898f242289ed62d6d6b2e5d4c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.153032+00:00",
+  "updated_at": "2026-11-29T22:35:36.166998+00:00"
+}

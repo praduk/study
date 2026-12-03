@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "aea7631fdc174edd8b62002418ac9066",
+  "title": "Frattini’s argument and maximal subgroups in a nilpotent group",
+  "rank": 9151314442816847872,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0c44f743a8bc411aaae141f80d7503da",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0c44f743a8bc411aaae141f80d7503da.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d42776c1a9454a9392f50ee85efc2041",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.d42776c1a9454a9392f50ee85efc2041.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.547482+00:00",
+  "updated_at": "2026-11-29T22:35:35.563081+00:00"
+}

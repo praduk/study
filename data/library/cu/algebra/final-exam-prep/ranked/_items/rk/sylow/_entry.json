@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "ca50fa2bf9f0498ea8f801796195a54c",
+  "title": "3. Sylow counts, normalizers and finite-order arguments",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7f270f991e894f50ad6d6ae2c4153500",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7f270f991e894f50ad6d6ae2c4153500.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.376210+00:00",
+  "updated_at": "2026-11-29T23:26:59.682410+00:00"
+}

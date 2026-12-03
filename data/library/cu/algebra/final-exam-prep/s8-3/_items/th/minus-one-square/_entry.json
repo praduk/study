@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "410c5f18dffa471f8dd8ce1cfb49a00d",
+  "title": "When minus one is a square modulo a prime",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ec51d087fc2347f0973e5fe82b16f9b5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ec51d087fc2347f0973e5fe82b16f9b5.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f82c7f85399044b6ae2b6baefb8aa178",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.f82c7f85399044b6ae2b6baefb8aa178.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.110921+00:00",
+  "updated_at": "2026-11-29T22:35:36.125789+00:00"
+}

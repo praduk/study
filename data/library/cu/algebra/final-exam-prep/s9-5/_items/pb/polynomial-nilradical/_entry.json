@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "052a9555d69b4458b70550f2699592c3",
+  "title": "9.5 #1 · Nilradical of a polynomial quotient",
+  "rank": 9214364837600034816,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0578e3fd7e424a86a1ed30d814b265eb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0578e3fd7e424a86a1ed30d814b265eb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b5a3efc814274c958c5dea5d453ec51f",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.b5a3efc814274c958c5dea5d453ec51f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.450965+00:00",
+  "updated_at": "2026-11-29T23:04:16.203168+00:00"
+}

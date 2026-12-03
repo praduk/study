@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "6f1e81a6d9f347c1a811f6f0ecbb4498",
+  "title": "Words, free groups, presentations and normal closure",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7ace17d203254a1cbb828eaa8e7a8407",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7ace17d203254a1cbb828eaa8e7a8407.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.407680+00:00",
+  "updated_at": "2026-11-29T22:35:35.407681+00:00"
+}

@@ -4,6 +4,6 @@ $$
 \begin{gathered}(1\ 2\ 3\ 4),\quad(1\ 2\ 4\ 3),\quad(1\ 3\ 2\ 4),\\(1\ 3\ 4\ 2),\quad(1\ 4\ 2\ 3),\quad(1\ 4\ 3\ 2).\end{gathered}
 $$
 
-Indeed, the order is the least common multiple of disjoint cycle lengths. Partitions of four other than $4$ have least common multiple $1$, $2$, or $3$. Starting each $4$-cycle with $1$ gives exactly $3!=6$ distinct cycles.
+Indeed a product of disjoint 2-cycles squares to the identity, a lone 3-cycle has order three, and a 4-cycle first returns each letter after four steps. These and the identity exhaust the cycle types on four letters. Starting each $4$-cycle with $1$ gives exactly $3!=6$ distinct cycles.
 
-**Technique:** classify cycle types before listing permutations; remove duplicates from cyclic rotation of notation.
+**Uses** · @[cycle notation]cu:algebra:final-exam-prep:s1-3:df:permutations · @[disjoint cycles and their orders]cu:algebra:final-exam-prep:s1-3:th:cycle-decomposition

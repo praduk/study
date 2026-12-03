@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2cba811ee2ad41ecbd4ecbe4e1fe99de",
+  "title": "The quaternion group",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bb2b4f02fb074d5d93c32cb00aa2e6fa",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bb2b4f02fb074d5d93c32cb00aa2e6fa.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.292853+00:00",
+  "updated_at": "2026-11-29T22:35:34.292855+00:00"
+}

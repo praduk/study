@@ -6,4 +6,4 @@ $$
 
 The reversal in $(gh)^{-1}=h^{-1}g^{-1}$ is exactly what makes this a left action.
 
-**Technique:** expand the two sides of the action axiom without changing factor order.
+**Uses** · @[group actions and orbits]cu:algebra:final-exam-prep:s1-7:df:actions · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws

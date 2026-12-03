@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Sylow theorem]cu:algebra:midterm-3:sylow:th:mt3-sylow; @[Unique, normal, and characteristic Sylow subgroups]cu:algebra:midterm-3:sylow:th:mt3-sylow-normality; @[Groups of order p² are abelian]cu:algebra:midterm-3:sylow:th:mt3-p-square-abelian; @[Fundamental theorem of finite abelian groups]cu:algebra:midterm-3:foundations:th:mt3-abelian-classification; @[Semidirect product construction and internal recognition]cu:algebra:midterm-3:semidirect:th:mt3-semidirect-recognition; @[Automorphisms of a finite cyclic group]cu:algebra:midterm-3:foundations:th:mt3-cyclic-automorphisms; @[Actions of one finite cyclic group on another]cu:algebra:midterm-3:semidirect:th:mt3-cyclic-actions.
-
-**Technique:** For order 4p, establish normal C_p and classify maps C₄ or C₂² → Aut(C_p).
+**Strategy.** For order 4p, establish normal C_p and classify maps C₄ or C₂² → Aut(C_p).
 
 Since $n_7\mid4$ and $n_7\equiv1\pmod7$, the Sylow $7$-subgroup $A\cong C_7$ is normal. A Sylow $2$-subgroup $B$ has order $4$, so it is $C_4$ or $C_2^2$, and $G=A\semid B$.
 
@@ -17,3 +15,5 @@ $$
 - $B=C_2^2$, nontrivial action: choose generators $b,c$ so $b$ inverts $a$ and $c$ centralizes it; this gives $D_{14}\times C_2$ (also isomorphic to $D_{28}$). Here $D_{2n}$ means a dihedral group of order $2n$.
 
 For $C_4$ there is only one nontrivial homomorphism into $C_6$. For $C_2^2$, all three nontrivial maps have order-$2$ kernels, and changes of basis permute those kernels; hence they give one type. The four groups are distinct: abelianity separates the trivial from nontrivial actions, and the Sylow $2$-subgroup type separates the two groups within each pair.
+
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[the center of a finite p-group and groups of order p²]cu:algebra:final-exam-prep:s4-3:th:center-p · @[the finite abelian group decomposition]cu:algebra:final-exam-prep:s5-2:th:abelian-structure · @[the semidirect-product theorem]cu:algebra:final-exam-prep:s5-5:th:split · @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:s4-4:th:cyclic-aut · @[Actions of one finite cyclic group on another]cu:algebra:midterm-3:semidirect:th:mt3-cyclic-actions.

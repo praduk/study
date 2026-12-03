@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "3354979eb332416ab5ac05fbbd654ecb",
+  "title": "January 2010 · algebra prelim",
+  "rank": 9223372035781033984,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dc95944d861e46309652f4b1d8f49be7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dc95944d861e46309652f4b1d8f49be7.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.820482+00:00",
+  "updated_at": "2026-11-29T22:41:02.021603+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "679d590bc0a745c3b6454d7a72974477",
+  "title": "January 2015 · algebra prelim",
+  "rank": 9223370937343148032,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "083e8471205c4390a2b30428c9d59647",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.083e8471205c4390a2b30428c9d59647.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.664426+00:00",
+  "updated_at": "2026-11-29T22:35:36.664427+00:00"
+}

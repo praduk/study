@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b71c5eb412074b3897b922eae21cd392",
+  "title": "Principal ideal domains and Dedekind–Hasse norms",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c320d090549d40cf87f69c3dc02e63c3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c320d090549d40cf87f69c3dc02e63c3.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.839399+00:00",
+  "updated_at": "2026-11-29T22:35:35.839400+00:00"
+}

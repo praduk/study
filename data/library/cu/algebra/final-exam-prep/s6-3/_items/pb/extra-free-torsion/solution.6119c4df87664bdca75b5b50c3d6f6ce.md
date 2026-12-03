@@ -1,0 +1,3 @@
+Cyclically reduce its nonempty reduced word by stripping the first and last letters whenever they are inverses. Each removal gives a conjugate and decreases length. The final word $v$ cannot be empty since the original element was nontrivial. No cancellation occurs where two copies of $v$ meet, so the reduced length of $v^m$ is $m|v|>0$ for every $m\ge1$. Conjugation preserves order, so the original word has infinite order. See @[reduced words and the free-group universal property]cu:algebra:final-exam-prep:s6-3:th:free-universal.
+
+**Sources** · @[words, normal closures and presentations]cu:algebra:final-exam-prep:s6-3:df:free-language · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms.

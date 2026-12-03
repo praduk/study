@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c1d2ea557b674a2a8170c7693c458027",
+  "title": "11. Solvability, nilpotence and series",
+  "rank": 9218868437227405312,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6829a608a72f42229022bef91ba30426",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6829a608a72f42229022bef91ba30426.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.485405+00:00",
+  "updated_at": "2026-11-29T23:26:59.683845+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2b03f105d7f649048259741696c2db6f",
+  "title": "Extra 3.3.3 · A normal subgroup of prime index",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4da168622f6b48ceb72392c17e4881c3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4da168622f6b48ceb72392c17e4881c3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "eb153b1d86da4ab7b8b59b7a0e9ee4a4",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.eb153b1d86da4ab7b8b59b7a0e9ee4a4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.808863+00:00",
+  "updated_at": "2026-11-29T22:35:34.826568+00:00"
+}

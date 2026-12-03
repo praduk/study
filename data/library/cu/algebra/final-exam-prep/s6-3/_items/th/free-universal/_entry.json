@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "863a92f2ced84edd99bb3c3124542a31",
+  "title": "Reduced words and the universal property",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d0bfa4db7d91437494629ed0d62adc5d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d0bfa4db7d91437494629ed0d62adc5d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4e3847dd5d974712973bf7b80f519007",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.4e3847dd5d974712973bf7b80f519007.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.419858+00:00",
+  "updated_at": "2026-11-29T22:35:35.432338+00:00"
+}

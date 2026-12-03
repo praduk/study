@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ebc6c4330e604ccfb750d124bd880be5",
+  "title": "Extra 1.2.4 · Center of an even-sided dihedral group",
+  "rank": 8935141660703064064,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7f6c3e818495440a9fc48aa4b3302834",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7f6c3e818495440a9fc48aa4b3302834.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "85af37a0c25e4209bc648728cb2b22fd",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.85af37a0c25e4209bc648728cb2b22fd.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.354134+00:00",
+  "updated_at": "2026-11-29T22:35:34.367405+00:00"
+}

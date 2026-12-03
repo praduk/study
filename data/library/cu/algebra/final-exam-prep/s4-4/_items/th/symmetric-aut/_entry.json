@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5d87aa2c58494613b2f524f73c951b2d",
+  "title": "Which symmetric groups have outer automorphisms?",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e8cea5cd320d43af99b9d198bc6f5aa4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e8cea5cd320d43af99b9d198bc6f5aa4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4024390a65d047f792894bcaddc2a6f5",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.4024390a65d047f792894bcaddc2a6f5.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.167571+00:00",
+  "updated_at": "2026-11-29T22:35:35.183528+00:00"
+}

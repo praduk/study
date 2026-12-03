@@ -1,22 +1,3 @@
-Let $G$ a group and $|G|=mn$.  Let
-$$
-\aligned{
-\pi: G&\to S_G \\
-g &\mapsto (x \mapsto gx).
-}
-$$
-Let $x\in G$ so that $|x|=n$.  Let $H=\genby{x}$.  Then $|H|=n$.  Partition $G$ into right-cosets $Hg$.  The size of each coset is $|H|=n$.  Because
-$$
-\pi(x) Hg_i = xHg_i = Hg_i,
-$$
-$\pi(x)$ permutes the elements in each $Hg_i$ with the $n$-cycle
-$$
-p_i = (g_i xg_i \cdots x^{n-1} g_i).
-$$
-And $\pi(x)$ is a product of these cycles.
+In @[the regular action]cu:algebra:final-exam-prep:s4-2:df:regular-core, the successive images of $g$ under left multiplication by $x$ are $g,xg,\ldots,x^{n-1}g,g$. The first $n$ are distinct because $|x|=n$. They constitute the right coset $\langle x\rangle g$. By @[the coset partition]cu:algebra:final-exam-prep:s3-1:th:coset-equality and @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange, the $m$ cosets give precisely $m$ disjoint cycles of length $n$, counting fixed points as $1$-cycles.
 
-Then apply the sign homomorphism to see
-$$
-\sigma(\pi(x)) = (-1)^{m(n-1)}.
-$$
-The sign is -1 (odd) iff $m$ and $n-1$ are odd.
+By @[the sign of a cycle]cu:algebra:final-exam-prep:s3-5:th:cycle-sign and @[the sign homomorphism]cu:algebra:final-exam-prep:s3-5:th:sign-map, their product has sign $(-1)^{m(n-1)}$. This is $-1$ exactly when $m$ is odd and $n$ is even.

@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Sylow theorem]cu:algebra:midterm-3:sylow:th:mt3-sylow; @[Unique, normal, and characteristic Sylow subgroups]cu:algebra:midterm-3:sylow:th:mt3-sylow-normality; @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections; @[Faithful actions of simple groups and the alternating-group obstruction]cu:algebra:midterm-3:foundations:th:mt3-simple-actions; @[A nontrivial finite p-group has nontrivial center]cu:algebra:midterm-3:sylow:th:mt3-pgroups; @[Abelian simple groups have prime order]cu:algebra:midterm-3:foundations:th:mt3-abelian-simple; @[Lagrange’s theorem and the index formula]cu:algebra:midterm-3:foundations:th:mt3-lagrange.
-
-**Technique:** Reduce to six exceptional orders, then use a tiny permutation action or count prime-order elements.
+**Strategy.** Reduce to six exceptional orders, then use a tiny permutation action or count prime-order elements.
 
 Use the convention that a simple group is nontrivial. If $|G|=p^a$, the center of a finite $p$-group is nontrivial; simplicity forces $Z(G)=G$. A finite abelian simple group is $C_p$, so this case is settled.
 
@@ -26,4 +24,6 @@ Assume instead that $G$ is nonabelian simple. Every Sylow subgroup is proper and
 
 Every nonabelian case is excluded. Thus $G$ is abelian, in fact cyclic of prime order.
 
-**Exam strategy:** after routine Sylow counting, the only new tools here are the kernel of the action on Sylow subgroups and disjoint counting for subgroups of prime order.
+**Method.** after routine Sylow counting, the only new tools here are the kernel of the action on Sylow subgroups and disjoint counting for subgroups of prime order.
+
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections · @[Faithful actions of simple groups and the alternating-group obstruction]cu:algebra:midterm-3:foundations:th:mt3-simple-actions · @[the center of a finite p-group and groups of order p²]cu:algebra:final-exam-prep:s4-3:th:center-p · @[Abelian simple groups have prime order]cu:algebra:midterm-3:foundations:th:mt3-abelian-simple · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.

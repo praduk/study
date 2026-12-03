@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f193afc0f6364e188b13b642b09d2dc9",
+  "title": "Timed preliminary set I",
+  "rank": 9222246136947933184,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "562e221c233349ebabe322ff5c8f4606",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.562e221c233349ebabe322ff5c8f4606.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1d3ddccd51ae4f768900cabb2ebd75cc",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.1d3ddccd51ae4f768900cabb2ebd75cc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.831379+00:00",
+  "updated_at": "2026-11-29T22:41:00.958386+00:00"
+}

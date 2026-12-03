@@ -10,10 +10,8 @@ Each has exactly one nonidentity element, so these subgroups are distinct.
 
 **The complete Hasse diagram** is given below. Higher vertices are larger subgroups, and each line is a cover relation. There are eight vertices in total. Its edge list, useful for checking the drawing, is: $A$ covers $V,B,D$; $V$ covers $X,Y,Z$; $B,D$ each cover $Y$; and $X,Y,Z$ each cover $1$.
 
-**Step 3: completeness.** By Lagrange, a proper subgroup has order $1,2$, or $4$. We found every subgroup of order $2$ by listing all involutions. The three order-$4$ subgroups and the fact that they contain every proper subgroup are supplied in the problem; their own subgroups have now all been listed. Nothing is missing.
+**Step 3: completeness.** Every proper subgroup is contained in $V,B$, or $D$ by hypothesis. The @[cyclic subgroup theorem]cu:algebra:final-exam-prep:s2-3:th:cyclic-subgroups exhausts the subgroups of $B,D$. In $V=\{1,a,b^2,ab^2\}$ any two distinct nonidentity elements generate $V$, since their product is the third. Its only proper nontrivial subgroups are therefore $X,Y,Z$.
 
 ![Complete subgroup lattice for 2.5.12 — Subgroup lattice of C₂ × C₄](/media/5f96f3c7c5bea64d2746bf4565750c89f1a887159fc8e101ac015d4778dc0e13.png#width=100&invert=lightness)
 
-**Technique:** list element orders, then record covers rather than every transitive inclusion. A lattice specifies containments; the fact that two cyclic subgroups share an involution is essential to its shape.
-
-**Foundations:** @cu:algebra:midterm-2:definitions:df:subgroup-lattice, @cu:algebra:midterm-2:theorems:th:cosets-lagrange.
+**Uses** · @[subgroup lattices]cu:algebra:final-exam-prep:s2-5:df:lattice · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group

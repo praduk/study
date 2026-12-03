@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Sylow theorem]cu:algebra:midterm-3:sylow:th:mt3-sylow; @[Unique, normal, and characteristic Sylow subgroups]cu:algebra:midterm-3:sylow:th:mt3-sylow-normality; @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections; @[Simple group]cu:algebra:midterm-3:foundations:df:mt3-simple; @[Lagrange’s theorem and the index formula]cu:algebra:midterm-3:foundations:th:mt3-lagrange.
-
-**Technique:** Count elements of prime order; if the remainder has exactly the order of another Sylow subgroup, that Sylow subgroup is unique.
+**Strategy.** Count elements of prime order; if the remainder has exactly the order of another Sylow subgroup, that Sylow subgroup is unique.
 
 Assume $G$ is simple. For every prime divisor $p$, its Sylow number $n_p$ must exceed $1$.
 
@@ -10,3 +8,5 @@ Assume $G$ is simple. For every prime divisor $p$, its Sylow number $n_p$ must e
 - $5313=3\cdot7\cdot11\cdot23$: Sylow gives $n_7=253$ and $n_{23}=231$. These already contribute $253\cdot6+231\cdot22=6600>5313$ distinct elements: contradiction.
 
 The counting formula $n_p(p-1)$ is valid here because these Sylow subgroups have **prime order**; their pairwise intersections are trivial.
+
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections · @[simple groups]cu:algebra:final-exam-prep:s3-4:df:simple-series · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d3020dc4c798478bb69f2ab13c1e978d",
+  "title": "10. Normal subgroups, homomorphisms and quotients",
+  "rank": 9214364837600034816,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4735e62ace634a62b7300c17f6cf3d3c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4735e62ace634a62b7300c17f6cf3d3c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.458362+00:00",
+  "updated_at": "2026-11-29T23:26:59.683708+00:00"
+}

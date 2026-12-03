@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5947815efa224dbb85c0ad2082b943bf",
+  "title": "Classification at order pq",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fb101d80c2b74f80a7d300aba8c93745",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fb101d80c2b74f80a7d300aba8c93745.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "402f8c76e4154b3d9b9ae79b28d60779",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.402f8c76e4154b3d9b9ae79b28d60779.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.378445+00:00",
+  "updated_at": "2026-11-29T22:35:35.391729+00:00"
+}

@@ -6,7 +6,4 @@ $$
 \left|\left(\bigcup_{g\in G}gMg^{-1}\right)\setminus\{1\}\right|\le(|M|-1)[G:M].
 $$
 
-
-**Technique:** maximality turns an intermediate subgroup into a dichotomy; orbit–stabilizer then counts the conjugates, and a union bound counts their elements.
-
-**Foundations:** @cu:algebra:midterm-2:theorems:th:orbit-stabilizer, @cu:algebra:midterm-2:definitions:df:normalizer-centralizer.
+**Sources** · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal · @[the conjugation criterion for normality]cu:algebra:final-exam-prep:s3-1:th:normal-criteria · @[the orbit–stabilizer theorem]cu:algebra:final-exam-prep:s4-1:th:actions-and-orbits · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.

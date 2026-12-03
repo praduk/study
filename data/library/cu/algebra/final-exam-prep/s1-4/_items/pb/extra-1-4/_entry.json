@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0e97e4ad91464c5aad5d42dcf56f4512",
+  "title": "Extra 1.4.8 · Noncommuting invertible matrices over every field",
+  "rank": 9151314442816847872,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3cc61dcdd644448da093df0f47303435",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3cc61dcdd644448da093df0f47303435.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fdfff960dd014e839ea9088f3c457ab1",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.fdfff960dd014e839ea9088f3c457ab1.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.417062+00:00",
+  "updated_at": "2026-11-29T22:35:34.430201+00:00"
+}

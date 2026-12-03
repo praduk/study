@@ -1,0 +1,7 @@
+Factor a constant of $R$ in $R[x]$. By @[polynomial degrees and units]cu:algebra:final-exam-prep:s7-2:th:poly-degree all its factors must be constant and units of the two rings agree, so existence and uniqueness descend.
+
+Conversely let $R$ be a UFD with fraction field $K$. First factor out the @[content]cu:algebra:final-exam-prep:s9-3:df:primitive of a polynomial and factor that constant in $R$. Factor the primitive part in $K[x]$ by @[unique factorization over a field]cu:algebra:final-exam-prep:s9-2:th:polynomial-division. Clear denominators and remove contents from these irreducibles to obtain primitive factors in $R[x]$, each irreducible by @[Gauss’s lemma]cu:algebra:final-exam-prep:s9-3:th:gauss. Their product is primitive.
+
+Two proportional primitive polynomials $f=(a/b)g$ with $a/b$ reduced differ by a unit of $R$: a prime of $b$ would divide every coefficient of $g$, and interchanging $f,g$ deals with $a$. Thus the scalar left over from this construction is a unit of $R$. Uniqueness of factors of positive degree follows from uniqueness over $K$ and the same proportionality argument. The contents give uniqueness of the constant factors.
+
+Induct for finitely many variables. Each polynomial and each proposed factorization uses finitely many variables by @[the finite support of multivariate polynomials]cu:algebra:final-exam-prep:s9-1:df:multivariate. Adding extra variables cannot produce a new factorization of a polynomial independent of those variables, since degrees in each such variable add and sum to zero.

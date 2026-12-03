@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "84a06c3876d644cf929d2bea489323e7",
+  "title": "1. Linear algebra, matrices and canonical forms",
+  "rank": 4611686018427387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2c59e3820bc04453b63a391f2e6c7466",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2c59e3820bc04453b63a391f2e6c7466.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T23:26:59.510473+00:00",
+  "updated_at": "2026-11-29T23:26:59.681211+00:00"
+}

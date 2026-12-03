@@ -40,6 +40,4 @@ $$
 
 and $m(QD_{16})=2$.
 
-**Technique:** an invariant definition gives characteristicity. For the explicit lists, separate cyclic rotation subgroups from subgroups containing an outside element, then calculate exactly when generators commute.
-
-**Foundations:** @cu:algebra:midterm-2:definitions:df:automorphism-characteristic, @cu:algebra:midterm-2:theorems:th:inner-characteristic, @cu:algebra:midterm-2:theorems:th:commutator-criterion.
+**Sources** · @[Thompson subgroup in the assigned exercise]cu:algebra:final-exam-prep:s4-4:df:thompson-subgroup · @[characteristic subgroups and automorphisms]cu:algebra:final-exam-prep:s4-4:df:automorphisms · @[the description of generated subgroups by words]cu:algebra:final-exam-prep:s2-4:th:generated-words · @[the quaternion multiplication rules]cu:algebra:final-exam-prep:s1-5:th:quaternion-model · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form · @[Klein, quasidihedral and modular examples]cu:algebra:final-exam-prep:s2-5:df:lattice-examples.

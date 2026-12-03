@@ -1,0 +1,2 @@
+1. Let $p,q$ be distinct positive primes. Prove that $K=\mathbb Q(\sqrt p,\sqrt q)$ is Galois of degree four, and determine exactly which $z\in K$ generate $K$ over $\mathbb Q$. [January 2016 · 6](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2).
+2. For a primitive eighth root of unity $\zeta$, determine the Galois group and all intermediate fields of $\mathbb Q(\zeta)/\mathbb Q$. [August 2015 · 6](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2015.pdf#page=2).

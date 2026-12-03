@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "3b1a51625745481d80c66c4284493c1d",
+  "title": "Actions, stabilizers, kernels and orbits",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ae030b30b1f746e1beca75701449cb51",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ae030b30b1f746e1beca75701449cb51.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.796988+00:00",
+  "updated_at": "2026-11-29T22:35:34.796993+00:00"
+}

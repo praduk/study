@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "5deb164aecf14ede8df7d968118e7b59",
+  "title": "9.4 #3 · Irreducibility from prescribed values",
+  "rank": 9221120237041090560,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "89b4af6eb18d4cd28d30a78242a5c14f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.89b4af6eb18d4cd28d30a78242a5c14f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9535e92cb2444c5bbc8f09efc43fe9df",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.9535e92cb2444c5bbc8f09efc43fe9df.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.759067+00:00",
+  "updated_at": "2026-11-29T23:04:16.204684+00:00"
+}

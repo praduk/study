@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "224a4261f99e4491ae164dfc0f608d8a",
+  "title": "January 2025 · algebra prelim",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "14c2a608e65a49bfae64ef6a113a5466",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.14c2a608e65a49bfae64ef6a113a5466.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.401507+00:00",
+  "updated_at": "2026-11-29T22:41:01.665524+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "30623c4616274418b815187f4c685304",
+  "title": "Hall subgroups and minimal normal subgroups",
+  "rank": 9221120237041090560,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "528a9387faab4ae49788a23395cfde3f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.528a9387faab4ae49788a23395cfde3f.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.827663+00:00",
+  "updated_at": "2026-11-29T22:35:35.827664+00:00"
+}

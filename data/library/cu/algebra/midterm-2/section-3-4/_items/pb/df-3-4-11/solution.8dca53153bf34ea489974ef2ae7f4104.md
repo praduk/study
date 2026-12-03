@@ -1,23 +1,7 @@
-Let $G$ be solvable and $1\ne H\nsubg G$. Prove there is a nontrivial abelian subgroup $A\le H$ with $A\nsubg G$.
+**Normality of commutator subgroups.** If $N\trianglelefteq G$, conjugation by $g\in G$ sends $[x,y]$ for $x,y\in N$ to $[gxg^{-1},gyg^{-1}]$, again a commutator of elements of $N$. It therefore sends every @[word in these generators and their inverses]cu:algebra:final-exam-prep:s2-4:th:generated-words into $[N,N]$. Conjugating by $g^{-1}$ gives equality. Thus $[N,N]\trianglelefteq G$.
 
-Hint supplied in the request: prove that if $N\nsubg G$, then $[N,N]\nsubg G$.
+**Termination inside $H$.** Choose a @[solvable series]cu:algebra:final-exam-prep:s3-4:df:solvability $G=G_0\trianglerighteq G_1\trianglerighteq\cdots\trianglerighteq G_r=1$ with abelian factors. Set $H_0=H$ and $H_{i+1}=[H_i,H_i]$. Inductively $H_i\le G_i$, since commutativity of $G_i/G_{i+1}$ puts every commutator in $G_i$ inside $G_{i+1}$. Hence $H_r=1$. The first paragraph gives $H_i\trianglelefteq G$ for every $i$.
 
-## Show $N \nsubg G \implies [N,N]\nsubg G$.
-Let $z\in [N,N]$.  Then $z$ can be written as
-$$
-z = [x,y] = x^{-1}y^{-1}xy.
-$$
-for $x,y\in G$.  Then
-$$
-gzg^{-1} = (gxg^{-1})^{-1} (gyg^{-1})^{-1} (gxg^{-1}) (gyg^{-1}) \in $[N,N]$.
-$$
-Therefore $[N,N]\nsubg G$.
+Take the last nontrivial $H_i$, which exists because $H\ne1$. Its @[commutator subgroup]cu:algebra:final-exam-prep:s3-1:df:commutator is trivial, so every pair of its elements commutes. This $H_i\le H$ is the required abelian normal subgroup. The proof also covers infinite solvable groups.
 
-## Show $A\le H$ with $A\nsubg G$.
-Because $G$ is solvable, it has a derived series
-$$
-\set{\id_G} = G_0 \nsubg \cdots \nsubg G_n = G
-$$
-where $G_{k-1} = [G_k,G_k]$.
-
-Note that $H$ also has a derived series $H_{k-1} = [H_k,H_k]$ and $H_n=H$.  Because $H$ is a subgroup of $G$, $[H_k,H_k]\subg G_k$.  Because the series for $G$ terminates, the series for $H$ terminates.  So $H$ is solvable.  Choose $A$ to be the smallest order element of the derived series for $H$.  Then $[A,A]=\id_G$ so $A$ is abelian and by the Lemma, $A$ is normal.
+**Uses** · @[commutators and abelian quotients]cu:algebra:final-exam-prep:s3-1:th:abelianization · @[normality and quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria · @[induction]math:set:naturals-recursion:th:natural-induction

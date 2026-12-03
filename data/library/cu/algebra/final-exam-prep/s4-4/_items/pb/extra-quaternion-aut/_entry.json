@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "17218758fa0d480385ba4e030559b604",
+  "title": "§4.4 #4 · Bounding the automorphisms of Q₈",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "14ffd735144e4625a946e972b451265a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.14ffd735144e4625a946e972b451265a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2d7a9468887c42369db89bc626ceb296",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.2d7a9468887c42369db89bc626ceb296.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.266287+00:00",
+  "updated_at": "2026-11-29T22:35:35.285891+00:00"
+}

@@ -32,9 +32,6 @@ $$
 \psi^{-1}(t,w)=\{T(t,b,w):b\in F\},\qquad\ker\psi=\{T(1,b,1):b\in F\}=H.
 $$
 
-
 **(c) The additive field.** Define $\theta:(F,+)\to H$ by $\theta(b)=T(1,b,1)$. The multiplication formula reduces to $\theta(b)\theta(b')=T(1,b+b',1)=\theta(b+b')$. Every element of $H$ has this form, and equality of the upper-right entries shows that $\theta$ is injective. Hence $\theta$ is an isomorphism.
 
-**Technique:** compute the matrix product first; then read off the image and solve the fiber equation without adding unintended restrictions.
-
-**Foundations:** @cu:algebra:midterm-2:definitions:df:normal-quotient, @cu:algebra:midterm-2:theorems:th:commutator-criterion.
+**Uses** · @[fields and general linear groups]cu:algebra:final-exam-prep:s1-4:df:linear-groups · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[subgroup tests]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion · @[homomorphisms and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms · @[fibers, kernels and cosets]cu:algebra:final-exam-prep:s3-1:df:fibers-cosets

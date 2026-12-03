@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "7199d90c7f434c299ad0d10be38c1f36",
+  "title": "§8.2 · reading and exercises",
+  "rank": 4611686018427387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e537b8a995594d2c85d607e53a63ca3a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e537b8a995594d2c85d607e53a63ca3a.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.830661+00:00",
+  "updated_at": "2026-11-29T22:35:35.830662+00:00"
+}

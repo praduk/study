@@ -1,0 +1,3 @@
+If $hk=h'k'$, then $z=h^{-1}h'=kk'^{-1}\in H\cap K$ and $(h',k')=(hz,z^{-1}k)$. Conversely all these pairs yield $hk$. When both subgroups are normal, $[h,k]$ belongs to each, hence is trivial when the intersection is. Thus multiplication of the pairs agrees with multiplication of their products. Surjectivity and the uniqueness just proved finish the argument. See @[commutators and the derived subgroup]cu:algebra:final-exam-prep:s5-4:df:commutators.
+
+**Sources** · @[orders of subgroup products]cu:algebra:final-exam-prep:s3-2:th:subgroup-products · @[the direct-product definition]cu:algebra:final-exam-prep:s5-1:df:direct-product · @[the conjugation criterion for normality]cu:algebra:final-exam-prep:s3-1:th:normal-criteria.

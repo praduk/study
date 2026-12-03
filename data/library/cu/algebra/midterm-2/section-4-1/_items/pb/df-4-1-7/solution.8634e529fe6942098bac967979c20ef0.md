@@ -10,6 +10,4 @@
 
 **Boundary in the textbook wording.** The equivalence in (d) needs $|A|>1$. On a singleton the action is primitive according to the definition, but $G_a=G$ is not a proper, hence not a maximal, subgroup. Parts (a)–(c) have no such problem. The proof above states the missing boundary condition explicitly.
 
-**Technique:** an intersecting translate forces a block to be invariant. Overgroups of a stabilizer correspond to blocks through its point.
-
-**Foundations:** @cu:algebra:midterm-2:theorems:th:orbit-stabilizer, @cu:algebra:midterm-2:definitions:df:action-stabilizer.
+**Sources** · @[orbits, stabilizers and action kernels]cu:algebra:final-exam-prep:s4-1:df:action-language · @[the subgroup test]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form.

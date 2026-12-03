@@ -1,3 +1,5 @@
+Restrict the quotient projection to $H$, and write $J=\{hN:h\in H\}\le G/N$ for its image. Each fiber on $H$ is a coset of $H\cap N$ in $H$. Counting the fibers gives $|H|=|J|\,|H\cap N|$. Also $|J|$ divides $|G/N|=[G:N]$ @[by Lagrange]cu:algebra:final-exam-prep:s3-2:th:lagrange. Coprimality forces $|J|=1$, so $hN=N$ for every $h\in H$. Thus $H\le N$.
+
 ```tikzcd
 \begin{tikzcd}
 	& G & \\
@@ -11,25 +13,5 @@
 	\arrow["\shortmid"{marking}, no head, from=3-3, to=4-2]
 \end{tikzcd}
 ```
-If we show $[H:N\cap H]=1$, then $H=N\cap H$ so $H\subg N$.
 
-Because $N\nsubg G$, $H \subg N_G(N)$, we can apply second isomorphism theorem
-$$
-H/H\cap N \isoto HN/N.
-$$
-
-Because
-$$
-|H| = [H:N\cap H]|N\cap H|.
-$$
-$[H:N\cap H]$ divides $|H|$ so
-$$
-\gcd([H:N\cap H], [G:N]) = 1.
-$$
-
-But
-$$
-[G:N] = [G:HN][HN:N] = [G:HN][H:N\cap H].
-$$
-
-So $[H:N\cap H]$ divides $[G:N]$.  But if $[H:N\cap H]$ divides $[G:N]$ and $\gcd([H:N\cap H],[G:N])=1$, then $[H:N\cap H]=1$.
+**Uses** · @[normality and quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria · @[fibers are kernel cosets]cu:algebra:final-exam-prep:s3-1:th:fiber-theorem · @[integer divisibility and gcd]math:num:divisibility:df:divisibility-gcd

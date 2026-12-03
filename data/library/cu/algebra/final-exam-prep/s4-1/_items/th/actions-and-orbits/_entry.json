@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2635745900974959aec82a08a8c1d6d6",
+  "title": "From an action to a permutation representation and a coset space",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9e360898e1574575b5ff5292d1976a29",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9e360898e1574575b5ff5292d1976a29.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6e8d5504d8f8437b896e9249d15f1d17",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.6e8d5504d8f8437b896e9249d15f1d17.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.807140+00:00",
+  "updated_at": "2026-11-29T22:35:34.822327+00:00"
+}

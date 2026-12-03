@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "27f29f78dab5484094575ac1c99c7589",
+  "title": "9.3 #2 · Products of coefficients and content",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c26f1093ae2644f39e0812373c390b60",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c26f1093ae2644f39e0812373c390b60.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "40644c7d7701411eab2c9fef815ebb8b",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.40644c7d7701411eab2c9fef815ebb8b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.280475+00:00",
+  "updated_at": "2026-11-29T23:04:16.204145+00:00"
+}

@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Strict normalizer growth in finite p-groups]cu:algebra:midterm-3:sylow:th:mt3-pgroup-normalizer; @[Sylow theorem]cu:algebra:midterm-3:sylow:th:mt3-sylow; @[A normal p-subgroup lies in every Sylow p-subgroup]cu:algebra:midterm-3:sylow:th:mt3-normal-p-subgroup; @[Normalizer]cu:algebra:midterm-3:foundations:df:mt3-normalizer; @[Lagrange’s theorem and the index formula]cu:algebra:midterm-3:foundations:th:mt3-lagrange.
-
-**Technique:** Maximize an intersection, use strict normalizer growth, and turn any larger intersection into a contradiction.
+**Strategy.** Maximize an intersection, use strict normalizer growth, and turn any larger intersection into a contradiction.
 
 Put $N=N_G(D)$. The normalizer condition in a finite $p$-group gives
 
@@ -19,3 +17,5 @@ $$
 Therefore $S\cap T=D$.
 
 Since $D<S$, $p|D|$ divides $|N|$. Since $N$ has multiple Sylow $p$-subgroups, it is not a $p$-group; consequently some prime other than $p$ also divides $|N|$. Do not assume $S,T$ are Sylow in $G$.
+
+**Sources** · @[Normal subgroups and normalizers inside a finite p-group]cu:algebra:final-exam-prep:s6-1:th:p-group-structure · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[A normal p-subgroup lies in every Sylow p-subgroup]cu:algebra:midterm-3:sylow:th:mt3-normal-p-subgroup · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.

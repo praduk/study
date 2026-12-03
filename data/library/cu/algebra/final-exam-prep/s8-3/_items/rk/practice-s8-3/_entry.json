@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d8f5cb54a33f4382915382bd429a79c9",
+  "title": "§8.3 exercises in priority order",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3665499ea5ac4c78b8c47f93f225769b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3665499ea5ac4c78b8c47f93f225769b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.342809+00:00",
+  "updated_at": "2026-11-29T22:35:36.342810+00:00"
+}

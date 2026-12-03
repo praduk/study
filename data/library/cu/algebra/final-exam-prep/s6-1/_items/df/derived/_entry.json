@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0687745149dc496dae0599427796de7c",
+  "title": "Derived series, solvable length and Sylow complements",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "17dcd031454a4cab9b7e8de159b6b4d7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.17dcd031454a4cab9b7e8de159b6b4d7.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.706017+00:00",
+  "updated_at": "2026-11-29T22:35:35.706019+00:00"
+}

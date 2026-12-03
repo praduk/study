@@ -1,1 +1,3 @@
-The units of an integral domain are the units of the scalars.  So if they were isomorphic, there is an isomorphism between $Z^\times$ and $\Q^\times$.  $\Z$ only has units $\set{-1, 1}$ whereas every non-zero element in $\Q$ is a unit.  Because isomorphism preserves units, $\Z[x]$ is not isomorphic to $\Q[x]$.
+Every $f\in\Q[x]$ is a double: halve each coefficient to obtain $g$ with $f=g+g$, using @[coefficientwise addition]cu:algebra:final-exam-prep:s7-2:df:ring-constructions. The polynomial $1\in\Z[x]$ cannot be a double, since its constant coefficient is odd.
+
+A @[ring isomorphism]cu:algebra:final-exam-prep:s7-3:df:maps-ideals preserves this property. If $\phi:\Q[x]\to\Z[x]$ were an isomorphism, surjectivity would give $\phi(f)=1$. Writing $f=g+g$ would force $1=\phi(g)+\phi(g)$, a contradiction.

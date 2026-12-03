@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a388ee847b7a4635afd61fc6b7c78f21",
+  "title": "7. Euclidean domains, PIDs and unique factorization",
+  "rank": 9151314442816847872,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "853bc21fb0eb4a92a8e8946d7ca7d777",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.853bc21fb0eb4a92a8e8946d7ca7d777.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.423162+00:00",
+  "updated_at": "2026-11-29T23:26:59.683243+00:00"
+}

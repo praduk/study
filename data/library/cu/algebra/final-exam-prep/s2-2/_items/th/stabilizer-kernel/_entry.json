@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b59f2a713036457995bb539b4ae46cd6",
+  "title": "Centralizers, normalizers and stabilizers are subgroups",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "edf0ac64a8db4095938a15a8a2f28c60",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.edf0ac64a8db4095938a15a8a2f28c60.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f212838069bb4f49ba94704af5f18a9c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.f212838069bb4f49ba94704af5f18a9c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.438665+00:00",
+  "updated_at": "2026-11-29T22:35:34.447875+00:00"
+}

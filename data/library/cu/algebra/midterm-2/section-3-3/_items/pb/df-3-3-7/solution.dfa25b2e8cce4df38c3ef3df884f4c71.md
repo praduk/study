@@ -1,34 +1,5 @@
-Let
+The map $f(g)=(gM,gN)$ is a homomorphism by coordinatewise @[quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria. Its kernel is $M\cap N$.
 
-$$
-\aligned{
-\phi: G &\to G/M \times G/N \\
-g &\mapsto (gM, gN).
-}
-$$
+For surjectivity, each element of $G/M$ is $nM$ for some $n\in N$ because $G=MN$ and the projection kills $M$. Likewise each element of $G/N$ is $mN$ for some $m\in M$. Then $f(mn)=(nM,mN)$, giving every requested pair. The @[first isomorphism theorem]cu:algebra:final-exam-prep:s3-3:th:first-iso yields $G/(M\cap N)\cong (G/M)\times(G/N)$.
 
-Because $M$ and $N$ are normal in $G$, this is a well defined group homomorphism:
-$$
-\phi(g_1g_2) = (g_1g_2 M, g_1 g_2N) = (g_1 M, g_1 N) (g_2 M, g_2 N) = \phi(g_1)\phi(g_2).
-$$
-
-We have $\ker \phi = \set{g\in G: g\in M \text{ and } g\in N} = M \cap N$.
-
-To show $\phi$ is surjective, let $(g_1 M, g_2 N)\in G/M \times G/N$.  Because $G = MN$,
-$$
-\aligned{
-g_1 &= m_1 n_1 \\
-g_2 &= m_2 n_2.
-}
-$$
-Choose $g = n_1 n_1^{-1} m_2 n_1$.  Then
-$$
-\aligned{
-\phi(g) &= (g M, gN) \\
-&= (n_1 M, m_2 N) \\
-&= (n_1 m_1 M, m_2 n_2 N) \\
-&= (g_1 M, g_2 N).
-}
-$$
-
-By the first isomorphism theorem $G/M\cap N \isoto G/M \times G/N$.
+**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group

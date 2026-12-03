@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "901bff20febc4e29991cb3a229cbd3bd",
+  "title": "Finite fields have prime-power order",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c167083ce9c84ac2a4f7b3088be3e716",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c167083ce9c84ac2a4f7b3088be3e716.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e19fc8e5c59e464fad51f6104905d40e",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e19fc8e5c59e464fad51f6104905d40e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.302281+00:00",
+  "updated_at": "2026-11-29T22:35:34.313767+00:00"
+}

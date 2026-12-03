@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fad97cd1081742c4beda0361aab5b921",
+  "title": "Nilpotents and descending chains of ideals",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "07fe6d770ad646fd8fe5a123c4401da6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.07fe6d770ad646fd8fe5a123c4401da6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ba74ae66c8bf4f8ea350458f7504c4aa",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.ba74ae66c8bf4f8ea350458f7504c4aa.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.596463+00:00",
+  "updated_at": "2026-11-29T22:40:59.935381+00:00"
+}

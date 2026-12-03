@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fccd3d644d744989be2a4b2de00deda1",
+  "title": "7.1 #15 · Why Boolean rings commute",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "05a8dbfa7fa54bc2bb616f6f549440e0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.05a8dbfa7fa54bc2bb616f6f549440e0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c4ab822789a74a27b7c8f2529e464b5e",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.c4ab822789a74a27b7c8f2529e464b5e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.577439+00:00",
+  "updated_at": "2026-11-29T22:35:35.595778+00:00"
+}

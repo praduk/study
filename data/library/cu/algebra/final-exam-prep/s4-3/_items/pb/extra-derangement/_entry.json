@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "eb166dcb77a247909f526a89906cb024",
+  "title": "§4.3 #26 · A fixed-point-free element in a transitive group",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cabb7bb4b2cd490393ec524166beab35",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cabb7bb4b2cd490393ec524166beab35.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a56a5f559ebf45679d91604ab90d2483",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.a56a5f559ebf45679d91604ab90d2483.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.210998+00:00",
+  "updated_at": "2026-11-29T22:35:35.229272+00:00"
+}

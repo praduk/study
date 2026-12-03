@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "abe289dea3574ba8ae563190f050e19e",
+  "title": "Euclidean division in the Gaussian integers",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ce8bc93e5b6d4871ab514c84a40591ad",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ce8bc93e5b6d4871ab514c84a40591ad.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "44180038a5e04ed5bf8e8a7c4dc22156",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.44180038a5e04ed5bf8e8a7c4dc22156.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.830951+00:00",
+  "updated_at": "2026-11-29T22:35:35.844633+00:00"
+}

@@ -4,6 +4,4 @@ The five involutions of $D_8$ are $r^2,s,sr,sr^2,sr^3$. Although order preservat
 
 A homomorphism is determined by its values on generators, because its value on every word is then determined. There are at most $2\cdot4=8$ possible pairs $(\alpha(r),\alpha(s))$, so at most eight automorphisms. For this upper bound we need not show that every pair actually works.
 
-**Technique:** use orders to restrict generator images, then use generation/surjectivity to remove choices that preserve orders but cannot yield an automorphism.
-
-**Foundations:** @cu:algebra:midterm-2:definitions:df:automorphism-characteristic, @cu:algebra:midterm-2:theorems:th:inner-characteristic, @cu:algebra:midterm-2:theorems:th:commutator-criterion.
+**Sources** · @[characteristic subgroups and automorphisms]cu:algebra:final-exam-prep:s4-4:df:automorphisms · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form · @[homomorphisms on generators]cu:algebra:final-exam-prep:s1-6:th:homomorphism-generators.

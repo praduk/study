@@ -16,6 +16,4 @@ There are three possibilities:
 
 Thus every pair belongs to $L$, and their product $\sigma$ does too. Therefore $A_n\le L$, proving $A_n=L$. When $n=3$ the disjoint case simply cannot occur, and the same argument still works.
 
-**Technique:** pair transpositions because the sign forces an even count. This generation theorem does not require the much stronger simplicity theorem.
-
-**Foundations:** @cu:algebra:midterm-2:proof-techniques:rk:permutation-method.
+**Sources** · @[the sign homomorphism]cu:algebra:final-exam-prep:s3-5:th:sign-map · @[the sign of a cycle]cu:algebra:final-exam-prep:s3-5:th:cycle-sign · @[disjoint cycles and their orders]cu:algebra:final-exam-prep:s1-3:th:cycle-decomposition.

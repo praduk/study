@@ -13,4 +13,4 @@ $$
 
 Here $a^{-1}$ and $b^{-1}$ commute, as follows by inverting $ab=ba$.
 
-**Technique:** positive induction, then handle zero and negative exponents separately. Without commutativity the claim fails, for example for $(12),(23)\in S_3$ at $n=2$.
+**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws · @[induction]math:set:naturals-recursion:th:natural-induction

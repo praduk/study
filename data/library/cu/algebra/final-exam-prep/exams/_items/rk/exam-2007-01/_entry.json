@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a51ebd885ba2498abbd1f5a36e6c6998",
+  "title": "January 2007 · algebra prelim",
+  "rank": 9223372036837998592,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a14db510c21a4f57a864549d7e806ea8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a14db510c21a4f57a864549d7e806ea8.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.880357+00:00",
+  "updated_at": "2026-11-29T22:41:02.179954+00:00"
+}

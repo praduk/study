@@ -1,25 +1,11 @@
-Let $x\in D_{2n}$, $x\neq 1$.  Then
+Write $x=s^a r^b$ with $a\in\{0,1\}$ and $0\le b<n$. To commute with $s$, one needs
 $$
-x = s^a r^b.
+s^{a+1}r^b=sx=xs=s^{a+1}r^{-b}.
 $$
-for some $a\in\set{0,1}$ and $b\in\set{0,1,\ldots, n-1}$
+Thus $r^{2b}=1$. Dividing $2b$ by $n$ shows the remainder is zero, since $r$ has order $n$. As $n$ is odd, $n\mid b$, so $b=0$.
 
-If $a=0$ then $x=r^b$, but $r^b$ does not commute with $s$.
+The only candidates are $1$ and $s$. The latter fails to commute with $r$, since $srs=r^{-1}\ne r$ for $n\ge3$. Hence only $1$ commutes with the whole group.
 
-If $b=0$ then $x=s$ but $s$ does not commute with $r$.
+For even $n\ge4$, the same test permits $b=0,n/2$. A reflection $sr^b$ still conjugates $r$ to $r^{-1}$, while both candidate rotations commute with $s$ and $r$. The elements commuting with all of $D_{2n}$ are then $1$ and $r^{n/2}$.
 
-So we have $a\neq 0$ and $b\neq 0$.  Now,
-$$
-sx = s^{a+1} r^b.
-$$
-but
-$$
-xs = s^a r^b s = s^{a+1} r^{-b}.
-$$
-
-So $sx = xs$ iff $r^b = r^{-b}$.
-
-Suppose $r^b = r^{-b}$.  Then $r^{2b}=1$.  Then, $|r|=n$ divides $2b$.  But because $n$ is odd, $n$ must divide $b$.  But $b\in \set{0, \ldots , n-1}$ and $n$ does not divide $b$.  Therefore $r^b \neq r^{-b}$.
-
-
-**Remark**: Suppose $n$ was even. There exists an $m\in \Z$ so that $n=2m$.  Then we can have that $m$ divides $b$.  So $m\le b$.  However, if $b<m$, then $r^{2b}\neq 1$ because $2b<n$.  Therefore $b\le m$ and $m=b$.
+**Uses** · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[prime divisibility]math:num:divisibility:th:prime-factorization

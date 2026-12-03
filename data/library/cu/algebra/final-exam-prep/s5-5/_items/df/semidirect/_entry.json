@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "95d023d8174f4156aa9c87d65b57f273",
+  "title": "Semidirect products, complements, holomorphs and wreath products",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "df53b72b2fce49ab857ef959a8c32695",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.df53b72b2fce49ab857ef959a8c32695.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.319908+00:00",
+  "updated_at": "2026-11-29T22:35:35.319910+00:00"
+}

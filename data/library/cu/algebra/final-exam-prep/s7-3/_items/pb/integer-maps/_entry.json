@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0a83a5df857044e5a10ee52c7e3c22aa",
+  "title": "7.3 #4 · All ring maps from the integers modulo 30 as target",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "23b13602ffaa439e94385948e6ffd4bd",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.23b13602ffaa439e94385948e6ffd4bd.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "bdeb7b6f6cce47e996a2b92a5f7a325c",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.bdeb7b6f6cce47e996a2b92a5f7a325c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.834250+00:00",
+  "updated_at": "2026-11-29T22:35:35.851655+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a7aeb49efb6c46acb0e00005c915610f",
+  "title": "Ranked practice · §4.3",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "194123fc0cbf4472ab2263d1d7dbf693",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.194123fc0cbf4472ab2263d1d7dbf693.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.198437+00:00",
+  "updated_at": "2026-11-29T22:35:35.198439+00:00"
+}

@@ -1,13 +1,1 @@
-First $A\cap B\nsubg G$, because conjugation preserves each of $A$ and $B$ and hence their intersection.
-
-For arbitrary $x,y\in G$, commutativity in $G/A$ gives
-
-$$
-x^{-1}y^{-1}xy\in A.
-$$
-
-The same argument in $G/B$ gives $x^{-1}y^{-1}xy\in B$. Therefore every commutator lies in $A\cap B$.  Then
-
-$$
-xy A\cap B = xy y^{-1}x^{-1}yx A \cap B = yx A \cap B.
-$$
+Put $N=A\cap B$. For each $g\in G$, $gNg^{-1}=(gAg^{-1})\cap(gBg^{-1})=N$ by @[the conjugation criterion for normality]cu:algebra:final-exam-prep:s3-1:th:normal-criteria. Since $G/A$ and $G/B$ are abelian, @[the abelian-quotient criterion]cu:algebra:final-exam-prep:s5-4:th:abelianization gives $G'\le A$ and $G'\le B$. Thus $G'\le N$, and the same criterion gives that $G/N$ is abelian.

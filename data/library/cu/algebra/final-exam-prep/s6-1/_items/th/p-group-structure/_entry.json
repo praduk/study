@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5e4c933883074b1e9c70cf3dffaca787",
+  "title": "Normal subgroups and normalizers inside a finite p-group",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6532168d4d014a6bbeeca0ae8beda2c2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6532168d4d014a6bbeeca0ae8beda2c2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "df4371902a854bba83b930442f19205b",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.df4371902a854bba83b930442f19205b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.328536+00:00",
+  "updated_at": "2026-11-29T22:35:35.339409+00:00"
+}

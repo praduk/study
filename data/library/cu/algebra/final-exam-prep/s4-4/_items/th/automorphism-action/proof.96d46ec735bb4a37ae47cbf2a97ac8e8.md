@@ -1,0 +1,3 @@
+The map $c_g(h)=ghg^{-1}$ preserves multiplication, has inverse $c_{g^{-1}}$, and maps $H$ onto $gHg^{-1}$. Restricting to $N_G(H)$ gives $c_gc_k=c_{gk}$ with kernel $C_G(H)$. Apply @[the first isomorphism theorem]cu:algebra:final-exam-prep:s3-3:th:first-iso. An automorphism preserves order and carries subgroups onto subgroups of the same size. Finally a conjugation in $G$ restricts to an automorphism of every normal subgroup, so it fixes the latter's characteristic subgroups. See @[characteristic subgroups and automorphisms]cu:algebra:final-exam-prep:s4-4:df:automorphisms.
+
+**Sources** · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal · @[the conjugation criterion for normality]cu:algebra:final-exam-prep:s3-1:th:normal-criteria.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "dc2afd7fdd614b16aabc2497919a3d99",
+  "title": "August 2017 · algebra prelim",
+  "rank": 9223336852482686976,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "24b17b5378b34c24a9cd362ad3ba88af",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.24b17b5378b34c24a9cd362ad3ba88af.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.590197+00:00",
+  "updated_at": "2026-11-29T22:41:01.793758+00:00"
+}

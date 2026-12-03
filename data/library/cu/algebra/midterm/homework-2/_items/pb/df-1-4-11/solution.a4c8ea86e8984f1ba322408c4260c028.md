@@ -22,4 +22,4 @@ $$
 
 Indeed the next multiplication adds $a,c$ to the outer coordinates and adds $b+mac$ to the middle coordinate. If this power equals $I$ over $\R$, then $ma=mc=0$ forces $a=c=0$, and then $mb=0$ forces $b=0$. Therefore no nonidentity element has a positive identity power.
 
-**Technique:** encode a matrix by its free coordinates; use induction on powers. The conclusion in (e) depends on characteristic zero and fails over finite fields.
+**Uses** · @[unitriangular coordinates]cu:algebra:final-exam-prep:s1-4:df:heisenberg · @[fields and general linear groups]cu:algebra:final-exam-prep:s1-4:df:linear-groups · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[induction]math:set:naturals-recursion:th:natural-induction

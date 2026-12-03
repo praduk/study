@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e0564712e5b1478aa55cc913f1f39038",
+  "title": "§4.6 #3 · Proper subgroups of small index in Sₙ",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a68f6d8f50aa4d28936c32cad94ea2b0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a68f6d8f50aa4d28936c32cad94ea2b0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c15e9178910046ba9c27ab2be35bce63",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.c15e9178910046ba9c27ab2be35bce63.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.114661+00:00",
+  "updated_at": "2026-11-29T22:35:35.127712+00:00"
+}

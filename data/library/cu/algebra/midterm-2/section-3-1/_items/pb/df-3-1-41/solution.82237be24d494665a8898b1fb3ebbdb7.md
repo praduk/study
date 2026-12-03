@@ -1,27 +1,9 @@
-#### Show that generators of $N$ conjugate to another generator.
-Let $n$ be a generator of $G$.  So there exist $x,y\in G$ such that $n=x^{-1}y^{-1}xy$.
-But then for some $g\in G$
+For all $g,x,y\in G$,
 $$
-\aligned{
-gng^{-1} &= gx^{-1}y^{-1}xyg^{-1} \\
-&= (gxg^{-1})^{-1} (gyg^{-1})^{-1} (gxg^{-1}) (gyg^{-1})
-}
+g[x,y]g^{-1}=[gxg^{-1},gyg^{-1}].
 $$
-Therefore $gng^{-1}$ is a generator of $N$.
+Thus conjugation sends every generating commutator to a commutator and sends its inverse to the inverse of a commutator. Applying it letter by letter to a word gives $gNg^{-1}\subseteq N$. Applying this with $g^{-1}$ gives equality, so $N\trianglelefteq G$.
 
-For every $m\in N$, we can write it as a product of generators
-$$
-m = n_0 n_1 \ldots n_k.
-$$
-But then for every $g\in G$,
-$$
-gmg^{-1} = (gn_0g^{-1})(gn_1g^{-1}) \cdots (gn_kg^{-1}) \in N.
-$$
-Therefore $N \nsubg G$.
+The convention $[x,y]=x^{-1}y^{-1}xy$ gives $xy=yx[x,y]$. Therefore $(xN)(yN)=xyN=yxN=(yN)(xN)$ for all $x,y$. This proves commutativity of the quotient.
 
-#### Show $G/N$ is abelian
-
-Let $g_1,g_2\in G$.  Then
-$$
-(g_1N) (g_2N) = g_1g_2N = g_1g_2g_2^{-1}g_1^{-1}g_1g_2 N = g_1g_2 N = (g_1N)(g_2N).
-$$
+**Uses** · @[commutators and their subgroup]cu:algebra:final-exam-prep:s3-1:df:commutator · @[words in generators]cu:algebra:final-exam-prep:s2-4:th:generated-words · @[normality and quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria

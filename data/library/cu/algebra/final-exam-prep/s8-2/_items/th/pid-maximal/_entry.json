@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "7076f94f93a34a95980bec4dcb56143b",
+  "title": "Nonzero prime ideals in a PID; polynomial PIDs",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7bdd7d4ae74d4123abb98930b4242baf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7bdd7d4ae74d4123abb98930b4242baf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "cf8e6b2a184e4b9ba3f487c406269a18",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.cf8e6b2a184e4b9ba3f487c406269a18.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.897272+00:00",
+  "updated_at": "2026-11-29T22:35:35.913092+00:00"
+}

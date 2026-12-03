@@ -54,6 +54,4 @@ $$
 
 Two homomorphisms agreeing on generators agree on every word, so $\alpha(g)=\tau g\tau^{-1}$ for all $g\in S_n$. Thus every automorphism is inner; every inner automorphism is already an automorphism, proving equality.
 
-**Technique:** invariant class sizes identify a generating family; elementary support intersections then recover a relabeling of the points. The $n=4$ triangle and the $n=6$ class-size coincidence require separate checks.
-
-**Foundations:** @cu:algebra:midterm-2:definitions:df:automorphism-characteristic, @cu:algebra:midterm-2:theorems:th:inner-characteristic, @cu:algebra:midterm-2:theorems:th:commutator-criterion.
+**Sources** · @[conjugation and the normalizer–centralizer theorem]cu:algebra:final-exam-prep:s4-4:th:automorphism-action · @[cycle types and class sizes]cu:algebra:final-exam-prep:s4-3:th:cycle-classes · @[disjoint cycles and their orders]cu:algebra:final-exam-prep:s1-3:th:cycle-decomposition · @[homomorphisms on generators]cu:algebra:final-exam-prep:s1-6:th:homomorphism-generators · @[the sign homomorphism]cu:algebra:final-exam-prep:s3-5:th:sign-map.

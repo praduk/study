@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "be90a351125645bea12553ce2eef3499",
+  "title": "6. Abelian groups, automorphisms and element orders",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ee0c035e8e6f4b9f873ecf59b0296683",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ee0c035e8e6f4b9f873ecf59b0296683.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.436168+00:00",
+  "updated_at": "2026-11-29T22:41:01.567554+00:00"
+}

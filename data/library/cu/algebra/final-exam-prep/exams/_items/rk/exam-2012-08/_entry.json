@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "1aafd23795414e7cb1c28dace7d3150e",
+  "title": "August 2012 · algebra prelim",
+  "rank": 9223372002495037440,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "563a7068a35c4e5c883b6365c269cd06",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.563a7068a35c4e5c883b6365c269cd06.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.744203+00:00",
+  "updated_at": "2026-11-29T22:35:36.744204+00:00"
+}

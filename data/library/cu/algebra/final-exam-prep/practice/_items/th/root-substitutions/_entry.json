@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "455d5f9e25974f078b1516ac2974c97c",
+  "title": "Computing field automorphisms by substituting roots",
+  "rank": 9223367638808264704,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d179e26a847d4b65940472bc6fab9bb1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d179e26a847d4b65940472bc6fab9bb1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2bf04442c02e4900b47140f8de106c98",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.2bf04442c02e4900b47140f8de106c98.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T23:28:07.465845+00:00",
+  "updated_at": "2026-11-29T23:28:07.694686+00:00"
+}

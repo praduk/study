@@ -1,5 +1,8 @@
-
-Let $|G|=p^am$ with $p\nmid m$, let $P\le G$ have order $p^a$, and let $N\nsubg G$ have order $p^bn$ with $p\nmid n$. Prove $|P\cap N|=p^b$ and $|PN/N|=p^{a-b}$.
+@[By Lagrange]cu:algebra:final-exam-prep:s3-2:th:lagrange, $|P\cap N|=p^c$ with $c\le b$, since the intersection is a subgroup of both $P$ and $N$. Normality of $N$ makes $PN$ a subgroup, of order
+$$
+|PN|=\frac{|P||N|}{|P\cap N|}=p^{a+b-c}n.
+$$
+This order divides $p^am$, with $p\nmid m$, so $a+b-c\le a$. Hence $c=b$. The @[second isomorphism theorem]cu:algebra:final-exam-prep:s3-3:th:second-iso now gives $PN/N\cong P/(P\cap N)$ of order $p^{a-b}$.
 
 ```tikzcd
 \begin{tikzcd}
@@ -15,34 +18,4 @@ Let $|G|=p^am$ with $p\nmid m$, let $P\le G$ have order $p^a$, and let $N\nsubg 
 \end{tikzcd}
 ```
 
-By Lagrange, $|P\cap N|= p^c$ for some $c\le a$.  By second isomorphism theorem
-$$
-NP/N \isoto P/N\cap P,
-$$
-so
-$$
-|NP| = \frac{|N||P|}{|N\cap P|} = p^{a+b-c}n.
-$$
-
-Because $NP$ is a subgroup of $G$, $|NP|$ divides $|G|$ so
-$$
-p^{a+b-c}n \mid p^am
-$$
-Because $p$ does not divide $n$ or $m$, we have
-$$
-a+b-c \le a \implies b \le c.
-$$
-
-Because $P$ is a subgroup of $NP$, $|P|$ divides $|NP|$ so
-$$
-p^a \mid p^{a+b-c}
-$$
-so
-$$
-a \le a+b-c \implies c \le b.
-$$
-Therefore $c=b$.
-
-Then $|PN/N| = |P/N\cap P| = $p^{a-b}$.
-
-**Foundations:** @cu:algebra:midterm-2:theorems:th:first-isomorphism, @cu:algebra:midterm-2:theorems:th:second-isomorphism, @cu:algebra:midterm-2:theorems:th:correspondence, @cu:algebra:midterm-2:theorems:th:product-order.
+**Uses** · @[Hall and Sylow subgroups]cu:algebra:final-exam-prep:s3-3:df:hall-sylow · @[the subgroup product formula]cu:algebra:final-exam-prep:s3-2:th:subgroup-products · @[prime divisibility]math:num:divisibility:th:prime-factorization

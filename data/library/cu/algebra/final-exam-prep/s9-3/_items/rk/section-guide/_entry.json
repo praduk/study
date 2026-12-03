@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "280425bbc47041bcaa885a88716748b4",
+  "title": "§9.3 · reading and exercises",
+  "rank": 4611686018427387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "49d1c01d1f8e49869f8380c25891bebf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.49d1c01d1f8e49869f8380c25891bebf.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.991937+00:00",
+  "updated_at": "2026-11-29T22:35:35.991939+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "227c52cdfac44d23896388606cd5daf4",
+  "title": "Polynomial division over a field",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a686e1414a47451db7cd1a5c70c51947",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a686e1414a47451db7cd1a5c70c51947.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a83ca7dce82e400e96c1a6b33241ec56",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.a83ca7dce82e400e96c1a6b33241ec56.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.989988+00:00",
+  "updated_at": "2026-11-29T22:35:36.002082+00:00"
+}

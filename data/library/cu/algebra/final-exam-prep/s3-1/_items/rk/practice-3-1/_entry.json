@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "656e9ebd47324eb9879ddd140839637d",
+  "title": "Ranked homework and additional practice",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "667a48e31858423eb04dfd496321da39",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.667a48e31858423eb04dfd496321da39.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.826217+00:00",
+  "updated_at": "2026-11-29T22:35:34.826219+00:00"
+}

@@ -8,4 +8,4 @@ $$
 
 The first fixes $12$ and $34$. These cycles permute subsets, not the original individual symbols.
 
-**Technique:** check well-definedness before the action axioms; distinguish the original set from the new set being acted on.
+**Uses** · @[group actions and orbits]cu:algebra:final-exam-prep:s1-7:df:actions · @[cycle notation]cu:algebra:final-exam-prep:s1-3:df:permutations

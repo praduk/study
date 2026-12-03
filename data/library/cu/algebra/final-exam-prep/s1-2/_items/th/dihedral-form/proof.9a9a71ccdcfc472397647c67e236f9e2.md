@@ -1,0 +1,3 @@
+A symmetry is determined by the image of a chosen vertex and the image of its clockwise neighbor. The latter has two possibilities once the former is fixed. The $n$ rotations and their compositions with a reflection realize all $2n$ choices. Reflection reverses the order of vertices, giving $srs=r^{-1}$. In a word satisfying the displayed relations, move each $s$ left using $r^js=sr^{-j}$, cancel pairs $ss$, and reduce exponents modulo $n$. This gives at most $2n$ words. The $2n$ geometric symmetries distinguish all of them.
+
+**Uses** · @[dihedral groups and presentations]cu:algebra:final-exam-prep:s1-2:df:dihedral · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws

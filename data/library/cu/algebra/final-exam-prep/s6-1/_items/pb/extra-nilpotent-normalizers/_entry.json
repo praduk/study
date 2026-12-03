@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e47d748c7b5e413aaca2214a9e03d7c6",
+  "title": "§6.1 #2 · Normalizer growth beyond p-groups",
+  "rank": 9222809086901354496,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "865ced86e8f742ce9be5a6cc784a2c14",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.865ced86e8f742ce9be5a6cc784a2c14.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b70b056ad45142419fa4788f5ef65359",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.b70b056ad45142419fa4788f5ef65359.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.855124+00:00",
+  "updated_at": "2026-11-29T22:35:35.876127+00:00"
+}

@@ -1,0 +1,5 @@
+A zero divisor is a **nonzero** $a$ for which $ab=0$ or $ba=0$ for some $b\ne0$. An integral domain is a commutative ring with $1\ne0$ and no zero divisors. A subring is an @[additive subgroup]cu:algebra:final-exam-prep:s2-1:df:subgroup closed under multiplication. Equivalently it is nonempty and @[closed under subtraction]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion and multiplication. It need not contain the ambient identity. For a nonempty set $X$, functions $X\to R$ with pointwise operations form a ring.
+
+For squarefree $D\ne0,1$, $\Q(\sqrt D)=\{a+b\sqrt D:a,b\in\Q\}$. Its quadratic integer ring is $\Z[\omega]$, where $\omega=(1+\sqrt D)/2$ if $D\equiv1\pmod4$, and $\omega=\sqrt D$ otherwise. Conjugation changes $\sqrt D$ to $-\sqrt D$. The norm $N(\alpha)=\alpha\bar\alpha$ is multiplicative and integer-valued on $\Z[\omega]$ because $\omega+\bar\omega,\omega\bar\omega\in\Z$. Units there are precisely the elements of norm $\pm1$: take norms of an inverse, or use $\alpha^{-1}=\bar\alpha/N(\alpha)$. The case $D=-1$ gives the Gaussian integers $\Z[i]$.
+
+*Dummit and Foote, 3rd ed., §7.1, pp. 226–230.*

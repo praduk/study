@@ -1,0 +1,3 @@
+Conjugation by $g$ sends $x$ to $gxg^{-1}$ and a subset $S$ to $\{gsg^{-1}:s\in S\}$. Its orbits on elements are conjugacy classes. The setwise stabilizer of $S$ is $N_G(S)$, the normalizer. The pointwise stabilizer is $C_G(S)$, the centralizer. For one element the two stabilizers coincide. The center $Z(G)=C_G(G)$ consists of elements with singleton class. A partition of $n$ is a nondecreasing list of positive summands with sum $n$. The cycle type of $\sigma\in S_n$ is the partition given by its disjoint cycle lengths, including one part for each fixed point.
+
+Dummit and Foote, §4.3, pp. 122–126.

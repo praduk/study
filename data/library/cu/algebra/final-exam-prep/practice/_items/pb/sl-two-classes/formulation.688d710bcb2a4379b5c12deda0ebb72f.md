@@ -1,0 +1,1 @@
+For an odd prime $p$, how many conjugacy classes are there in $\mathrm{SL}_2(\mathbb F_p)$? The original exam asks for a proof of $p+2$. Check this count, determine the correct formula and verify it when $p=3$. [CU Boulder Algebra Prelim, August 2010, problem 4, PDF p. 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2010.pdf#page=2).

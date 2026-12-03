@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "ea04f55ad99b4b5196b510d6423fa3e1",
+  "title": "Divisible abelian groups and prime-power roots",
+  "rank": 8935141660703064064,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "18ce29f4308b430c87743b245072d37f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.18ce29f4308b430c87743b245072d37f.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.601308+00:00",
+  "updated_at": "2026-11-29T22:35:34.601310+00:00"
+}

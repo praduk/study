@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d127f566bcbf4cbdae678fc2432958a7",
+  "title": "Construction and recognition of a semidirect product",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "52bda5e65e1249a19b8da3173d7b7efe",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.52bda5e65e1249a19b8da3173d7b7efe.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "39f4b9d85b9643e597b92b9464801e83",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.39f4b9d85b9643e597b92b9464801e83.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.328094+00:00",
+  "updated_at": "2026-11-29T22:35:35.341847+00:00"
+}

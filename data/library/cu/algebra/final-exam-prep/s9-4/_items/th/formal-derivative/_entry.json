@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f5d8ead54b954440b3042da99ce7ff68",
+  "title": "Detecting multiple roots by a derivative",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d1502ea5a4f443058303464b00c4957a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d1502ea5a4f443058303464b00c4957a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ff66fd0478614e5da2d2b224ffd2ac1b",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ff66fd0478614e5da2d2b224ffd2ac1b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.329722+00:00",
+  "updated_at": "2026-11-29T22:35:36.348126+00:00"
+}

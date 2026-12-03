@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5b2671b9e70144c18430c4b4e6aa8721",
+  "title": "Counting roots with multiplicity",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "87b8e99c5b3046969cfb29de48581be0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.87b8e99c5b3046969cfb29de48581be0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "765f74a22bc84b2096b255d40b6a2dfc",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.765f74a22bc84b2096b255d40b6a2dfc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.188699+00:00",
+  "updated_at": "2026-11-29T22:35:36.204988+00:00"
+}

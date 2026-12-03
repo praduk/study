@@ -22,6 +22,4 @@ $$
 
 Thus $\psi$ is a two-sided inverse, so $\varphi_\pi$ is bijective and hence an isomorphism.
 
-**Technique:** check a tuple map one coordinate at a time. The inverse indices ensure that the map goes to the stated reordered product.
-
-**Foundations:** @cu:algebra:midterm-2:definitions:df:product-complement-minimal.
+**Sources** · @[the direct-product definition]cu:algebra:final-exam-prep:s5-1:df:direct-product · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms.

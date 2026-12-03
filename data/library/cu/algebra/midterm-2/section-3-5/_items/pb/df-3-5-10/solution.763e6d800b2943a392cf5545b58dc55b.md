@@ -1,16 +1,9 @@
-Define
+Put $a=(12)(34)$, $b=(13)(24)$, and $c=(14)(23)$. They are even, have order two, and $ab=c=ba$, so $V=\{1,a,b,c\}$ is an abelian subgroup of $A_4$. Conjugating a transposition by $\sigma$ sends its two letters to their $\sigma$-images, as one verifies on the letters. Conjugation therefore permutes the three double transpositions. Hence $V\trianglelefteq A_4$.
 
+Take $L=\langle a\rangle$. Since $V$ is abelian, $L\trianglelefteq V$. The @[sign map]cu:algebra:final-exam-prep:s3-5:th:sign-map gives $|A_4|=4!/2=12$. Thus the chain
 $$
-\aligned{
-V&=\{1,(1\ 2)(3\ 4),(1\ 3)(2\ 4),(1\ 4)(2\ 3)\} \\
-L &= \genby{(1\ 2)(3\ 4)}.
-}
+1\trianglelefteq L\trianglelefteq V\trianglelefteq A_4
 $$
+has factor orders $2,2,3$. Each factor is cyclic of prime order, hence simple and abelian. The chain is a @[composition series]cu:algebra:final-exam-prep:s3-4:df:simple-series and proves solvability.
 
-$L$ is normal in $V$ because it has index 2 in $V$.  $V/L$ has order 2, and so is cyclic and hence abelian.  $V$ is normal in $A_4$ because it contains all the double transpositions in $A_4$ and conjugation of $V$ in $A_4$ keeps the same cycle type.  $A_4/V$ is cyclic because it has prime order $12/4=3$, therefore it is abelian.  Hence
-
-$$
-\id_{A_4} \nsubg L \subg V \nsubg A_4
-$$
-
-is a composition series.
+**Uses** · @[parity and the alternating group]cu:algebra:final-exam-prep:s3-5:df:parity · @[Lagrange’s theorem and prime-order groups]cu:algebra:final-exam-prep:s3-2:th:lagrange · @[index-two normality]cu:algebra:final-exam-prep:s3-2:th:index-two · @[normality and quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria · @[solvability]cu:algebra:final-exam-prep:s3-4:df:solvability

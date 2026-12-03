@@ -1,6 +1,3 @@
-If $|G|=pq$ for primes $p,q$, possibly equal, prove that either $G$ is abelian or $Z(G)=1$.
+Suppose $Z(G)\ne1$. If $Z(G)=G$, then $G$ is abelian. Otherwise @[Lagrange]cu:algebra:final-exam-prep:s3-2:th:lagrange gives $|Z(G)|=p$ or $q$, including the case $p=q$. The quotient $G/Z(G)$ has prime order and hence is cyclic. @[Exercise 3.1.36]cu:algebra:midterm-2:section-3-1:pb:df-3-1-36 then gives that $G$ is abelian.
 
-Suppose $Z(G)\neq 1$.  Then there are two cases.
-
-Suppose $Z(G)=G$.  Then $G$ is abelian.
-Suppose $Z(G)\neq G$.  Then by Lagrange $|Z(G)|=p$ or $|Z(G)|=q$.  Then $G/Z(G)$ has order $p$ or order $q$, and therefore it is cyclic.  But beacuse $G/Z(G)$ is cyclic, $G$ is abelian.
+**Uses** · @[centers, centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal

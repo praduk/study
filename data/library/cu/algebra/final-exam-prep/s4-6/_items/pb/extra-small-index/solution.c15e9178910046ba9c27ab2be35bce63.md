@@ -1,0 +1,3 @@
+For index $1<d<n$, the restricted coset action $A_n\to S_d$ has kernel normal in $A_n$. Since $|A_n|=n!/2>(n-1)!\ge d!$, it is not injective. By @[simplicity of Aₙ for n ≥ 5]cu:algebra:final-exam-prep:s4-6:th:alternating it kills $A_n$, which therefore stabilizes the identity coset and lies in $H$. Since $A_n$ already has index two, $A_n\le H<S_n$ forces $H=A_n$.
+
+**Sources** · @[the coset action and its kernel]cu:algebra:final-exam-prep:s4-2:th:coset-action · @[simple groups]cu:algebra:final-exam-prep:s3-4:df:simple-series · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange · @[index-two subgroups]cu:algebra:final-exam-prep:s3-2:th:index-two.

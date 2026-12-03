@@ -1,11 +1,5 @@
-Proof by induction.
+Choose @[composition series]cu:algebra:final-exam-prep:s3-4:df:simple-series of the finite groups $H$ and $G/H$, using the empty chain of factors for a trivial group. Lift each term of the series in $G/H$ to its preimage in $G$. This yields a chain from $H$ to $G$. Adjacent lifted terms $A\le B$ satisfy $A\trianglelefteq B$ by conjugation after projection, and $B/A\cong (B/H)/(A/H)$ by the @[third isomorphism theorem]cu:algebra:final-exam-prep:s3-3:th:third-iso inside $B$. Thus every lifted factor is simple.
 
-## Base Case
-Let $G=\set{1}$, $H=\set{1}$, $1=H=G$ is the composition series.
+Append the lifted chain to the series inside $H$, writing the joining term $H$ only once. The result is a composition series through $H$, also when $H=1$ or $H=G$.
 
-## Inductive Case
-Let $|G|>1$.  If $H=G$, then use the composition series for $G$.
-If $H\neq G$, then there exists a maximal normal subgroup $J\nsubg G$ containing $H$ such that $J$ has a composition series that passes through $H$.  Then the composition series for $G$ that passes through $H$ is
-$$
-\underbrace{1 \cdots \nsubg H \nsubg \cdots J}_{\text{Composition series for $J$ containing $H$}} \nsubg G.
-$$
+**Uses** · @[existence of composition series]cu:algebra:final-exam-prep:s3-4:th:jordan-holder · @[subgroup correspondence]cu:algebra:final-exam-prep:s3-3:th:fourth-iso

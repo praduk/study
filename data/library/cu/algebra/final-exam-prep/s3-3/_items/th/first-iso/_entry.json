@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "c837c8588bd442009c061a38167175b6",
+  "title": "First isomorphism theorem and its kernel tests",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0d3a528349df40b7ac52d935e2fdbf76",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0d3a528349df40b7ac52d935e2fdbf76.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "62b8f2b8111943e98838f2f4bfe39455",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.62b8f2b8111943e98838f2f4bfe39455.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.583483+00:00",
+  "updated_at": "2026-11-29T22:35:34.594692+00:00"
+}

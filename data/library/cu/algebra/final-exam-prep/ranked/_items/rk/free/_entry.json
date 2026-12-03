@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b7a1c2730492414cb99ceafa19d17706",
+  "title": "12. Free groups and presentations",
+  "rank": 9221120237041090560,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "77e4bb7f5b494bce856c932b9da1b3eb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.77e4bb7f5b494bce856c932b9da1b3eb.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.494341+00:00",
+  "updated_at": "2026-11-29T23:26:59.683986+00:00"
+}

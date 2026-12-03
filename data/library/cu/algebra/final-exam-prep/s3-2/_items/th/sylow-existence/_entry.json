@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d315846b0f264505b27aa5bae936f6bf",
+  "title": "Existence of a subgroup of maximal prime-power order",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "91a0b82e370148f2a77e1de84f563c8b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.91a0b82e370148f2a77e1de84f563c8b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "db565a6ab46e4057b9ffe84f0c8e37f2",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.db565a6ab46e4057b9ffe84f0c8e37f2.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.725308+00:00",
+  "updated_at": "2026-11-29T22:35:34.739565+00:00"
+}

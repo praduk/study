@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d7a470d9d1cd454ebefd151de850ffa6",
+  "title": "Ranked practice · §5.2",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "511846f60b2a45bcbc67ec1ed8006f9a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.511846f60b2a45bcbc67ec1ed8006f9a.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.318009+00:00",
+  "updated_at": "2026-11-29T22:35:35.318010+00:00"
+}

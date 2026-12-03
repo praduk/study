@@ -1,32 +1,13 @@
 Let $r(x_1,\ldots,x_p)=(x_2,\ldots,x_p,x_1)$.
 
-**(a) Count by free coordinates.** Choose $x_1,\ldots,x_{p-1}$ arbitrarily. There is exactly one possible last coordinate,
+**(a)** Choose the first $p-1$ entries freely. The @[inverse law]cu:algebra:final-exam-prep:s1-1:th:basic-laws forces $x_p=(x_1\cdots x_{p-1})^{-1}$. Thus $|S|=|G|^{p-1}$ is divisible by $p$.
 
-$$
-x_p=(x_1\cdots x_{p-1})^{-1},
-$$
+**(b)** The product after rotation is $x_1^{-1}(x_1\cdots x_p)x_1=1$, so $r$ preserves $S$.
 
-Therefore $|S|=|G|^{p-1}$.  Because $p \mid |G|^{p-1}$, $p \mid |S|$.
+**(c)** For the relation $\beta=r^j\alpha$, the exponents $0,-j$ witness reflexivity and symmetry. Adding exponents witnesses transitivity. Negative powers are available since $r^p=1$. These are the @[equivalence-relation axioms]math:set:relations-functions:df:equivalence-relation.
 
-**(b) Preserve the product in the noncommutative case.** If $x_1\cdots x_p=1$, then
+**(d)** A singleton class means $r\alpha=\alpha$. Comparing coordinates, this holds exactly for constant tuples $(x,\ldots,x)$, whose membership in $S$ says $x^p=1$.
 
-$$
-x_2\cdots x_px_1=x_1^{-1}(x_1\cdots x_p)x_1=1.
-$$
+**(e)** Let $t$ be the least positive period of a tuple. In @[division with remainder]math:num:divisibility:th:division-algorithm write $p=qt+u$ with $0\le u<t$. Then $r^u\alpha=r^p\alpha=\alpha$, forcing $u=0$. The first $t$ rotations are distinct, and the rest repeat them. Thus the class size $t$ divides the prime $p$ and is $1$ or $p$. The @[classes partition the set]math:set:relations-functions:th:equivalence-partition, so $k$ singletons and $d$ classes of size $p$ give $|G|^{p-1}=k+pd$.
 
-So $r(S)\subseteq S$. Repeating this proves every cyclic rotation lies in $S$.
-
-**(c) Verify the equivalence relation.** The relation says $\beta=r^j\alpha$ for an integer $j$. Taking $j=0$ proves reflexivity. If $\beta=r^j\alpha$, then $\alpha=r^{-j}\beta$, proving symmetry; negative powers are legitimate because $r^p=\id$. If also $\gamma=r^\ell\beta$, then $\gamma=r^{\ell+j}\alpha$, proving transitivity.
-
-**(d) Characterize singleton classes.** A singleton class means $r\alpha=\alpha$. Coordinate comparison gives $x_1=x_2=\cdots=x_p=x$. Membership in $S$ then says $x^p=1$. Conversely such a constant tuple is unchanged by all rotations and belongs to $S$, so its class is a singleton.
-
-**(e) Explain why no intermediate sizes occur.**
-
-Hence,
-$$
-|G|^{p-1}=k+pd.
-$$
-
-**(f) Find an element of order p.** Part (a) and the equation in (e) imply $p\mid k$. The tuple $(1,\ldots,1)$ provides one singleton, so $k\ge1$. A positive multiple of $p$ is at least $p$, thus $k\ge p>1$. There must be another singleton $(x,\ldots,x)$ with $x\ne1$ and $x^p=1$. The order of $x$ divides $p$, and cannot be $1$, so it is $p$.
-
-**Foundations:** @cu:algebra:midterm-2:theorems:th:cosets-lagrange, @cu:algebra:midterm-2:theorems:th:first-isomorphism, @cu:algebra:midterm-2:theorems:th:orbit-stabilizer.
+**(f)** It follows that $p\mid k$. The identity tuple gives $k\ge1$, so $k\ge p$. A further singleton supplies $x\ne1$ with $x^p=1$. Its @[order divides the exponent]cu:algebra:final-exam-prep:s2-3:th:cyclic-exponents, hence equals $p$.

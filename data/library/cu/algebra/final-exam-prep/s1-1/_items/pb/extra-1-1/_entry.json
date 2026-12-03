@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cfd2f8200ad64435a06f77340d2d8d28",
+  "title": "Extra 1.1.23 · Taking a power of prescribed order",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e703b0c73a54404fae834979fba1e0fc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e703b0c73a54404fae834979fba1e0fc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "65628facf9f044d6a11e93b59f273344",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.65628facf9f044d6a11e93b59f273344.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.363378+00:00",
+  "updated_at": "2026-11-29T22:35:34.377485+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3f3a219fd33347a0b95d94e143c5d2a0",
+  "title": "Instructor problem · A minimal abelian normal subgroup",
+  "rank": 9214364837600034816,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "78582fcd970747fe922b5d85cd65e884",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.78582fcd970747fe922b5d85cd65e884.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "31d09603903d4e30a31d0d560ae4578e",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.31d09603903d4e30a31d0d560ae4578e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.999454+00:00",
+  "updated_at": "2026-11-29T22:35:35.018273+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "42d68aa35b0041b5814e3277199ed7f2",
+  "title": "§4.5 #50 · Fusion controlled by the Sylow normalizer",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fa3658bed2ac456c856e5f6d2bb1aeba",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fa3658bed2ac456c856e5f6d2bb1aeba.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6e7ff2bf4045463faa805ebef5790d97",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.6e7ff2bf4045463faa805ebef5790d97.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.309911+00:00",
+  "updated_at": "2026-11-29T22:35:35.323445+00:00"
+}

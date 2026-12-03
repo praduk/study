@@ -1,0 +1,3 @@
+In a ring, $0a=a0=0$, $(-a)b=a(-b)=-(ab)$ and $(-a)(-b)=ab$. An identity, when it exists, is unique and $(-1)a=-a$.
+
+*Dummit and Foote, 3rd ed., §7.1, Prop. 1, p. 226.*

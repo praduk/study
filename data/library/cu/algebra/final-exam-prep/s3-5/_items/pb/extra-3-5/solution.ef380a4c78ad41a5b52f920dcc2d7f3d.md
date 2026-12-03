@@ -1,0 +1,3 @@
+Every permutation is a product of transpositions. For $a<b$ prove by induction on $b-a$ that $(a\ b)$ lies in the @[generated subgroup]cu:algebra:final-exam-prep:s2-4:th:generated-words. Distance one is immediate. For larger distance conjugate $(a\ b-1)$ by $s_{b-1}$: conjugating a transposition sends its two letters to their images, as follows by evaluating on each letter. This gives $(a\ b)$. The empty generating set gives the trivial group when $n=1$.
+
+**Uses** · @[sign and transposition factorization]cu:algebra:final-exam-prep:s3-5:th:sign-map · @[cycle notation]cu:algebra:final-exam-prep:s1-3:df:permutations · @[induction]math:set:naturals-recursion:th:natural-induction

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "91ac4ab32ce749d592d7d4cbac5bc11e",
+  "title": "Index and products of subgroups",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2e211fa36bc643599c14f0ae70e66d1d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2e211fa36bc643599c14f0ae70e66d1d.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.565095+00:00",
+  "updated_at": "2026-11-29T22:35:34.565097+00:00"
+}

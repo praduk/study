@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b80a11809a4a4b4f96a61b2f74879a81",
+  "title": "Cancellation and finite integral domains",
+  "rank": 8935141660703064064,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "098a77419f1b4989a2aba5051ef5c320",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.098a77419f1b4989a2aba5051ef5c320.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b62e78f02b4b4b6391854c6c16a394ff",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.b62e78f02b4b4b6391854c6c16a394ff.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.492418+00:00",
+  "updated_at": "2026-11-29T22:35:35.506305+00:00"
+}

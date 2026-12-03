@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "7422caf7569e4f1a8b88f1dd96c9af62",
+  "title": "§6.2 #25 · An elementary proof of the order-60 restriction",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2a01d8e1f2d745a082c4e0c93cde5792",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2a01d8e1f2d745a082c4e0c93cde5792.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ee019882794045ff98e0b97c5d671986",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.ee019882794045ff98e0b97c5d671986.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.707271+00:00",
+  "updated_at": "2026-11-29T22:35:35.722611+00:00"
+}

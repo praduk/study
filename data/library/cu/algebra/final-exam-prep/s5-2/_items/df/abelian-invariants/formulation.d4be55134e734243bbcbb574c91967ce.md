@@ -1,0 +1,3 @@
+A finitely generated group has a finite generating set. The free abelian group of rank $r\ge0$ is $\mathbb Z^r$ (rank zero gives the trivial group). In $\mathbb Z^r\times C_{n_1}\times\cdots\times C_{n_s}$, with $n_i>1$ and $n_{i+1}\mid n_i$, the integers $n_i$ are the invariant factors and $r$ is the free rank or Betti number. The $p$-power factors of the finite cyclic summands are the elementary divisors. For a finite abelian group the book calls $s$ its rank. The exponent of any group is the least positive integer annihilating every element under powering, or infinity when no such integer exists.
+
+Dummit and Foote, §5.2, pp. 158–165.

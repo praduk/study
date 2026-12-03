@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c7a024ee40a8427696cb4e0b8109efa5",
+  "title": "Rings and fields of fractions; generated subfields",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9cc99e95e6d849a6bfca304a7c40d8a3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9cc99e95e6d849a6bfca304a7c40d8a3.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.687220+00:00",
+  "updated_at": "2026-11-29T22:35:35.687222+00:00"
+}

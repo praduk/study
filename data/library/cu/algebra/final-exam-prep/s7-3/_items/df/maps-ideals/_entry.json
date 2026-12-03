@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "fb945ad7892c4b06bda1d2e793adf7b0",
+  "title": "Ring maps, kernels, ideals and quotients",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8c69d4107e9544fea39763fc459f012c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8c69d4107e9544fea39763fc459f012c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.618997+00:00",
+  "updated_at": "2026-11-29T22:35:35.618998+00:00"
+}

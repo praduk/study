@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "adcbd3eb77dc49918ba9f555a1e10fbe",
+  "title": "Linear algebra prerequisites · what to recall",
+  "rank": 2305843009213693952,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6d8b6207e4c343c7a24e95c9e0c6b22a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6d8b6207e4c343c7a24e95c9e0c6b22a.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T23:19:08.494513+00:00",
+  "updated_at": "2026-11-29T23:19:08.494520+00:00"
+}

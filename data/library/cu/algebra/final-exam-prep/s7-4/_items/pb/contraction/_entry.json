@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "565bca61058b4228b3f715efdc6e395b",
+  "title": "7.4 #13 · Contracting prime and maximal ideals",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "718e4a9fb8c64e6295dbeebb6ecc91b6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.718e4a9fb8c64e6295dbeebb6ecc91b6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "708f078c95eb472a9d696128f18d38a4",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.708f078c95eb472a9d696128f18d38a4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.885266+00:00",
+  "updated_at": "2026-11-29T22:35:35.902260+00:00"
+}

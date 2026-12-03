@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "569bc5d315ad44309b3aaebc36744be0",
+  "title": "§6.3 #4 · Torsion in a free group",
+  "rank": 9151314442816847872,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "941d396179ab42c98a435564c27ef225",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.941d396179ab42c98a435564c27ef225.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6119c4df87664bdca75b5b50c3d6f6ce",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.6119c4df87664bdca75b5b50c3d6f6ce.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.583352+00:00",
+  "updated_at": "2026-11-29T22:35:35.598492+00:00"
+}

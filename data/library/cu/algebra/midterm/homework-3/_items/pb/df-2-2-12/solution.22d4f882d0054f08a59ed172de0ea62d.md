@@ -15,7 +15,7 @@ $$
 
 (b) The identity fixes each variable. Applying $\beta$ and then $\alpha$ sends $x_i$ to $x_{\alpha(\beta(i))}$. The same equality extends to each monomial and sum, so $\alpha\cdot(\beta\cdot p)=(\alpha\beta)\cdot p$. Each substitution stays in $R$ and is invertible using the inverse permutation.
 
-(c) A permutation fixes $x_4$ exactly when it fixes the index $4$. The stabilizer is $\{1,(12),(13),(23),(123),(132)\}$. Restriction to $\{1,2,3\}$ is a bijective homomorphism onto $S_3$.
+(c) A permutation fixes $x_4$ exactly when it fixes the index $4$. The @[stabilizer]cu:algebra:final-exam-prep:s2-2:th:stabilizer-kernel is $\{1,(12),(13),(23),(123),(132)\}$. Restriction to $\{1,2,3\}$ is a @[bijective homomorphism]cu:algebra:final-exam-prep:s1-6:df:homomorphisms onto $S_3$.
 
 (d) The stabilizer preserves $\{1,2\}$ and its complement setwise, so it is $\{1,(12),(34),(12)(34)\}\cong C_2\times C_2$. These four permutations commute.
 
@@ -25,8 +25,8 @@ $$
 \begin{gathered}1,(12),(34),(12)(34),\\(13)(24),(14)(23),(1324),(1423).\end{gathered}
 $$
 
-Take $r=(1324)$ and $s=(12)$. They preserve the blocks as a pair, $r$ has order four, $s$ has order two, and conjugating the cycle gives $srs=r^{-1}$. The eight elements $r^i,sr^i$ are distinct: $s\notin\langle r\rangle$, and each coset has four elements. Thus they exhaust the stabilizer and give an isomorphism from $D_8$.
+Take $r=(1324)$ and $s=(12)$. They preserve the blocks as a pair, $r$ has order four, $s$ has order two, and conjugating the cycle gives $srs=r^{-1}$. The eight elements $r^i,sr^i$ are distinct: $s\notin\langle r\rangle$, and $sr^i=r^j$ would force $s=r^{j-i}$. Thus they exhaust the stabilizer and give an isomorphism from $D_8$.
 
 (f) Expanding gives the sum of the four cross-block monomials $x_1x_3,x_1x_4,x_2x_3,x_2x_4$. A permutation preserves this set exactly when it preserves the complementary set of two square-free quadratic monomials $\{x_1x_2,x_3x_4\}$. This is exactly the condition in (e).
 
-**Technique:** interpret a stabilizer as preservation of a combinatorial structure; use independent monomials to prove completeness; check a presentation and count to establish an isomorphism.
+**Uses** · @[cycle notation]cu:algebra:final-exam-prep:s1-3:df:permutations · @[group actions and orbits]cu:algebra:final-exam-prep:s1-7:df:actions · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form · @[equal-size finite sets]cu:algebra:final-exam-prep:s1-1:rk:section-guide

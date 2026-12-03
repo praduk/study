@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Free group on a set]cu:algebra:midterm-3:advanced:df:mt3-free; @[Universal mapping property of free and presented groups]cu:algebra:midterm-3:advanced:th:mt3-free-maps; @[Lower central series]cu:algebra:midterm-3:foundations:df:mt3-lower-central; @[Characteristic terms and functoriality of the three series]cu:algebra:midterm-3:foundations:th:mt3-series-functorial; @[Equivalence of the upper and lower nilpotence criteria]cu:algebra:midterm-3:central:th:mt3-central-series-equivalence; @[Factoring a homomorphism through a quotient]cu:algebra:midterm-3:foundations:th:mt3-factor-quotient.
-
-**Technique:** Start with a free group, quotient by exactly the relations needed, and prove every target map kills those relations.
+**Strategy.** Start with a free group, quotient by exactly the relations needed, and prove every target map kills those relations.
 
 Let $F=F(S)$ be the free group on $S$. Use the indexing $\gamma_1(F)=F$ and $\gamma_{i+1}(F)=[F,\gamma_i(F)]$, and define
 
@@ -21,3 +19,5 @@ Thus $\widetilde f$ factors uniquely through the quotient to a homomorphism $\ov
 Any other group with this property has unique maps to and from $N_c(S)$ fixing the specified generators; the composites fix the generators and therefore are identity maps. Thus the object is unique up to a unique generator-preserving isomorphism.
 
 **Convention check:** “class $c$” here means the free object among groups of class **at most** $c$. Exact class $c$ is not possible for every set $S$: the empty set gives the trivial group, and a singleton gives $\Z$, of class $1$, even when $c>1$. With the lecture's indexing $G_{(0)}=G$, the denominator is $F_{(c)}$.
+
+**Sources** · @[words, normal closures and presentations]cu:algebra:final-exam-prep:s6-3:df:free-language · @[Universal mapping property of free and presented groups]cu:algebra:midterm-3:advanced:th:mt3-free-maps · @[the upper and lower central series]cu:algebra:final-exam-prep:s6-1:df:central-series · @[Characteristic terms and functoriality of the three series]cu:algebra:midterm-3:foundations:th:mt3-series-functorial · @[Agreement of central-series lengths and the printed inclusion]cu:algebra:final-exam-prep:s6-1:th:central-equivalence · @[Factoring a homomorphism through a quotient]cu:algebra:midterm-3:foundations:th:mt3-factor-quotient.

@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Characters and the dual group]cu:algebra:midterm-3:foundations:df:mt3-abelian; @[Fundamental theorem of finite abelian groups]cu:algebra:midterm-3:foundations:th:mt3-abelian-classification; @[Homomorphism, kernel, and image]cu:algebra:midterm-3:foundations:df:mt3-homomorphism.
-
-**Technique:** Choose cyclic factors; define one coordinate character per factor and evaluate at generators to prove independence.
+**Strategy.** Choose cyclic factors; define one coordinate character per factor and evaluate at generators to prove independence.
 
 **(a)** For characters $\chi,\psi$, define $(\chi\psi)(g)=\chi(g)\psi(g)$. Because the target is abelian,
 
@@ -23,3 +21,5 @@ $$
 $$
 
 The isomorphism depends on choices of cyclic generators and roots; it is noncanonical.
+
+**Sources** · @[Type and character dual of a finite abelian group]cu:algebra:final-exam-prep:s5-2:df:abelian-dual · @[the finite abelian group decomposition]cu:algebra:final-exam-prep:s5-2:th:abelian-structure · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms.

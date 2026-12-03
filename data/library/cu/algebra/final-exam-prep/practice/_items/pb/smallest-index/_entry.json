@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "243e1737b75f4141b68e437d7651ca4d",
+  "title": "Smallest-prime index and the subgroups of a group of order p squared",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "71bd855fb9dc4e4cb1217e95a83cfdaf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.71bd855fb9dc4e4cb1217e95a83cfdaf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "62480a2453494362939aba85fb389222",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.62480a2453494362939aba85fb389222.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.322125+00:00",
+  "updated_at": "2026-11-29T22:40:58.673686+00:00"
+}

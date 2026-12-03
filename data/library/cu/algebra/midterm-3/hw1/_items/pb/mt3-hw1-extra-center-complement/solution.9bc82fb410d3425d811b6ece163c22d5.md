@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Complement to a normal subgroup]cu:algebra:midterm-3:semidirect:df:mt3-complement; @[Semidirect product construction and internal recognition]cu:algebra:midterm-3:semidirect:th:mt3-semidirect-recognition; @[A nontrivial finite p-group has nontrivial center]cu:algebra:midterm-3:sylow:th:mt3-pgroups; @[Center of a group]cu:algebra:midterm-3:foundations:df:mt3-center; @[Lagrange’s theorem and the index formula]cu:algebra:midterm-3:foundations:th:mt3-lagrange.
-
-**Technique:** A central semidirect factor makes the product direct; the other p-group factor contributes an unavoidable center.
+**Strategy.** A central semidirect factor makes the product direct; the other p-group factor contributes an unavoidable center.
 
 Suppose such $H$ exists. Since $Z(G)$ is central, it commutes with $H$, so this would actually be an internal direct product. Also $H\ne1$, since otherwise $G=Z(G)$ would be abelian.
 
@@ -11,3 +9,5 @@ $$
 $$
 
 a contradiction.
+
+**Sources** · @[the definition of a semidirect product]cu:algebra:final-exam-prep:s5-5:df:semidirect · @[the semidirect-product theorem]cu:algebra:final-exam-prep:s5-5:th:split · @[the center of a finite p-group and groups of order p²]cu:algebra:final-exam-prep:s4-3:th:center-p · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.

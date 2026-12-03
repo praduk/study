@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "138a136905e94dfdbb96e4c2b3eec4aa",
+  "title": "Extra 1.6.1 · Integer powers under a homomorphism",
+  "rank": 8935141660703064064,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c0d2d82e115046b08a5fa30f748d826e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c0d2d82e115046b08a5fa30f748d826e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "38823cbbaf0243758b70762c567aedf2",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.38823cbbaf0243758b70762c567aedf2.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.437140+00:00",
+  "updated_at": "2026-11-29T22:35:34.450902+00:00"
+}

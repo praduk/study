@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b8cfe6cf76144875b1795242cad00199",
+  "title": "The coset partition and equality test",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "57a155ca7e01487c8f5f14f904a947c5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.57a155ca7e01487c8f5f14f904a947c5.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c6e13959c3284c01b3d824eea3e2d22e",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c6e13959c3284c01b3d824eea3e2d22e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.612770+00:00",
+  "updated_at": "2026-11-29T22:35:34.625968+00:00"
+}

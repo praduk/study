@@ -1,0 +1,3 @@
+For a root $b$, its @[multiplicity]cu:algebra:final-exam-prep:s9-5:df:multiplicity is the exponent $e$ in $f=(x-b)^e h$, where $h(b)\ne0$ by the @[linear factor criterion]cu:algebra:final-exam-prep:s9-4:th:roots-small. Removing the full power for a different root $a$ leaves the multiplicity at $b$ unchanged. Indeed, if the remaining polynomial is $(x-b)^k u$ with $u(b)\ne0$, then the factor $(x-a)^m u$ has value $(b-a)^m u(b)\ne0$ at $b$.
+
+Remove the full power for each distinct root in succession. This shows that their product divides $f$. By @[degree additivity]cu:algebra:final-exam-prep:s7-2:th:poly-degree, its degree $\sum_i m_i$ cannot exceed $\deg f$.

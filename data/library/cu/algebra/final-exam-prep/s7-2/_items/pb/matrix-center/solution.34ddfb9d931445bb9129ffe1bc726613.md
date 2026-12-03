@@ -1,0 +1,3 @@
+Let $E_{ij}$ be the @[matrix unit]cu:algebra:final-exam-prep:s7-2:df:series-definitions with a single $1$. For a central $A$, the equality $AE_{ii}=E_{ii}A$ kills all off-diagonal entries in row and column $i$, so $A$ is diagonal. Comparing the $(i,j)$ entries in $AE_{ij}=E_{ij}A$ gives $a_{ii}=a_{jj}$. Over a commutative ring every such scalar matrix commutes with all matrices by the formula in @[matrix multiplication]cu:algebra:final-exam-prep:s7-2:df:ring-constructions.
+
+More generally the scalar must lie in the @[center]cu:algebra:final-exam-prep:s7-1:df:ring-terminology of $R$, by commuting with matrices having a single arbitrary coefficient. That condition also suffices. This includes $n=1$.

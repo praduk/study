@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "bd14da02081445d9a72500a829af79d7",
+  "title": "9.4 #17 · Nonmonic Eisenstein over the fraction field",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "63f71e6ccd9d4b45adbe812541f74d71",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.63f71e6ccd9d4b45adbe812541f74d71.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "81092095e33f471c98e6676f28a426c9",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.81092095e33f471c98e6676f28a426c9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.685574+00:00",
+  "updated_at": "2026-11-29T23:04:16.204548+00:00"
+}

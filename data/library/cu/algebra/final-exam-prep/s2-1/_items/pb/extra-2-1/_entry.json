@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2fa7e40b6cd6489fb17342efda89f6be",
+  "title": "Extra 2.1.10 · Arbitrary intersections",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eb487a203f8a478fab05965db6a5f800",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eb487a203f8a478fab05965db6a5f800.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "855737f8c1b8472eab7a714d0811f5cf",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.855737f8c1b8472eab7a714d0811f5cf.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.503842+00:00",
+  "updated_at": "2026-11-29T22:35:34.517727+00:00"
+}

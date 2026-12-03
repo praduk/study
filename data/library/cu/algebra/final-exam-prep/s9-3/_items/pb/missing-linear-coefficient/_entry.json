@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "294d63e6c06c4626bca199faaa11a6b9",
+  "title": "9.3 #3 · Failure of unique factorization in a subring",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "40fdb3c327324eecbadfa2af34543e59",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.40fdb3c327324eecbadfa2af34543e59.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f7269bb7a7e94b238df2dfa5770b3a0c",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.f7269bb7a7e94b238df2dfa5770b3a0c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.127035+00:00",
+  "updated_at": "2026-11-29T23:04:16.204273+00:00"
+}

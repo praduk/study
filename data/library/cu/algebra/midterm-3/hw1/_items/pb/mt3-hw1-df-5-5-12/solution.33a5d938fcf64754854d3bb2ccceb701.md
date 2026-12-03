@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Sylow theorem]cu:algebra:midterm-3:sylow:th:mt3-sylow; @[Unique, normal, and characteristic Sylow subgroups]cu:algebra:midterm-3:sylow:th:mt3-sylow-normality; @[Groups of order p² are abelian]cu:algebra:midterm-3:sylow:th:mt3-p-square-abelian; @[Fundamental theorem of finite abelian groups]cu:algebra:midterm-3:foundations:th:mt3-abelian-classification; @[Semidirect product construction and internal recognition]cu:algebra:midterm-3:semidirect:th:mt3-semidirect-recognition; @[Automorphisms of a finite cyclic group]cu:algebra:midterm-3:foundations:th:mt3-cyclic-automorphisms; @[Actions of one finite cyclic group on another]cu:algebra:midterm-3:semidirect:th:mt3-cyclic-actions; @[Center of a group]cu:algebra:midterm-3:foundations:df:mt3-center.
-
-**Technique:** Classify the image orders of the action, then distinguish the two nonabelian C₄ cases by their centers.
+**Strategy.** Classify the image orders of the action, then distinguish the two nonabelian C₄ cases by their centers.
 
 The Sylow count $n_5\mid4$, $n_5\equiv1\pmod5$ forces $A\cong C_5$ normal. A Sylow $2$-subgroup $B$ is $C_4$ or $C_2^2$, and $G=A\semid B$.
 
@@ -17,3 +15,5 @@ They give $C_{20}$, the inversion product $C_5\semid C_4$, and the faithful prod
 For $B=C_2^2$, the image has order $1$ or $2$. The trivial action gives $C_{10}\times C_2$. All nontrivial maps are equivalent under changes of basis in $B$ and give $D_{10}\times C_2\cong D_{20}$, with dihedral subscripts denoting group orders.
 
 These five types are distinct. Sylow $2$-subgroup type separates the $C_4$ cases from the $C_2^2$ cases. Abelianity separates trivial from nontrivial actions. Finally the inversion $C_4$ case has center $\langle b^2\rangle$ of order $2$, while the faithful case has trivial center: centrality of $a^i b^j$ requires $r^j=1$ and $(r-1)i=0$ modulo $5$.
+
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[the center of a finite p-group and groups of order p²]cu:algebra:final-exam-prep:s4-3:th:center-p · @[the finite abelian group decomposition]cu:algebra:final-exam-prep:s5-2:th:abelian-structure · @[the semidirect-product theorem]cu:algebra:final-exam-prep:s5-5:th:split · @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:s4-4:th:cyclic-aut · @[Actions of one finite cyclic group on another]cu:algebra:midterm-3:semidirect:th:mt3-cyclic-actions · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal.

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "79d133e1e5414b3d979532bb1b10fdac",
+  "title": "Classify groups of order 57",
+  "rank": 9151314442816847872,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6ed389b3b125409fbd9c648d70711d25",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6ed389b3b125409fbd9c648d70711d25.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "53cc74cb60094b54b7843e72e6d32716",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.53cc74cb60094b54b7843e72e6d32716.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.490439+00:00",
+  "updated_at": "2026-11-29T22:40:59.428144+00:00"
+}

@@ -1,19 +1,7 @@
-Let $H=Z(G)$. Let $xH$ generate $G/H$. Let $g_1,g_2\in G$.  Then there exist $k_1,k_2\in \Z$ so that
+Choose $xZ(G)$ generating the quotient. Every element has the form $x^i z$ for some $i\in\mathbb Z$ and $z\in Z(G)$. For any two such elements,
 $$
-\begin{aligned}
-g_1 H &= x^{k_1} H \\
-g_2 H &= x^{k_2} H
-\end{aligned}
+(x^i z)(x^j w)=x^{i+j}zw=x^{j+i}wz=(x^j w)(x^i z),
 $$
-From the above, there exist $h_1,h_2\in H$ so that
-$$
-\begin{aligned}
-g_1 &= x^{k_1}h_1 \\
-g_2 &= x^{k_2}h_2.
-\end{aligned}
-$$
+because central elements commute with every factor. Thus $G$ is abelian.
 
-Because elements in $H$ commute with everything in $G$ and because powers of $x$ commute with itself,
-$$
-g_1g_2 = x^{k_1}h_1 x^{k_2} h_2 = x^{k_2} h_2x^{k_1} h_1 = g_2 g_1.
-$$
+**Uses** · @[centers, centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal · @[cyclic groups]cu:algebra:final-exam-prep:s2-3:df:cyclic · @[coset equality]cu:algebra:final-exam-prep:s3-1:th:coset-equality · @[normality and quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria

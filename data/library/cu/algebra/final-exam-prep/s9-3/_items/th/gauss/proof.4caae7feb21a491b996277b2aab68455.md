@@ -1,0 +1,5 @@
+If a @[prime]cu:algebra:final-exam-prep:s8-3:th:prime-irreducible $p$ divided all coefficients of the product of two @[primitive polynomials]cu:algebra:final-exam-prep:s9-3:df:primitive, reduction modulo $(p)$ would give a product of two nonzero polynomials equal to zero in the domain $(R/(p))[x]$, contradicting @[coefficient reduction]cu:algebra:final-exam-prep:s9-1:th:coefficient-reduction. No nonunit can divide all coefficients without having a prime factor by @[unique factorization]cu:algebra:final-exam-prep:s8-3:df:ufd-definition.
+
+Clearing denominators and factoring contents, write $A=aA_0,B=bB_0$ with $A_0,B_0$ primitive and $a,b\in K^\times$. Write $ab=u/v$ in reduced form. From $vf=uA_0B_0$, a prime dividing $v$ would divide every coefficient of the primitive product since it does not divide $u$. Hence $v$ is a unit. Now $f=((ab)A_0)B_0$ has the required factors.
+
+For primitive $f$, no constant nonunit divides it, so reducibility over $R$ already gives two positive-degree factors over $K$. The reverse implication follows from the factor lifting just proved.

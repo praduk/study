@@ -1,0 +1,3 @@
+At $\tau(a)$ the conjugate has value $\tau(\sigma(a))$, proving relabeling. Equal types permit the cycles of each length to be paired and matched, position by position, giving a conjugator. Every partition is realized by cutting the letters into successive segments and cycling each segment. A commuting permutation must carry each cycle onto one of equal length and preserve its succession. It can freely permute the $m_j$ cycles and choose a rotation in each. Multiply independent counts. See @[conjugacy classes and centralizers]cu:algebra:final-exam-prep:s4-3:df:conjugacy.
+
+**Sources** · @[disjoint cycles and their orders]cu:algebra:final-exam-prep:s1-3:th:cycle-decomposition · @[the orbit–stabilizer theorem]cu:algebra:final-exam-prep:s4-1:th:actions-and-orbits.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "01fce104c5eb40b7a917c3d1331a1562",
+  "title": "August 2010 · algebra prelim",
+  "rank": 9223372034707292160,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "aa0adacb87ab4b26b56fc2ab1d22a810",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.aa0adacb87ab4b26b56fc2ab1d22a810.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.806311+00:00",
+  "updated_at": "2026-11-29T22:35:36.806313+00:00"
+}

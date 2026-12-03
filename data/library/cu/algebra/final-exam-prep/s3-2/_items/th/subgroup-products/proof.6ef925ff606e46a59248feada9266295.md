@@ -1,0 +1,3 @@
+$HK$ is the union of the cosets $hK$. For $h,h'\in H$, these are equal exactly when $(h')^{-1}h\in H\cap K$, so there are $[H:H\cap K]$ distinct ones. Count and @[apply Lagrange]cu:algebra:final-exam-prep:s3-2:th:lagrange. If $HK$ is a subgroup, $HK=(HK)^{-1}=KH$. Conversely if $KH=HK$, then $(HK)(HK)=H(KH)K=HK$ and $(HK)^{-1}=HK$, while $1\in HK$. If $H$ @[normalizes]cu:algebra:final-exam-prep:s2-2:df:central-normal $K$ then $hK=Kh$ for every $h\in H$ and their unions agree.
+
+**Uses** · @[index and subgroup products]cu:algebra:final-exam-prep:s3-2:df:index · @[coset equality]cu:algebra:final-exam-prep:s3-1:th:coset-equality · @[subgroup tests]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion

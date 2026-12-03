@@ -1,6 +1,6 @@
-**Strategy.** Use the @[ideal tests]mt4-ideal. Each @[annihilator]mt4-annihilator must contain zero and be closed under subtraction. Then test multiplication on the indicated side in (a) and on both sides in (b), keeping the order of factors fixed.
+**Strategy.** Use the @[ideal tests]cu:algebra:midterm-4-prep:section-7-3:df:mt4-ideal. Each @[annihilator]cu:algebra:midterm-4-prep:section-7-3:df:mt4-annihilator must contain zero and be closed under subtraction. Then test multiplication on the indicated side in (a) and on both sides in (b), keeping the order of factors fixed.
 
-**(a) The right annihilator is a right ideal.** Write $A_r=\{x\in R:ax=0\}$. It contains zero since @[multiplication by zero]mt4-ring-arithmetic gives $a0=0$. If $x,y\in A_r$ and $r\in R$, @[distributivity and associativity]mt4-ring give
+**(a) The right annihilator is a right ideal.** Write $A_r=\{x\in R:ax=0\}$. It contains zero since @[multiplication by zero]cu:algebra:midterm-4-prep:section-7-1:th:mt4-ring-arithmetic gives $a0=0$. If $x,y\in A_r$ and $r\in R$, @[distributivity and associativity]cu:algebra:midterm-4-prep:section-7-1:df:mt4-ring give
 
 $$
 a(x-y)=ax-ay=0,\qquad a(xr)=(ax)r=0.

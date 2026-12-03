@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ddb639f1104e42708cbf8ac8b0c274b1",
+  "title": "8.2 #1 · Gcd one versus comaximality",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "05f399e87ad94bf7b42ff9cc04f79e47",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.05f399e87ad94bf7b42ff9cc04f79e47.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a61925d2673f4ac0893bf8728752a91d",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.a61925d2673f4ac0893bf8728752a91d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.023352+00:00",
+  "updated_at": "2026-11-29T23:04:16.205962+00:00"
+}

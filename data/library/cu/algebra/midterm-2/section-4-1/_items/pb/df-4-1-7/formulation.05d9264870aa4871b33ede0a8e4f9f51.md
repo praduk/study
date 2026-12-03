@@ -6,4 +6,4 @@ Let $G$ be a transitive permutation group on a finite nonempty set $A$. A block 
 
 (c) A transitive action is primitive if only singletons and $A$ are blocks. Show $S_4$ is primitive in its natural action, whereas $D_8$ on a square's vertices is not.
 
-(d) Prove primitivity is equivalent to each point stabilizer being maximal in $G$.
+(d) For $|A|>1$, prove that the action is primitive exactly when each point stabilizer is maximal in $G$. Examine the one-point case in the printed assertion.

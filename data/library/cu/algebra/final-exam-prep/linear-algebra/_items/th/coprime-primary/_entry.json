@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "08f291c4694243d6baf1d90e1dc612cd",
+  "title": "Coprime factors, diagonalization and projections",
+  "rank": 8935141660703064064,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ad470ce60086466a9bdb86f64ae9cf22",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ad470ce60086466a9bdb86f64ae9cf22.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "5fc8351402bd48fda12b373a514f57e0",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.5fc8351402bd48fda12b373a514f57e0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T23:18:59.621328+00:00",
+  "updated_at": "2026-11-29T23:18:59.868676+00:00"
+}

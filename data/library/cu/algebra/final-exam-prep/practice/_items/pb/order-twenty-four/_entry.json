@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f02c58064d22407a915c98b92d7c6ff9",
+  "title": "A normal subgroup of order four or eight",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f2ecd2339d744d128ec1603616ca8567",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f2ecd2339d744d128ec1603616ca8567.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "549478a3a53943c2970c6e9cb9ada1b1",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.549478a3a53943c2970c6e9cb9ada1b1.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.442048+00:00",
+  "updated_at": "2026-11-29T23:15:48.339091+00:00"
+}

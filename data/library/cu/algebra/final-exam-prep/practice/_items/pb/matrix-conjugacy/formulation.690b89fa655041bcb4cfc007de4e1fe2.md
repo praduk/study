@@ -1,0 +1,3 @@
+1. Over a field $F$, classify elements of order two in $\mathrm{SL}_2(F)$ up to conjugation in $\mathrm{GL}_2(F)$. When does $\mathrm{SL}_2(F)$ have exactly one such element? [January 2018 · 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2018.pdf#page=2).
+2. How many conjugacy classes in $\mathrm{GL}_2(\mathbb F_5)$ have both eigenvalues in $\mathbb F_5$? [August 2018 · 6](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2018.pdf#page=2).
+3. For an odd prime $p$, prove that all elements of order $p$ in $\mathrm{GL}_p(\mathbb Q)$ are conjugate. [August 2025 · 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2025.pdf#page=2).

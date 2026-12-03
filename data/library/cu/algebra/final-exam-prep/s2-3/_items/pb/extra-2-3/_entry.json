@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "80c4bb7974894e7d9d225d85c3ef3e07",
+  "title": "Extra 2.3.1 · All subgroups of a cyclic group of order 45",
+  "rank": 9151314442816847872,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0979ce920790461fb392c2b6c140b6fb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0979ce920790461fb392c2b6c140b6fb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "be6021768bc545ddaac4df38884db028",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.be6021768bc545ddaac4df38884db028.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.598143+00:00",
+  "updated_at": "2026-11-29T22:35:34.615271+00:00"
+}

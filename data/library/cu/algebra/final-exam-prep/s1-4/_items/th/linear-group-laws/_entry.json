@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "750fc079503b41708831976d6b1f0acc",
+  "title": "Why invertible matrices form a group",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5de28f1988994e1d8741a43c4c729e63",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5de28f1988994e1d8741a43c4c729e63.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ffeed906bba04f8296e74471a326b439",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ffeed906bba04f8296e74471a326b439.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.346062+00:00",
+  "updated_at": "2026-11-29T22:35:34.356484+00:00"
+}

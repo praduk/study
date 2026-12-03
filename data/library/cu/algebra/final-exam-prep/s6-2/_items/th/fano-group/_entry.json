@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "aca6f628165f443da5979eec299d9579",
+  "title": "The unique simple group of order 168",
+  "rank": 8935141660703064064,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e5a9127019714dbda2e8d3fdbd0650a9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e5a9127019714dbda2e8d3fdbd0650a9.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "30ab5bd38f3048788cda741ae57c7dfc",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.30ab5bd38f3048788cda741ae57c7dfc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.475803+00:00",
+  "updated_at": "2026-11-29T22:35:35.489928+00:00"
+}

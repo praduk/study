@@ -1,0 +1,5 @@
+For a function ring, evaluation at $c$ sends $f$ to $f(c)$. On $R[x]$ over a commutative unital ring it substitutes $c$ for $x$. The augmentation $RG\to R$ takes a group ring element to the sum of its coefficients. It preserves products by the distributive expansion of the double sum; constants map onto $R$. Its kernel is the augmentation ideal, so the quotient is $R$ by @cu:algebra:final-exam-prep:s7-3:th:ring-first-iso.
+
+The characteristic of a unital ring is the least positive $n$ satisfying $n1=0$, or zero if no such integer exists. A nilpotent ideal $I$ has $I^n=(0)$ for a single $n\ge1$. In a commutative ring the set of all @[nilpotent elements]cu:algebra:final-exam-prep:s7-1:df:ring-terminology is the nilradical. It is an ideal: if $a^m=b^n=0$, @[every term]cu:algebra:midterm-4-prep:section-7-3:pb:mt4-7-3-25 of $(a-b)^{m+n-1}$ vanishes, and $(ra)^m=0$ for every $r$. An elementwise nilpotence condition and one fixed exponent for a whole ideal are distinct conditions.
+
+*Dummit and Foote, 3rd ed., §7.3, pp. 244–245, 249–251, Exs. 26, 29, 37.*

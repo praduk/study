@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1f26a30c8a46425889fc6305850b208a",
+  "title": "Jordan blocks from kernel dimensions",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2eaa1484369c49eeb77766466fa59c93",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2eaa1484369c49eeb77766466fa59c93.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8acb1ae6dd0c45de8fc9f4e9ec452415",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.8acb1ae6dd0c45de8fc9f4e9ec452415.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T23:19:04.170813+00:00",
+  "updated_at": "2026-11-29T23:19:04.422250+00:00"
+}

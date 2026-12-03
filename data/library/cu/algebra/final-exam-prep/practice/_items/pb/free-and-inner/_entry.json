@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3119dc46e74848c09ae42a2474450f12",
+  "title": "Free generators and twisting a direct product",
+  "rank": 9187343239835811840,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4a87be59578d4040a616469e25e6087b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4a87be59578d4040a616469e25e6087b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8d9b6333cf5d4d87ae4ed89479855b4f",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.8d9b6333cf5d4d87ae4ed89479855b4f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.541348+00:00",
+  "updated_at": "2026-11-29T22:40:59.679076+00:00"
+}

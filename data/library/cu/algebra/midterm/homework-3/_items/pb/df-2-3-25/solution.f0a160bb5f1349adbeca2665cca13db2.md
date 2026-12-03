@@ -1,21 +1,5 @@
-Let $G$ be cyclic of finite order $n$ and let $k\in\Z$ satisfy $\gcd(k,n)=1$. Prove that $x\mapsto x^k$ is surjective. Then use Lagrange’s theorem to prove the same result for any finite group of order $n$.
+**Cyclic case.** Write $G=\langle g\rangle$. Since $\gcd(k,n)=1$, $g^k$ also generates $G$. Thus every element has the form $(g^k)^j=(g^j)^k$.
 
-(a) Let $G$ be cyclic of finite order.  Let $G=\genby{x}$.  We have that
-$$
-|x^k| = \frac{|x|}{\gcd(|x|,k)} = |x| = |G|.
-$$
+**Arbitrary finite group.** Choose integers $u,v$ with $uk+vn=1$. For $x\in G$, @[Exercise 1.7.19]cu:algebra:midterm:homework-2:pb:df-1-7-19 applied to $\langle x\rangle$ gives $|x|\mid n$, so $x^n=1$. Then $(x^u)^k=x^{1-vn}=x$. This supplies a preimage for every $x$, even when the power map is not a homomorphism.
 
-So $|\genby{x^k}|=|G|$  therefore the map $x\mapsto x^k$ is surjective.
-
-(b) Let $G$ be a finite group of order $n$.  Let $x\in G$.  Then $|x|$ divides
-$|G|$ by Lagrange.  Let
-$$
-c = \frac{|G|}{|x|}.
-$$
-
-We have
-$$
-\gcd(k,|G|) = 1 \iff \exists a,b\in \, 1 = ak + b|G| = ak + bc|x| \iff \gcd(k,|x|)=1.
-$$
-
-Let $g\in G$.  Define $\Psi_g:\genby{g}\to\genby{g}$ map $x\mapsto x^k$.  By (a) $\Psi_g$ is surjective.  So there exists a $z=\Psi_y^{-1}(g)\in G$ so that $z^k = g$.
+**Uses** · @[periods of powers]cu:algebra:final-exam-prep:s2-3:th:cyclic-exponents · @[orders of powers]cu:algebra:final-exam-prep:s2-3:th:power-orders · @[Bézout’s identity]cu:algebra:prelim:th:bezout-identity

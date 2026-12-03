@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a9e538cd13b743c5a30e2a7831fcce03",
+  "title": "One characteristic polynomial over two fields · Rational canonical form and cyclic vectors",
+  "rank": 9223354444668731392,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "803c3a19feb848a4bef45fee8f539236",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.803c3a19feb848a4bef45fee8f539236.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "185362c72ef64bb897cc21da9d95cd62",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.185362c72ef64bb897cc21da9d95cd62.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T23:25:06.347037+00:00",
+  "updated_at": "2026-11-29T23:25:06.595170+00:00"
+}

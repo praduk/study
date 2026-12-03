@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0e2f3bc89e064790a38e785aec7f869c",
+  "title": "Extra 3.1.23 · A join of normal subgroups",
+  "rank": 9214364837600034816,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4d468dd23586443a8064cd3fa3c179a1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4d468dd23586443a8064cd3fa3c179a1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "779f699b1c3748f1b9e24a5149e306b1",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.779f699b1c3748f1b9e24a5149e306b1.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.842796+00:00",
+  "updated_at": "2026-11-29T22:35:34.863327+00:00"
+}

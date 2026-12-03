@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "1ae2525643b44a82846bd263bd05bf27",
+  "title": "7.6 #3 · Ideals in a product",
+  "rank": 9079256848778919936,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "16ea86ea2ce44fa3a541dc41dab20054",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.16ea86ea2ce44fa3a541dc41dab20054.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "217de4deef204a0d8fb2f0e3e5af46df",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.217de4deef204a0d8fb2f0e3e5af46df.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.877709+00:00",
+  "updated_at": "2026-11-29T22:35:35.896892+00:00"
+}

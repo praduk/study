@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5cdfba242a404d2a8da3033db296ad7f",
+  "title": "2. Polynomials, roots and irreducibility",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "370566e5bfb34e84ad0997b90bf3a0f7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.370566e5bfb34e84ad0997b90bf3a0f7.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.387997+00:00",
+  "updated_at": "2026-11-29T22:41:01.471711+00:00"
+}

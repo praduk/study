@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b02c877bd2d84267bd415a95e59e24ca",
+  "title": "Smith reduction and rational canonical form over any field",
+  "rank": 9151314442816847872,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9259a61ed7564b6c9b9bdf0b1f47fea7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9259a61ed7564b6c9b9bdf0b1f47fea7.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3203da737d4f4a0daaad0608561a1d3b",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3203da737d4f4a0daaad0608561a1d3b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T23:19:02.012285+00:00",
+  "updated_at": "2026-11-29T23:19:02.266289+00:00"
+}

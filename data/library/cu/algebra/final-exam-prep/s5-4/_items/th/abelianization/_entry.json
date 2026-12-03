@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "18c3ce405bbc4782b3ae5c4019e7efcb",
+  "title": "The universal abelian quotient and normality via commutators",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "75df1a38ab79499faffd5abf00ef9663",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.75df1a38ab79499faffd5abf00ef9663.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a12f3a9cf1084c44bf832c50fd281fe9",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.a12f3a9cf1084c44bf832c50fd281fe9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.283175+00:00",
+  "updated_at": "2026-11-29T22:35:35.299175+00:00"
+}

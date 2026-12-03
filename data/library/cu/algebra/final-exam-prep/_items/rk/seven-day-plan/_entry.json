@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "4d7ae88e4d1e49adacd40a1d0f08ca54",
+  "title": "Start here · seven-day study plan",
+  "rank": 4611686018427387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6a72bdb45b2b4493b67d4f06f9d3e910",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6a72bdb45b2b4493b67d4f06f9d3e910.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.285052+00:00",
+  "updated_at": "2026-11-29T22:40:57.752994+00:00"
+}

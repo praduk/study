@@ -16,4 +16,4 @@ The denominator is nonzero: if $b=0$ this follows from $a\ne0$; otherwise its va
 
 For completeness, if $\sqrt2=u/v$ in lowest terms with integers $v\ne0$, then $u^2=2v^2$ forces $u$ even, and then $v$ even, a contradiction.
 
-**Technique:** inherit associativity from an ambient group; explicitly verify closure, identity, and inverses; rationalize using a conjugate.
+**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[prime divisibility]math:num:divisibility:th:prime-factorization

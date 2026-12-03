@@ -1,22 +1,5 @@
-Let $N$ be a finite subgroup of $G$ and $N=\langle S\rangle$ for a subset $S$. Prove that $g\in G$ normalizes $N$ if and only if $gSg^{-1}\subseteq N$.
+If $gNg^{-1}=N$, then $S\subseteq N$ gives $gSg^{-1}\subseteq N$.
 
-# $\implies$
-Supose $g$ normalizes $N$, that is $g\in N_G(N)$.  From the definition of @[normalizer]normalizer
-$$
-g\in N_G(N) \iff \forall n\in N, gng^{-1} \in N \iff gNg^{-1}\subseteq N.
-$$
-Because $S$ is a subset of $N$, $gSg^{-1} \subseteq N$.
+Conversely, write an arbitrary $n\in N$ as a word $s_1^{e_1}\cdots s_k^{e_k}$ with $s_i\in S$ and $e_i=\pm1$. Conjugating gives the product of $(gs_ig^{-1})^{e_i}$ in the same order, which lies in $N$ by hypothesis and subgroup closure. Hence $gNg^{-1}\subseteq N$. Conjugation by $g$ is a bijection onto $gNg^{-1}$, with inverse conjugation by $g^{-1}$. Finiteness now forces equality, so $g$ @[normalizes]cu:algebra:final-exam-prep:s2-2:df:central-normal $N$.
 
-# $\impliedby$
-Suppose $gSg^{-1}\subseteq N$.  Let $n\in N$.  We can write $n$ as a product of elements in $S$
-$$
-n = s_1 s_2 \cdots s_k.
-$$
-Then
-$$
-gng^{-1} = (gs_1g^{-1})(gs_2g^{-1}) \cdots (g s_k g^{-1}).
-$$
-Because each of the factors above are in $N$, $gng^{-1}\in N$.  Therefore
-$$
-g\in N_G(N).
-$$
+**Uses** · @[words in generators]cu:algebra:final-exam-prep:s2-4:th:generated-words · @[subgroup definition]cu:algebra:final-exam-prep:s2-1:df:subgroup · @[equal-size finite sets]cu:algebra:final-exam-prep:s1-1:rk:section-guide

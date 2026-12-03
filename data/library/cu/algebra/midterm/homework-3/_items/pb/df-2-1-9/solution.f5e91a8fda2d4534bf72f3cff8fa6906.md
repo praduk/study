@@ -4,6 +4,6 @@ $$
 \det(AB^{-1})=\det(A)\det(B)^{-1}=1.
 $$
 
-Thus the subgroup criterion applies. Equivalently this is the kernel of the determinant homomorphism $\GL_n(F)\to F^\times$.
+Thus the @[subgroup criterion]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion applies.
 
-**Technique:** translate the defining condition through a homomorphism. The determinant product and inverse identities are standard linear-algebra prerequisites used by the textbook.
+**Uses** · @[matrix subgroups]cu:algebra:final-exam-prep:s2-1:df:example-subgroups · @[determinant laws, D&F §1.4]cu:algebra:final-exam-prep:s1-4:df:linear-groups

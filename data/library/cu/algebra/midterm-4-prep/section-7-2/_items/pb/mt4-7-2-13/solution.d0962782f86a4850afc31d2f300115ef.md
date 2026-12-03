@@ -6,7 +6,7 @@ $$
 gKg^{-1}=\sum_{h\in\mathcal K}ghg^{-1}=\sum_{h\in\mathcal K}h=K.
 $$
 
-It follows that $gK=Kg$ for every $g\in G$. Scalars from $R$ are central in the @[group ring]mt4-group-ring. By distributing over an arbitrary sum $\sum_{g\in G}a_g g$, we see that $K$ commutes with every element of $RG$. This puts $K$ in the @[center]mt4-ring-center.
+It follows that $gK=Kg$ for every $g\in G$. Scalars from $R$ are central in the @[group ring]cu:algebra:midterm-4-prep:section-7-2:df:mt4-group-ring. By distributing over an arbitrary sum $\sum_{g\in G}a_g g$, we see that $K$ commutes with every element of $RG$. This puts $K$ in the @[center]cu:algebra:midterm-4-prep:section-7-1:df:mt4-ring-center.
 
 **(b) From class sums to the center.** Every $R$-linear combination of the class sums is central. Indeed, each scalar coefficient and each class sum commutes with every element of $RG$, and addition preserves that property.
 

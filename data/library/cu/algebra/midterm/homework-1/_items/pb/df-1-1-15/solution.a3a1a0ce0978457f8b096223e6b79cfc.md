@@ -6,4 +6,4 @@ $$
 
 Induction proves the result. The order reverses; commutativity is never assumed.
 
-**Technique:** induction on word length and a two-factor identity.
+**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws · @[induction]math:set:naturals-recursion:th:natural-induction

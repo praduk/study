@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "c81937f0c53340c199a4ba3354c35704",
+  "title": "Fraction construction and its extension property",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b568f289859447ee94d07bb6366ec9f2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b568f289859447ee94d07bb6366ec9f2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "48cc27f9a6094a62bad48b2248c55741",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.48cc27f9a6094a62bad48b2248c55741.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.700749+00:00",
+  "updated_at": "2026-11-29T22:35:35.712773+00:00"
+}

@@ -1,0 +1,3 @@
+A finite group is itself a @[finite generating set]cu:algebra:final-exam-prep:s2-4:df:generation, and $1$ generates $\mathbb Z$. Put finitely many rational generators over a common positive denominator $D$ and call their numerators $a_1,\ldots,a_t$. Their integer combinations form $(d/D)\mathbb Z$ by @[Bézout]cu:algebra:prelim:th:bezout-identity, for $d=\gcd(a_1,\ldots,a_t)$. For a set of zeros or the empty set the generated group is zero. All these subgroups lie in $(1/D)\mathbb Z$, which misses $1/(2D)$. Thus $\mathbb Q$ itself cannot be finitely generated.
+
+**Uses** · @[words in generators]cu:algebra:final-exam-prep:s2-4:th:generated-words · @[cyclic groups]cu:algebra:final-exam-prep:s2-3:df:cyclic · @[induction]math:set:naturals-recursion:th:natural-induction

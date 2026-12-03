@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "1bd85086f00744cbb4f945d8990fcd38",
+  "title": "Homogeneous ideals",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0790ed5a93624518b9d03f548d664ff5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0790ed5a93624518b9d03f548d664ff5.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.021831+00:00",
+  "updated_at": "2026-11-29T22:35:36.021832+00:00"
+}

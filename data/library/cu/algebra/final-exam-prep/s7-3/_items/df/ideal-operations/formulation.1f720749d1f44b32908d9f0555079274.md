@@ -1,0 +1,3 @@
+For ideals $I,J$ of $R$, $I+J=\{i+j:i\in I,j\in J\}$. The product $IJ$ consists of @[finite sums]cu:algebra:final-exam-prep:s7-1:df:ring-axioms of $ij$ in that order. $I^n$ consists of finite sums of products of $n$ elements of $I$, for $n\ge1$. These sets and $I\cap J$ are ideals, by distributivity and absorption in @cu:algebra:final-exam-prep:s7-3:df:maps-ideals. Always $IJ\subseteq I\cap J$. In a noncommutative ring $IJ$ may differ from $JI$. The left annihilator of $A\subseteq R$ consists of all $r$ with $ra=0$ for every $a\in A$. Interchange the order for the right annihilator.
+
+*Dummit and Foote, 3rd ed., §7.3, p. 247.*

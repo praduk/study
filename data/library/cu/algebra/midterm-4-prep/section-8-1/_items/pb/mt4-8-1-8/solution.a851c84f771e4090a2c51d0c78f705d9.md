@@ -1,6 +1,6 @@
 **Strategy.** For (a), approximate each quotient by a quadratic integer with error strictly less than $1$. For (b), use a necessary condition for *any* Euclidean norm and show that the ring fails it.
 
-**(a) Turn the remainder bound into a distance bound.** Set $d=|D|$. In the complex plane the @[field norm]mt4-quadratic-integers-norm is $N(z)=|z|^2$. Given $\alpha,\beta\in\mathcal O$ with $\beta\ne0$, put $z=\alpha/\beta$. If $q\in\mathcal O$ satisfies $|z-q|^2<1$, put $r=\alpha-q\beta$. By @[multiplicativity]mt4-quadratic-norm-units, the remainder satisfies the @[Euclidean condition]mt4-euclidean-domain because
+**(a) Turn the remainder bound into a distance bound.** Set $d=|D|$. In the complex plane the @[field norm]cu:algebra:midterm-4-prep:section-8-1:df:mt4-quadratic-integers-norm is $N(z)=|z|^2$. Given $\alpha,\beta\in\mathcal O$ with $\beta\ne0$, put $z=\alpha/\beta$. If $q\in\mathcal O$ satisfies $|z-q|^2<1$, put $r=\alpha-q\beta$. By @[multiplicativity]cu:algebra:midterm-4-prep:section-8-1:th:mt4-quadratic-norm-units, the remainder satisfies the @[Euclidean condition]cu:algebra:midterm-4-prep:section-8-1:df:mt4-euclidean-domain because
 
 $$
 N(r)=N(\beta)|z-q|^2<N(\beta).
@@ -26,8 +26,8 @@ $$
 (a+b/2)^2+db^2/4\ge d/4>9.
 $$
 
-Thus every element of norm at most $9$ is an ordinary integer. By the @[unit criterion]mt4-quadratic-norm-units, the only units are $1$ and $-1$.
+Thus every element of norm at most $9$ is an ordinary integer. By the @[unit criterion]cu:algebra:midterm-4-prep:section-8-1:th:mt4-quadratic-norm-units, the only units are $1$ and $-1$.
 
-If $u$ is a @[universal side divisor]mt4-universal-side-divisor, every $x$ has the form $x=qu+z$ with $z\in\{0,1,-1\}$. Take $x=2$. Then $u$ divides $1$, $2$, or $3$. A side divisor is a nonunit, so only $2$ and $3$ are possible dividends. In a factorization of either, the factors have positive integer norms with product $4$ or $9$. Both factors therefore have norm at most $9$ and are ordinary integers. This leaves $u=\pm2$ or $\pm3$.
+If $u$ is a @[universal side divisor]cu:algebra:midterm-4-prep:section-8-1:df:mt4-universal-side-divisor, every $x$ has the form $x=qu+z$ with $z\in\{0,1,-1\}$. Take $x=2$. Then $u$ divides $1$, $2$, or $3$. A side divisor is a nonunit, so only $2$ and $3$ are possible dividends. In a factorization of either, the factors have positive integer norms with product $4$ or $9$. Both factors therefore have norm at most $9$ and are ordinary integers. This leaves $u=\pm2$ or $\pm3$.
 
-**Rule out those four candidates.** Take $x=\omega$. Now $u$ would have to divide one of $\omega,\omega-1,\omega+1$. Each has $\omega$-coefficient $1$, whereas every multiple of $u$ in $\mathcal O$ has $\omega$-coefficient divisible by $2$ or $3$. This is impossible. Since $2$ is a nonzero nonunit, $\mathcal O$ is not a field. The @[universal side divisor criterion]mt4-euclidean-side-divisor now rules out every Euclidean norm.
+**Rule out those four candidates.** Take $x=\omega$. Now $u$ would have to divide one of $\omega,\omega-1,\omega+1$. Each has $\omega$-coefficient $1$, whereas every multiple of $u$ in $\mathcal O$ has $\omega$-coefficient divisible by $2$ or $3$. This is impossible. Since $2$ is a nonzero nonunit, $\mathcal O$ is not a field. The @[universal side divisor criterion]cu:algebra:midterm-4-prep:section-8-1:th:mt4-euclidean-side-divisor now rules out every Euclidean norm.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "025580d665e745bb9e0684842f6d9c9e",
+  "title": "Rank, quotients and finite vector-space counts",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3e55f500be8a4d9a9ea3b19ef76f0102",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3e55f500be8a4d9a9ea3b19ef76f0102.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "84fae4d60f57457795e14a6a4cea1e5f",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.84fae4d60f57457795e14a6a4cea1e5f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T23:18:55.087431+00:00",
+  "updated_at": "2026-11-29T23:18:55.332500+00:00"
+}

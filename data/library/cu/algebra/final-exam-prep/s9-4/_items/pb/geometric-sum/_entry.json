@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2442ec3fc5834b819af8b267c249d27c",
+  "title": "9.4 #12 · When a geometric sum is irreducible",
+  "rank": 9205357638345293824,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cc63e562d41b4f8c9a006740c6bdf930",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cc63e562d41b4f8c9a006740c6bdf930.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "941fdc8de6ee4b1c9cb3c119d4368abf",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.941fdc8de6ee4b1c9cb3c119d4368abf.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.488981+00:00",
+  "updated_at": "2026-11-29T22:35:36.500810+00:00"
+}

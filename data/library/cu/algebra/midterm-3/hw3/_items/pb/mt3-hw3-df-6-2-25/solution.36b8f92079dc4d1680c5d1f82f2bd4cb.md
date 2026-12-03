@@ -1,6 +1,8 @@
-**Definitions and results used:** @[Feit–Thompson odd-order theorem]cu:algebra:midterm-3:central:th:mt3-feit-thompson; @[A finite simple solvable group has prime order]cu:algebra:midterm-3:central:th:mt3-simple-solvable; @[Sylow theorem]cu:algebra:midterm-3:sylow:th:mt3-sylow; @[Unique, normal, and characteristic Sylow subgroups]cu:algebra:midterm-3:sylow:th:mt3-sylow-normality; @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections; @[Regular action]cu:algebra:midterm-3:foundations:df:mt3-regular-action; @[Sign is a homomorphism]cu:algebra:midterm-3:foundations:th:mt3-sign-homomorphism; @[Faithful actions of simple groups and the alternating-group obstruction]cu:algebra:midterm-3:foundations:th:mt3-simple-actions; @[A nontrivial finite p-group has nontrivial center]cu:algebra:midterm-3:sylow:th:mt3-pgroups; @[Cauchy’s theorem]cu:algebra:midterm-3:foundations:th:mt3-cauchy; @[Abelian simple groups have prime order]cu:algebra:midterm-3:foundations:th:mt3-abelian-simple.
+**Elementary solution** · @[Complete proof by normal complements and Sylow counts]cu:algebra:final-exam-prep:s6-2:pb:odd-order-reduction:sl.
 
-**Technique:** Use permitted Feit–Thompson only for odd order; then largest-prime Sylow counts and a small-degree action force the arithmetic.
+**Alternative using Feit–Thompson**
+
+**Strategy.** Use permitted Feit–Thompson only for odd order; then largest-prime Sylow counts and a small-degree action force the arithmetic.
 
 **1. Reduce to even order.** The order is composite. If it were odd, Feit–Thompson would make $G$ solvable; a finite simple solvable group is cyclic of prime order, a contradiction. This is the only use of Feit–Thompson.
 
@@ -26,3 +28,5 @@ Since $n_q\ge q+1$, this implies $q^2\le4q$, so $q=3$. The same inequality then 
 Hence $n_r=2q$. The congruence $r\mid2q-1$, together with $r>q$, gives $r=2q-1$. The nontrivial divisors of $4r$ eligible for $n_q$ are $4,r,2r,4r$; the divisor $2$ is excluded. Modulo $q$ these are $4,-1,-2,-4$. For one to equal $1$, the odd prime $q$ must be $3$ or $5$. If $q=5$, then $r=9$ is not prime. Therefore $q=3$, $r=5$, and $|G|=60$.
 
 This proves the necessary order; it does not by itself classify simple groups of that order.
+
+**Sources** · @[Four deep finite-group solvability criteria stated in the book]cu:algebra:final-exam-prep:s6-1:th:deep-solvability · @[A finite simple solvable group has prime order]cu:algebra:midterm-3:central:th:mt3-simple-solvable · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections · @[the regular action]cu:algebra:final-exam-prep:s4-2:df:regular-core · @[the sign homomorphism]cu:algebra:final-exam-prep:s3-5:th:sign-map · @[Faithful actions of simple groups and the alternating-group obstruction]cu:algebra:midterm-3:foundations:th:mt3-simple-actions · @[the center of a finite p-group and groups of order p²]cu:algebra:final-exam-prep:s4-3:th:center-p · @[Cauchy’s theorem]cu:algebra:final-exam-prep:s3-2:th:cauchy · @[Abelian simple groups have prime order]cu:algebra:midterm-3:foundations:th:mt3-abelian-simple.

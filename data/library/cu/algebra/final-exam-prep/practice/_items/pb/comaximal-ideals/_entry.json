@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e3d94c425a5f493297cd04c37cb741bd",
+  "title": "From comaximal ideals to a product of fields",
+  "rank": 9214364837600034816,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f3e6766fcbf34a4da36e8cb1ffbd0066",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f3e6766fcbf34a4da36e8cb1ffbd0066.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "40dbf9c9bfa84e049902d3398ab4c718",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.40dbf9c9bfa84e049902d3398ab4c718.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.659213+00:00",
+  "updated_at": "2026-11-29T22:41:00.189940+00:00"
+}

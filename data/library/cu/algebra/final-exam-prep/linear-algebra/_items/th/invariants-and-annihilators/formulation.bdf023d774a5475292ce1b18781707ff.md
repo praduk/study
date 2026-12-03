@@ -1,0 +1,3 @@
+For square matrices, $\det(AB)=\det A\det B$ and $\operatorname{tr}(AB)=\operatorname{tr}(BA)$. Determinant, trace, characteristic polynomial and minimal polynomial are invariant under similarity. A square matrix is invertible exactly when its determinant is nonzero. The minimal polynomial divides every annihilating polynomial, including $\chi_T$, and $\chi_T(T)=0$. The Cayley–Hamilton identity itself holds for square matrices over any commutative ring with identity. A scalar $\lambda$ in the field is an eigenvalue exactly when $\chi_T(\lambda)=0$.
+
+Dummit and Foote, §§11.2, 11.4, 12.2, pp. 419–420, 435–440, 476–478.

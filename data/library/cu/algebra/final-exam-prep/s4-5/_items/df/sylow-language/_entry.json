@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "13791ce5fd464781804a52516bfab89f",
+  "title": "Sylow subgroups and their normalizers",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1e61e0d6b1ca4abc88d931fd181d93da",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1e61e0d6b1ca4abc88d931fd181d93da.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.048738+00:00",
+  "updated_at": "2026-11-29T22:35:35.048740+00:00"
+}

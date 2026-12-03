@@ -1,6 +1,4 @@
-**Definitions and results used:** @[Sylow theorem]cu:algebra:midterm-3:sylow:th:mt3-sylow; @[Faithful actions of simple groups and the alternating-group obstruction]cu:algebra:midterm-3:foundations:th:mt3-simple-actions; @[Cycle structure of a prime-order permutation]cu:algebra:midterm-3:foundations:th:mt3-prime-order-cycles; @[Normalizer–centralizer theorem]cu:algebra:midterm-3:foundations:th:mt3-normalizer-centralizer; @[Automorphisms of a finite cyclic group]cu:algebra:midterm-3:foundations:th:mt3-cyclic-automorphisms; @[Lagrange’s theorem and the index formula]cu:algebra:midterm-3:foundations:th:mt3-lagrange.
-
-**Technique:** After embedding, compare normalizers, not just the order of the whole symmetric group.
+**Strategy.** After embedding, compare normalizers, not just the order of the whole symmetric group.
 
 Assume $G$ is simple. For both $1755=3^3\cdot5\cdot13$ and $5265=3^4\cdot5\cdot13$, Sylow gives $n_3=13$ and $n_{13}=27$. The action on the $13$ Sylow $3$-subgroups embeds $G$ in $S_{13}$.
 
@@ -13,3 +11,5 @@ $$
 $$
 
 Both numbers have a factor $5$, while $156$ does not. Contradiction in either case.
+
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[Faithful actions of simple groups and the alternating-group obstruction]cu:algebra:midterm-3:foundations:th:mt3-simple-actions · @[Cycle structure of a prime-order permutation]cu:algebra:midterm-3:foundations:th:mt3-prime-order-cycles · @[conjugation and the normalizer–centralizer theorem]cu:algebra:final-exam-prep:s4-4:th:automorphism-action · @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:s4-4:th:cyclic-aut · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.

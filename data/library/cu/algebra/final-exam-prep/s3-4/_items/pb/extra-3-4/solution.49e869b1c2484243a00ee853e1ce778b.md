@@ -1,0 +1,3 @@
+Choose $x\ne1$. Its nontrivial cyclic subgroup is normal, so equals $G$. Infinite cyclic is impossible since $\langle x^2\rangle$ is then nontrivial and proper. If the finite order $n$ were composite, the @[cyclic subgroup theorem]cu:algebra:final-exam-prep:s2-3:th:cyclic-subgroups would give a nontrivial proper subgroup, again normal. Conversely prime order gives simplicity @[by Lagrange]cu:algebra:final-exam-prep:s3-2:th:lagrange.
+
+**Uses** · @[simple groups and composition series]cu:algebra:final-exam-prep:s3-4:df:simple-series · @[normality and quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria

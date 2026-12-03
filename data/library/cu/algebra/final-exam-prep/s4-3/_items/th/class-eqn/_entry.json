@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "4bb651564c4d4b00a6afee9e8f3f49bf",
+  "title": "Sizes of conjugacy classes and the class equation",
+  "rank": 8070450532247928832,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5be5fa9eb3a74f538442ebfe50b745ce",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5be5fa9eb3a74f538442ebfe50b745ce.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "39823bb7be024a43a5f2c72b971faa32",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.39823bb7be024a43a5f2c72b971faa32.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.930269+00:00",
+  "updated_at": "2026-11-29T22:35:34.942740+00:00"
+}
