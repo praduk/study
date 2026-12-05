@@ -1,10 +1,10 @@
-**Elementary solution** · @[Complete proof by normal complements and Sylow counts]cu:algebra:course-practice-archive:s6-2:pb:odd-order-reduction:sl.
+**1. Reduce to even order.** Suppose $|G|$ is odd, and let $\ell$ be its smallest prime divisor. If $|G|=\ell^4$, its @[nontrivial center]cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p would make the simple group $G$ abelian, hence of prime order. Thus $|G|$ has another prime divisor. Let $P$ be a Sylow $\ell$-subgroup.
 
-**Alternative using Feit–Thompson**
+If $|P|=\ell$ or $\ell^2$, then $P$ is cyclic or isomorphic to $C_\ell\times C_\ell$ by the @[classification at prime-square order]cu:algebra:final-exam-prep:group-theory:s4-3:th:order-prime-square. In particular $P\le C_G(P)$, so $|N_G(P)/C_G(P)|$ is prime to $\ell$. This quotient embeds in $\Aut(P)$ by @[conjugation]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action. In the @[cyclic case]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut, every prime divisor of $|\Aut(P)|$ other than $\ell$ divides $\ell-1$. In the @[elementary abelian case]cu:algebra:final-exam-prep:group-theory:s4-4:th:elementary-aut, $|\Aut(P)|=(\ell^2-1)(\ell^2-\ell)$ by counting ordered bases. Every prime divisor other than $\ell$ divides $\ell-1$ or $\ell+1$. All such primes are smaller than $\ell$, since $\ell+1$ is even and $\ell\ge3$. None divides $|G|$. Thus $N_G(P)=C_G(P)$, so $P\le Z(N_G(P))$. The @[normal-complement lemma]cu:algebra:final-exam-prep:group-theory:s6-2:th:transfer-elementary yields a normal subgroup of order $[G:P]$, strictly between $1$ and $|G|$.
 
-**Strategy.** Use permitted Feit–Thompson only for odd order; then largest-prime Sylow counts and a small-degree action force the arithmetic.
+Otherwise $|P|=\ell^3$ and $|G|=\ell^3s$ for a prime $s>\ell$. The number $n_s$ of Sylow $s$-subgroups exceeds one by simplicity. It divides $\ell^3$ and is $1\bmod s$. Since $s$ divides neither $\ell-1$ nor $\ell+1$, neither $\ell$ nor $\ell^2$ can be $1\bmod s$. Thus $n_s=\ell^3$. These subgroups account for $\ell^3(s-1)$ nonidentity elements. The remaining $\ell^3$ elements must form $P$, making $P$ unique and normal. This rules out odd order.
 
-**1. Reduce to even order.** The order is composite. If it were odd, Feit–Thompson would make $G$ solvable; a finite simple solvable group is cyclic of prime order, a contradiction. This is the only use of Feit–Thompson.
+**Alternative for step 1.** The permitted @[Feit–Thompson theorem]cu:algebra:midterm-3:central:th:mt3-feit-thompson would make a group of odd order solvable. A finite simple solvable group has prime order, whereas $|G|=p^2qr$ is composite.
 
 **2. Deal with the possible powers of $2$, including repeated primes.**
 

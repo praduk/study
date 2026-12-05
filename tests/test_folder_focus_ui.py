@@ -68,6 +68,14 @@ def test_folder_focus_scopes_the_sidebar_across_navigation_and_reload(settings_f
                 expect(tree.get_by_role("button", name="Subgroups", exact=True)).to_be_visible()
                 expect(rings_row).to_have_count(0)
 
+                sequence = page.get_by_role("navigation", name="Adjacent entries in authored order")
+                sequence.get_by_role("button", name="Next Prime ideal").click()
+                expect(outside_reader).to_be_visible()
+                expect(sequence.get_by_role("button", name="Next End of library")).to_be_disabled()
+                expect(rings_row).to_have_count(0)
+                sequence.get_by_role("button", name="Previous Orbit").click()
+                expect(page.get_by_role("heading", name="Orbit", exact=True)).to_be_visible()
+
                 search = page.get_by_role("searchbox", name="Search your library")
                 search.fill("Prime ideal")
                 page.get_by_role("region", name="Search results").get_by_role("button").click()

@@ -1,0 +1,10 @@
+[January 2016](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf) · CU Boulder Department of Mathematics.
+
+## Direct practice
+
+- [Problem 6(i–ii)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2) · Use a four-element basis and sign substitutions in a biquadratic field to determine every primitive generator. @[Linear algebra, matrices and canonical forms]cu:prelim-exam-prep:algebra:ranked:rk:linear-algebra. @[Worked solution]cu:prelim-exam-prep:algebra:practice:pb:biquadratic-fields:sl.
+- [Problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2) · Enumerate irreducible quartics over the two-element field. @[Polynomials, roots and irreducibility]cu:prelim-exam-prep:algebra:ranked:rk:polynomials. @[Worked solution]cu:prelim-exam-prep:algebra:practice:pb:timed-set-one:sl.
+- [Problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2) · Test uniqueness at order $pq$. The printed claim requires distinct primes, as $C_{p^2}$ and $C_p^2$ show. @[Sylow counts, normalizers and finite-order arguments]cu:prelim-exam-prep:algebra:ranked:rk:sylow.
+- [Problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2) · Count finite-index subgroups of a finitely generated group by coset actions. @[Group actions, conjugacy and counting]cu:prelim-exam-prep:algebra:ranked:rk:actions.
+- [Problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2) · Apply the stated lifting test to cyclic abelian groups via the quotient map from the integers. @[Abelian groups, automorphisms and element orders]cu:prelim-exam-prep:algebra:ranked:rk:abelian.
+- [Problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2) · Test unique factorization for subrings of the rational polynomial ring, using a concrete subring. @[Euclidean domains, PIDs and unique factorization]cu:prelim-exam-prep:algebra:ranked:rk:factorization.

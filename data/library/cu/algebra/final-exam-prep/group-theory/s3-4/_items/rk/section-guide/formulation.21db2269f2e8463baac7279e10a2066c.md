@@ -19,4 +19,14 @@ To prove solvability by induction on the order, exhibit a proper nontrivial norm
 - @[Solvable groups are closed under extensions]cu:algebra:final-exam-prep:group-theory:s3-4:th:solvable-extension
 - @[Hall’s characterization of finite solvable groups]cu:algebra:final-exam-prep:group-theory:s3-4:rk:hall-context
 
-**Where this is tested.** @[January 2009 · 1 · Two transitive actions of unequal degrees]cu:algebra:final-exam-prep:group-theory:s4-1:pb:prelim-2009-01-1 uses this section after the remaining prerequisites in §4.1.
+## Solvability on the prelims
+
+- @[August 2012, problem 2]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2012-08-2. Prove that every group of order 104 is solvable without using Burnside’s theorem.
+- @[August 2015, problem 1]cu:algebra:final-exam-prep:group-theory:s4-3:pb:prelim-2015-08-1. Deduce solvability from small conjugacy classes. The solution also gives a composition series for $S_4$.
+- @[January 2017, problem 2(b)]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2017-01-2. Deduce solvability when every maximal subgroup has prime index.
+- @[January 2008, problem 2]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2008-01-2. Find a normal abelian subgroup of prime-power order and prove that maximal subgroups have prime-power index.
+- @[August 2010, problem 2]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2010-08-2. Determine the image of a normal subgroup under a homomorphism to a solvable group.
+
+The 39 exams from January 2007 through January 2026 contain no question explicitly asking for a composition series, its factors, or an application of Jordan–Hölder.
+
+**Simple groups.** @[January 2009, problem 1]cu:algebra:final-exam-prep:group-theory:s4-1:pb:prelim-2009-01-1 uses transitive actions to rule out simplicity.

@@ -272,12 +272,31 @@ function LoginScreen({ onLogin }: { onLogin: () => Promise<void> }) {
   return <main className="login-screen"><form className="login-card" onSubmit={submit}><span className="brand-mark large"><Sigma /></span><h1>Study</h1><p>Your mathematical library is password protected.</p><label className="field-label" htmlFor="study-password">Password<Input id="study-password" type="password" value={password} onChange={(event) => setPassword(event.target.value)} /></label>{error && <div className="form-error">{error}</div>}<Button type="submit" disabled={busy || !password}><LogIn /> {busy ? 'Opening…' : 'Open library'}</Button></form></main>;
 }
 
-function ReadingPane({ entry, folders, onReviewToggle, onProofReviewToggle, canEdit, editing, inactive, previousEntry, nextEntry, selectedVariantId, onSelectVariant, onEdit, onDelete, onOpenEntry, onNavigate }: { entry: EntryDetail | null; folders: Folder[]; onReviewToggle: (id: string, enabled: boolean) => void; onProofReviewToggle: (id: string, enabled: boolean) => void; canEdit: boolean; editing: boolean; inactive: boolean; previousEntry: EntrySummary | null; nextEntry: EntrySummary | null; selectedVariantId: string | null; onSelectVariant: (variantId: string) => void; onEdit: () => void; onDelete: () => void; onOpenEntry: (entryId: string, variantId?: string) => void; onNavigate: (entry: EntrySummary) => void }) {
+function ReadingPane({ entry, isMobile, folders, onReviewToggle, onProofReviewToggle, canEdit, editing, inactive, previousEntry, nextEntry, selectedVariantId, onSelectVariant, onEdit, onDelete, onOpenEntry, onNavigate }: { entry: EntryDetail | null; isMobile: boolean; folders: Folder[]; onReviewToggle: (id: string, enabled: boolean) => void; onProofReviewToggle: (id: string, enabled: boolean) => void; canEdit: boolean; editing: boolean; inactive: boolean; previousEntry: EntrySummary | null; nextEntry: EntrySummary | null; selectedVariantId: string | null; onSelectVariant: (variantId: string) => void; onEdit: () => void; onDelete: () => void; onOpenEntry: (entryId: string, variantId?: string) => void; onNavigate: (entry: EntrySummary) => void }) {
+  const paneRef = useRef<HTMLElement>(null);
   if (!entry) return <article className="reading-pane empty-library" inert={inactive || undefined} tabIndex={-1}><div><span className="brand-mark large"><Library /></span><h1>Your study library</h1><p>Select an entry, or create one in a folder. Content is stored as ordinary Markdown under <code>data/</code>.</p></div></article>;
   const target = readingVariantSelection(entry, selectedVariantId);
   const hasProofReview = proofReviewAvailable(entry);
   const folder = folders.find((item) => item.id === entry.folder_id); const active = entry.formulations.find((item) => item.id === target.formulationId) || entry.formulations[0];
-  return <article className="reading-pane" inert={inactive || undefined} tabIndex={-1}><div className="breadcrumbs">{folder?.namespace.split(':').join(' / ')} <span>/</span> {KIND_LABEL[entry.kind]}</div>
+  const navigate = (neighbor: EntrySummary | null) => {
+    if (!neighbor) return;
+    if (!isMobile) {
+      paneRef.current?.scrollTo({ top: 0 });
+      paneRef.current?.focus({ preventScroll: true });
+    }
+    onNavigate(neighbor);
+  };
+  const sequenceNav = <nav className="reading-sequence-nav" aria-label="Adjacent entries in authored order">
+    <Button variant="outline" disabled={!previousEntry} title={previousEntry?.title} onClick={() => navigate(previousEntry)}>
+      <ChevronLeft /><span className={isMobile ? undefined : 'sr-only'}><small>Previous</small> <strong>{previousEntry?.title || 'Start of library'}</strong></span>
+    </Button>
+    <Button variant="outline" disabled={!nextEntry} title={nextEntry?.title} onClick={() => navigate(nextEntry)}>
+      <span className={isMobile ? undefined : 'sr-only'}><small>Next</small> <strong>{nextEntry?.title || 'End of library'}</strong></span><ChevronRight />
+    </Button>
+  </nav>;
+  return <article ref={paneRef} className="reading-pane" inert={inactive || undefined} tabIndex={-1}>
+    {!isMobile && sequenceNav}
+    <div className="breadcrumbs">{folder?.namespace.split(':').join(' / ')} <span>/</span> {KIND_LABEL[entry.kind]}</div>
     <div className="document-heading"><div><span className="canonical-tag">{active?.canonical_tag || entry.canonical_tag}</span><h1>{entry.title}</h1></div><div className="document-actions desktop-write"><Button variant="outline" disabled={!canEdit} onClick={onEdit}>Edit</Button><Button variant="destructive" disabled={!canEdit} onClick={onDelete}><Trash2 /> Delete</Button></div></div>
     <div className="entry-review-control">
       <label htmlFor="entry-review-enabled"><Checkbox id="entry-review-enabled" checked={entry.review_enabled !== false} disabled={!canEdit} onCheckedChange={(checked) => onReviewToggle(entry.id, Boolean(checked))} /> Include this item in review</label>
@@ -299,10 +318,7 @@ function ReadingPane({ entry, folders, onReviewToggle, onProofReviewToggle, canE
       </DeferredDetails>;
     })}</section>}
     <LinkedItems entryId={entry.id} editing={editing} onOpenEntry={onOpenEntry} />
-    <nav className="reading-sequence-nav" aria-label="Adjacent entries in authored order">
-      <Button variant="outline" disabled={!previousEntry} onClick={() => previousEntry && onNavigate(previousEntry)}><ChevronLeft /><span><small>Previous</small><strong>{previousEntry?.title || 'Start of library'}</strong></span></Button>
-      <Button variant="outline" disabled={!nextEntry} onClick={() => nextEntry && onNavigate(nextEntry)}><span><small>Next</small><strong>{nextEntry?.title || 'End of library'}</strong></span><ChevronRight /></Button>
-    </nav>
+    {isMobile && sequenceNav}
   </article>;
 }
 
@@ -884,7 +900,7 @@ export default function Home() {
       </div>
     </aside>
     {libraryOpen && <LibraryResizeHandle value={libraryWidth} onChange={resizeLibrary} />}
-    <ReadingPane entry={entry ? { ...entry, review_enabled: selectedEntrySummary?.review_enabled ?? entry.review_enabled, proof_review_enabled: selectedEntrySummary?.proof_review_enabled ?? entry.proof_review_enabled } : null} onReviewToggle={toggleEntryReview} onProofReviewToggle={toggleProofReview} folders={data?.folders || []} canEdit={librarySynchronized && !reviewPreferencePending} editing={editorOpen} inactive={isMobile && mobileLibrary} previousEntry={previousEntry} nextEntry={nextEntry} selectedVariantId={selectedVariantId} onSelectVariant={chooseVariant} onEdit={() => { setCreateEntry(false); setCreateIndex(null); setEditorOpen(true); }} onDelete={() => entry && setDeleteTarget({ type: 'entry', id: entry.id, title: entry.title, canonicalTag: entry.canonical_tag })} onOpenEntry={openEntryReference} onNavigate={(target) => chooseEntry(target.id, target.folder_id)} />
+    <ReadingPane isMobile={isMobile} entry={entry ? { ...entry, review_enabled: selectedEntrySummary?.review_enabled ?? entry.review_enabled, proof_review_enabled: selectedEntrySummary?.proof_review_enabled ?? entry.proof_review_enabled } : null} onReviewToggle={toggleEntryReview} onProofReviewToggle={toggleProofReview} folders={data?.folders || []} canEdit={librarySynchronized && !reviewPreferencePending} editing={editorOpen} inactive={isMobile && mobileLibrary} previousEntry={previousEntry} nextEntry={nextEntry} selectedVariantId={selectedVariantId} onSelectVariant={chooseVariant} onEdit={() => { setCreateEntry(false); setCreateIndex(null); setEditorOpen(true); }} onDelete={() => entry && setDeleteTarget({ type: 'entry', id: entry.id, title: entry.title, canonicalTag: entry.canonical_tag })} onOpenEntry={openEntryReference} onNavigate={(target) => chooseEntry(target.id, target.folder_id)} />
     {notice && <button className="toast-notice" onClick={() => setNotice('')}>{notice}</button>}{pullReloadError ? <button className="toast-error" onClick={() => window.location.reload()}>{pullReloadError} Reload Study.</button> : locationError ? <button className="toast-error" onClick={() => setLocationError('')}>{locationError}</button> : error && <button className="toast-error" onClick={() => setError('')}>{error}</button>}
     {editorOpen && <Suspense fallback={<output className="dialog-loading"><LoaderCircle className="spin" /><span>Opening editor…</span></output>}><EditorDialog open entry={createEntry ? null : entry} initialVariantId={selectedVariantId} folderId={selectedFolderId} initialKind={createKind} insertIndex={createIndex} dark={dark} onClose={() => { setEditorOpen(false); setCreateEntry(false); setCreateIndex(null); }} onSaved={handleSaved} /></Suspense>}
     <DeleteItemDialog target={deleteTarget} onClose={() => setDeleteTarget(null)} onDelete={deleteItem} />
