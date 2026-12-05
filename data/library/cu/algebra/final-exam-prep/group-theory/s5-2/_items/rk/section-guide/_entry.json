@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "3143b238a2144973ab5cfa29d6cf1d13",
+  "title": "§5.2 · Finitely generated abelian groups",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5baa0338057c4cc38d9b44a52773a6bc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5baa0338057c4cc38d9b44a52773a6bc.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.183668+00:00",
+  "updated_at": "2026-11-29T22:35:35.183670+00:00"
+}

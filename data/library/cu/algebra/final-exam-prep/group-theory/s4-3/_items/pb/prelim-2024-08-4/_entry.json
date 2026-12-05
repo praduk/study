@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ca41ac91aeb74d12adf9ee56a298f327",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, August 2024, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2024.pdf#page=3).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0282f8c2da29417bb8b608f8395306d1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0282f8c2da29417bb8b608f8395306d1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "056e4aa9fe7444c0bffce0734075a2fc",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.056e4aa9fe7444c0bffce0734075a2fc.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2024 · 4 · Conjugacy classes of complex matrices whose cube is the identity",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

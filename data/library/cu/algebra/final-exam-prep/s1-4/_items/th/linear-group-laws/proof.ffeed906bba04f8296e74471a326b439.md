@@ -1,3 +1,0 @@
-Matrix multiplication represents composition of linear maps on $F^n$, so is associative. The identity matrix and inverse maps give the remaining axioms, and the inverse of $AB$ is $B^{-1}A^{-1}$. An invertible matrix is determined by an @[ordered basis]cu:algebra:final-exam-prep:linear-algebra:th:dimension-and-rank of column vectors. After $j$ independent choices their span contains $q^j$ vectors, one for each coefficient list. Every one of the other $q^n-q^j$ choices extends the independent list. Multiply these counts.
-
-**Uses** · @[fields and general linear groups]cu:algebra:final-exam-prep:s1-4:df:linear-groups · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws

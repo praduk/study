@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "7b710ebc605142dd9c1abbea624cbe31",
+  "rank": 9000000,
+  "header": "[CU Boulder algebra prelim, August 2025, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2025.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cf5a3ca215ab424ba960120882ce079a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cf5a3ca215ab424ba960120882ce079a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a4b57c713aee489dae77bda70076c785",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.a4b57c713aee489dae77bda70076c785.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2025 · 2 · When the intersection of all abelian-quotient kernels is trivial",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

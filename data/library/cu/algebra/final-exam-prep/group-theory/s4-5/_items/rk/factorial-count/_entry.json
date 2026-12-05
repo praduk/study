@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "dc89be0c0e2a4bdbad2e8157820c70e0",
+  "rank": 26000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b2283bdd49614e4681bd563ce75769a4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b2283bdd49614e4681bd563ce75769a4.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Counting the power of a prime in a factorial",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

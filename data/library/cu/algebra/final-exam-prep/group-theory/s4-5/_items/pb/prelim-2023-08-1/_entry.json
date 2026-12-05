@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a3c6ae9a6a0c4e1881e815f6e2ac88eb",
+  "rank": 13000000,
+  "header": "[CU Boulder algebra prelim, August 2023, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2023.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1942f940b79c439ebe49ec6d448dbe5b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1942f940b79c439ebe49ec6d448dbe5b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4bf159423a684b4a98caf8ffdaedbbd1",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.4bf159423a684b4a98caf8ffdaedbbd1.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2023 · 1 · An index-eight subgroup at order 504",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

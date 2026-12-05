@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "e2c408ff0fbb448bb9dd0c000edccc49",
+  "title": "Unique factorization in HK and the direct-product criterion",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cd78c4b0eebd4bb5b4f85c0e3e218c16",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cd78c4b0eebd4bb5b4f85c0e3e218c16.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c0e17696d095408dae20dccf86e98938",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c0e17696d095408dae20dccf86e98938.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.333930+00:00",
+  "updated_at": "2026-11-29T22:35:35.349333+00:00"
+}

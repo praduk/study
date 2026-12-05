@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2ba1257fdb774e73a1e873405f5f364b",
+  "title": "Testing isomorphisms and specifying maps on generators",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "76ab7c25a0d74e1d967947d0da0f9f65",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.76ab7c25a0d74e1d967947d0da0f9f65.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c4eea021fe674e6ebf8fdc984d9e19ae",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c4eea021fe674e6ebf8fdc984d9e19ae.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.380378+00:00",
+  "updated_at": "2026-11-29T22:35:34.394678+00:00"
+}

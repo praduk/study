@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0c831da538904cac8b2e39a4392d6165",
+  "title": "§4.4 · Automorphisms",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1008d4859e954ade9ea1db23687920a0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1008d4859e954ade9ea1db23687920a0.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.967609+00:00",
+  "updated_at": "2026-11-29T22:35:34.967611+00:00"
+}

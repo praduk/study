@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ea6d027767174bada375e3a2c467f847",
+  "rank": 11000000,
+  "header": "[CU Boulder algebra prelim, January 2020, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2020.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dd07b83a104148ce8938e7f75c096e1b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dd07b83a104148ce8938e7f75c096e1b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "681b5452f40e4508a1fd782ccac6b57d",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.681b5452f40e4508a1fd782ccac6b57d.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2020 · 2 · Constructing five different groups of order twice a prime square",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

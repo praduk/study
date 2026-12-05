@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "169395b5f8f245eabc841a246e7ff29a",
+  "rank": 18000000,
+  "header": "[CU Boulder algebra prelim, January 2018, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "27e644464c6e43dbbeb42969a64ddb56",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.27e644464c6e43dbbeb42969a64ddb56.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "86658f27a9294a60aa41fe77320ba8bd",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.86658f27a9294a60aa41fe77320ba8bd.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2018 · 4 · Involutions in the special linear group",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

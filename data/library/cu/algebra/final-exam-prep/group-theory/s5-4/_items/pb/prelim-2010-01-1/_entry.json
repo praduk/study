@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "dc78f22a5b2943c1a6a2e10a36ccafa9",
+  "rank": 3000000,
+  "header": "[CU Boulder algebra prelim, January 2010, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2010.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b835a235dade4d049e6894ee93094e06",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b835a235dade4d049e6894ee93094e06.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "901c5980664c4ca3a579e9c601e4cc09",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.901c5980664c4ca3a579e9c601e4cc09.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2010 · 1 · Groups in which every subgroup is normal",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

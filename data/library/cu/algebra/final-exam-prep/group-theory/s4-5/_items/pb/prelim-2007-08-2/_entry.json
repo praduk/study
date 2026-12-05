@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d7dcefd20f524c07a5564421b0cbb1cb",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, August 2007, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2007.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "97f11a73925743aea746085cd49410a4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.97f11a73925743aea746085cd49410a4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "62277083a9f74d5dbae413c6dff8c9f5",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.62277083a9f74d5dbae413c6dff8c9f5.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2007 · 2 · An element of order thirty-five",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

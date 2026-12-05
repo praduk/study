@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2cee066f613c40a49bfcc475cdfc7b10",
+  "rank": 11000000,
+  "header": "[CU Boulder algebra prelim, August 2009, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2009.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4e67957d3c604373b01de4f4fd4e6379",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4e67957d3c604373b01de4f4fd4e6379.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "13ccda73d4fe48fb97c922f37c0872cc",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.13ccda73d4fe48fb97c922f37c0872cc.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2009 · 4 · Embed finite multiplicative groups in general linear groups",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

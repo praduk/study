@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d6e54522da9647858b792faf3569cda6",
+  "title": "Conjugation as a homomorphism to Aut(H)",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "04fd8c4144764539be1832f5a989cfc4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.04fd8c4144764539be1832f5a989cfc4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "96d46ec735bb4a37ae47cbf2a97ac8e8",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.96d46ec735bb4a37ae47cbf2a97ac8e8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.990544+00:00",
+  "updated_at": "2026-11-29T22:35:35.006384+00:00"
+}

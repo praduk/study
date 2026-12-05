@@ -1,0 +1,5 @@
+By @[orbits, stabilizers and action kernels]cu:algebra:final-exam-prep:group-theory:s4-1:df:action-language, the permutation induced by $g$ has inverse the one induced by $g^{-1}$, and composition agrees with multiplication. In reverse, evaluate a homomorphism at $x$; both constructions undo each other. Reachability by a group element is reflexive by $1$, symmetric by inversion and transitive by multiplication. Finally $gx=hx$ exactly when $h^{-1}g\in G_x$, exactly when $gG_x=hG_x$. This proves well-definedness and injectivity. Every orbit point occurs, and left multiplication commutes with the displayed map.
+
+If the action kernel is $K$, the induced map from $G/K$ to the permutation group of $X$ is injective by @[the first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso. Thus $G/K$ acts faithfully with the same orbits.
+
+**Sources** · @[Actions are permutation representations]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation · @[the coset partition]cu:algebra:final-exam-prep:group-theory:s3-1:th:coset-equality.

@@ -1,3 +1,0 @@
-Use the @[formal series operations]cu:algebra:final-exam-prep:s7-2:df:series-definitions to add coefficientwise and multiply by convolution. Each product coefficient requires only a finite sum. Either association of a triple product gives coefficient $\sum_{i+j+k=n}a_i b_j c_k$. Symmetry of the convolution gives commutativity; distributing each summand gives distributivity. The constant series $1$ is the identity, and negatives are coefficientwise.
-
-Multiplying $1-x$ by $\sum_{k\ge0}x^k$ leaves only its constant term. If $ab=1$, $a_0 b_0=1$. Conversely if $a_0$ is @[a unit]cu:algebra:final-exam-prep:s7-1:df:ring-axioms set $b_0=a_0^{-1}$, then recursively $b_n=-a_0^{-1}\sum_{i=1}^n a_i b_{n-i}$ to make all positive-degree coefficients vanish.

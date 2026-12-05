@@ -1,3 +1,0 @@
-The type of a finite abelian group is its descending invariant-factor list. A squarefree order is divisible by no square of a prime. The character dual $\widehat G$ is the group of homomorphisms to the complex roots of unity with pointwise multiplication. For finite abelian $A$, $\widehat A\cong A$ noncanonically: choose generators for the cyclic factors in @cu:algebra:final-exam-prep:s5-2:th:abelian-structure. On each $C_n$ a character is determined freely by the image of a generator among the $n$-th roots of unity. The characters of a finite product are products of the restricted characters, giving the isomorphism.
-
-Dummit and Foote, §5.2, pp. 159–160, 167, Ex. 14.

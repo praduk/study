@@ -2,4 +2,4 @@
 
 **(b) Ordered tuples.** For any moved letter $i$, choose a tuple with first coordinate $i$. Its first coordinate changes under $\sigma$. Such a tuple exists for each $1\le k\le n$, even if the coordinates are required to be distinct. All these actions are faithful.
 
-**Uses** · @[cycle notation]cu:algebra:final-exam-prep:s1-3:df:permutations · @[group actions and orbits]cu:algebra:final-exam-prep:s1-7:df:actions · @[permutation representations and faithfulness]cu:algebra:final-exam-prep:s1-7:th:action-representation
+**Uses** · @[cycle notation]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations · @[group actions and orbits]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions · @[permutation representations and faithfulness]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation

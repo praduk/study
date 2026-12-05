@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c1709bef04674cbe9eadad711f1e937b",
+  "rank": 200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7b72bf0ab4aa4f858ef969e3f8d3839c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7b72bf0ab4aa4f858ef969e3f8d3839c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Integer arithmetic used in the prelims",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

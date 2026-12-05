@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f532826382b84dca85ea396eddaf7734",
+  "title": "Periods, divisibility and classification of cyclic groups",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e7e659d9ce2c46e0aa48f0bb8148e21a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e7e659d9ce2c46e0aa48f0bb8148e21a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c2987cab7ed349abbb1b1aa868f462c0",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c2987cab7ed349abbb1b1aa868f462c0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.450029+00:00",
+  "updated_at": "2026-11-29T22:35:34.460624+00:00"
+}

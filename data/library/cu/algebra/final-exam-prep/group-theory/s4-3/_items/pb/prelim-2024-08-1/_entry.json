@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0c32076af855496597cbef7425c9750c",
+  "rank": 9000000,
+  "header": "[CU Boulder algebra prelim, August 2024, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2024.pdf#page=3).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "068fe95fdf7c4e929ce31f054d47aefe",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.068fe95fdf7c4e929ce31f054d47aefe.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "28f1aac59d6a488dabc9cfd477c4aadf",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.28f1aac59d6a488dabc9cfd477c4aadf.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2024 · 1 · The possible center of a nonabelian group of order p cubed",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f99a6891978641e9a4267d4c37fd071d",
+  "rank": 7000000,
+  "header": "[CU Boulder algebra prelim, January 2019, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2019.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "647d5b0cc63a41cf9923660ecb01a728",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.647d5b0cc63a41cf9923660ecb01a728.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ffbb273e9d8d4264a4582ba6257422be",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.ffbb273e9d8d4264a4582ba6257422be.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2019 · 1 · The smallest faithful permutation action of the quaternion group",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

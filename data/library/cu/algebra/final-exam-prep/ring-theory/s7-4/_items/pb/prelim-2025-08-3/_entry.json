@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cb9f86d8144240969dae386f86d72e02",
+  "rank": 15000000,
+  "header": "[CU Boulder algebra prelim, August 2025, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2025.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1c34569f92484cf5acf31926338bb5f5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1c34569f92484cf5acf31926338bb5f5.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0a83b30ebca94f8bbe3da98b9724a797",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.0a83b30ebca94f8bbe3da98b9724a797.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2025 · 3 · A proper nonzero subideal inside every nonzero ideal",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

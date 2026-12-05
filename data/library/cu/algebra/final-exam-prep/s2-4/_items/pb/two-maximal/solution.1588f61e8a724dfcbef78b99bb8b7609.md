@@ -1,3 +1,0 @@
-The trivial group is cyclic. In a finite nontrivial group every proper subgroup is contained in a maximal one by @[Exercise 2.4.16]cu:algebra:midterm:homework-3:pb:df-2-4-16(a). One proper subgroup misses some element of $G$, and by @[Exercise 2.1.8]cu:algebra:midterm:homework-3:pb:df-2-1-8 the union of two proper subgroups also misses an element. Thus there is a $g$ outside all maximal subgroups under the stated bound. If $\langle g\rangle$ were proper, it would be contained in one of them. Hence $\langle g\rangle=G$.
-
-**Uses** · @[generators and maximal subgroups]cu:algebra:final-exam-prep:s2-4:df:generation · @[cyclic groups]cu:algebra:final-exam-prep:s2-3:df:cyclic

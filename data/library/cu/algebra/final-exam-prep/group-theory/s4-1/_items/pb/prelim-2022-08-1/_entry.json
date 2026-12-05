@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "06f94c62080d4f5f91a1653fbf2ac8c9",
+  "rank": 8000000,
+  "header": "[CU Boulder algebra prelim, August 2022, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2022.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b5b09286477c4617825face3f2c8e757",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b5b09286477c4617825face3f2c8e757.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "062187aff3ee4cb281f51bd35eb235b9",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.062187aff3ee4cb281f51bd35eb235b9.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2022 · 1 · Fixed points of a finite p-group action",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

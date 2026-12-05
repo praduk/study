@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "60aa340a60284dcdad33d01369e90cbf",
+  "rank": 20000000,
+  "header": "[CU Boulder algebra prelim, January 2007, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2007.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "800e8af2018e4369a76f5a6af8c97010",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.800e8af2018e4369a76f5a6af8c97010.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "bc593b29b5114de892461209676d20c3",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.bc593b29b5114de892461209676d20c3.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2007 · 5 · Inverse and roots in a cubic polynomial quotient",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "876eab7ebf9e4c88a9353d7f41111c34",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, August 2017, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2017.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b4e226cf4eb64cbf85142e2773d7372b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b4e226cf4eb64cbf85142e2773d7372b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c12f7c114de2442aa79fe7952ccc9c26",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.c12f7c114de2442aa79fe7952ccc9c26.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2017 · 3 · A finite-dimensional domain over a field",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

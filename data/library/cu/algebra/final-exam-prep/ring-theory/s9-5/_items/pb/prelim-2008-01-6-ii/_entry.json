@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3154dd4e718249fea89e0785f11cb8de",
+  "rank": 21000000,
+  "header": "[CU Boulder algebra prelim, January 2008, problem 6(ii)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2008.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d2fedf168b6c4e60a76dd1fe6ec1e193",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d2fedf168b6c4e60a76dd1fe6ec1e193.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fd212689fec2409490fee53463808f54",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.fd212689fec2409490fee53463808f54.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2008 · 6(ii) · Constructing a polynomial with no root in a given finite field",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

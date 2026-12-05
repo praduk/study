@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "4cd17a44e47c497caacdbb6af0739a5a",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, January 2021, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8128e66503dd488ab6bdaa0690984894",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8128e66503dd488ab6bdaa0690984894.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e933dc820c5844dfa6dc84d2635639cf",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.e933dc820c5844dfa6dc84d2635639cf.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2021 · 5 · Counting squares in a finite field",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

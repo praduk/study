@@ -4,7 +4,7 @@
 
 Addition and negatives are coefficientwise. Interchanging the two indices in a product coefficient proves commutativity. Associativity and distributivity follow by regrouping finite sums in $F$ (in a triple product the three indices have fixed sum and are bounded below). The constant series $0$ and $1$ are the two identities. This verifies the @[commutative ring axioms]cu:algebra:midterm-4-prep:section-7-1:df:mt4-ring, and $1\ne0$ since $F$ is a @[field]cu:algebra:midterm-4-prep:section-7-1:df:mt4-field.
 
-**(a) Construct inverses.** Let $f\ne0$ have least exponent $N$ and write $f=x^N u$. Then $u\in F[[x]]$ and its constant coefficient is the first nonzero coefficient of $f$. That coefficient is invertible in $F$. By the @[power series unit criterion]cu:algebra:final-exam-prep:s7-2:pb:power-series-units, $u$ has an inverse in $F[[x]]$. Hence $x^{-N}u^{-1}\in F((x))$ is an inverse of $f$, proving that $F((x))$ is a field.
+**(a) Construct inverses.** Let $f\ne0$ have least exponent $N$ and write $f=x^N u$. Then $u\in F[[x]]$ and its constant coefficient is the first nonzero coefficient of $f$. That coefficient is invertible in $F$. By the @[power series unit criterion]cu:algebra:course-practice-archive:s7-2:pb:power-series-units, $u$ has an inverse in $F[[x]]$. Hence $x^{-N}u^{-1}\in F((x))$ is an inverse of $f$, proving that $F((x))$ is a field.
 
 **(b) Verify the valuation axioms.** Take nonzero $f,g$ with least exponents $N=v(f)$ and $M=v(g)$. The @[definition of a discrete valuation]cu:algebra:midterm-4-prep:section-7-2:df:mt4-discrete-valuation requires the following three checks.
 

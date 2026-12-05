@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fdc411e2b5a74bcd9076afce839ffcf9",
+  "rank": 14000000,
+  "header": "[CU Boulder algebra prelim, January 2024, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2024.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "35d9d3cc74df449faab71925005a939a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.35d9d3cc74df449faab71925005a939a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "5ee6c9303c4e4229bae77cfb9a968995",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.5ee6c9303c4e4229bae77cfb9a968995.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2024 · 1 · The Sylow 5-subgroups of the general linear group in dimension two",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

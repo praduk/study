@@ -1,0 +1,1 @@
+Give examples of the following or explain why no such example exists. (a) A nonabelian group of order $48$. (b) A finite nilpotent group $G$ and a normal subgroup $N$ such that $G/N$ is not nilpotent. (c) A group $G$ and a prime $p$ such that $G$ has exactly five Sylow $p$-subgroups.

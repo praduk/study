@@ -10,4 +10,4 @@ $$
 
 The final inequality follows from $q-1\ge p$ and $r>q$. This is impossible.
 
-**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal · @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.

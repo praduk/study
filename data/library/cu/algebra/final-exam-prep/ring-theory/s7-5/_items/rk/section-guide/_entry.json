@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "491c9e07a6c1490cadb8f20e8e9024f2",
+  "title": "§7.5 · Rings of fractions",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b18936cd6cc7474fa5525ec472755a17",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b18936cd6cc7474fa5525ec472755a17.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.678966+00:00",
+  "updated_at": "2026-11-29T22:35:35.678968+00:00"
+}

@@ -1,0 +1,10 @@
+**Order eight.** The abelian types are $C_8,C_4\times C_2,C_2^3$ from @[the abelian structure theorem]cu:algebra:final-exam-prep:group-theory:s5-2:th:abelian-structure. The two nonabelian types are $D_8,Q_8$. In a nonabelian group of order eight some $r$ has order four: if every element squares to one then $ab=(ab)^{-1}=ba$. The subgroup $\langle r\rangle$ is @[normal by index two]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-two. Any $s$ outside it acts by inversion, since trivial conjugation would make $G$ abelian. The element $s^2$ belongs to $\langle r\rangle$ and is fixed by inversion, hence equals $1$ or $r^2$. By @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form and @[the quaternion multiplication rules]cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-model, the resulting multiplication on the eight words $r^i s^j$ agrees with $D_8$ or $Q_8$ respectively. They differ in the number of involutions.
+
+**Distinguishing six nonabelian groups of order sixteen.** The largest element order separates the two rows below. The involution count distinguishes groups within each row.
+
+- Among $D_{16},QD_{16},M_{16}$ the rotation $r$ has order eight. Write $s^2=1$ and $srs=r^a$ with $a=-1,3,5$, respectively. The cyclic rotation subgroup contains one involution. Outside it, $(r^i s)^2=r^{(1+a)i}$, giving respectively $8,4,2$ additional involutions. The totals are $9,5,3$.
+- Among $C_2\times D_8,C_2\times Q_8,C_4*D_8$ every element has order at most four. In the first two groups @[coordinatewise squaring]cu:algebra:final-exam-prep:group-theory:s5-1:th:coordinates gives $2\cdot6-1=11$ and $2\cdot2-1=3$ involutions. In the @[central product]cu:algebra:final-exam-prep:group-theory:s5-1:df:central-product let $c$ generate the central $C_4$ with $c^2=r^2$. Every element has a unique form $dc^j$, $d\in D_8$, $j=0,1$. For $j=0$ six choices satisfy $d^2=1$; for $j=1$ two choices satisfy $d^2=r^2$. Removing the identity leaves seven involutions.
+
+Thus the two invariants distinguish all six. The presentations above give the calculations directly.
+
+Dummit and Foote, §5.3, pp. 167–169.

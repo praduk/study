@@ -1,5 +1,0 @@
-Left multiplication by $g$ bijects $H$ with $gH$. The disjoint cosets partition $G$, so counting proves the formula. Take $H=\langle x\rangle$ to get element-order divisibility. If $|G|=p$ prime, every nonidentity $x$ generates a subgroup of order $>1$ dividing $p$. Thus $\langle x\rangle=G$ and cyclic classification applies.
-
-For the index formula, choose one representative $r$ of each left $K$-coset in $G$. For fixed $r$, the assignment $kH\mapsto rkH$ bijects the left $H$-cosets in $K$ with those contained in $rK$. Distinct $K$-cosets are disjoint, and together they cover $G$. Thus the left $H$-cosets in $G$ come in $[G:K]$ families of size $[K:H]$. For infinitely many $K$-cosets the simultaneous choice of representatives uses the usual @[axiom of choice]math:set:axiom-choice:ax:choice.
-
-**Uses** · @[index and subgroup products]cu:algebra:final-exam-prep:s3-2:df:index · @[coset equality]cu:algebra:final-exam-prep:s3-1:th:coset-equality · @[periods of powers]cu:algebra:final-exam-prep:s2-3:th:cyclic-exponents

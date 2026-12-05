@@ -1,0 +1,1 @@
+Let $F=\F_2$, $f(x)=x^4+x^3+1$, and let $E$ be the splitting field of $f$ over $F$. Show that $E$ contains an element $\gamma$ of multiplicative order $5$ such that $1+\gamma$ is a root of $f$. Express all the other roots as polynomials of degree at most three in $\gamma$ over $F$. You may assume that $f$ is irreducible over $F$.

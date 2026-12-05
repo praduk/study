@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "1c7b024b96a4473abdc428bc5dbfdc6a",
+  "rank": 19000000,
+  "header": "[CU Boulder algebra prelim, August 2018, problem 6](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c7418259966341a6addd330dc09643d2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c7418259966341a6addd330dc09643d2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "cbf65c9a73c9443cbdecf5e092f56873",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.cbf65c9a73c9443cbdecf5e092f56873.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2018 · 6 · Split conjugacy classes in the invertible two-by-two matrices",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "aa88decf47e548aebb52067e77e799ac",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, August 2016, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2016.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eb67dbbe6d4d48c493471c1c878e8a35",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eb67dbbe6d4d48c493471c1c878e8a35.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e558b931891b4b7a8f09f22f26801d4f",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.e558b931891b4b7a8f09f22f26801d4f.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2016 · 3 · Expressing an ideal as a product",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -9,4 +9,4 @@ Assume $G$ is simple. For every prime divisor $p$, its Sylow number $n_p$ must e
 
 The counting formula $n_p(p-1)$ is valid here because these Sylow subgroups have **prime order**; their pairwise intersections are trivial.
 
-**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:s4-5:th:sylow-normal · @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections · @[simple groups]cu:algebra:final-exam-prep:s3-4:df:simple-series · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow · @[the uniqueness test for a normal Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal · @[Counting distinct prime-order subgroups]cu:algebra:midterm-3:sylow:th:mt3-prime-order-intersections · @[simple groups]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.

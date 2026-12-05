@@ -1,0 +1,1 @@
+Let $R$ consist of the rational numbers whose reduced denominator is odd. You may assume it is a ring. (a) Prove that every irreducible element and every prime element of $R$ has the form $2u$ for some unit $u$. (b) Prove that $R$ is Euclidean. The exam suggests $v(2^k u)=k$.

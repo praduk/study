@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "6eab600d74f24b319ce30b5d7bc19764",
+  "rank": 100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2985ce06391549adb716c0126b37f55b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2985ce06391549adb716c0126b37f55b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Counting, equivalence classes and induction",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

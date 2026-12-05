@@ -1,0 +1,3 @@
+The scalar gives one direction. Conversely choose a nonzero polynomial $g$ of @[least degree]math:set:orders-well-orders:df:well-order $m$ annihilating $f$. Let $b$ be its nonzero leading coefficient.
+
+Descend through the coefficients $a_j$ of $f$, maintaining $a_i g=0$ for $i>j$. Then the coefficient of $x^{m+j}$ in $fg$ is $a_jb$ because the terms involving higher $a_i$ vanish. Hence $a_jb=0$. The polynomial $a_jg$ also annihilates $f$ and has degree less than $m$ if nonzero. Minimality forces $a_jg=0$, completing the descent. In particular $ba_j=0$ for every $j$, so $bf=0$. The zero polynomial has a nonzero scalar annihilator over a nonzero ring, yet @[the zero divisor definition]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings excludes zero.

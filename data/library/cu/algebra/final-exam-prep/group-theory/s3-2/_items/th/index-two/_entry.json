@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "6b1141c7ff4a4a51993b5e6b813a2f2b",
+  "title": "Index two forces normality",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d89cadfba2124cb6a5d03195e0f210f8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d89cadfba2124cb6a5d03195e0f210f8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "79cd2694ecae48859ebbd8236ead581f",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.79cd2694ecae48859ebbd8236ead581f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.614324+00:00",
+  "updated_at": "2026-11-29T22:35:34.627489+00:00"
+}

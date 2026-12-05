@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "702021c9955d47808a32e3f1924873a2",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, January 2024, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2024.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "21a0b19f277b4ce6b701a1f0888adebd",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.21a0b19f277b4ce6b701a1f0888adebd.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3abe41b04e08460d8d3642813e5ac57f",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.3abe41b04e08460d8d3642813e5ac57f.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2024 · 5 · Removing all repeated roots with one gcd",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,1 @@
+For $f(x)=x^5-10x+5$ over $\Q$, the paper views its Galois group $G$ as a subgroup of $S_5$. Part (d) asks: use the previous results to prove $G\cong S_5$. For this group-theory subpart, take the results of (b) and (c) as given: $G$ contains a 5-cycle and a transposition.

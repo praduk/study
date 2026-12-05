@@ -1,1 +1,0 @@
-Since $(-x)^2=x^2=x$ by @[the ring sign rules]cu:algebra:final-exam-prep:s7-1:th:ring-signs while @[Booleanity]cu:algebra:final-exam-prep:s7-1:df:ring-terminology gives $(-x)^2=-x$, every element equals its negative. Expanding $(x+y)^2=x+y$ leaves $xy+yx=0$. Hence $xy=-yx=yx$.

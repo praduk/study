@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "159dcc64dfb642d1906c6da62630332d",
+  "rank": 8000000,
+  "header": "[CU Boulder algebra prelim, August 2021, problem 6(a)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1d033ed89ec34c739e2a198373218dfe",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1d033ed89ec34c739e2a198373218dfe.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "90a500f4416b4088b5ea9df9d2cae920",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.90a500f4416b4088b5ea9df9d2cae920.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2021 · 6(a) · Rational coefficients of a quartic resolvent",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

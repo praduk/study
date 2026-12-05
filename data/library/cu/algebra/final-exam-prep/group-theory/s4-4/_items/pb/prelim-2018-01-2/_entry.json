@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "162adad025454afeb0e029e854a829df",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, January 2018, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "de1c731b0d7e42239caa4c0e7fffcf28",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.de1c731b0d7e42239caa4c0e7fffcf28.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "417d608de83343549674b55baf77244a",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.417d608de83343549674b55baf77244a.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2018 · 2 · Central automorphisms form a normal subgroup",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "3011031ea00d463e86b6edd20ded63be",
+  "title": "Existence of a maximal ideal above a proper ideal",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1287e510b5534dec80e3c585ad85baa7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1287e510b5534dec80e3c585ad85baa7.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7141a290c360482c8a3e9655274b968c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.7141a290c360482c8a3e9655274b968c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.742620+00:00",
+  "updated_at": "2026-11-29T22:35:35.758073+00:00"
+}

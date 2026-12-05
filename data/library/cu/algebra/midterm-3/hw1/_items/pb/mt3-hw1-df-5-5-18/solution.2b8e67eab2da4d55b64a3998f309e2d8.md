@@ -14,4 +14,4 @@ $$
 
 Thus conjugation by $g$ restricts to $\alpha$ on $H$. This works for finite or infinite $H$.
 
-**Sources** · @[characteristic subgroups and automorphisms]cu:algebra:final-exam-prep:s4-4:df:automorphisms · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms · @[the definition of a semidirect product]cu:algebra:final-exam-prep:s5-5:df:semidirect · @[the semidirect-product theorem]cu:algebra:final-exam-prep:s5-5:th:split.
+**Sources** · @[characteristic subgroups and automorphisms]cu:algebra:final-exam-prep:group-theory:s4-4:df:automorphisms · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms · @[the definition of a semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect · @[the semidirect-product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split.

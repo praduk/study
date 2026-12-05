@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "342e4bebccec41b6bd9a8375f21ef971",
+  "title": "Units in ideals, fields and embeddings",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "92b96fdcd0e849a8bad546ed8914cb5e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.92b96fdcd0e849a8bad546ed8914cb5e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6c73baa9232a44a783123ffe93020f48",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.6c73baa9232a44a783123ffe93020f48.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.694030+00:00",
+  "updated_at": "2026-11-29T22:35:35.708568+00:00"
+}

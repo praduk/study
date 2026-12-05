@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "22e1fd34461645e29d162313133b6cdc",
+  "title": "Four characterizations of finite nilpotence",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "547bf0e40fba4fc784edf504bca0da2f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.547bf0e40fba4fc784edf504bca0da2f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8d6f8c6a13ed41d086792b9b196700f4",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.8d6f8c6a13ed41d086792b9b196700f4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.421054+00:00",
+  "updated_at": "2026-11-29T22:35:35.434113+00:00"
+}

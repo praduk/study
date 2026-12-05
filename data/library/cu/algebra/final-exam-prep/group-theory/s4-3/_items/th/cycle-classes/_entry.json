@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "aa723c3793e942a484bd8a6004bf86a3",
+  "title": "Conjugation relabels cycles",
+  "rank": 13000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0e21598a8de3465584e3fe71b183b038",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0e21598a8de3465584e3fe71b183b038.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "84d44230b0d348b8975caf095644cbbd",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.84d44230b0d348b8975caf095644cbbd.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.040979+00:00",
+  "updated_at": "2026-11-29T22:35:35.057370+00:00"
+}

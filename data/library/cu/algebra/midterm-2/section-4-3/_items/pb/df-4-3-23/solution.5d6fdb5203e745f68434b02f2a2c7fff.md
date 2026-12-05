@@ -6,4 +6,4 @@ $$
 \left|\left(\bigcup_{g\in G}gMg^{-1}\right)\setminus\{1\}\right|\le(|M|-1)[G:M].
 $$
 
-**Sources** · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal · @[the conjugation criterion for normality]cu:algebra:final-exam-prep:s3-1:th:normal-criteria · @[the orbit–stabilizer theorem]cu:algebra:final-exam-prep:s4-1:th:actions-and-orbits · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.
+**Sources** · @[centralizers and normalizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal · @[the conjugation criterion for normality]cu:algebra:final-exam-prep:group-theory:s3-1:th:normal-criteria · @[the orbit–stabilizer theorem]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.

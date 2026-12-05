@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0d977df5c12646b7bf4b70f4caba9dd1",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, January 2021, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8c523ee07e7a4373a34fbf0511a45726",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8c523ee07e7a4373a34fbf0511a45726.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "62a3fb37f9b0432a95ad2ecf907ee009",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.62a3fb37f9b0432a95ad2ecf907ee009.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2021 · 3 · Euclidean division and units in the Eisenstein integers",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

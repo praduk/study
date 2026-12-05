@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b3c0eada64694439b1257d66ddf16cec",
+  "rank": 8000000,
+  "header": "[CU Boulder algebra prelim, January 2013, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2013.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dbf6a29d49e84c7cb7fcf9d9f9ddde7f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dbf6a29d49e84c7cb7fcf9d9f9ddde7f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d1287c4e38bb46c585e02e129ec3b0ed",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.d1287c4e38bb46c585e02e129ec3b0ed.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2013 · 1 · Conjugacy classes inside an abelian normal factor",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e670506a88c749e489d63d5bb364cec7",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, August 2014, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2014.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "19a4f2c4a80d423f837d26307531c79c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.19a4f2c4a80d423f837d26307531c79c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8041f7a14e9a421e8e04217e4dad12e5",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.8041f7a14e9a421e8e04217e4dad12e5.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2014 · 3 · When intersection equals product",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

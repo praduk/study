@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d6bcc95592bb4d8b861b6efa6f55343e",
+  "title": "January 2018 · 1 · A Sylow normalizer inside the symmetric group on five letters",
+  "rank": 8000000,
+  "header": "[CU Boulder algebra prelim, January 2018, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "86aac078d31f4bb4be378e2bf0d9a2cb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.86aac078d31f4bb4be378e2bf0d9a2cb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "516b964877a04f798244edf72752c837",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.516b964877a04f798244edf72752c837.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.377966+00:00",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

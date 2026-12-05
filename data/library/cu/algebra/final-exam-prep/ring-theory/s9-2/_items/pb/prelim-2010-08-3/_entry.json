@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "93a1dcc370ed421babe062bc10e296df",
+  "rank": 3000000,
+  "header": "[CU Boulder algebra prelim, August 2010, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2010.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "18c9905958424bbfa3c294d68abb2133",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.18c9905958424bbfa3c294d68abb2133.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "58755b998e2f4bbe9b9450d2e31e3618",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.58755b998e2f4bbe9b9450d2e31e3618.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2010 · 3 · Primality of variables and a quadratic quotient",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "0408894f50c34dab90988a65ff17aa36",
+  "title": "Nilpotence-class bound for finite p-groups",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1c86b66f260245018158dd046cd72573",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1c86b66f260245018158dd046cd72573.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "58ef2caa2fec4a90ab988b87b6d01a10",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.58ef2caa2fec4a90ab988b87b6d01a10.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.372902+00:00",
+  "updated_at": "2026-11-29T22:35:35.385369+00:00"
+}

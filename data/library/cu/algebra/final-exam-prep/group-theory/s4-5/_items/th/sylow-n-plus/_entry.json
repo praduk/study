@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "900fa9cedb1d41c08f513b22491e4d24",
+  "title": "Sylow N+ and the intersection-index test",
+  "rank": 24000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b27facb2aebf4068aa94e9b41afaeda7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b27facb2aebf4068aa94e9b41afaeda7.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "33aa9619b3ce455eb17d7a6688e42103",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.33aa9619b3ce455eb17d7a6688e42103.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.167012+00:00",
+  "updated_at": "2026-11-29T22:35:35.180127+00:00"
+}

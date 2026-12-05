@@ -1,0 +1,1 @@
+Let $F$ be a field of arbitrary characteristic. Show that any two elements of order two in $\mathrm{SL}_2(F)$ are conjugate in $\mathrm{GL}_2(F)$. Find a necessary and sufficient condition on $F$ for $\mathrm{SL}_2(F)$ to have a unique element of order two.

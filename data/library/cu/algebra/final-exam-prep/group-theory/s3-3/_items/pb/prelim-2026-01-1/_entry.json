@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c6cc0dc12ea84d6ab476c9ccc18287da",
+  "rank": 7000000,
+  "header": "[CU Boulder algebra prelim, January 2026, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2026.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5ec9f09bd3d04b75b299dd86463aac81",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5ec9f09bd3d04b75b299dd86463aac81.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "89c2535c92964f8e8289e44ee5cdc628",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.89c2535c92964f8e8289e44ee5cdc628.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2026 · 1 · Maximal normal subgroups and maximal dihedral subgroups",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

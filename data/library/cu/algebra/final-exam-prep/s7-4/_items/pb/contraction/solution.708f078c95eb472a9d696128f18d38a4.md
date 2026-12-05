@@ -1,3 +1,0 @@
-The @[preimage is an ideal]cu:algebra:final-exam-prep:s7-3:df:maps-ideals. If $ab$ belongs to it, $f(a)f(b)\in P$, so one of $a,b$ belongs to it. Thus it is prime unless it is the whole ring, possible for a nonunital map. For an inclusion the preimage is $P\cap R$; it is proper whenever the rings share the identity, since $1\notin P$.
-
-If $f$ is onto, the composite $R\to S/M$ induces $R/f^{-1}(M)\cong S/M$ by @[the first isomorphism theorem]cu:algebra:final-exam-prep:s7-3:th:ring-first-iso. The right side is a field by @[the prime and maximal quotient criteria]cu:algebra:final-exam-prep:s7-4:th:quotient-tests; hence the preimage is maximal. Under $\Z\hookrightarrow\Q$, the maximal ideal $(0)$ contracts to $(0)$ in $\Z$, strictly contained in $(2)$.

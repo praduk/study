@@ -10,4 +10,4 @@ $$
 
 a contradiction.
 
-**Sources** · @[the definition of a semidirect product]cu:algebra:final-exam-prep:s5-5:df:semidirect · @[the semidirect-product theorem]cu:algebra:final-exam-prep:s5-5:th:split · @[the center of a finite p-group and groups of order p²]cu:algebra:final-exam-prep:s4-3:th:center-p · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.
+**Sources** · @[the definition of a semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect · @[the semidirect-product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split · @[the center of a finite p-group and groups of order p²]cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p · @[centralizers and normalizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.

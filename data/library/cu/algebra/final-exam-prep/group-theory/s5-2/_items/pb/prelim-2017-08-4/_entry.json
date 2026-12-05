@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "9417abc7058844e38c130df1dbc7c1fd",
+  "rank": 3000000,
+  "header": "[CU Boulder algebra prelim, August 2017, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2017.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "29c148900eda4f39bc41f3f5aae6c323",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.29c148900eda4f39bc41f3f5aae6c323.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c9e11f13d97349f980fc5994aa173e1b",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.c9e11f13d97349f980fc5994aa173e1b.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2017 · 4 · An abelian group between two copies of the same lattice",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

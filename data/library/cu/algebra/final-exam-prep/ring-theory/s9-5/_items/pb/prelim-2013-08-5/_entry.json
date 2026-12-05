@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "35bf3a74dc9148e9bd65c6d00c917a1d",
+  "rank": 24000000,
+  "header": "[CU Boulder algebra prelim, August 2013, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2013.pdf#page=1).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7204d48077da44d69fc6af1f3bc34972",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7204d48077da44d69fc6af1f3bc34972.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e133c27893754abfb8096e8a1bff0976",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.e133c27893754abfb8096e8a1bff0976.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2013 · 5 · Intermediate rings of a finite-dimensional field",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

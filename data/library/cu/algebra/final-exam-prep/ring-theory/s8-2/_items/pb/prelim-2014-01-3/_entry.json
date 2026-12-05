@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c345280792ec44fbbcf13d1285072971",
+  "rank": 3000000,
+  "header": "[CU Boulder algebra prelim, January 2014, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2014.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4acd4b29f16c4d8d93321eeba1e34767",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4acd4b29f16c4d8d93321eeba1e34767.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "22eb08fdcae14242ada4053bab60d702",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.22eb08fdcae14242ada4053bab60d702.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2014 · 3 · A nonprincipal ideal in a polynomial ring",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

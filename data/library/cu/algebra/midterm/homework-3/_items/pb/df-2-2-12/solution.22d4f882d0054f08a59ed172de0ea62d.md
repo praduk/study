@@ -15,7 +15,7 @@ $$
 
 (b) The identity fixes each variable. Applying $\beta$ and then $\alpha$ sends $x_i$ to $x_{\alpha(\beta(i))}$. The same equality extends to each monomial and sum, so $\alpha\cdot(\beta\cdot p)=(\alpha\beta)\cdot p$. Each substitution stays in $R$ and is invertible using the inverse permutation.
 
-(c) A permutation fixes $x_4$ exactly when it fixes the index $4$. The @[stabilizer]cu:algebra:final-exam-prep:s2-2:th:stabilizer-kernel is $\{1,(12),(13),(23),(123),(132)\}$. Restriction to $\{1,2,3\}$ is a @[bijective homomorphism]cu:algebra:final-exam-prep:s1-6:df:homomorphisms onto $S_3$.
+(c) A permutation fixes $x_4$ exactly when it fixes the index $4$. The @[stabilizer]cu:algebra:final-exam-prep:group-theory:s2-2:th:stabilizer-kernel is $\{1,(12),(13),(23),(123),(132)\}$. Restriction to $\{1,2,3\}$ is a @[bijective homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms onto $S_3$.
 
 (d) The stabilizer preserves $\{1,2\}$ and its complement setwise, so it is $\{1,(12),(34),(12)(34)\}\cong C_2\times C_2$. These four permutations commute.
 
@@ -29,4 +29,4 @@ Take $r=(1324)$ and $s=(12)$. They preserve the blocks as a pair, $r$ has order 
 
 (f) Expanding gives the sum of the four cross-block monomials $x_1x_3,x_1x_4,x_2x_3,x_2x_4$. A permutation preserves this set exactly when it preserves the complementary set of two square-free quadratic monomials $\{x_1x_2,x_3x_4\}$. This is exactly the condition in (e).
 
-**Uses** · @[cycle notation]cu:algebra:final-exam-prep:s1-3:df:permutations · @[group actions and orbits]cu:algebra:final-exam-prep:s1-7:df:actions · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form · @[equal-size finite sets]cu:algebra:final-exam-prep:s1-1:rk:section-guide
+**Uses** · @[cycle notation]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations · @[group actions and orbits]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions · @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form · @[equal-size finite sets]cu:algebra:final-exam-prep:group-theory:s1-1:rk:section-guide

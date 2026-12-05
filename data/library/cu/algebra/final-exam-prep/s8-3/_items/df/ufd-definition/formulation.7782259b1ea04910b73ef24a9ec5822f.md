@@ -1,3 +1,0 @@
-In an integral domain with identity, elements are associates if they differ by multiplication by a unit. A nonzero nonunit $r$ in a domain is irreducible if in every $r=ab$ either $a$ or $b$ is a unit. It is reducible if it factors into two nonunits. A prime element is a nonzero nonunit $p$ such that $p\mid ab$ implies $p\mid a$ or $p\mid b$, equivalently $(p)$ is a nonzero @[prime ideal]cu:algebra:final-exam-prep:s7-4:df:generated-prime-max. In a unique factorization domain (UFD), every nonzero nonunit is a finite product of irreducibles and any two such products agree up to order and associates.
-
-*Dummit and Foote, 3rd ed., §8.3, pp. 284–285.*

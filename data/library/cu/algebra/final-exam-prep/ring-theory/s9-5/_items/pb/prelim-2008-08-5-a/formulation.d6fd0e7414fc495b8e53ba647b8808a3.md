@@ -1,0 +1,1 @@
+Let $k$ be a field and $f\in k[x]$ irreducible. Let $\alpha$ be a root of $f$ in a splitting field over $k$ and suppose $\alpha+1$ is also a root. Show that $k$ has characteristic $p$ for some prime $p$.

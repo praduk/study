@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "763b92845e2747c097db7d3a71148a5c",
+  "title": "Gaussian primes and primes that are sums of squares",
+  "rank": 14000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8b9df30fcda14f48b645099b10a64ee2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8b9df30fcda14f48b645099b10a64ee2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "385fbe318cee47dba13ceb88a600171f",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.385fbe318cee47dba13ceb88a600171f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.176414+00:00",
+  "updated_at": "2026-11-29T22:35:36.193398+00:00"
+}

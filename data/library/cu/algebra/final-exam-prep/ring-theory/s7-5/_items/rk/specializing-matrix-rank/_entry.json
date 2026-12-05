@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c4b33746f50b4e938ae764e6bda28754",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fb4a62e2de954d04b47ca4cd2544ca61",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fb4a62e2de954d04b47ca4cd2544ca61.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Specializing a polynomial matrix and controlling its rank",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

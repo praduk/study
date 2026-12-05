@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "a3fef9c9a2144beaa3ca58a9024329cf",
+  "title": "PID implies UFD; integer factorization and a multiplicative norm",
+  "rank": 11000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a5b2689457f84beb890cccb79da82599",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a5b2689457f84beb890cccb79da82599.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "bd81f08905254fbcb9a0dda15dda1f19",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.bd81f08905254fbcb9a0dda15dda1f19.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.049733+00:00",
+  "updated_at": "2026-11-29T22:35:36.062405+00:00"
+}

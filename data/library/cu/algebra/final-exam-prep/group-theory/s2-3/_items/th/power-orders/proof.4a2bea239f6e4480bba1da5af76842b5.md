@@ -1,0 +1,3 @@
+The equation $(x^a)^k=1$ says $n\mid ak$. Write $n=dn'$, $a=da'$ with $d=\gcd(n,a)$. Since $a'$ and $n'$ are coprime, this is equivalent to $n'\mid k$. Equality of the generated subgroup with the finite group holds exactly when their orders agree. Count the coprime residue classes modulo $n$. In the infinite case the image of $k\mapsto ak$ in $\mathbb Z$ is $a\mathbb Z$, which is infinite for $a\ne0$ and equals $\mathbb Z$ precisely for $a=\pm1$.
+
+**Uses** · @[periods of powers]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents · @[cyclic groups]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic · @[Bézout’s identity]cu:algebra:prelim:th:bezout-identity

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "532edeea714248858a5d3e3de7df27b1",
+  "rank": 13000000,
+  "header": "[CU Boulder algebra prelim, August 2014, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2014.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e122bc68496d4176815562fe021e4d4c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e122bc68496d4176815562fe021e4d4c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "868e4928529544fe864b082eef2cb991",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.868e4928529544fe864b082eef2cb991.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2014 · 2 · Classifying groups of order 253",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

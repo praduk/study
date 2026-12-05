@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "95372f490d184f088e401b7e4938d972",
+  "rank": 22000000,
+  "header": "[CU Boulder algebra prelim, August 2021, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9856e12161274739b0edff8d17ea839b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9856e12161274739b0edff8d17ea839b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "91f3af8b6bb645658ba64434a24652b5",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.91f3af8b6bb645658ba64434a24652b5.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2021 · 4 · The least dimension for a rational matrix of prime order",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

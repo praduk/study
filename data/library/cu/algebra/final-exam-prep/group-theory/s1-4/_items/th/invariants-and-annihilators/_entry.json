@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5b38cd1ec1ae4ec89bb81880df419c5e",
+  "title": "Similarity invariants and Cayley–Hamilton",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bdf023d774a5475292ce1b18781707ff",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bdf023d774a5475292ce1b18781707ff.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8daee519f7784c54850e0b9a74cfffdc",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.8daee519f7784c54850e0b9a74cfffdc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T23:18:57.477044+00:00",
+  "updated_at": "2026-11-29T23:18:57.714969+00:00"
+}

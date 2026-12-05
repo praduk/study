@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5649a6b586894d52a9b9016104a28314",
+  "title": "Conjugacy, normality and the natural projection",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fe7174ecf07c49da98d7d2a399c9c17f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fe7174ecf07c49da98d7d2a399c9c17f.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.659841+00:00",
+  "updated_at": "2026-11-29T22:35:34.659844+00:00"
+}

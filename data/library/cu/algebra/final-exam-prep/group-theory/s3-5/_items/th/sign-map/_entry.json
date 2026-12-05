@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "a2cd0ef3c3864aa7a652400158f5af85",
+  "title": "The sign homomorphism and transposition parity",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d34482142c174e4787c8bbd1da145256",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d34482142c174e4787c8bbd1da145256.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "54018f75cbe94121a7f31863c6efe578",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.54018f75cbe94121a7f31863c6efe578.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.696809+00:00",
+  "updated_at": "2026-11-29T22:35:34.708705+00:00"
+}

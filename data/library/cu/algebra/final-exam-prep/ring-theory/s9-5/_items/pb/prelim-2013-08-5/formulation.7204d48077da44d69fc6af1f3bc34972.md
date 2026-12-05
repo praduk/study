@@ -1,0 +1,1 @@
+Let $F$ and $E$ be fields and $D$ an intermediate ring with $F\subset D\subset E$. Show that if $[E:F]$ is finite, then $D$ is a field. Give a counterexample to the conclusion when $[E:F]$ is infinite.

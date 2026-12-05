@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "fe3d20a5d4ab40b2b9daf39ae8375b53",
+  "rank": 19000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4102b9d7576a47c6b2ba55be3c317ecc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4102b9d7576a47c6b2ba55be3c317ecc.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Prime-order rational matrices and the orbit of one vector",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

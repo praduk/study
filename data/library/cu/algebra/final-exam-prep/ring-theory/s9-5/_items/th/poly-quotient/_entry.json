@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d65c7e57eeb34c64bc6124423308f985",
+  "title": "Maximal ideals and primary factors in a polynomial quotient",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0538dcc5c74a4b6986e4790b9f94f305",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0538dcc5c74a4b6986e4790b9f94f305.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "66ae9f29b308480ebbba67beebee4c26",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.66ae9f29b308480ebbba67beebee4c26.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.132468+00:00",
+  "updated_at": "2026-11-29T22:35:36.144527+00:00"
+}

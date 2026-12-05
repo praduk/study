@@ -1,5 +1,0 @@
-Fix $P\in\Syl_p(G)$. By @[the Sylow N+ congruence]cu:algebra:final-exam-prep:s4-5:th:sylow-n-plus some $Q\ne P$ has $p^k\nmid[P:P\cap Q]$. That index is a positive power of $p$, hence at most $p^{k-1}$. Since $P,Q$ have the same order the two indices agree. At $k=1$ the hypothesis is impossible by @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow.
-
-This is an existence claim. For example, in the @[direct product]cu:algebra:final-exam-prep:s5-1:df:direct-product $S_3^3$ a Sylow 2-subgroup is a product of three transposition subgroups. Conjugating independently in the three factors gives all $3^3=27$ Sylow subgroups. Although $27\not\equiv1\pmod4$, the triples with factor $\langle(12)\rangle$ in each position and with factor $\langle(13)\rangle$ in each position intersect trivially, with index eight.
-
-**Sources** · @[Sylow subgroups and normalizers]cu:algebra:final-exam-prep:s4-5:df:sylow-language · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.

@@ -8,4 +8,4 @@ A subgroup index divides the order of a finite group, so $n-1$ divides $n$. It t
 
 Conversely $C_2$ is abelian and has two elements, each of which is its own conjugacy class. It has exactly two classes. The trivial group has only one class and is excluded.
 
-**Sources** · @[the conjugacy-class size formula]cu:algebra:final-exam-prep:s4-3:th:class-eqn · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange · @[cyclic groups and generators]cu:algebra:final-exam-prep:s2-3:df:cyclic.
+**Sources** · @[the conjugacy-class size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-eqn · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange · @[cyclic groups and generators]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic.

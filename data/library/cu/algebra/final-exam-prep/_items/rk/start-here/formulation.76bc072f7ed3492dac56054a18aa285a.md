@@ -1,0 +1,7 @@
+Start in @[Group Theory]cu:algebra:final-exam-prep:group-theory:rk:section-map for Chapters 1–6 or @[Ring Theory]cu:algebra:final-exam-prep:ring-theory:rk:section-map for §§7.1–9.5. The guide contains 97 group and 75 ring problem entries from the 39 archived CU Boulder algebra prelims, January 2007–January 2026. Each entry identifies the sitting, original question number, and any selected subparts.
+
+Within a section, work from top to bottom. At a prelim, write down the objects and hypotheses, choose a theorem, and check why its hypotheses hold. Collapse or cover the solution while you work. If a step was unfamiliar, follow its linked definition or theorem, close the solution, and reconstruct that step from the original hypotheses.
+
+Some questions combine subjects. An entry can isolate a group calculation, irreducibility test or quotient-ring computation from a longer problem. The original part labels and source link identify that boundary. If a printed assertion fails under its stated hypotheses, the solution gives a counterexample or the corrected conclusion.
+
+The two short preliminaries on @[counting]cu:algebra:final-exam-prep:rk:counting-tools and @[integer arithmetic]cu:algebra:final-exam-prep:rk:integer-tools supply common tools for both subjects. [CU Boulder preliminary examination archive](https://www.colorado.edu/math/graduate-program/graduate-resources/preliminary-exams).

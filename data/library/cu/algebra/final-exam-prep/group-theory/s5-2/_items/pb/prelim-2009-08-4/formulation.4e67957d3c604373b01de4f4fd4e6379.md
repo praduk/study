@@ -1,0 +1,1 @@
+Let $\GL_n(\F_q)$ be the general linear group over a finite field of $q$ elements. (a) For each $1\le m\le n$ show that there is an injective homomorphism $\F_{q^m}^{\times}\to\GL_n(\F_q)$. (b) Explicitly give a matrix generating a copy of $\F_9^\times$ in $\GL_2(\F_3)$. The paper suggests left multiplication.

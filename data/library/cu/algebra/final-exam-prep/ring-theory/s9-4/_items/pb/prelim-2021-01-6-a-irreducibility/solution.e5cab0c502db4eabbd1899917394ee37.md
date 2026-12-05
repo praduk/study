@@ -1,0 +1,1 @@
+Use @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein at $2$. Its leading coefficient is $1$, its remaining coefficients are even (including the three zeros), and $4$ does not divide the constant coefficient $-2$. The criterion proves irreducibility over $\Q$.

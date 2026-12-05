@@ -1,3 +1,0 @@
-$H\mapsto f(H)$ sends subgroups to subgroups by preservation of products and inverses. Its inverse sends $H'$ to $f^{-1}(H')$. Both functions preserve inclusion. They therefore preserve greatest lower bounds, least upper bounds and covers. For failure of the converse, take cyclic groups of orders two and three. Each has exactly two subgroups by the @[cyclic subgroup theorem]cu:algebra:final-exam-prep:s2-3:th:cyclic-subgroups, while their orders differ.
-
-**Uses** · @[subgroup lattices]cu:algebra:final-exam-prep:s2-5:df:lattice · @[maps on powers and generators]cu:algebra:final-exam-prep:s1-6:th:homomorphism-generators

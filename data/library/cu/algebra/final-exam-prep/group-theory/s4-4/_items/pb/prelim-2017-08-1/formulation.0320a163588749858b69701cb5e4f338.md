@@ -1,0 +1,1 @@
+Assume $G$ is an infinite nonabelian group whose proper subgroups are finite. Show that every proper normal subgroup lies in $Z(G)$. Explain why $G/Z(G)$ is infinite and simple and why its proper subgroups are finite.

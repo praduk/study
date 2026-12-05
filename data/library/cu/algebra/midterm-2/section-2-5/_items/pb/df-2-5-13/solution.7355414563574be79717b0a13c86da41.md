@@ -26,4 +26,4 @@ The cyclic group $B$ has the chain $1<Y<E<B$. Also $(xy)^2=y^2$, so $C$ has the 
 
 ![Complete subgroup lattice for 2.5.13 — Subgroup lattice of C₂ × C₈](/media/486cca2d3d843ee688aeee8f6efb357336e9d992fd62737db7259cee9652d14a.png#width=100&invert=lightness)
 
-**Uses** · @[subgroup lattices]cu:algebra:final-exam-prep:s2-5:df:lattice · @[subgroups of cyclic groups]cu:algebra:final-exam-prep:s2-3:th:cyclic-subgroups · @[Exercise 2.5.12]cu:algebra:midterm-2:section-2-5:pb:df-2-5-12
+**Uses** · @[subgroup lattices]cu:algebra:final-exam-prep:group-theory:s2-5:df:lattice · @[subgroups of cyclic groups]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-subgroups · @[Exercise 2.5.12]cu:algebra:midterm-2:section-2-5:pb:df-2-5-12

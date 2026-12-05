@@ -1,0 +1,1 @@
+Let $H,K\trianglelefteq G$, with $G$ finite. (a) For $P\in\Syl_p(HK)$ show that $P\cap H\in\Syl_p(H)$, $P\cap K\in\Syl_p(K)$, and $P=(P\cap H)(P\cap K)$. (b) Show that if $H,K$ are nilpotent then $HK$ is nilpotent.

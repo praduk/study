@@ -7,4 +7,4 @@ $$
 
 Thus $r$ has order four and the dihedral relations hold. Moreover $s$ is not one of $I,r,r^2,r^3$, so the four elements of $\langle r\rangle$ and the four distinct elements of $s\langle r\rangle$ exhaust the eight matrices. Consequently $r,s$ generate and the homomorphism from the eight-element group $D_8$ onto this group is bijective.
 
-**Uses** · @[Exercise 1.4.11]cu:algebra:midterm:homework-2:pb:df-1-4-11 · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form · @[maps on powers and generators]cu:algebra:final-exam-prep:s1-6:th:homomorphism-generators · @[equal-size finite sets]cu:algebra:final-exam-prep:s1-1:rk:section-guide
+**Uses** · @[Exercise 1.4.11]cu:algebra:midterm:homework-2:pb:df-1-4-11 · @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form · @[maps on powers and generators]cu:algebra:final-exam-prep:group-theory:s1-6:th:homomorphism-generators · @[equal-size finite sets]cu:algebra:final-exam-prep:group-theory:s1-1:rk:section-guide

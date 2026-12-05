@@ -10,4 +10,4 @@
 
 **Boundary in the textbook wording.** The equivalence in (d) needs $|A|>1$. On a singleton the action is primitive according to the definition, but $G_a=G$ is not a proper, hence not a maximal, subgroup. Parts (a)–(c) have no such problem. The proof above states the missing boundary condition explicitly.
 
-**Sources** · @[orbits, stabilizers and action kernels]cu:algebra:final-exam-prep:s4-1:df:action-language · @[the subgroup test]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form.
+**Sources** · @[orbits, stabilizers and action kernels]cu:algebra:final-exam-prep:group-theory:s4-1:df:action-language · @[the subgroup test]cu:algebra:final-exam-prep:group-theory:s2-1:th:subgroup-criterion · @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form.

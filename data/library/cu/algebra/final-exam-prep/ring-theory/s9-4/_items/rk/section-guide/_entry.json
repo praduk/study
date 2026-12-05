@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2f8d00cae32c4a41ae27ddd32a8b5f29",
+  "title": "§9.4 · Irreducibility criteria",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "51447cb7fd37452d913227e43c482ade",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.51447cb7fd37452d913227e43c482ade.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.102533+00:00",
+  "updated_at": "2026-11-29T22:35:36.102534+00:00"
+}

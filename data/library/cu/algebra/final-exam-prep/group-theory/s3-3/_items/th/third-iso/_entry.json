@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "081e539e076543dbb6656fc8905b9afe",
+  "title": "Third isomorphism theorem",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9088c8cbae14402e8bcdf558313438fb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9088c8cbae14402e8bcdf558313438fb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9443bd4b9ee14278a0ddc44fc80acb74",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.9443bd4b9ee14278a0ddc44fc80acb74.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.668007+00:00",
+  "updated_at": "2026-11-29T22:35:34.681914+00:00"
+}

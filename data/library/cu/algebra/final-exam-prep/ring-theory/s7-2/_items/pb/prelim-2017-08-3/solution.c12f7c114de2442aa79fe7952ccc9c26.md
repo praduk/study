@@ -1,0 +1,3 @@
+For each $0\ne a\in A$, the map $T(b)=ab$ is $F$-linear and injective by cancellation in a domain (@[the domain axioms]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings). In finite dimension an injective endomorphism is onto: the image of a basis is an independent set of the full dimension, hence a basis (@cu:algebra:final-exam-prep:group-theory:s4-4:rk:finite-basis-tools). In particular $1=T(b)$ for some $b$, so $a$ is invertible. Thus $A$ is a field.
+
+In contrast $F[x]$ is a domain with infinite basis $1,x,x^2,\ldots$. Its element $x$ has no inverse since degrees of nonzero products add by @cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree.

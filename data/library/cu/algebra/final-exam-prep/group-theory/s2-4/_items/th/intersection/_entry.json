@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d97acddf58494e2dbee4d6644097b914",
+  "title": "Intersections of subgroups",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "251b57ea4faa4921854d20e4c262c785",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.251b57ea4faa4921854d20e4c262c785.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0817d699a3c140b2b52fd59cf9ccf5fb",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.0817d699a3c140b2b52fd59cf9ccf5fb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.510015+00:00",
+  "updated_at": "2026-11-29T22:35:34.520784+00:00"
+}

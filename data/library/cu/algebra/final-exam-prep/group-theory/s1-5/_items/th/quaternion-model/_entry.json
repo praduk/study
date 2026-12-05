@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "cfba03294ee148b2b0cbe484e64bb6d8",
+  "title": "A matrix model for quaternion multiplication",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fcaba994b8d0492b81681d91c48d4679",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fcaba994b8d0492b81681d91c48d4679.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "36c590b8f70b412b8eb7026a98effcd5",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.36c590b8f70b412b8eb7026a98effcd5.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.301482+00:00",
+  "updated_at": "2026-11-29T22:35:34.312699+00:00"
+}

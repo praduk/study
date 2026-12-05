@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a3d9f99a24e14b48a0bff90983d1f368",
+  "rank": 10000000,
+  "header": "[CU Boulder algebra prelim, August 2011, problem 6(a,b)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2011.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0b2ad13625f54043bc5c4e62573e41d0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0b2ad13625f54043bc5c4e62573e41d0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "dc5f502463174a93946884db447d2e2e",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.dc5f502463174a93946884db447d2e2e.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2011 · 6(a,b) · A cubic and the substitution x² − 2",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

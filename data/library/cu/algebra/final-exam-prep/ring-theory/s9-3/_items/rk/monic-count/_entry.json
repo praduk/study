@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b0b48a056ae34930b0d04c6d23034b3c",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0e6b57dc30d0412c879d0daab047bcd6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0e6b57dc30d0412c879d0daab047bcd6.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Recovering irreducible counts from monic factorization",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

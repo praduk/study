@@ -1,0 +1,1 @@
+(a) Prove that there are exactly two distinct automorphisms of $\F_5\times\F_{25}$. (b) For $f(x)=x^3+3$, prove that there are exactly two distinct isomorphisms $\F_5[x]/(f)\to\F_5\times\F_{25}$. The exam suggests factoring $f$ modulo $5$.

@@ -1,0 +1,1 @@
+True or false? Give a proof or counterexample. Let $H$ be a subgroup of $G$ (the finite-group Sylow setting). (a) If $P$ is a Sylow $p$-subgroup of $G$, then $P\cap H$ is a Sylow $p$-subgroup of $H$. (b) The number of Sylow $p$-subgroups of $G$ is at least the corresponding number for $H$.

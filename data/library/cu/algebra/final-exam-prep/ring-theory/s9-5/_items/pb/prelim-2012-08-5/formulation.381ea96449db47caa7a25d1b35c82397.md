@@ -1,0 +1,1 @@
+Let $q$ be a positive power of a prime $p$, and let $\F_q$ be the field with $q$ elements. For a positive integer $t$, prove that $T^{q^t}-T$ equals the product of the distinct monic irreducibles $P(T)\in\F_q[T]$ whose degrees divide $t$.

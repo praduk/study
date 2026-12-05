@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "e7847ccb63cb4b8db15f48fdf8091fa0",
+  "title": "Word description and the generating-set test",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6e4e961e5ac04321afd033a0d2bca0fc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6e4e961e5ac04321afd033a0d2bca0fc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c3eaa3c843b343eba3c7118084ad2a4a",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c3eaa3c843b343eba3c7118084ad2a4a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.555489+00:00",
+  "updated_at": "2026-11-29T22:35:34.567909+00:00"
+}

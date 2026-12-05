@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e49b855333384e8d973e38555885575a",
+  "rank": 6000000,
+  "header": "[CU Boulder algebra prelim, January 2012, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2012.pdf#page=1).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a7a5ca2d670a4b10aaaca9659a82b495",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a7a5ca2d670a4b10aaaca9659a82b495.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6fb6004629884dd98852e4ac4d5c098e",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.6fb6004629884dd98852e4ac4d5c098e.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2012 · 1 · Compare Sylow subgroups in a group and a subgroup",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

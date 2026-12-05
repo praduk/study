@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fc00f7ddc23646fe8d598b67d65ee4d0",
+  "rank": 9000000,
+  "header": "[CU Boulder algebra prelim, August 2020, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2020.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a57de1f3f67a4c83a7039486d6718e80",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a57de1f3f67a4c83a7039486d6718e80.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "847f040497704b788ad5878fc8bb1fb2",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.847f040497704b788ad5878fc8bb1fb2.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2020 · 2 · Finding and counting Sylow 2-subgroups of the symmetric group on five letters",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

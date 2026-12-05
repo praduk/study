@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2cb0d91f962f42b3ae6167f3244aadcf",
+  "title": "The Fano plane",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fbfbd88f4d814ba2b956a5938290d499",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fbfbd88f4d814ba2b956a5938290d499.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.462361+00:00",
+  "updated_at": "2026-11-29T22:35:35.462363+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "5f86678c6d8a4a799a488d9d1ba278e0",
+  "rank": 8000000,
+  "header": "[CU Boulder algebra prelim, August 2021, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "924c3d1788dc4234a4ae76e79faa6b73",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.924c3d1788dc4234a4ae76e79faa6b73.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "5720900c308947d2b7865e450f812ba8",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.5720900c308947d2b7865e450f812ba8.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2021 · 5 · Counting monic irreducible sextics",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

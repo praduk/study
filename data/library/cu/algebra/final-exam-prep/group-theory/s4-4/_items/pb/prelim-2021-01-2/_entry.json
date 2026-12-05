@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2da16eb34a874dd7b596d3ccdfadc909",
+  "rank": 15000000,
+  "header": "[CU Boulder algebra prelim, January 2021, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b495a0fd67224f168b8fc0d3a40d1d89",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b495a0fd67224f168b8fc0d3a40d1d89.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8583759adb024affaa0e09ed2f96e4b2",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.8583759adb024affaa0e09ed2f96e4b2.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2021 · 2 · What a cyclic automorphism group forces",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

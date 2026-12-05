@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a4110fc6fbd14079b3b31537fc7f382f",
+  "rank": 17000000,
+  "header": "[CU Boulder algebra prelim, January 2008, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2008.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bdc4cb41490c41c49da3b531df6164d0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bdc4cb41490c41c49da3b531df6164d0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8e6ee473297644f59d2bd822619e10e7",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.8e6ee473297644f59d2bd822619e10e7.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2008 · 1 · Bounding a simple group by a Sylow number",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

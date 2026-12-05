@@ -21,4 +21,4 @@ $$
 \end{aligned}
 $$
 
-The divisor norms decrease from $2378$ to $533$ to $41$. The last nonzero remainder is $-4-5i$. Multiplying by the unit $-1$ gives the @[associate generator]cu:algebra:final-exam-prep:s8-1:th:gcd-ideals $4+5i$, so $(47-13i,53+56i)=(4+5i)$.
+The divisor norms decrease from $2378$ to $533$ to $41$. The last nonzero remainder is $-4-5i$. Multiplying by the unit $-1$ gives the @[associate generator]cu:algebra:final-exam-prep:ring-theory:s8-1:th:gcd-ideals $4+5i$, so $(47-13i,53+56i)=(4+5i)$.

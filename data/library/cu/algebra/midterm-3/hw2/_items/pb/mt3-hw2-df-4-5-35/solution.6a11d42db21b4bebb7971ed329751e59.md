@@ -16,4 +16,4 @@ $$
 
 This is not Sylow in $H$, whose order is $2$. A conjugator from all of $G$ can send $(12)$ to $(23)$, as required by the first part.
 
-**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:s4-5:th:sylow · @[Sylow subgroups and normalizers]cu:algebra:final-exam-prep:s4-5:df:sylow-language · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.
+**Sources** · @[the Sylow theorems]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow · @[Sylow subgroups and normalizers]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.

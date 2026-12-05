@@ -13,4 +13,4 @@ $$
 
 Here $a^{-1}$ and $b^{-1}$ commute, as follows by inverting $ab=ba$.
 
-**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws · @[induction]math:set:naturals-recursion:th:natural-induction
+**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:group-theory:s1-1:df:group · @[inverse and cancellation laws]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws · @[induction]math:set:naturals-recursion:th:natural-induction

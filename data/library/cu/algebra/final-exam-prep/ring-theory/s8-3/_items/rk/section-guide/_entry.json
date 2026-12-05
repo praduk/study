@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "33b3f422f86c43e98fc718c34384be78",
+  "title": "§8.3 · Unique factorization domains",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8c9e530859b744808f66c518c02ceabe",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8c9e530859b744808f66c518c02ceabe.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.934230+00:00",
+  "updated_at": "2026-11-29T22:35:35.934232+00:00"
+}

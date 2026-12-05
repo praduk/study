@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "e32b0b353a2543f7b3f8ac8e954e02e7",
+  "title": "Gauss's lemma and primitive irreducibility",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "06951d5fc28743c387de5ee69419ce79",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.06951d5fc28743c387de5ee69419ce79.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4caae7feb21a491b996277b2aab68455",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.4caae7feb21a491b996277b2aab68455.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.011095+00:00",
+  "updated_at": "2026-11-29T22:35:36.023748+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "facb3f22dc384862b739ec969b75de73",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, August 2009, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2009.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4f2ef49d6b4e425d8a03f145a2ee6378",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4f2ef49d6b4e425d8a03f145a2ee6378.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0b56c146ffbd43f5b3621ae0d90625ba",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.0b56c146ffbd43f5b3621ae0d90625ba.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2009 · 2 · Diagonal orbits for an abelian action",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

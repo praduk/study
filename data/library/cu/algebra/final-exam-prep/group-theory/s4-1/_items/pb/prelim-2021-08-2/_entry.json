@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "38b63e2f42c4450abf13e461696fa52a",
+  "rank": 7000000,
+  "header": "[CU Boulder algebra prelim, August 2021, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e6b57d6fe9224049bf03f42dd1997977",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e6b57d6fe9224049bf03f42dd1997977.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a08f09954f3b49078ddb14921c7ba12d",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.a08f09954f3b49078ddb14921c7ba12d.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2021 · 2 · Vertex and edge stabilizers in a hypercube",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

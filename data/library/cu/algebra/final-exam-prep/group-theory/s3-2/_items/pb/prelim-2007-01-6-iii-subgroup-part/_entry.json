@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "4879df2a5cf04f9badc399c6077ba47d",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, January 2007, problem 6(iii, subgroup part)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2007.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "992b6ea5bc4140d2a2a4022aeee2f307",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.992b6ea5bc4140d2a2a4022aeee2f307.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "61c8e68e3b3d4311b66e7d9ef94188d3",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.61c8e68e3b3d4311b66e7d9ef94188d3.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2007 · 6(iii, subgroup part) · Proper nontrivial subgroups of the symmetric group of degree three",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

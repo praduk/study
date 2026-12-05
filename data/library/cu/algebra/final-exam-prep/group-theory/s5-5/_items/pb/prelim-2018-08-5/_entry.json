@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0ee88cc9dbe449a08b95caa0bddc30b2",
+  "rank": 10000000,
+  "header": "[CU Boulder algebra prelim, August 2018, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "20161712329e4018aadf1020578a3f06",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.20161712329e4018aadf1020578a3f06.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8a202d9ee1254139b9f9d615bf003029",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.8a202d9ee1254139b9f9d615bf003029.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2018 · 5 · Semidirect products of two cyclic groups of order p squared",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

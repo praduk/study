@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "a1dabb2696a14252bafe5c7a9f8686d3",
+  "title": "Agreement of central-series lengths and the printed inclusion",
+  "rank": 12000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eeeef923c6dc45ebba55ede0464020b9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eeeef923c6dc45ebba55ede0464020b9.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "52c1e39c494e430eaa2a7dbcc340cbcb",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.52c1e39c494e430eaa2a7dbcc340cbcb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.622687+00:00",
+  "updated_at": "2026-11-29T22:35:35.637121+00:00"
+}

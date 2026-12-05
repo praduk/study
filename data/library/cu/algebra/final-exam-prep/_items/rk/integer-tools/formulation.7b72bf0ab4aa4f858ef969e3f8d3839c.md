@@ -1,0 +1,7 @@
+For integers $a,b$, $a\mid b$ means $b=ak$ for an integer $k$. For positive $n$, two integers are congruent modulo $n$ if $n$ divides their difference. Congruence respects sums and products, so one can calculate with any representatives. Every integer has exactly one remainder in $0,\ldots,n-1$ by @[division with remainder]math:num:divisibility:th:division-algorithm.
+
+For integers $a,b$ not both zero, their positive greatest common divisor $d$ divides both, and every common divisor divides $d$. The set of positive values of $au+bv$ is nonempty. Its least element $d$ divides $a$ and $b$ by division with remainder, since any nonzero remainder would be a smaller positive combination. Every common divisor divides $d$. This is @[Bézout’s identity]cu:algebra:prelim:th:bezout-identity. In particular, $a$ is invertible modulo $n>1$ exactly when $\gcd(a,n)=1$. Reducing $au+nv=1$ supplies the inverse.
+
+If a prime $p$ divides $ab$ and does not divide $a$, multiply a Bézout identity for $a,p$ by $b$ to get $p\mid b$. Repeatedly applying this implication gives uniqueness of @[prime factorization]math:num:divisibility:th:prime-factorization. Existence follows by induction, splitting each composite positive integer greater than one into smaller factors. For positive integers the gcd takes the smaller exponent of each prime and the lcm takes the larger. Thus coprime divisors of an integer have a product dividing that integer.
+
+Dummit and Foote, third edition, §§0.2–0.3.

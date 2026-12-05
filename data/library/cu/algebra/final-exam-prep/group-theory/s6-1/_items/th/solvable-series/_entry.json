@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b017766fe0814169ada8c407daffa5e8",
+  "title": "Derived length, subgroups, quotients and extensions",
+  "rank": 14000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "70e0e00c09644f1ab80e7eb70ab833ad",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.70e0e00c09644f1ab80e7eb70ab833ad.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c06999fc6064420191083cc3f03ac6a6",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c06999fc6064420191083cc3f03ac6a6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.720810+00:00",
+  "updated_at": "2026-11-29T22:35:35.739445+00:00"
+}

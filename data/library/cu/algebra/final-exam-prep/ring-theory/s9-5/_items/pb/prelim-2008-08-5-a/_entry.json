@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "66218a112fd74b6f93e1889b90330e94",
+  "rank": 7000000,
+  "header": "[CU Boulder algebra prelim, August 2008, problem 5(a)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2008.pdf#page=3).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d6fd0e7414fc495b8e53ba647b8808a3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d6fd0e7414fc495b8e53ba647b8808a3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9e4c9a7ba0924f1db714d255a3bf66b5",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.9e4c9a7ba0924f1db714d255a3bf66b5.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2008 · 5(a) · Two translated roots of an irreducible polynomial",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

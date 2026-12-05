@@ -1,0 +1,5 @@
+A partially ordered set is a set with a reflexive, antisymmetric, transitive relation. A chain is a subset whose elements are pairwise comparable. An upper bound of a chain dominates every member. A maximal element has no strictly larger element in the set.
+
+**Zorn’s lemma.** Assume the axiom of choice. A nonempty partially ordered set in which every chain has an upper bound has a maximal element. To use this for algebra, specify the collection being ordered, show it contains a starting object, and prove that a bound for a chain still has the desired property. For chains of proper ideals ordered by inclusion the candidate bound is their union. It excludes the identity because every member excludes it. For a *minimal* prime use reverse inclusion and verify the intersection is prime. For ascending chain conditions use maximal counterexamples directly: otherwise one can choose a strictly increasing sequence of counterexamples.
+
+See the @[proof of Zorn’s lemma]cu:algebra:midterm-4-prep:section-7-4:th:mt4-zorn-lemma:pf.

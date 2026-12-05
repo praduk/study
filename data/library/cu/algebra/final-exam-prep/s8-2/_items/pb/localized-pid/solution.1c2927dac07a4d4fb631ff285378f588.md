@@ -1,3 +1,0 @@
-It is a subring of $\operatorname{Frac}(R)$ by @[the fraction ring theorem]cu:algebra:final-exam-prep:s7-5:th:fractions and hence a domain. For @[an ideal]cu:algebra:final-exam-prep:s7-3:df:maps-ideals $J$ of $D^{-1}R$, take its inverse image under the embedding, an ideal because inverse images preserve subtraction and absorption. Write $I=\{a\in R:a/1\in J\}$. Since $R$ is a @[PID]cu:algebra:final-exam-prep:s8-2:df:pid-dh, $I=(u)$. Here $a/1$ denotes the embedded $a$ even if $1\notin D$.
-
-For any $a/d\in J$ multiply by the embedded $d$ to see $a/1\in J$, thus $a=ur$ for some $r\in R$. Hence $a/d=(u/1)(r/d)$. Conversely $u/1\in J$, making every multiple of $u/1$ lie in $J$. Thus $J=(u/1)$, including the zero ideal.

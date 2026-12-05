@@ -1,0 +1,1 @@
+In the subgroup portion of part (iii), find all proper nontrivial subgroups of the group identified in part (ii). For the independent group question, take that identification as given: the group is $S_3$ acting on three roots. The exam also asks for corresponding fixed fields.

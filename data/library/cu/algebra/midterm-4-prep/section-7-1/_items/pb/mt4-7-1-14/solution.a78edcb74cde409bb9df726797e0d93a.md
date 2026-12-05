@@ -2,7 +2,7 @@
 
 **(a) Find a nonzero element killed by $x$.** By @[nilpotence]cu:algebra:midterm-4-prep:section-7-1:df:mt4-nilpotent and @[well-ordering]math:set:orders-well-orders:df:well-order, there is a least $n\ge1$ with $x^n=0$. If $x=0$, the first alternative holds. If $x\ne0$, then $n\ge2$ and $x^{n-1}\ne0$. Since $x\,x^{n-1}=0$, $x$ is a @[zero divisor]cu:algebra:midterm-4-prep:section-7-1:df:mt4-zero-divisor.
 
-**(b) Show that $rx$ is nilpotent.** For any $r\in R$, @[commutativity]cu:algebra:final-exam-prep:s7-1:df:ring-axioms allows us to regroup the factors as $(rx)^n=r^nx^n=0$.
+**(b) Show that $rx$ is nilpotent.** For any $r\in R$, @[commutativity]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms allows us to regroup the factors as $(rx)^n=r^nx^n=0$.
 
 **(c) Construct an inverse for $1+x$.** Let $v=\sum_{j=0}^{n-1}(-x)^j$. In $(1+x)v=(1-(-x))v$, the intermediate powers cancel in pairs. The @[ring sign rules]cu:algebra:midterm-4-prep:section-7-1:th:mt4-ring-arithmetic give
 

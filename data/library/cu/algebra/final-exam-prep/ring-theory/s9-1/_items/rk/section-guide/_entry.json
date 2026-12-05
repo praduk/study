@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "586018310ac6422bbf8a0d5d475a2f9e",
+  "title": "§9.1 · Polynomial rings",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "003821c890034afab767466790d0fd7a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.003821c890034afab767466790d0fd7a.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.962301+00:00",
+  "updated_at": "2026-11-29T22:35:35.962303+00:00"
+}

@@ -1,1 +1,0 @@
-Multiplying by $s^n$ gives $a_n r^n+a_{n-1}r^{n-1}s+\cdots+a_0s^n=0$. Thus $s\mid a_n r^n$ and $r\mid a_0s^n$. Integer prime factorization and $\gcd(r,s)=1$ give the two conclusions by @[unique factorization in a PID]cu:algebra:final-exam-prep:s8-3:th:pid-ufd.

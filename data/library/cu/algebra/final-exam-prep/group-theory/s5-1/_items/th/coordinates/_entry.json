@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "41999b32555c48fd97748c7005e1d4a7",
+  "title": "Orders, kernels and commuting coordinate subgroups",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5d6a77fb9bef444789b5124970be77e1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5d6a77fb9bef444789b5124970be77e1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e5f7cd24f0c744408078df7256caffdf",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e5f7cd24f0c744408078df7256caffdf.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.156310+00:00",
+  "updated_at": "2026-11-29T22:35:35.171460+00:00"
+}

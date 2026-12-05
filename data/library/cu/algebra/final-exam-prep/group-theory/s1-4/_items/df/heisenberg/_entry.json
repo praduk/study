@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b2b72d22e6eb432691925a75dd0d96ed",
+  "title": "The Heisenberg group over a field",
+  "rank": 9000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9c0b7a325e6c453fbfb7a681b3ded733",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9c0b7a325e6c453fbfb7a681b3ded733.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:34.392353+00:00",
+  "updated_at": "2026-11-29T22:35:34.392357+00:00"
+}

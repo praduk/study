@@ -1,0 +1,1 @@
+Let $p$ be prime and $G=\GL_2(\F_p)$. (a) By writing $\F_{p^2}$ as a vector space over $\F_p$, explain why $\F_{p^2}^{\times}$ is isomorphic to a subgroup of $G$. Show that $G$ has an element of order $p^2-1$. (b) Describe an element in $G$ that is not conjugate in $G$ to any matrix in Jordan canonical form.

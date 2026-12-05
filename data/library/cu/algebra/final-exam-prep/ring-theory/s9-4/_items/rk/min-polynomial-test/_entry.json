@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d9fcec0c2f39475e8eb71a508d844365",
+  "rank": 19000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ee78c916d92e4212b463d07d20b3bcd5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ee78c916d92e4212b463d07d20b3bcd5.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Certifying a least-degree polynomial by irreducibility",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

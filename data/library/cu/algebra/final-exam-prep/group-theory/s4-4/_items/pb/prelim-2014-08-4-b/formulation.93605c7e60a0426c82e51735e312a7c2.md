@@ -1,0 +1,1 @@
+Suppose that $A$ is a $2\times2$ matrix over $\Q$ with no nontrivial eigenvectors with entries in $\Q$, and $A^3=-A$. Show that $A$ is similar over $\Q$ to $\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ae52603e7b404ad9ac81f1b1df1e515d",
+  "title": "Subgroups of free groups are free",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8f63bc50437f487db05a361dd73d5930",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8f63bc50437f487db05a361dd73d5930.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2a11d234a54d4a328dfe4169dfbdc1f1",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.2a11d234a54d4a328dfe4169dfbdc1f1.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.462820+00:00",
+  "updated_at": "2026-11-29T22:35:35.474921+00:00"
+}

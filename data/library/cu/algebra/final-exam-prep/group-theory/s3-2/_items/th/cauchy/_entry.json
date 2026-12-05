@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2c09b6a46af549adb739b1dca76398c6",
+  "title": "Cauchy’s theorem by cyclic rotation",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "71f90513adc84fd9a8a9a9ebac3d937f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.71f90513adc84fd9a8a9a9ebac3d937f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "44119f721ed84d47b509da0aedf2a744",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.44119f721ed84d47b509da0aedf2a744.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.664743+00:00",
+  "updated_at": "2026-11-29T22:35:34.677285+00:00"
+}

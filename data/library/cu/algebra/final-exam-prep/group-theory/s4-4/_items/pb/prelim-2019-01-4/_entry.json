@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "084b836ce8c24140989413ff1b34c3aa",
+  "rank": 20000000,
+  "header": "[CU Boulder algebra prelim, January 2019, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2019.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2d971e31ce4c4349b224acce17043824",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2d971e31ce4c4349b224acce17043824.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fa62ccb3ad884297ae636001ce71510c",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.fa62ccb3ad884297ae636001ce71510c.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2019 · 4 · Finite conjugacy classes in a complex general linear group",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

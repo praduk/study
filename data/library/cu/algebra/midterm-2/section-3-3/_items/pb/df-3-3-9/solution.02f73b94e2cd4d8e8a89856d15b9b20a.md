@@ -1,8 +1,8 @@
-@[By Lagrange]cu:algebra:final-exam-prep:s3-2:th:lagrange, $|P\cap N|=p^c$ with $c\le b$, since the intersection is a subgroup of both $P$ and $N$. Normality of $N$ makes $PN$ a subgroup, of order
+@[By Lagrange]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, $|P\cap N|=p^c$ with $c\le b$, since the intersection is a subgroup of both $P$ and $N$. Normality of $N$ makes $PN$ a subgroup, of order
 $$
 |PN|=\frac{|P||N|}{|P\cap N|}=p^{a+b-c}n.
 $$
-This order divides $p^am$, with $p\nmid m$, so $a+b-c\le a$. Hence $c=b$. The @[second isomorphism theorem]cu:algebra:final-exam-prep:s3-3:th:second-iso now gives $PN/N\cong P/(P\cap N)$ of order $p^{a-b}$.
+This order divides $p^am$, with $p\nmid m$, so $a+b-c\le a$. Hence $c=b$. The @[second isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:second-iso now gives $PN/N\cong P/(P\cap N)$ of order $p^{a-b}$.
 
 ```tikzcd
 \begin{tikzcd}
@@ -18,4 +18,4 @@ This order divides $p^am$, with $p\nmid m$, so $a+b-c\le a$. Hence $c=b$. The @[
 \end{tikzcd}
 ```
 
-**Uses** · @[Hall and Sylow subgroups]cu:algebra:final-exam-prep:s3-3:df:hall-sylow · @[the subgroup product formula]cu:algebra:final-exam-prep:s3-2:th:subgroup-products · @[prime divisibility]math:num:divisibility:th:prime-factorization
+**Uses** · @[Hall and Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s3-3:df:hall-sylow · @[the subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:subgroup-products · @[prime divisibility]math:num:divisibility:th:prime-factorization

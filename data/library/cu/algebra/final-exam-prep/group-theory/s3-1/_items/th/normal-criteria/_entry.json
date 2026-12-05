@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "fdb45a2455fe466aa6c6d242b45c0cec",
+  "title": "Equivalent tests for normality and quotient multiplication",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cd4b2d61e47d474e904cceb2454e29f4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cd4b2d61e47d474e904cceb2454e29f4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a7f99a57b2f8487bbdba7cca24f941ac",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.a7f99a57b2f8487bbdba7cca24f941ac.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.671032+00:00",
+  "updated_at": "2026-11-29T22:35:34.683660+00:00"
+}

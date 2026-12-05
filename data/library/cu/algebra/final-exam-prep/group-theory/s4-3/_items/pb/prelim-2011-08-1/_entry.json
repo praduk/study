@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a4cb72b9438041b19dc322cd812bcd85",
+  "rank": 7000000,
+  "header": "[CU Boulder algebra prelim, August 2011, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2011.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8ce7e92f9b954fc8818c8336a40ae9c2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8ce7e92f9b954fc8818c8336a40ae9c2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "410d3b3195f444d482eeec4448f6dcef",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.410d3b3195f444d482eeec4448f6dcef.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2011 · 1 · Bound a conjugacy class using the center",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

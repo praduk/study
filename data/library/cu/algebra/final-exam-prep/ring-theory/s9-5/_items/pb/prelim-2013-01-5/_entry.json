@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3895f1cc73ff4347972c17c09b43eda2",
+  "rank": 14000000,
+  "header": "[CU Boulder algebra prelim, January 2013, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2013.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "55a4bd59ebc64af6b6a66e3c38dba769",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.55a4bd59ebc64af6b6a66e3c38dba769.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d9e0da3bd88f47148c46d36d7ca5b180",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.d9e0da3bd88f47148c46d36d7ca5b180.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2013 · 5 · Count the 2013th roots of unity modulo 67",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

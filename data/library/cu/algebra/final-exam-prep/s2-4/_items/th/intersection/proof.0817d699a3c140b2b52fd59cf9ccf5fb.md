@@ -1,1 +1,0 @@
-Every subgroup contains $1$. If $x,y$ lie in each member, then so does $xy^{-1}$. Apply the @[subgroup test]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion. For the empty intersection the defining universal condition holds for every element of $G$.

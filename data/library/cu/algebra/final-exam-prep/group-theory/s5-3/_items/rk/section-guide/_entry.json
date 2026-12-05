@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "ff2b86a986f2433980525d3a917407e7",
+  "title": "§5.3 · Groups of small order",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ad0fe9ba2e464b6f93372609cb3165b1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ad0fe9ba2e464b6f93372609cb3165b1.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.231471+00:00",
+  "updated_at": "2026-11-29T22:35:35.231473+00:00"
+}

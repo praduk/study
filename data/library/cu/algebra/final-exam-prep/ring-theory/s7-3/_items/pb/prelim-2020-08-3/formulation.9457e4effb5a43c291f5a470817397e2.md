@@ -1,0 +1,1 @@
+For a ring $R$ put $N=\{x\in R:x^n=0\text{ for some }n\ge1\}$. (a) Prove that $N$ is an ideal when $R$ is commutative. (b) Give a noncommutative ring in which $N$ is not an ideal and verify the failure.

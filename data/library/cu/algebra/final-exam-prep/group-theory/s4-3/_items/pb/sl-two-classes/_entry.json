@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "450ebd3753d9420ca946b7056ba08bb8",
+  "title": "August 2010 · 4 · Conjugacy classes of the special linear group in dimension two",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, August 2010, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2010.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "688d710bcb2a4379b5c12deda0ebb72f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.688d710bcb2a4379b5c12deda0ebb72f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "949e57000635445390c60d2f67315a16",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.949e57000635445390c60d2f67315a16.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T23:25:04.202588+00:00",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "26cc1c9b4d914a4aac70f430c09f9e3b",
+  "title": "Evaluation, augmentation and characteristic",
+  "rank": 10000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2b0d69ce203d44e78a885fa350a23a52",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2b0d69ce203d44e78a885fa350a23a52.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.809634+00:00",
+  "updated_at": "2026-11-29T22:35:35.809636+00:00"
+}

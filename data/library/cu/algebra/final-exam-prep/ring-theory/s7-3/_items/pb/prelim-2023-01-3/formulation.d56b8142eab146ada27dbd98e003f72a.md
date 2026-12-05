@@ -1,0 +1,1 @@
+Let $A$ be an integral domain with $1$, let $R=A\times A$, and put $e=(1,0)$, $f=(0,1)$. Show that any ring automorphism $\phi$ of $R$ fixes $e,f$ individually or interchanges them. The paper calls $\{e,f\}$ a characteristic subset of $A$; the displayed elements and automorphism specify $R$.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "38a9a61b75764f639e201304b560baff",
+  "title": "Linear factors and the degree-two-or-three test",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7b56195acc1f40dabb97ba40f6a94b64",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7b56195acc1f40dabb97ba40f6a94b64.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "dd6519f0688244cfa824e53381298748",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.dd6519f0688244cfa824e53381298748.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.111944+00:00",
+  "updated_at": "2026-11-29T22:35:36.126798+00:00"
+}

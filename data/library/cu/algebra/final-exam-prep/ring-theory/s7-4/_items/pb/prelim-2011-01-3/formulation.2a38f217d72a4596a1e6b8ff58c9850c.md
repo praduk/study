@@ -1,0 +1,1 @@
+Let $R$ be a commutative Noetherian ring with $1\ne0$, meaning that every ascending chain of ideals eventually stabilizes. For a proper ideal $I$, show that some prime ideals $P_1,\ldots,P_n$ with $n\ge1$ each contain $I$ and satisfy $P_1\cdots P_n\subseteq I$.

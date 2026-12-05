@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "af6db705986040b886d22d6a6fbc6aca",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, January 2025, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2025.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "917214fc026a40ee86fbe31db58c4b1e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.917214fc026a40ee86fbe31db58c4b1e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3197f350326248aca3b0b3a19162e57e",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.3197f350326248aca3b0b3a19162e57e.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2025 · 3 · Contracting and lifting prime ideals in the integer polynomial ring",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

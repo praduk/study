@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ce542be7b1e94f8b87921f1881979ba6",
+  "rank": 11000000,
+  "header": "[CU Boulder algebra prelim, January 2022, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2022.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b58cb58382f54748bef69eec0f1e0840",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b58cb58382f54748bef69eec0f1e0840.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "940eb6a1802b46678da12c7d7bf3958e",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.940eb6a1802b46678da12c7d7bf3958e.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2022 · 5 · Counting the distinct roots in positive characteristic",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

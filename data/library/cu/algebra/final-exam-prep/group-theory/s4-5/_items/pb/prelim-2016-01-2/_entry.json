@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "aab02c3cbd96495ea8e00522064cc2b5",
+  "rank": 7000000,
+  "header": "[CU Boulder algebra prelim, January 2016, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6d645f9c64a34f40995c3e0bb00210b0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6d645f9c64a34f40995c3e0bb00210b0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "42fd9df7bb88413ebafa4944611a931c",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.42fd9df7bb88413ebafa4944611a931c.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2016 · 2 · Testing uniqueness for an order that is a product of primes",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

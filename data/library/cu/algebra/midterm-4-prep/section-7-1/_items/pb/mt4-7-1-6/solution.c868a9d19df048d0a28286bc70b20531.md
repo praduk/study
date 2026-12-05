@@ -10,7 +10,7 @@
 
 **(e) Yes. A zero left limit survives both operations.** The zero function qualifies. If $f,g\to0$ as $x\to1^-$, the @[laws for finite limits]gre:mathematics-subject-test:single-variable-calculus:th:limit-arithmetic give $f-g\to0-0=0$ and $fg\to0\cdot0=0$.
 
-**(f) Yes. Products of generators are still trigonometric sums.** The @[rational span]cu:algebra:final-exam-prep:linear-algebra:df:maps-and-coordinates contains zero and is closed under subtraction. By distributivity it suffices to check products of two generators. For $u=nx$ and $v=mx$, use the identities for @[two sines]gre:mathematics-subject-test:trigonometry:th:sine-sine-product, @[two cosines]gre:mathematics-subject-test:trigonometry:th:cosine-cosine-product, and @[a sine and a cosine]gre:mathematics-subject-test:trigonometry:th:sine-cosine-product.
+**(f) Yes. Products of generators are still trigonometric sums.** The @[rational span]cu:algebra:final-exam-prep:group-theory:s1-4:df:maps-and-coordinates contains zero and is closed under subtraction. By distributivity it suffices to check products of two generators. For $u=nx$ and $v=mx$, use the identities for @[two sines]gre:mathematics-subject-test:trigonometry:th:sine-sine-product, @[two cosines]gre:mathematics-subject-test:trigonometry:th:cosine-cosine-product, and @[a sine and a cosine]gre:mathematics-subject-test:trigonometry:th:sine-cosine-product.
 
 $$
 \begin{aligned}

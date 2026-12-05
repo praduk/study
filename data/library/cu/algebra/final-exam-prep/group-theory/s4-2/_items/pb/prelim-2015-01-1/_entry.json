@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b9c78f6ead074639a2fa42c28c3d0fc9",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, January 2015, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2015.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "75c12a82a0b34e9c8badf9f62ce0d8d4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.75c12a82a0b34e9c8badf9f62ce0d8d4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "5bc743ff9cde40ae84940caf603968d0",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.5bc743ff9cde40ae84940caf603968d0.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2015 · 1 · Products of subgroups and faithful matrix actions",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

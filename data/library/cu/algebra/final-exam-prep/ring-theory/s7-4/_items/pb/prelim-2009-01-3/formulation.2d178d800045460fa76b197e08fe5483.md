@@ -1,0 +1,1 @@
+Let $R$ be a commutative ring. The exam asks whether an ideal $I$ is prime if and only if (a) $I=I_1\cap I_2$ implies $I_1=I$ or $I_2=I$, and (b) $a^n\in I$ for some positive integer $n$ implies $a\in I$. Prove the equivalence for proper ideals and check the unrestricted wording.

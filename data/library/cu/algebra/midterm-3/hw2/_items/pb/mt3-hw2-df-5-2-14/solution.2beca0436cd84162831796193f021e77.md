@@ -22,4 +22,4 @@ $$
 
 The isomorphism depends on choices of cyclic generators and roots; it is noncanonical.
 
-**Sources** · @[Type and character dual of a finite abelian group]cu:algebra:final-exam-prep:s5-2:df:abelian-dual · @[the finite abelian group decomposition]cu:algebra:final-exam-prep:s5-2:th:abelian-structure · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms.
+**Sources** · @[Type and character dual of a finite abelian group]cu:algebra:final-exam-prep:group-theory:s5-2:df:abelian-dual · @[the finite abelian group decomposition]cu:algebra:final-exam-prep:group-theory:s5-2:th:abelian-structure · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms.

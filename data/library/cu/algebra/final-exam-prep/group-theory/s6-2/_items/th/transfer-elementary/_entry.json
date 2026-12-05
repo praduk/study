@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "3d211958d5fa4cb0942dcba87ad21132",
+  "title": "An elementary normal-complement argument by transfer",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cfa15be1a6604c9eb59e3e32aca4ee58",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cfa15be1a6604c9eb59e3e32aca4ee58.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c4d4e321ac76441189673a5fe5a22514",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c4d4e321ac76441189673a5fe5a22514.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.535788+00:00",
+  "updated_at": "2026-11-29T22:35:35.549751+00:00"
+}

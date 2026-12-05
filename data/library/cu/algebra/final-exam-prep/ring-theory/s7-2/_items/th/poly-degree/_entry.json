@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "e23b6e4aca214a9da1f7d7a18d33e6bf",
+  "title": "Degree, polynomial units and the domain property",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d8de7d3c658041079991a8e1f25c47ff",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d8de7d3c658041079991a8e1f25c47ff.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6465094b20d14eff97c6b4f2af877714",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.6465094b20d14eff97c6b4f2af877714.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.495134+00:00",
+  "updated_at": "2026-11-29T22:35:35.509534+00:00"
+}

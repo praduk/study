@@ -1,0 +1,1 @@
+Let $p$ be an odd prime. (a) Show that the roots of $x^{2^{k-1}}+1$ over $\F_p$ are exactly the primitive $2^k$th roots of unity, for all $k\ge1$. (b) Show that $x^2+1$ is irreducible over $\F_p$ exactly when $p\equiv3\pmod4$.

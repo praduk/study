@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "c05830f8bbdd4364b18f0028396d6546",
+  "title": "Dedekind–Hasse criterion in both directions",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3c61c1ec57b448e1a6f7cc98be3d73ef",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3c61c1ec57b448e1a6f7cc98be3d73ef.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e229c100dbbc472e9c463fe3b697c9d6",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e229c100dbbc472e9c463fe3b697c9d6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.950544+00:00",
+  "updated_at": "2026-11-29T22:35:35.965451+00:00"
+}

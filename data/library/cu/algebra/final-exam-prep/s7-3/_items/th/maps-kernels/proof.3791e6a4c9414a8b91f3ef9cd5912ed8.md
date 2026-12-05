@@ -1,3 +1,0 @@
-For a map $f$, differences and products of images are images of differences and products. Its kernel is an @[additive subgroup]cu:algebra:final-exam-prep:s2-1:th:subgroup-criterion and $f(ri)=f(r)0=0=f(ir)$ for every $i$ in it, by @[the ring sign rules]cu:algebra:final-exam-prep:s7-1:th:ring-signs.
-
-**The quotient.** In the quotient, changing representatives by $i,j\in I$ changes the product by $rj+is+ij\in I$. The ring laws follow by taking representatives. Conversely $i+I=0+I$ makes $ri+I=ir+I=I$ for all $r$, giving both absorptions in @[the definitions of kernels and ideals]cu:algebra:final-exam-prep:s7-3:df:maps-ideals.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "bb40332fa2a149e6891f6de5a7763ce6",
+  "title": "Giving a homomorphism by images of generators",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "03bc674be28e47a98116efb6ddaa80a1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.03bc674be28e47a98116efb6ddaa80a1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4fd3d7d4821849c9991da19f88e70663",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.4fd3d7d4821849c9991da19f88e70663.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.511559+00:00",
+  "updated_at": "2026-11-29T22:35:35.525871+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b50158fd06084dad9ea132c97ef06530",
+  "rank": 8000000,
+  "header": "[CU Boulder algebra prelim, August 2021, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2021.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3ee02b24fc004c8fa9da438b7ae17dde",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3ee02b24fc004c8fa9da438b7ae17dde.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7a36860a68b84219bf52f97371e49602",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.7a36860a68b84219bf52f97371e49602.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2021 · 1 · Normal complements and nilpotence",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

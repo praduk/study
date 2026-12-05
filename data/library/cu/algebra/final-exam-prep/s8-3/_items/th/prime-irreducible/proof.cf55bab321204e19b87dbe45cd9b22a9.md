@@ -1,3 +1,0 @@
-If $p$ is prime and $p=ab$, then $p$ divides one factor, say $a=pc$. @[Cancelling]cu:algebra:final-exam-prep:s7-1:th:cancel-finite $p$ gives $cb=1$. @[In a PID]cu:algebra:final-exam-prep:s8-2:df:pid-dh any ideal containing $(p)$ is $(m)$, and $p=mt$. Irreducibility forces $m$ or $t$ to be a unit, hence $(p)$ is maximal, therefore prime by @[the maximal-ideal criterion]cu:algebra:final-exam-prep:s7-4:th:quotient-tests.
-
-In a UFD suppose an irreducible $p$ divides $ab$. If $ab=0$ the assertion is immediate. Otherwise factor $ab=pc$ in two ways, including units as empty products. By uniqueness in @[the UFD definition]cu:algebra:final-exam-prep:s8-3:df:ufd-definition a factor associate to $p$ must occur in $a$ or $b$.

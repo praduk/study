@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cd75844e97544e79b5bc7901a0eb048c",
+  "rank": 8000000,
+  "header": "[CU Boulder algebra prelim, August 2019, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2019.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "de3f8227bfff48f58f8c30481f93a3b6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.de3f8227bfff48f58f8c30481f93a3b6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f11000179bc8427ba974b3150c0a02b1",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.f11000179bc8427ba974b3150c0a02b1.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2019 · 3 · An irreducible in a UFD generates a prime ideal",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

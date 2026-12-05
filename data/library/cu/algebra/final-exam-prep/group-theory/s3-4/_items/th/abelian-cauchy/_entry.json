@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "0d441801ea4946c38c1bfa034530e5ff",
+  "title": "Cauchy’s theorem for finite abelian groups",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "45feab1e0fb247bfa160f870480a41f1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.45feab1e0fb247bfa160f870480a41f1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2c4d18e303ec4e0cb6ff7812fead07d9",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.2c4d18e303ec4e0cb6ff7812fead07d9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.679284+00:00",
+  "updated_at": "2026-11-29T22:35:34.693065+00:00"
+}

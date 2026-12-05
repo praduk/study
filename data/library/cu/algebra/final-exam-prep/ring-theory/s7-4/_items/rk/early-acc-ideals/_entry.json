@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "1d4e2e5e557640a3abdc18baa5df3809",
+  "rank": 12000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fac55988d2f54ba4a7be066ee90688f5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fac55988d2f54ba4a7be066ee90688f5.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Using an ascending chain condition to choose a maximal counterexample",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

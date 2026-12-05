@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1267dbc45ab34ddfbf5d9b74122a99fa",
+  "title": "Detecting cyclicity by counting roots of the identity",
+  "rank": 9000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5a3c8e39554e4068b574f5b0debb10c0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5a3c8e39554e4068b574f5b0debb10c0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "438b8c3636c342d588161bd386072df2",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.438b8c3636c342d588161bd386072df2.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.479670+00:00",
+  "updated_at": "2026-11-29T22:35:35.495570+00:00"
+}

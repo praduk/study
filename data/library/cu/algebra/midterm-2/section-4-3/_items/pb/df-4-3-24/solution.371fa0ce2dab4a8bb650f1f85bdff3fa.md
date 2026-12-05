@@ -10,4 +10,4 @@ $$
 
 Therefore this union is proper, and so is the union of conjugates of $H$.
 
-**Sources** · @[centralizers and normalizers]cu:algebra:final-exam-prep:s2-2:df:central-normal.
+**Sources** · @[centralizers and normalizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal.

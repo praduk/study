@@ -6,4 +6,4 @@ Conversely, suppose $x\in\Phi(G)$ and $\langle H,x\rangle=G$ for some $H<G$. The
 
 For finite $G$, choose a proper overgroup of $H$ of largest order. The displayed chain argument uses the usual axiom of choice for arbitrary infinite $G$.
 
-**Sources** · @[Frattini subgroup and nongenerators]cu:algebra:midterm-3:advanced:df:mt3-frattini-subgroup · @[Maximal subgroup]cu:algebra:midterm-3:foundations:df:mt3-maximal-subgroup · @[generating sets]cu:algebra:final-exam-prep:s2-4:df:generation · @[Zorn's lemma]math:set:axiom-choice:th:zorn-choice.
+**Sources** · @[Frattini subgroup and nongenerators]cu:algebra:midterm-3:advanced:df:mt3-frattini-subgroup · @[Maximal subgroup]cu:algebra:midterm-3:foundations:df:mt3-maximal-subgroup · @[generating sets]cu:algebra:final-exam-prep:group-theory:s2-4:df:generation · @[Zorn's lemma]math:set:axiom-choice:th:zorn-choice.

@@ -1,0 +1,1 @@
+Let $G$ be a finitely generated group, possibly infinite. (a) Let $G$ act by left multiplication on $G/H$. Compute the stabilizer of $H$. (b) Show that $G$ has finitely many homomorphisms to $S_n$ for each $n\ge1$. (c) Deduce that $G$ has only finitely many subgroups of index $n$.

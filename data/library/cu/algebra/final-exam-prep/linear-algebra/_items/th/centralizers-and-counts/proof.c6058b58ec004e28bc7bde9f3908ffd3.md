@@ -1,3 +1,0 @@
-A commuting $S$ satisfies $S(T^jv)=T^jSv$. For a @[cyclic vector]cu:algebra:final-exam-prep:linear-algebra:df:canonical-data, $v,\ldots,T^{n-1}v$ are a basis: any earlier dependence makes the span up to that point invariant, preventing later powers from increasing it. Write $Sv=f(T)v$ uniquely in that basis. Then $S=f(T)$ on its entirety. Conversely every $f(T)$ commutes with $T$.
-
-For a @[diagonalizable operator]cu:algebra:final-exam-prep:linear-algebra:df:operator-polynomials, an $S$ commuting with $T$ preserves each eigenspace since $T(Sw)=S(Tw)=\lambda Sw$ there. Conversely an arbitrary endomorphism on each eigenspace gives a commuting map on their direct sum. An $m_i$-dimensional summand has $m_i^2$ independent matrix entries, so the dimensions add.

@@ -6,4 +6,4 @@ $$
 
 Thus the compatibility axiom fails. The identity axiom does hold, but both axioms are necessary. The same formula is a valid right action when written $a\cdot g=ag$.
 
-**Uses** · @[group actions and orbits]cu:algebra:final-exam-prep:s1-7:df:actions · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group
+**Uses** · @[group actions and orbits]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions · @[group axioms and element order]cu:algebra:final-exam-prep:group-theory:s1-1:df:group

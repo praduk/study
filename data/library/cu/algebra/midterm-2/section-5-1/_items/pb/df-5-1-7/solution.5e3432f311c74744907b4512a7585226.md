@@ -22,4 +22,4 @@ $$
 
 Thus $\psi$ is a two-sided inverse, so $\varphi_\pi$ is bijective and hence an isomorphism.
 
-**Sources** · @[the direct-product definition]cu:algebra:final-exam-prep:s5-1:df:direct-product · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms.
+**Sources** · @[the direct-product definition]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product · @[homomorphisms, kernels and isomorphisms]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms.

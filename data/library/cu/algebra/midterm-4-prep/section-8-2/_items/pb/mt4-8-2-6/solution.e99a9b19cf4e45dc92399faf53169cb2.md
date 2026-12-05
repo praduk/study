@@ -1,6 +1,6 @@
 **Strategy.** Argue by contradiction. Choose a nonprincipal ideal $I$ maximal among such ideals. Every ideal strictly larger than $I$ must be principal. Use the failure of primality to build two larger ideals whose product turns out to be $I$ itself.
 
-**(a) Use Zorn’s lemma to choose $I$.** Order the @[nonprincipal ideals]cu:algebra:final-exam-prep:s7-4:df:generated-prime-max by inclusion. For a nonempty chain, let $U$ be its union. It satisfies the @[ideal test]cu:algebra:midterm-4-prep:section-7-3:df:mt4-ideal. It contains $0$, two elements lie together in one chain member and have their difference there, and a ring multiple stays in the member containing its factor.
+**(a) Use Zorn’s lemma to choose $I$.** Order the @[nonprincipal ideals]cu:algebra:final-exam-prep:ring-theory:s7-4:df:generated-prime-max by inclusion. For a nonempty chain, let $U$ be its union. It satisfies the @[ideal test]cu:algebra:midterm-4-prep:section-7-3:df:mt4-ideal. It contains $0$, two elements lie together in one chain member and have their difference there, and a ring multiple stays in the member containing its factor.
 
 If $U=(u)$, then $u$ belongs to some chain member $K$. This forces $(u)\subseteq K\subseteq U=(u)$, making $K$ principal, a contradiction. Thus $U$ is a nonprincipal upper bound. The empty chain also has an upper bound because we assumed at least one nonprincipal ideal exists. Now @[Zorn’s lemma]cu:algebra:midterm-4-prep:section-7-4:th:mt4-zorn-lemma gives a maximal nonprincipal ideal $I$.
 

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1ca5ca23b0ab4b09b342f6859b1e4c1b",
+  "title": "Jordan–Hölder theorem",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1baad2270f83419aba5638c29c62ce49",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1baad2270f83419aba5638c29c62ce49.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "94d0193bad3349bba126c97785b7915c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.94d0193bad3349bba126c97785b7915c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.732930+00:00",
+  "updated_at": "2026-11-29T22:35:34.747064+00:00"
+}

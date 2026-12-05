@@ -1,0 +1,1 @@
+Let $M$ be an invertible $n\times n$ matrix over an algebraically closed field $k$. Suppose $M^2=I$. Show that $M$ is diagonalizable if $\operatorname{char}k\ne2$. Give a counterexample in characteristic two.

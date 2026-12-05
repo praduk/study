@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "24d629c17d764d31a0fd16813763f7dc",
+  "rank": 23000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b4c00b86bfeb449a878b954a3d6692ef",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b4c00b86bfeb449a878b954a3d6692ef.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Reading a discriminant from root permutations",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2af3a6a3ea734248be172e33917a0e5d",
+  "rank": 13000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0237a044c9684182be271bfaca915e56",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0237a044c9684182be271bfaca915e56.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "An involution when every nonidentity element has order two",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "65d86a056ada4d6fbf74bd6a476abd57",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, January 2019, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2019.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "abbe5d6fe11f4f0ca3a0513185149d8e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.abbe5d6fe11f4f0ca3a0513185149d8e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fb86a0c06897407795ae879c1b8ce755",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.fb86a0c06897407795ae879c1b8ce755.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2019 · 3 · Is the coordinate ring of a complex conic a domain?",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

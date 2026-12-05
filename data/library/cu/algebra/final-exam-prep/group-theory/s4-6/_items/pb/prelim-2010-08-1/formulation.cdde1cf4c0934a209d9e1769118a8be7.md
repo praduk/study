@@ -1,0 +1,1 @@
+You may assume that the alternating groups $A_n$ are simple for $n\ge5$. (a) Prove that any index-six subgroup of $A_6$ is isomorphic to $A_5$. (b) Show that any simple group of order $60$ is isomorphic to $A_5$.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "9ef901980d7a4d31bd74e6e9f4805339",
+  "rank": 300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e9abe16c0885460aadbd42c6bc31f5b4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e9abe16c0885460aadbd42c6bc31f5b4.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Maximality arguments and Zorn’s lemma",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

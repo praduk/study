@@ -22,4 +22,4 @@ $$
 G/(p)\cong G/(\pi)\times G/(\bar\pi).
 $$
 
-**Find the field orders.** Both factors are fields by maximality. The coefficient count from (b), now modulo $p$, gives $|G/(p)|=p^2$. @[Gaussian conjugation]cu:algebra:final-exam-prep:s7-1:df:domains-subrings sends $(\pi)$ onto $(\bar\pi)$ and induces an isomorphism $z+(\pi)\mapsto\bar z+(\bar\pi)$, with conjugation again giving its inverse. Thus the factors have a common size $h$. Their @[direct product]cu:algebra:midterm-4-prep:section-7-6:df:mt4-direct-product-rings has $h^2=p^2$ elements, so each field has order $p$.
+**Find the field orders.** Both factors are fields by maximality. The coefficient count from (b), now modulo $p$, gives $|G/(p)|=p^2$. @[Gaussian conjugation]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings sends $(\pi)$ onto $(\bar\pi)$ and induces an isomorphism $z+(\pi)\mapsto\bar z+(\bar\pi)$, with conjugation again giving its inverse. Thus the factors have a common size $h$. Their @[direct product]cu:algebra:midterm-4-prep:section-7-6:df:mt4-direct-product-rings has $h^2=p^2$ elements, so each field has order $p$.

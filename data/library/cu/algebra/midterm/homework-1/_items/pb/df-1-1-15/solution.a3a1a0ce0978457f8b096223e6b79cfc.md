@@ -6,4 +6,4 @@ $$
 
 Induction proves the result. The order reverses; commutativity is never assumed.
 
-**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws · @[induction]math:set:naturals-recursion:th:natural-induction
+**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:group-theory:s1-1:df:group · @[inverse and cancellation laws]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws · @[induction]math:set:naturals-recursion:th:natural-induction

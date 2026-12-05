@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2f8a4f983e834d09af5d6444ba9fa6b4",
+  "rank": 3000000,
+  "header": "[CU Boulder algebra prelim, January 2024, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2024.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "79c157d43de547f5a45a31805cda6746",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.79c157d43de547f5a45a31805cda6746.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "94cba4b1b8744d6a9a70e95d696c931f",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.94cba4b1b8744d6a9a70e95d696c931f.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2024 · 3 · Prime ideals after inverting denominators prime to p",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

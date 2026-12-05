@@ -10,4 +10,4 @@ Therefore $[H:K]=1$, so $H=K$. A kernel is normal, proving the claim.
 
 If $|G|=p^2$, Cauchy's theorem supplies an element of order $p$. Its cyclic subgroup has order $p$ and index $p$, so it is normal by the first part.
 
-**Sources** · @[the coset action and its kernel]cu:algebra:final-exam-prep:s4-2:th:coset-action · @[the first isomorphism theorem]cu:algebra:final-exam-prep:s3-3:th:first-iso · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange · @[Cauchy’s theorem]cu:algebra:final-exam-prep:s3-2:th:cauchy.
+**Sources** · @[the coset action and its kernel]cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action · @[the first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange · @[Cauchy’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:cauchy.

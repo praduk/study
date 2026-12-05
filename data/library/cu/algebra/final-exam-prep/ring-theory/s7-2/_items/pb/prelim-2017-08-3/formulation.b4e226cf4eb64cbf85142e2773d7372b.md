@@ -1,0 +1,1 @@
+Let $A$ be an integral domain containing a field $F$ as a subring, so that $A$ is a vector space over $F$. Show that if $A$ is finite dimensional over $F$, then $A$ is a field. Show that this may fail in infinite dimension.

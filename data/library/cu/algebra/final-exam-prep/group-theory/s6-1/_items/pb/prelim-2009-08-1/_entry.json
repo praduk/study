@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "44eab113c1364a1aaf43edf575522448",
+  "rank": 3000000,
+  "header": "[CU Boulder algebra prelim, August 2009, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2009.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c99249274f7c4d45b37703aff82afd2e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c99249274f7c4d45b37703aff82afd2e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d8dee781e7534bc9b7666e4ceb9296cd",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.d8dee781e7534bc9b7666e4ceb9296cd.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2009 · 1 · Three existence questions for finite groups",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

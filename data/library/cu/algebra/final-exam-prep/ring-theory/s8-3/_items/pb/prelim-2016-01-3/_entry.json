@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "27a0b134bb0843738c75919fe14a9508",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, January 2016, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0e318cfa0b4d4dc0ab006266ae2aaa0b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0e318cfa0b4d4dc0ab006266ae2aaa0b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8b3a31f214dc4f649da7043682f2b8f1",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.8b3a31f214dc4f649da7043682f2b8f1.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2016 · 3 · Does unique factorization pass to a subring?",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "59fb4b3ab8a54f3581d6099b576e7645",
+  "title": "Classification of finitely generated abelian groups",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bebaab1bd32a42cbac659ba66ec231eb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bebaab1bd32a42cbac659ba66ec231eb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8a688fd656814bb48568181319e711c9",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.8a688fd656814bb48568181319e711c9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.209341+00:00",
+  "updated_at": "2026-11-29T22:35:35.223892+00:00"
+}

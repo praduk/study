@@ -1,5 +1,0 @@
-**Factorization.** In the @[localization]cu:algebra:final-exam-prep:s7-5:df:fraction-def of $\mathbb Z$ at the odd integers, a reduced fraction is a @[unit]cu:algebra:final-exam-prep:s7-1:df:ring-axioms exactly when its numerator is odd: its reciprocal then also has odd denominator. Each nonzero element is uniquely $2^ku$, $k\ge0$, with $u$ a unit. The exponent is additive under products, because odd factors stay odd.
-
-For $k\ge2$ both $2$ and $2^{k-1}u$ are nonunits. For $k=1$ every factorization has a unit factor. Also $2\mid xy$ forces $2\mid x$ or $2\mid y$, by additivity on nonzero products and the domain property for zero products. Thus the @[irreducibles and primes]cu:algebra:final-exam-prep:s8-3:df:ufd-definition are exactly the associates $2u$: every prime is irreducible by the @[domain implication]cu:algebra:final-exam-prep:s8-3:th:prime-irreducible.
-
-**Division.** Use the @[Euclidean function]cu:algebra:final-exam-prep:s8-1:df:euclidean-data $v(0)=0$, $v(2^ku)=k$ for nonzero elements. If $a=0$ take $q=r=0$. For nonzero $a,b$, if $v(a)\ge v(b)$ then $a/b$ is in the ring, giving exact division. Otherwise take $q=0$ and $r=a$; then $v(r)<v(b)$.

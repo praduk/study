@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0a74ca9b2c804582b5069569d444424b",
+  "rank": 7000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0b8e54fb473346beac448b5c6a7f9642",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0b8e54fb473346beac448b5c6a7f9642.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Reading coefficients from elementary symmetric sums",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

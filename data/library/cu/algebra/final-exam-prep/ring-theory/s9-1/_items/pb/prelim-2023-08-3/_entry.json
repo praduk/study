@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "5ab8e3d1c8a840e7a6f7766d9e364131",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, August 2023, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2023.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fa1353535858478d9adc41a89fe2da95",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fa1353535858478d9adc41a89fe2da95.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "32a942736aca4136bcf36a8a60a9d9e8",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.32a942736aca4136bcf36a8a60a9d9e8.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2023 · 3 · A two-variable ideal that cannot be principal",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

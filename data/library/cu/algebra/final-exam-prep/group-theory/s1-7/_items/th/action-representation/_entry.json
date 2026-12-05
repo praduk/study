@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f5620948d8b647e49f8b65c437fe5708",
+  "title": "Actions are permutation representations",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "62197ab950f846b1a0764acfbd3d03bc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.62197ab950f846b1a0764acfbd3d03bc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "00da9c3facca42edbd308c14b78e4fa0",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.00da9c3facca42edbd308c14b78e4fa0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:34.433984+00:00",
+  "updated_at": "2026-11-29T22:35:34.444871+00:00"
+}

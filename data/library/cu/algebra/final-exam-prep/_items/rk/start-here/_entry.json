@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "21ce5eef27a74215ac35eb6854051695",
+  "rank": 1000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "76bc072f7ed3492dac56054a18aa285a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.76bc072f7ed3492dac56054a18aa285a.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Final exam · prelim practice through §9.5",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

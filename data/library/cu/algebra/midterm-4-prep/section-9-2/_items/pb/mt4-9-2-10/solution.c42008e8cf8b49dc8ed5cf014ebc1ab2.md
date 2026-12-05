@@ -27,4 +27,4 @@ B&=\frac{10x+31}{55}.
 \end{aligned}
 $$
 
-**Check.** The two identities $a=(x-1)(x+2)(x+3)$ and $b=qa-5(10x+19)(x-1)$ show directly that $x-1$ divides both inputs. Conversely, every common divisor divides $Aa+Bb=x-1$, as required by the @[definition of gcd]cu:algebra:final-exam-prep:s8-1:df:euclidean-data.
+**Check.** The two identities $a=(x-1)(x+2)(x+3)$ and $b=qa-5(10x+19)(x-1)$ show directly that $x-1$ divides both inputs. Conversely, every common divisor divides $Aa+Bb=x-1$, as required by the @[definition of gcd]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9b9860f2910a4270b7dbc86f658c8780",
+  "title": "Structure of the units modulo an integer",
+  "rank": 17000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d7b9487fd7654060b2bb7e241ba3e763",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d7b9487fd7654060b2bb7e241ba3e763.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f9b4dc3c244f4912b78717dcbbcf37eb",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.f9b4dc3c244f4912b78717dcbbcf37eb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.290724+00:00",
+  "updated_at": "2026-11-29T22:35:36.309135+00:00"
+}

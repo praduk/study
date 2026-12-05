@@ -1,0 +1,1 @@
+Let $p$ be an odd prime and let $\mathrm{SL}(2,p)$ be the determinant-one $2\times2$ matrices over the field with $p$ elements. The paper asks you to show that $\mathrm{SL}(2,p)$ has $p+2$ conjugacy classes. Check the asserted count.

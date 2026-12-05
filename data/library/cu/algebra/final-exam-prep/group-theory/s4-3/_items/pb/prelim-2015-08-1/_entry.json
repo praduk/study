@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a42685b8f448407cae2a7884dd1e6958",
+  "rank": 15000000,
+  "header": "[CU Boulder algebra prelim, August 2015, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2015.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6c04929740fa462c897f65ca16dfdbf6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6c04929740fa462c897f65ca16dfdbf6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1db0396d4dc444fb9d79fa890799a26c",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.1db0396d4dc444fb9d79fa890799a26c.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2015 · 1 · Solvability from small conjugacy classes",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

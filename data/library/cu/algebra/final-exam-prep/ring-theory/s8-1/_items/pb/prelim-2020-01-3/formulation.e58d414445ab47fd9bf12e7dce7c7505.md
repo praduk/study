@@ -1,0 +1,1 @@
+Let $R$ be the subring of $\Q$ consisting of fractions whose denominators in lowest terms are odd. You may assume $R$ is a domain. (i) Show that every irreducible element has the form $2u$ for a unit $u$. (ii) Prove that $R$ is Euclidean.

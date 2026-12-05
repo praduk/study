@@ -8,4 +8,4 @@ The only candidates are $1$ and $s$. The latter fails to commute with $r$, since
 
 For even $n\ge4$, the same test permits $b=0,n/2$. A reflection $sr^b$ still conjugates $r$ to $r^{-1}$, while both candidate rotations commute with $s$ and $r$. The elements commuting with all of $D_{2n}$ are then $1$ and $r^{n/2}$.
 
-**Uses** · @[dihedral normal forms]cu:algebra:final-exam-prep:s1-2:th:dihedral-form · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group · @[prime divisibility]math:num:divisibility:th:prime-factorization
+**Uses** · @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form · @[group axioms and element order]cu:algebra:final-exam-prep:group-theory:s1-1:df:group · @[prime divisibility]math:num:divisibility:th:prime-factorization

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5983e1b994e7464a84bbce9caa661820",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8f0cd582652e4e0fb2e987a90911c808",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8f0cd582652e4e0fb2e987a90911c808.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "One invariant factor and a cyclic matrix basis",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

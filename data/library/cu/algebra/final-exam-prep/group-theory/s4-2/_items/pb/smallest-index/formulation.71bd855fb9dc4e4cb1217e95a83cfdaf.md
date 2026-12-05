@@ -1,0 +1,1 @@
+Let $G$ be finite and $p$ the smallest prime dividing $|G|$. (a) Prove that every subgroup of index $p$ is normal in $G$. (b) Suppose $G$ has distinct simple subgroups $H,K$ of index $p$. Prove that $G\cong\Z/p\Z\times\Z/p\Z$ and determine the number of subgroups of index $p$.

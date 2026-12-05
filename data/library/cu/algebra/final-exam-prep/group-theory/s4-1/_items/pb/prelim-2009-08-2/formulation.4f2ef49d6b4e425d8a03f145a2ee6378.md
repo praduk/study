@@ -1,0 +1,1 @@
+Let an abelian group $G$ act on a finite set $X$. It acts on $X\times X$ by $g(x,y)=(gx,gy)$. Show that this action has at least $|X|$ orbits (a) when the action on $X$ is transitive, and (b) for an arbitrary action.

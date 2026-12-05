@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "00fcb69ba8884e4babe9acd8f17766da",
+  "title": "Images, kernels and well-defined coset multiplication",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2729b8b593d3436784fcc2a57fa8f01b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2729b8b593d3436784fcc2a57fa8f01b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3791e6a4c9414a8b91f3ef9cd5912ed8",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3791e6a4c9414a8b91f3ef9cd5912ed8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.633349+00:00",
+  "updated_at": "2026-11-29T22:35:35.646715+00:00"
+}

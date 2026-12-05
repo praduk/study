@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "754b616c28e54ba8bc05b68f77cb9dc1",
+  "title": "§5.1 · Direct products",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0e0f659c82ab4a81a9c29661294c5ae9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0e0f659c82ab4a81a9c29661294c5ae9.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.133526+00:00",
+  "updated_at": "2026-11-29T22:35:35.133528+00:00"
+}

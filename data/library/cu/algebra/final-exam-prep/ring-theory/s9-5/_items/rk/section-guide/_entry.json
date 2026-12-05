@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "f6ce96437fdd47b798930b4e6c7e4944",
+  "title": "§9.5 · Quotients, root counts and multiplicative groups",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "824935a1806a447fa10d66be2d453f35",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.824935a1806a447fa10d66be2d453f35.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.123490+00:00",
+  "updated_at": "2026-11-29T22:35:36.123492+00:00"
+}

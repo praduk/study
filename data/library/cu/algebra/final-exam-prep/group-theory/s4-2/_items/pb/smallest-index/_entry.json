@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "243e1737b75f4141b68e437d7651ca4d",
+  "title": "August 2013 · 1 · Two simple subgroups of the smallest prime index",
+  "rank": 10000000,
+  "header": "[CU Boulder algebra prelim, August 2013, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2013.pdf#page=1).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "71bd855fb9dc4e4cb1217e95a83cfdaf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.71bd855fb9dc4e4cb1217e95a83cfdaf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "62480a2453494362939aba85fb389222",
+      "kind": "sl",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.62480a2453494362939aba85fb389222.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:36.322125+00:00",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

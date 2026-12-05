@@ -6,4 +6,4 @@ Closure holds because each coordinate product lies in its factor group.
 
 (c) Multiplying $(a,b)$ and $(a^{-1},b^{-1})$ in either order gives $(1_A,1_B)$. Thus all axioms hold.
 
-**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:s1-1:df:group
+**Uses** · @[group axioms and element order]cu:algebra:final-exam-prep:group-theory:s1-1:df:group

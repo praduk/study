@@ -1,0 +1,1 @@
+Suppose every maximal subgroup of a finite group $G$ has prime index. (a) Show that $G$ has a normal Sylow subgroup. The exam suggests considering how a Sylow subgroup for the largest prime divisor sits inside a maximal subgroup. (b) Prove that $G$ is solvable.

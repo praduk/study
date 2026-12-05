@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "bb4c62ea8d1943bbb28bb796b5dfbace",
+  "title": "A least-norm element generates an ideal",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d02184ef077640879fbcd1c45a9bf788",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d02184ef077640879fbcd1c45a9bf788.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "04c10ddb08bc4ccaae2c6ee9c41269ff",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.04c10ddb08bc4ccaae2c6ee9c41269ff.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.873775+00:00",
+  "updated_at": "2026-11-29T22:35:35.890230+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "80aeb05c2c8041b8a18cd3032d2ac750",
+  "title": "Four deep finite-group solvability criteria stated in the book",
+  "rank": 17000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7d55a214499a4eb880fce3e54d93f501",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7d55a214499a4eb880fce3e54d93f501.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.813857+00:00",
+  "updated_at": "2026-11-29T22:35:35.813859+00:00"
+}

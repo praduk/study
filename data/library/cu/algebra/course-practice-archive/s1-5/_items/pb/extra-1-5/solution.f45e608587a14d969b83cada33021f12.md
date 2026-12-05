@@ -1,0 +1,3 @@
+Take $\langle u,v\mid u^4=1,\ v^2=u^2,\ vu=u^{-1}v\rangle$. The actual elements $i,j$ satisfy these relations and generate all eight quaternions. In any word move $v$ to the right using $vu=u^{-1}v$, replace $v^2$ by $u^2$ and reduce powers of $u$ modulo four. Negative powers introduce no extra forms because $v^4=u^4=1$. This leaves at most eight words $u^a v^b$ with $0\le a<4$, $0\le b<2$. Their images in $Q_8$ are distinct, proving the presentation.
+
+**Uses** · @[quaternion multiplication]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions · @[dihedral groups and presentations]cu:algebra:final-exam-prep:group-theory:s1-2:df:dihedral

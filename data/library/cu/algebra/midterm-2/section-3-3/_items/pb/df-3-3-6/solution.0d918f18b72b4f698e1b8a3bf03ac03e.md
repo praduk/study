@@ -1,6 +1,6 @@
 **Step 1: normality.** Conjugation by $v$ fixes $v^4$. Conjugation by $u$ gives $uv^4u=(v^5)^4=v^{20}=v^4$. The generators $u,v$ thus centralize $v^4$, so $\langle v^4\rangle\le Z(M)$ and is normal.
 
-**Step 2: lift the quotient vertices.** Write $L=\langle v^4\rangle$. It has order $2$, so the quotient has order $8$. By the @[lattice correspondence]cu:algebra:final-exam-prep:s3-3:th:fourth-iso, its subgroups are exactly $T/L$ for subgroups $T\le M$ containing $L$. From the complete lattice in 2.5.14 these are:
+**Step 2: lift the quotient vertices.** Write $L=\langle v^4\rangle$. It has order $2$, so the quotient has order $8$. By the @[lattice correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso, its subgroups are exactly $T/L$ for subgroups $T\le M$ containing $L$. From the complete lattice in 2.5.14 these are:
 
 - $L$ itself, giving the identity vertex;
 - $\langle u,v^4\rangle,\langle v^2\rangle,\langle uv^2\rangle$, giving three order-$2$ vertices;
@@ -15,8 +15,8 @@ $$
 f:C_2\times C_4\longrightarrow M/L,\qquad f(i,j)=\bar u^i\bar v^j.
 $$
 
-The order relations make this well defined, and commutativity makes it a @[homomorphism]cu:algebra:final-exam-prep:s1-6:df:homomorphisms. It is surjective because $\bar u,\bar v$ generate the quotient. Domain and codomain both have order $8$, so it is bijective. Hence $M/L\cong C_2\times C_4$.
+The order relations make this well defined, and commutativity makes it a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms. It is surjective because $\bar u,\bar v$ generate the quotient. Domain and codomain both have order $8$, so it is bijective. Hence $M/L\cong C_2\times C_4$.
 
 ![Complete subgroup lattice for 3.3.6 — Quotient lattice of the modular group](/media/b5055cd981d56a32e86a7a6d65bcdc22f4ff6377263a0844196cf97d431d2395.png#width=100&invert=lightness)
 
-**Uses** · @[Exercise 2.5.14]cu:algebra:midterm-2:section-2-5:pb:df-2-5-14 · @[Exercise 2.5.12]cu:algebra:midterm-2:section-2-5:pb:df-2-5-12 · @[normality and quotient multiplication]cu:algebra:final-exam-prep:s3-1:th:normal-criteria · @[Lagrange’s theorem and prime-order groups]cu:algebra:final-exam-prep:s3-2:th:lagrange · @[equal-size finite sets]cu:algebra:final-exam-prep:s1-1:rk:section-guide
+**Uses** · @[Exercise 2.5.14]cu:algebra:midterm-2:section-2-5:pb:df-2-5-14 · @[Exercise 2.5.12]cu:algebra:midterm-2:section-2-5:pb:df-2-5-12 · @[normality and quotient multiplication]cu:algebra:final-exam-prep:group-theory:s3-1:th:normal-criteria · @[Lagrange’s theorem and prime-order groups]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange · @[equal-size finite sets]cu:algebra:final-exam-prep:group-theory:s1-1:rk:section-guide

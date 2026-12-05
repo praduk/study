@@ -1,0 +1,3 @@
+A principal ideal domain (PID) is an integral domain in which each ideal has one generator. Two elements are relatively prime if $1$ is a @[gcd]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data. A Bézout domain is a domain in which each two-generated ideal is principal (§8.2, Exercise 7, p. 283). A Dedekind–Hasse norm is a @[positive norm]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data $N$ such that for nonzero $a,b$ with $b\nmid a$, the ideal $(a,b)$ contains $c\ne0$ with $N(c)<N(b)$. In other words $c=sa+tb$ for some $s,t$. Euclidean division gives this property for a positive Euclidean norm, with $s=1$.
+
+*Dummit and Foote, 3rd ed., §8.2, pp. 279–282, Ex. 1.*

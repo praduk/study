@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "95e041608581426784c544690522b37c",
+  "rank": 19000000,
+  "header": "[CU Boulder algebra prelim, August 2012, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2012.pdf#page=1).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "edbe7863a12842f89db5e049e45e87c0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.edbe7863a12842f89db5e049e45e87c0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "dee95ba531bd47069f9f01d4dd92cd87",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.dee95ba531bd47069f9f01d4dd92cd87.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2012 · 2 · Solvability at order 104",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

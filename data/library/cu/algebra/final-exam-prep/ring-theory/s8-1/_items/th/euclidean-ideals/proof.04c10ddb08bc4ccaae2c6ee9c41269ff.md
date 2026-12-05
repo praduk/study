@@ -1,0 +1,1 @@
+Choose a nonzero $d$ of least norm in $I$ using @[well-ordering]math:set:orders-well-orders:df:well-order. For any $a\in I$, apply @[Euclidean division]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data to write $a=qd+r$. The remainder lies in $I$ and a nonzero remainder would have smaller norm than $d$. Thus $I=(d)$. The zero ideal equals $(0)$.

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "dc09e90e9ee1448bafd0a0b78c8b3c53",
+  "rank": 14000000,
+  "header": "[CU Boulder algebra prelim, August 2015, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2015.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7e39a89511184acebe6b438a95fdda02",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7e39a89511184acebe6b438a95fdda02.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "70038ca6cf434943bef9442138188245",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.70038ca6cf434943bef9442138188245.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2015 · 5 · An irreducible quartic sharing a root with its square substitution",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

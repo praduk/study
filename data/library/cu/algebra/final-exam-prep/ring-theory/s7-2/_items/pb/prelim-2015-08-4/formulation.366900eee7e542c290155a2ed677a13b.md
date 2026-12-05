@@ -1,0 +1,1 @@
+Let $A$ be an $n\times n$ matrix over a field $K$. Show that if $A$ has exactly one invariant factor, then any matrix $B$ commuting with $A$ is a polynomial in $A$. That is, prove that $BA=AB$ implies $B=p(A)$ for some $p(x)\in K[x]$.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "eed733d63de248f0ba45dbe6979fd8c0",
+  "title": "Counting representations as a sum of two squares",
+  "rank": 15000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c4667a38224546faad20121d5be95a9e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c4667a38224546faad20121d5be95a9e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0527e0e578874d479decbd5d45d5c76b",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.0527e0e578874d479decbd5d45d5c76b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:36.254106+00:00",
+  "updated_at": "2026-11-29T22:35:36.272417+00:00"
+}

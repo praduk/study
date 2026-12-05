@@ -1,0 +1,3 @@
+**(a) False.** Take $G=S_3$, $p=2$, $H=\langle(12)\rangle$ and $P=\langle(23)\rangle$. These order-two subgroups intersect trivially, while $H$ itself is Sylow in $H$ (@[Sylow subgroups and normalizers]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language).
+
+**(b) True.** For every $Q\in\Syl_p(H)$, Sylow containment in $G$ gives $P_Q\in\Syl_p(G)$ containing $Q$ (@[Sylow’s theorems]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow). Then $Q\le P_Q\cap H$, and this intersection is a $p$-subgroup of $H$, so maximality forces equality. Hence $Q\mapsto P_Q$ is injective, since intersecting with $H$ recovers $Q$. The distinction is that (b) chooses a Sylow subgroup of $G$ that contains the desired subgroup of $H$.

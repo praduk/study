@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fea32a789c4e445a8b7c1ef29b107445",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, January 2007, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2007.pdf#page=1).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d3e0b34f53b940039957b4ccea314212",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d3e0b34f53b940039957b4ccea314212.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "822a8b7179ff466caec49f5ea8c96a34",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.822a8b7179ff466caec49f5ea8c96a34.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2007 · 1 · Sylow 2-subgroups in the alternating group on seven letters",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

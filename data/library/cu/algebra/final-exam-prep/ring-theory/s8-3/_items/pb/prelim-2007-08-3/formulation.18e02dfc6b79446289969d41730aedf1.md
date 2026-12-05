@@ -1,0 +1,1 @@
+Let $R$ be an integral domain in which every nonzero element factors into finitely many irreducibles up to a unit. For nonzero $a,b\in R$ define the ideal $I_{a,b}=\{x\in R: ax\in(b)\}$. Show that $R$ is a UFD if and only if $I_{a,b}$ is principal for any nonzero $a,b$.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f13db2550080479488d44e21d138bd85",
+  "title": "Automorphisms of elementary abelian groups, D₈ and Q₈",
+  "rank": 9000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4a5322b8be824b8681c00355af5c0d97",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4a5322b8be824b8681c00355af5c0d97.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fcc3097110fd48ebb80b4f9c66b9b3b3",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.fcc3097110fd48ebb80b4f9c66b9b3b3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.107268+00:00",
+  "updated_at": "2026-11-29T22:40:57.879883+00:00"
+}

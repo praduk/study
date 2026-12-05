@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "aebc18c267e049658ec6f1025cc880d5",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, January 2018, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f050f5eb726e4340a5bda4642e7a1070",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f050f5eb726e4340a5bda4642e7a1070.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "14f23665d1ba4e1ebf383fd76ceb4c2e",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.14f23665d1ba4e1ebf383fd76ceb4c2e.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2018 · 3 · Euclidean division of Laurent polynomials",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

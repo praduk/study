@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a55f29d30fe745a5b1b1244a15842673",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, August 2016, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2016.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5b4af31b9a6a4b4b8eee875b069fefcb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5b4af31b9a6a4b4b8eee875b069fefcb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "157cc3578b9a45618a4bf8d12ad8d9c7",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.157cc3578b9a45618a4bf8d12ad8d9c7.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2016 · 2 · Surjections between consecutive symmetric groups",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

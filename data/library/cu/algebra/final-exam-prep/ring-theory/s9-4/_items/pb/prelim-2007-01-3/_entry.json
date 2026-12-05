@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "403ca03da36045679754b4e603fdcf0c",
+  "rank": 3000000,
+  "header": "[CU Boulder algebra prelim, January 2007, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2007.pdf#page=1).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4e457b7066c34a259df4f977b66b76be",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4e457b7066c34a259df4f977b66b76be.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "beb1e8bf175a4413b03c38ff28baa23a",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.beb1e8bf175a4413b03c38ff28baa23a.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2007 · 3 · Localizing a polynomial ring away from a quadratic",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

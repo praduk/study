@@ -1,5 +1,0 @@
-A ring $R$ is a set with two binary operations. Under addition it is an @[abelian group]cu:algebra:final-exam-prep:s1-1:df:group. Multiplication is associative and distributes over addition on both sides, so $a(b+c)=ab+ac$ and $(a+b)c=ac+bc$. A commutative ring additionally satisfies $ab=ba$. A multiplicative identity acts on both sides. The zero ring has one element. A trivial multiplication means $ab=0$ for every pair, even when the additive group has many elements.
-
-In a ring with $1\ne0$, a unit has a two-sided inverse. The units form $R^\times$ because $1$ is a unit, inverses are units, and $(uv)^{-1}=v^{-1}u^{-1}$. A division ring (skew field) is a ring with $1\ne0$ in which every nonzero element is a unit. A field is a commutative division ring. For example the real quaternions have basis $1,i,j,k$ over $\R$, with $i^2=j^2=k^2=ijk=-1$. Conjugating a nonzero quaternion and dividing by the sum of the squares of its four coefficients gives its inverse. Here $ij=k$ and $ji=-k$.
-
-*Dummit and Foote, 3rd ed., §7.1, pp. 223–226.*

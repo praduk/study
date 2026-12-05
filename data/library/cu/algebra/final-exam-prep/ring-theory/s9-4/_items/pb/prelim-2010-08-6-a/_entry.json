@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "507d1b89c736402d81ebd99f291b1952",
+  "rank": 4000000,
+  "header": "[CU Boulder algebra prelim, August 2010, problem 6(a)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2010.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "210a1b50fd44478596035c07a1cb1e56",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.210a1b50fd44478596035c07a1cb1e56.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "41d585de83384748a91f76ec950e79b9",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.41d585de83384748a91f76ec950e79b9.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2010 · 6(a) · A quartic irreducibility test over the binary field",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

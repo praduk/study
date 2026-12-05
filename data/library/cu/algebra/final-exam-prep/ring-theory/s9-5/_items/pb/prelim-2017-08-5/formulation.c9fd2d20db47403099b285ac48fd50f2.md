@@ -1,0 +1,1 @@
+Consider $\F_3[x]/(x^2+1)$, $\F_3[x]/(x^2+2)$ and $\F_3[x]/(x^2+2x+2)$. (a) Show that each is a product of fields and identify the fields. (b) Provide an explicit isomorphism for each isomorphic pair.

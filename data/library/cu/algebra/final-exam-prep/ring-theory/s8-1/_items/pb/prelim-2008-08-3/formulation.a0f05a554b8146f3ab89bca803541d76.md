@@ -1,0 +1,1 @@
+Let $p$ be a prime integer and let $A=\{a/b\in\Q:a,b\in\Z,\ p\nmid b\}$. (a) Show that $A$ is a subring of $\Q$ and an integral domain. (b) Show that for every nonzero $\alpha\in A$ there are a unique unit $u\in A$ and a unique nonnegative integer $e$ such that $\alpha=up^e$. (c) Show that $A$ is a Euclidean domain.

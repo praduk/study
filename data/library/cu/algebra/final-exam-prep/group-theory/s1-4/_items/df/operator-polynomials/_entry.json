@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5079b04eb4304a74b9fab709618de99e",
+  "title": "Determinants, eigenvalues and polynomials in an operator",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7a91a2a24bb146c6a2c8eaf4c8bcdfc8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7a91a2a24bb146c6a2c8eaf4c8bcdfc8.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T23:18:57.230552+00:00",
+  "updated_at": "2026-11-29T23:18:57.230559+00:00"
+}

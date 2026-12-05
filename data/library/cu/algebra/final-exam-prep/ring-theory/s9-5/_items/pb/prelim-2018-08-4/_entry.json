@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "463f5388a0c04377b2207dac9ac35bb6",
+  "rank": 15000000,
+  "header": "[CU Boulder algebra prelim, August 2018, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "652037ab5f034004ac17c375c5c43367",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.652037ab5f034004ac17c375c5c43367.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e733f4a8227c4f659659d482679fe0d5",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.e733f4a8227c4f659659d482679fe0d5.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "August 2018 · 4 · Counting isomorphisms from a cubic quotient onto a product",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

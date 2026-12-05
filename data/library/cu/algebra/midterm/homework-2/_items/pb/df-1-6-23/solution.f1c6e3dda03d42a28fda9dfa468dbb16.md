@@ -19,4 +19,4 @@ $$
 
 Taking inverses gives $ab=ba$.
 
-**Uses** · @[homomorphisms and isomorphisms]cu:algebra:final-exam-prep:s1-6:df:homomorphisms · @[inverse and cancellation laws]cu:algebra:final-exam-prep:s1-1:th:basic-laws · @[equal-size finite sets]cu:algebra:final-exam-prep:s1-1:rk:section-guide
+**Uses** · @[homomorphisms and isomorphisms]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms · @[inverse and cancellation laws]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws · @[equal-size finite sets]cu:algebra:final-exam-prep:group-theory:s1-1:rk:section-guide

@@ -4,4 +4,4 @@ Write $|P|=p^a$, $N=N_G(P)$, and $C=C_G(P)$. Conjugation embeds $N/C$ into $\Aut
 
 **Check.** this concludes equality of the normalizer and centralizer, not that either equals all of $G$.
 
-**Sources** · @[conjugation and the normalizer–centralizer theorem]cu:algebra:final-exam-prep:s4-4:th:automorphism-action · @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:s4-4:th:cyclic-aut · @[Sylow subgroups and normalizers]cu:algebra:final-exam-prep:s4-5:df:sylow-language · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:s3-2:th:lagrange.
+**Sources** · @[conjugation and the normalizer–centralizer theorem]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action · @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut · @[Sylow subgroups and normalizers]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language · @[Lagrange’s theorem and the index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.

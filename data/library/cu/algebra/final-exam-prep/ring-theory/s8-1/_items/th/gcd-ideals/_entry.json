@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ee161aaec58b41e49374d2e3410757cb",
+  "title": "Recognizing gcds and equality of principal ideals",
+  "rank": 7000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6586d4263b414352a782d2ffbe0711da",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6586d4263b414352a782d2ffbe0711da.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8de175aa79294339a2df274cb0047ff6",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.8de175aa79294339a2df274cb0047ff6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-11-29T22:35:35.928269+00:00",
+  "updated_at": "2026-11-29T22:35:35.945438+00:00"
+}

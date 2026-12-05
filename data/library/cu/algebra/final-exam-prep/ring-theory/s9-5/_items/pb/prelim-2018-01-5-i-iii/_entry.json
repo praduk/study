@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e56131925b084453a0ab9a06f046daa9",
+  "rank": 10000000,
+  "header": "[CU Boulder algebra prelim, January 2018, problem 5(i–iii)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2018.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "287a59d618094df39dc9f0c7f0db2e51",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.287a59d618094df39dc9f0c7f0db2e51.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ab8372950e9246739229b6359f4cf9cc",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.ab8372950e9246739229b6359f4cf9cc.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2018 · 5(i–iii) · Repeated roots, translated roots, and rational-function roots",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

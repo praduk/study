@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "6a7e3a625f6e48928bee88ac02a28c4c",
+  "rank": 5000000,
+  "header": "[CU Boulder algebra prelim, January 2007, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2007.pdf#page=1).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7d2ad0caa4ec4be4a5eaa357bb106a3f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7d2ad0caa4ec4be4a5eaa357bb106a3f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f7419c9a59d14658b72072d9d39a6908",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.f7419c9a59d14658b72072d9d39a6908.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2007 · 2 · Classify the groups of order eight",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

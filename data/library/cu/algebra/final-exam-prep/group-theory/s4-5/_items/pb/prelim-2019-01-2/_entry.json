@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "14e1fb4345ca45229ca09856cdb70514",
+  "rank": 22000000,
+  "header": "[CU Boulder algebra prelim, January 2019, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2019.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3e0b7eee44794c6299942fd30376c587",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3e0b7eee44794c6299942fd30376c587.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8b58c358a7a44040b1400976b05a8f7e",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.8b58c358a7a44040b1400976b05a8f7e.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2019 · 2 · Excluding a simple group of order 380",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8ba44b378f78411595e54d07b0134045",
+  "title": "§4.6 · Simplicity of the alternating groups",
+  "rank": 1000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e3c4a866a5474b4e9a53278d91f1a1ff",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e3c4a866a5474b4e9a53278d91f1a1ff.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-11-29T22:35:35.046544+00:00",
+  "updated_at": "2026-11-29T22:35:35.046546+00:00"
+}

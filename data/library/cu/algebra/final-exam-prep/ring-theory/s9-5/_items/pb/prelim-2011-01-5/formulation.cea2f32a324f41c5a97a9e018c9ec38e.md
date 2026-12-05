@@ -1,0 +1,1 @@
+Let $\F_2$ be the field with two elements, and let $F$ be its algebraic closure. Show that every nonzero element of $F$ is a root of unity, and give a formula for the number of elements of multiplicative order exactly $n$, for positive integers $n$.

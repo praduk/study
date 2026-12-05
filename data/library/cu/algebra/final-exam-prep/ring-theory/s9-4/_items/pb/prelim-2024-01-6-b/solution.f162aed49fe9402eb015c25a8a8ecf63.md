@@ -1,0 +1,3 @@
+Because $\omega^2=-1-\omega$, every element of $\Q(\omega)$ has the form $a+b\omega$ with $a,b\in\Q$. Indeed such expressions form a ring and the inverse of a nonzero expression $z$ is $\bar z/(z\bar z)$, again of this form. For such $z=a+b\omega$, $z\bar z=a^2-ab+b^2\in\Q$.
+
+If $z^3=2$, conjugation gives $\bar z^3=2$, so $(z\bar z)^3=4$. There is no rational cube root of $4$: in a rational cube the exponent of $2$ in numerator minus denominator is divisible by $3$ by @[unique integer factorization]cu:algebra:final-exam-prep:ring-theory:s8-3:th:pid-ufd, whereas in $4$ the exponent is two. Thus the cubic has no root in $\Q(\omega)$. The @[degree-three root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small proves irreducibility.

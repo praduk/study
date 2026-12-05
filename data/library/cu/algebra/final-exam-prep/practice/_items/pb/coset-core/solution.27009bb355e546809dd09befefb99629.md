@@ -1,3 +1,0 @@
-For the @[action by left translation]cu:algebra:final-exam-prep:s4-2:th:coset-action, an element $a$ fixes $gH$ precisely when $g^{-1}ag\in H$. The kernel is therefore $K=\bigcap_{g\in G}gHg^{-1}$. It is @[normal]cu:algebra:final-exam-prep:s3-1:df:normality as a kernel, and taking $g=1$ shows $K\le H$. The @[first isomorphism theorem]cu:algebra:final-exam-prep:s3-3:th:first-iso identifies $G/K$ with its permutation image, so the induced action is faithful.
-
-If $|G|=10$ and $|H|=2$, @[Lagrange’s theorem]cu:algebra:final-exam-prep:s3-2:th:lagrange gives five cosets and forces $|K|\in\{1,2\}$. The second possibility gives $K=H$ and makes $H$ normal. Thus $K=1$ and the action embeds $G$ in $S_5$.

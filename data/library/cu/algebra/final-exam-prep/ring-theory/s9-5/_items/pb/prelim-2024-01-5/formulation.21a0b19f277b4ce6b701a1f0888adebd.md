@@ -1,0 +1,1 @@
+Let $K$ have characteristic zero and algebraic closure $\overline K$, and let $f\in K[x]$ be nonconstant. Put $g=\gcd(f,f')$ in $K[x]$ and $F=f/g$. Show that $F$ and $f$ have the same zeros in $\overline K$ and that every zero of $F$ is simple.

@@ -1,0 +1,1 @@
+For a positive integer $k$ let $G$ act on $G^k$ by $g(h_1,\ldots,h_k)=(gh_1,\ldots,gh_k)$. (a) How many orbits are there? (b) For $g\in G$, what is its cycle type as a permutation of $G^k$? Justify both answers.

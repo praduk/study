@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "31152668992c498f93efb1d6e7b88a20",
+  "rank": 7000000,
+  "header": "[CU Boulder algebra prelim, January 2013, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2013.pdf#page=2).",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "aaff93a5b27d412b8b148cf896f9fd1c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.aaff93a5b27d412b8b148cf896f9fd1c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "482c67762be045fdbe55134a67d6c628",
+      "label": "Solution",
+      "subtag": null,
+      "file": "solution.482c67762be045fdbe55134a67d6c628.md",
+      "main": true,
+      "kind": "sl"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "January 2013 · 2 · Sylow intersections and a product of nilpotent normal subgroups",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

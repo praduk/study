@@ -1,0 +1,5 @@
+An increasing chain of principal ideals stabilizes in a PID, since its union has a generator lying in some term. If a nonzero nonunit has no finite irreducible factorization it is reducible and one of its proper nonunit factors also lacks a factorization. Iterating produces strictly increasing principal ideals, a contradiction.
+
+For uniqueness, the first irreducible in a factorization is prime by @[the prime and irreducible element criteria]cu:algebra:final-exam-prep:ring-theory:s8-3:th:prime-irreducible, hence divides an irreducible of the other factorization, which must be an associate. @[Cancellation]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite and induction match the remaining factors, with an empty product a unit.
+
+Use @[the Euclidean principal ideal theorem]cu:algebra:final-exam-prep:ring-theory:s8-1:th:euclidean-ideals for the Euclidean case and @[ordinary integer division]math:num:divisibility:th:division-algorithm for $\Z$. With $\ell(a)$ the factor count, $N(a)=2^{\ell(a)}$ for $a\ne0$ and $N(0)=0$ works by the final argument of @[the Dedekind–Hasse criterion]cu:algebra:final-exam-prep:ring-theory:s8-2:th:dh-criterion.

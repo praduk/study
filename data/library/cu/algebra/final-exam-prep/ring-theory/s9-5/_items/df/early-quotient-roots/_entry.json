@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d7db4d6e1d79421eb3d5f12e92c30d9a",
+  "rank": 19000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "762ec4b739764347b6b2af84e2077608",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.762ec4b739764347b6b2af84e2077608.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
+  "title": "Minimal polynomial and arithmetic at a specified algebraic root",
+  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+}

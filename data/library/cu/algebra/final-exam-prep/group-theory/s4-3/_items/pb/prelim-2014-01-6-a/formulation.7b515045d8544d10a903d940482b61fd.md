@@ -1,0 +1,1 @@
+Fix $n\ge1$, put $I=\{1,\ldots,n\}$, and let $G\le S_n$. Define $a\sim b$ on $I$ if $a=b$ or the transposition $(a\,b)$ lies in $G$. Prove that this is an equivalence relation. If the natural action of $G$ on $I$ is transitive, show that all equivalence classes have the same size.

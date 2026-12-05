@@ -10,4 +10,4 @@ $$
 
 For instance, under $\sigma\tau$ the orbit is $2\mapsto5\mapsto3\mapsto4\mapsto2$, while $1$ is fixed. Since $\tau^2=1$, the last answer equals $\sigma$.
 
-**Uses** · @[cycle notation]cu:algebra:final-exam-prep:s1-3:df:permutations · @[disjoint cycles and their orders]cu:algebra:final-exam-prep:s1-3:th:cycle-decomposition
+**Uses** · @[cycle notation]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations · @[disjoint cycles and their orders]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition

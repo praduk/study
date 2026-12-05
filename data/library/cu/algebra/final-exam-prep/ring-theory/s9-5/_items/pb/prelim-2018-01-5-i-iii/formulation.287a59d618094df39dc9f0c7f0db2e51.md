@@ -1,0 +1,1 @@
+Let $p$ be prime, $t$ an indeterminate, $F=\F_p(t)$, and $g(x)=x^p-x+t$. (i) Show $g$ is separable over $F$. (ii) If $\alpha$ is a root, prove $\alpha+1$ is a root and deduce that the roots are precisely $\alpha+b$ for $b\in\F_p$. (iii) Show that $g$ has no root in $F$.
