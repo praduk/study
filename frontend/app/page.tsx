@@ -30,7 +30,7 @@ import { useIsMobile } from '@/hooks/use-mobile';
 import { api, batchLibraryWrites, setCsrfToken } from '@/lib/api';
 import { folderPathIds, libraryPathForEntry, resolveLibraryPath, tagFromLibraryPath } from '@/lib/library-path';
 import { acceptLibraryDrag, LIBRARY_DRAG_TYPE } from '@/lib/library-drag';
-import { hydrateReaderLibrary, entryReviewStatus, proofReviewAvailable, updateBootstrapEntryReview, updateBootstrapFolder } from '@/lib/library-tree';
+import { applySavedEntry, hydrateReaderLibrary, entryReviewStatus, proofReviewAvailable, updateBootstrapEntryReview, updateBootstrapFolder } from '@/lib/library-tree';
 import { configureMathJax } from '@/lib/mathjax';
 import { readingVariantSelection } from '@/lib/reference-navigation';
 import type { Bootstrap, ReaderLibraryPayload, EntryDetail, EntryKind, EntrySummary, Folder, FolderNode, ReviewStats, StartupPayload } from '@/lib/types';
@@ -270,7 +270,7 @@ function LoginScreen({ onLogin }: { onLogin: () => Promise<void> }) {
   return <main className="login-screen"><form className="login-card" onSubmit={submit}><span className="brand-mark large"><Sigma /></span><h1>Study</h1><p>Your mathematical library is password protected.</p><label className="field-label" htmlFor="study-password">Password<Input id="study-password" type="password" value={password} onChange={(event) => setPassword(event.target.value)} /></label>{error && <div className="form-error">{error}</div>}<Button type="submit" disabled={busy || !password}><LogIn /> {busy ? 'Opening…' : 'Open library'}</Button></form></main>;
 }
 
-function ReadingPane({ entry, folders, onReviewToggle, onProofReviewToggle, canEdit, inactive, previousEntry, nextEntry, selectedVariantId, onSelectVariant, onEdit, onDelete, onOpenEntry, onNavigate }: { entry: EntryDetail | null; folders: Folder[]; onReviewToggle: (id: string, enabled: boolean) => void; onProofReviewToggle: (id: string, enabled: boolean) => void; canEdit: boolean; inactive: boolean; previousEntry: EntrySummary | null; nextEntry: EntrySummary | null; selectedVariantId: string | null; onSelectVariant: (variantId: string) => void; onEdit: () => void; onDelete: () => void; onOpenEntry: (entryId: string, variantId?: string) => void; onNavigate: (entry: EntrySummary) => void }) {
+function ReadingPane({ entry, folders, onReviewToggle, onProofReviewToggle, canEdit, editing, inactive, previousEntry, nextEntry, selectedVariantId, onSelectVariant, onEdit, onDelete, onOpenEntry, onNavigate }: { entry: EntryDetail | null; folders: Folder[]; onReviewToggle: (id: string, enabled: boolean) => void; onProofReviewToggle: (id: string, enabled: boolean) => void; canEdit: boolean; editing: boolean; inactive: boolean; previousEntry: EntrySummary | null; nextEntry: EntrySummary | null; selectedVariantId: string | null; onSelectVariant: (variantId: string) => void; onEdit: () => void; onDelete: () => void; onOpenEntry: (entryId: string, variantId?: string) => void; onNavigate: (entry: EntrySummary) => void }) {
   if (!entry) return <article className="reading-pane empty-library" inert={inactive || undefined} tabIndex={-1}><div><span className="brand-mark large"><Library /></span><h1>Your study library</h1><p>Select an entry, or create one in a folder. Content is stored as ordinary Markdown under <code>data/</code>.</p></div></article>;
   const target = readingVariantSelection(entry, selectedVariantId);
   const hasProofReview = proofReviewAvailable(entry);
@@ -296,7 +296,7 @@ function ReadingPane({ entry, folders, onReviewToggle, onProofReviewToggle, canE
         <MathMarkdown content={item.content || ''} folderId={entry.folder_id} onOpenEntry={onOpenEntry} />
       </DeferredDetails>;
     })}</section>}
-    <LinkedItems entryId={entry.id} onOpenEntry={onOpenEntry} />
+    <LinkedItems entryId={entry.id} editing={editing} onOpenEntry={onOpenEntry} />
     <nav className="reading-sequence-nav" aria-label="Adjacent entries in authored order">
       <Button variant="outline" disabled={!previousEntry} onClick={() => previousEntry && onNavigate(previousEntry)}><ChevronLeft /><span><small>Previous</small><strong>{previousEntry?.title || 'Start of library'}</strong></span></Button>
       <Button variant="outline" disabled={!nextEntry} onClick={() => nextEntry && onNavigate(nextEntry)}><span><small>Next</small><strong>{nextEntry?.title || 'End of library'}</strong></span><ChevronRight /></Button>
@@ -316,9 +316,10 @@ export default function Home() {
   const dataRef = useRef<Bootstrap | null>(null);
   const selectedEntryRef = useRef<string | null>(null);
   const pendingReviewPreferencesRef = useRef<Set<string>>(new Set());
+  const reviewStatsRequest = useRef(0);
   const movePendingRef = useRef(false);
   const locationInitialized = useRef(false);
-  const startupEntryId = useRef<string | null>(null);
+  const prefetchedEntryId = useRef<string | null>(null);
   const editorOpenRef = useRef(false);
   const pendingPopstate = useRef(false);
   const mobileLibraryTriggerRef = useRef<HTMLButtonElement>(null);
@@ -360,7 +361,7 @@ export default function Home() {
       ? resolution.canonicalPath
       : libraryPathForEntry(target);
     if (initialEntry?.id === target.id) {
-      startupEntryId.current = target.id;
+      prefetchedEntryId.current = target.id;
       setEntry(initialEntry);
     } else {
       setEntry((current) => current?.id === target.id ? current : null);
@@ -394,6 +395,25 @@ export default function Home() {
     dataRef.current = next;
     configureMathJax(next.macros);
     setData(next);
+  }, []);
+
+  const refreshReviewStats = useCallback(async () => {
+    const previous = dataRef.current?.review;
+    if (!previous) return;
+    const request = ++reviewStatsRequest.current;
+    try {
+      const review = await api<ReviewStats>('/api/review/stats');
+      const current = dataRef.current;
+      if (request !== reviewStatsRequest.current || current?.review !== previous
+        || pendingReviewPreferencesRef.current.size) return;
+      const next = { ...current, review };
+      dataRef.current = next;
+      setData(next);
+    } catch (reason) {
+      if (request === reviewStatsRequest.current && dataRef.current?.review === previous) {
+        setError((reason as Error).message);
+      }
+    }
   }, []);
 
   const load = useCallback(async () => {
@@ -465,8 +485,8 @@ export default function Home() {
   }, [data, selectedEntryId, selectedVariantId, writeEntryPath]);
   useEffect(() => {
     if (!selectedEntryId || !session.authenticated || !librarySynchronized) return;
-    const entryWasLoaded = startupEntryId.current === selectedEntryId;
-    startupEntryId.current = null;
+    const entryWasLoaded = prefetchedEntryId.current === selectedEntryId;
+    prefetchedEntryId.current = null;
     if (entryWasLoaded) return;
     const controller = new AbortController();
     api<EntryDetail>(`/api/entries/${selectedEntryId}`, { signal: controller.signal })
@@ -578,7 +598,7 @@ export default function Home() {
       setSelectedFolderId(nextFolderId);
       setSelectedVariantId(null);
       setEntry(nextEntry);
-      startupEntryId.current = nextEntryId;
+      prefetchedEntryId.current = nextEntryId;
       setLocationError('');
       setLibrarySynchronized(true);
     } catch (reason) {
@@ -746,7 +766,34 @@ export default function Home() {
     setNotice(`${target.type === 'folder' ? 'Folder' : 'Entry'} deleted.`);
   };
   const beginCreateEntry = useCallback((folderId: string, index: number | null, kind: EntryKind = 'df') => { if (isMobile || !librarySynchronized || pendingReviewPreferencesRef.current.size) return; setSelectedFolderId(folderId); setCreateKind(kind); setCreateIndex(index); setCreateEntry(true); setEditorOpen(true); }, [isMobile, librarySynchronized]);
-  const handleSaved = async (saved: EntryDetail) => { const existed = Boolean(dataRef.current?.entries.some((item) => item.id === saved.id)); const savedVariantIds = new Set([...saved.formulations, ...saved.supplements].map((item) => item.id)); const nextVariantId = existed && selectedVariantId && savedVariantIds.has(selectedVariantId) ? selectedVariantId : null; writeEntryPath(saved, nextVariantId, existed ? 'replace' : 'push'); setSelectedEntryId(saved.id); setSelectedFolderId(saved.folder_id); setSelectedVariantId(nextVariantId); setEntry(saved); setExpanded((current) => { const next = new Set(current); folderPathIds(saved.folder_id, dataRef.current?.folders || []).forEach((id) => next.add(id)); return next; }); setLocationError(''); await load(); setNotice('Saved.'); };
+  const handleSaved = async (saved: EntryDetail, variantId = selectedVariantId, notice = 'Saved.') => {
+    const snapshot = dataRef.current;
+    const previous = snapshot?.entries.find((item) => item.id === saved.id);
+    const variants = [...saved.formulations, ...saved.supplements];
+    const nextVariantId = variantId && variants.some((variant) => variant.id === variantId) ? variantId : null;
+    writeEntryPath(saved, nextVariantId, previous ? 'replace' : 'push');
+    if (saved.id !== selectedEntryId) prefetchedEntryId.current = saved.id;
+    setSelectedEntryId(saved.id);
+    setSelectedFolderId(saved.folder_id);
+    setSelectedVariantId(nextVariantId);
+    setEntry(saved);
+    setLocationError('');
+    if (snapshot && previous && previous.folder_id === saved.folder_id && previous.order === saved.order) {
+      const next = applySavedEntry(snapshot, saved);
+      dataRef.current = next;
+      setData(next);
+      if (previous.review_modes.join() !== saved.review_modes.join()
+        || previous.review_enabled !== saved.review_enabled
+        || (previous.proof_review_enabled !== false) !== (saved.proof_review_enabled !== false)) {
+        void refreshReviewStats();
+      }
+    } else {
+      // Inserting or moving an entry can also renumber its siblings.
+      setExpanded((current) => new Set([...current, ...folderPathIds(saved.folder_id, snapshot?.folders || [])]));
+      await load();
+    }
+    setNotice(notice);
+  };
   const logout = async () => { await api('/api/logout', { method: 'POST' }); setCsrfToken(null); setSession({ loading: false, authenticated: false, authRequired: true }); dataRef.current = null; locationInitialized.current = false; setData(null); setEntry(null); setSelectedEntryId(null); };
 
   const toggleFolder = useCallback((id: string) => setExpanded((current) => {
@@ -767,8 +814,8 @@ export default function Home() {
 
   if (session.loading) return <div className="app-loading"><LoaderCircle className="spin" /><span>Opening Study…</span></div>;
   if (!session.authenticated && session.authRequired) return <LoginScreen onLogin={start} />;
-  if (mode === 'review' && data) return <Suspense fallback={<div className="app-loading"><LoaderCircle className="spin" /><span>Opening review…</span></div>}><ReviewView initialDue={data.review.due} isMobile={isMobile} onExit={() => { setMode('library'); void load(); }} /></Suspense>;
-  if (mode === 'calendar') return <Suspense fallback={<div className="app-loading"><LoaderCircle className="spin" /><span>Opening calendar…</span></div>}><ReviewCalendar onExit={() => { setMode('library'); void load(); }} /></Suspense>;
+  if (mode === 'review' && data) return <Suspense fallback={<div className="app-loading"><LoaderCircle className="spin" /><span>Opening review…</span></div>}><ReviewView initialDue={data.review.due} isMobile={isMobile} onExit={() => { setMode('library'); void refreshReviewStats(); }} /></Suspense>;
+  if (mode === 'calendar') return <Suspense fallback={<div className="app-loading"><LoaderCircle className="spin" /><span>Opening calendar…</span></div>}><ReviewCalendar onExit={() => { setMode('library'); void refreshReviewStats(); }} /></Suspense>;
 
   const resizeLibrary = (width: number) => setLibraryWidth(width);
   const selectedFolder = data?.folders.find((folder) => folder.id === selectedFolderId) || null;
@@ -783,9 +830,9 @@ export default function Home() {
     <div className="top-actions"><Button variant="ghost" size="icon" aria-label="Edit global LaTeX macros" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => setMacrosOpen(true)}><Braces /></Button>{data?.capabilities.pdf_export && <Button variant="ghost" size="icon" aria-label="Export PDF" onClick={() => setExportOpen(true)}><Download /></Button>}<Button variant="ghost" size="icon" aria-label="Toggle dark mode" onClick={toggleTheme}>{dark ? <Sun /> : <Moon />}</Button><Button variant="outline" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => setGitOpen(true)}><GitBranch /> Git</Button><Button variant="outline" className="calendar-button" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => setMode('calendar')}><CalendarDays /> Calendar</Button><Button className="review-button" disabled={!librarySynchronized || reviewPreferencePending} aria-label={`Start review, ${data?.review.due || 0} due`} onClick={() => setMode('review')}><BookOpen /><span className="review-label">Review</span><span className="review-count-badge">{data?.review.due || 0}</span></Button>{session.authRequired && <Button variant="ghost" size="icon" aria-label="Log out" onClick={() => void logout()}><LogOut /></Button>}</div></header>
     <aside id="study-library-sidebar" className={`library-sidebar ${mobileLibrary ? 'mobile-open' : ''}`} role={isMobile && mobileLibrary ? 'dialog' : 'complementary'} aria-label="Study library" aria-modal={isMobile && mobileLibrary ? true : undefined} aria-hidden={isMobile && !mobileLibrary ? true : undefined}><div className="sidebar-heading"><span>Library</span><Button ref={mobileLibraryCloseRef} className="mobile-close" variant="ghost" size="icon-sm" aria-label="Close library" onClick={() => { setMobileLibrary(false); window.requestAnimationFrame(() => mobileLibraryTriggerRef.current?.focus()); }}><X /></Button></div><div className="mobile-sidebar-actions"><Button disabled={!librarySynchronized || reviewPreferencePending} onClick={() => { setMobileLibrary(false); setMode('review'); }}><BookOpen /> Review <span className="review-count-badge">{data?.review.due || 0}</span></Button><Button variant="outline" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => { setMobileLibrary(false); setMode('calendar'); }}><CalendarDays /> Calendar</Button><Button variant="outline" onClick={toggleTheme}>{dark ? <Sun /> : <Moon />} {dark ? 'Light mode' : 'Dark mode'}</Button>{session.authRequired && <Button variant="outline" onClick={() => void logout()}><LogOut /> Log out</Button>}</div>{data && <LibraryTree {...treeProps} />}<div className="sidebar-create desktop-write"><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => void addFolder(null)}><FolderPlus /> Top-level</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={() => void addFolder(selectedFolderId)}><FolderInput /> Subfolder</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={() => selectedFolderId && beginCreateEntry(selectedFolderId, null)}><FilePlus2 /> Entry</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={() => setMoveFolderOpen(true)}><FolderTree /> Move</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={renameFolder}><FolderPen /> Rename</Button><Button size="sm" variant="destructive" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={beginDeleteFolder}><Trash2 /> Delete</Button></div></aside>
     {libraryOpen && <LibraryResizeHandle value={libraryWidth} onChange={resizeLibrary} />}
-    <ReadingPane entry={entry ? { ...entry, review_enabled: selectedEntrySummary?.review_enabled ?? entry.review_enabled, proof_review_enabled: selectedEntrySummary?.proof_review_enabled ?? entry.proof_review_enabled } : null} onReviewToggle={toggleEntryReview} onProofReviewToggle={toggleProofReview} folders={data?.folders || []} canEdit={librarySynchronized && !reviewPreferencePending} inactive={isMobile && mobileLibrary} previousEntry={previousEntry} nextEntry={nextEntry} selectedVariantId={selectedVariantId} onSelectVariant={chooseVariant} onEdit={() => { setCreateEntry(false); setCreateIndex(null); setEditorOpen(true); }} onDelete={() => entry && setDeleteTarget({ type: 'entry', id: entry.id, title: entry.title, canonicalTag: entry.canonical_tag })} onOpenEntry={openEntryReference} onNavigate={(target) => chooseEntry(target.id, target.folder_id)} />
+    <ReadingPane entry={entry ? { ...entry, review_enabled: selectedEntrySummary?.review_enabled ?? entry.review_enabled, proof_review_enabled: selectedEntrySummary?.proof_review_enabled ?? entry.proof_review_enabled } : null} onReviewToggle={toggleEntryReview} onProofReviewToggle={toggleProofReview} folders={data?.folders || []} canEdit={librarySynchronized && !reviewPreferencePending} editing={editorOpen} inactive={isMobile && mobileLibrary} previousEntry={previousEntry} nextEntry={nextEntry} selectedVariantId={selectedVariantId} onSelectVariant={chooseVariant} onEdit={() => { setCreateEntry(false); setCreateIndex(null); setEditorOpen(true); }} onDelete={() => entry && setDeleteTarget({ type: 'entry', id: entry.id, title: entry.title, canonicalTag: entry.canonical_tag })} onOpenEntry={openEntryReference} onNavigate={(target) => chooseEntry(target.id, target.folder_id)} />
     {notice && <button className="toast-notice" onClick={() => setNotice('')}>{notice}</button>}{pullReloadError ? <button className="toast-error" onClick={() => window.location.reload()}>{pullReloadError} Reload Study.</button> : locationError ? <button className="toast-error" onClick={() => setLocationError('')}>{locationError}</button> : error && <button className="toast-error" onClick={() => setError('')}>{error}</button>}
-    {editorOpen && <Suspense fallback={<output className="dialog-loading"><LoaderCircle className="spin" /><span>Opening editor…</span></output>}><EditorDialog open entry={createEntry ? null : entry} folderId={selectedFolderId} initialKind={createKind} insertIndex={createIndex} dark={dark} onClose={() => { setEditorOpen(false); setCreateEntry(false); setCreateIndex(null); }} onSaved={handleSaved} /></Suspense>}
+    {editorOpen && <Suspense fallback={<output className="dialog-loading"><LoaderCircle className="spin" /><span>Opening editor…</span></output>}><EditorDialog open entry={createEntry ? null : entry} initialVariantId={selectedVariantId} folderId={selectedFolderId} initialKind={createKind} insertIndex={createIndex} dark={dark} onClose={() => { setEditorOpen(false); setCreateEntry(false); setCreateIndex(null); }} onSaved={handleSaved} /></Suspense>}
     <DeleteItemDialog target={deleteTarget} onClose={() => setDeleteTarget(null)} onDelete={deleteItem} />
     {data && <MoveFolderDialog open={moveFolderOpen} folder={selectedFolder} folders={data.folders} tree={data.tree} onClose={() => setMoveFolderOpen(false)} onMove={async (destinationId, index) => {
       if (!selectedFolderId) return false;

@@ -4,7 +4,7 @@ import re
 import unicodedata
 import uuid
 from bisect import bisect_left
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from functools import lru_cache
 from typing import Any
@@ -163,6 +163,9 @@ class LibrarySearchIndex:
         self.target_documents: dict[str, TargetDocument] = {}
         scope_buckets: dict[tuple[str, str], list[str]] = defaultdict(list)
         canonical_buckets: dict[str, list[str]] = defaultdict(list)
+        old_variant_counts = Counter(
+            target.entry_id for target in previous.targets.values()
+        ) if previous else {}
 
         entries = sorted(
             library["entries"],
@@ -206,6 +209,9 @@ class LibrarySearchIndex:
                 )
                 variants.append((supplement, local_reference, canonical, "supplement"))
 
+            # A missing variant also changes entry-wide text. Comparing only
+            # surviving targets would keep deleted solutions searchable.
+            entry_unchanged = old_variant_counts.get(entry["id"]) == len(variants)
             for variant_order, (variant, local_reference, canonical, target_type) in enumerate(
                 variants
             ):
@@ -235,9 +241,15 @@ class LibrarySearchIndex:
                     main_content=main_content,
                     authored_order=entry_order * 1000 + variant_order,
                 )
-                self.targets[target.key] = target
                 scope_buckets[(target.folder_id, target.local_reference)].append(target.key)
                 canonical_buckets[target.canonical_tag].append(target.key)
+                old = previous.target_documents.get(target.key) if previous else None
+                if old is not None and old.target == target:
+                    self.targets[target.key] = old.target
+                    self.target_documents[target.key] = old
+                    continue
+                entry_unchanged = False
+                self.targets[target.key] = target
                 target_metadata = normalize_search_text(
                     f"{target.title} {target.raw_tag} {target.local_reference} "
                     f"{target.canonical_tag} {target.header} {target.label}"
@@ -251,6 +263,9 @@ class LibrarySearchIndex:
                     normalized_canonical_tag=normalize_search_text(target.canonical_tag),
                 )
 
+            if entry_unchanged and previous is not None:
+                self.entry_documents[entry["id"]] = previous.entry_documents[entry["id"]]
+                continue
             metadata = normalize_search_text(
                 " ".join(
                     (
@@ -491,8 +506,8 @@ class LibrarySearchIndex:
             # rename/replacement would tokenize at least as much as all new text.
             if changed_text_size >= sum(map(len, documents.values())):
                 return LibrarySearchIndex._build_postings(documents)
-            # Only posting membership is reusable. All metadata, scope buckets,
-            # incoming links and query caches belong to the new snapshot above.
+            # All scope buckets, incoming links and query caches belong to the
+            # new snapshot above.
             # Copy the mapping and replace changed immutable sets; never mutate
             # a posting set still used by a reader of the previous snapshot.
             postings = previous_postings.copy()

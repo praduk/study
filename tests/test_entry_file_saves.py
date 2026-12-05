@@ -346,7 +346,7 @@ def test_direct_edit_during_entry_save_cannot_be_attached_to_a_stale_cache(
     store, entry, other = entry_library
     content, metadata = _paths(store, entry)
     other_content, other_metadata = _paths(store, other)
-    refresh = store._refresh_v2_entry_cache
+    refresh = store._refresh_v2_file_cache
     invalidated = False
     store.search("Original")
 
@@ -364,7 +364,7 @@ def test_direct_edit_during_entry_save_cannot_be_attached_to_a_stale_cache(
         refresh(*args)
         invalidated = store._library_cache is None
 
-    monkeypatch.setattr(store, "_refresh_v2_entry_cache", edit_before_cache_refresh)
+    monkeypatch.setattr(store, "_refresh_v2_file_cache", edit_before_cache_refresh)
 
     def save():
         if operation == "review":
@@ -406,3 +406,148 @@ def test_valid_uppercase_markdown_variant_remains_editable(entry_library):
     assert LibraryStore(store.data_dir).get_entry(entry["id"])["formulations"][0]["content"] == (
         "Uppercase saved\n"
     )
+
+
+def test_variant_changes_only_touch_one_entry_and_preserve_main_and_index(entry_library, monkeypatch):
+    store, entry, other = entry_library
+    entry = store.update_entry(entry["id"], {"kind": "pb"})
+    neighbor = store._entry(store._library_cache, other["id"])
+    other_content, other_metadata = _paths(store, other)
+    signatures = [store._file_signature(path) for path in (other_content, other_metadata)]
+    store.search("Original")
+
+    def forbid_library_copy(*args, **kwargs):
+        pytest.fail("a single variant edit must not reparse or copy the full library")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(store, "_read_v2", forbid_library_copy)
+        patch.setattr(store, "_write", forbid_library_copy)
+        patch.setattr(store, "_v2_tree_signatures", forbid_library_copy)
+        first = store.add_supplement(entry["id"], {"kind": "sl", "label": "First", "content": "First"})
+        second = store.add_supplement(entry["id"], {
+            "kind": "sl", "label": "Second", "subtag": "second", "content": "Second",
+        })
+        alternate_id = second["supplements"][1]["id"]
+        promoted = store.update_variant(entry["id"], alternate_id, {"main": True, "content": "Promoted"})
+        assert store._search_index is None
+        assert store._entry(store._library_cache, other["id"]) is neighbor
+        assert [store._file_signature(path) for path in (other_content, other_metadata)] == signatures
+        assert promoted["review_modes"] == ["solve"]
+        assert promoted["supplements"][0]["id"] == first["supplements"][0]["id"]
+        assert promoted["supplements"][0]["subtag"] == "standard"
+        assert promoted["supplements"][1]["canonical_tag"].endswith(":sl")
+        assert promoted["supplements"][1]["content"] == "Promoted\n"
+        assert store.update_variant(entry["id"], alternate_id, {"main": True, "content": "Promoted"}) == promoted
+        promoted["supplements"].clear()
+    reopened = LibraryStore(store.data_dir)
+    assert len(reopened.get_entry(entry["id"])["supplements"]) == 2
+    assert reopened.search("Promoted")[0]["id"] == entry["id"]
+
+
+def test_new_variant_cannot_reuse_a_neighbor_id(entry_library, monkeypatch):
+    store, entry, other = entry_library
+    from uuid import UUID
+
+    before = _authored_bytes(store)
+    reused = UUID(hex=other["formulations"][0]["id"])
+    monkeypatch.setattr(store_module.uuid, "uuid4", lambda: reused)
+    with pytest.raises(StoreError, match="duplicate record id"):
+        store.add_formulation(entry["id"], {"label": "Alt", "subtag": "alt"})
+    assert _authored_bytes(store) == before
+
+
+@pytest.mark.parametrize("interrupt", [False, True])
+def test_failed_addition_recovers_original_entry_and_removes_new_markdown(entry_library, monkeypatch, interrupt):
+    store, entry, _ = entry_library
+    before = _authored_bytes(store)
+    journal = store.runtime_dir / V2_ENTRY_WRITE_JOURNAL
+    original_write = store_module._atomic_json
+
+    def fail_commit(path, value):
+        if path == journal and value.get("state") == "committed":
+            raise OSError("injected commit failure")
+        original_write(path, value)
+
+    def interrupted_recovery(*args):
+        raise KeyboardInterrupt("stopped before rollback")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(store_module, "_atomic_json", fail_commit)
+        if interrupt:
+            patch.setattr(store, "_restore_v2_entry_files", interrupted_recovery)
+        with pytest.raises(KeyboardInterrupt if interrupt else OSError):
+            store.add_formulation(entry["id"], {"label": "Alt", "subtag": "alt", "content": "New"})
+    assert journal.exists() == interrupt
+    reopened = LibraryStore(store.data_dir)
+    assert reopened.get_entry(entry["id"]) == entry
+    assert _authored_bytes(store) == before
+    assert not journal.exists()
+
+
+@pytest.mark.parametrize("register_new_file", [False, True])
+def test_variant_creation_preserves_direct_metadata_edit(entry_library, monkeypatch, register_new_file):
+    store, entry, _ = entry_library
+    _, sidecar = _paths(store, entry)
+    validate = store_module.validate_library
+
+    def concurrent_edit(library, *args):
+        validate(library, *args)
+        metadata = json.loads(sidecar.read_text())
+        metadata["title"] = "Concurrent edit"
+        if register_new_file:
+            new_variant = library["entries"][0]["formulations"][-1]
+            metadata["formulations"].append({**new_variant, "file": Path(new_variant["file"]).name})
+        sidecar.write_text(json.dumps(metadata))
+
+    with monkeypatch.context() as patch:
+        patch.setattr(store_module, "validate_library", concurrent_edit)
+        with pytest.raises(StoreError, match="metadata changed"):
+            store.add_formulation(entry["id"], {"label": "Alt", "subtag": "alt", "content": "New"})
+    reopened = LibraryStore(store.data_dir).get_entry(entry["id"])
+    assert reopened["title"] == "Concurrent edit"
+    assert len(reopened["formulations"]) == (2 if register_new_file else 1)
+
+
+def test_failed_variant_edit_keeps_concurrent_body_change(entry_library, monkeypatch):
+    store, entry, _ = entry_library
+    content, sidecar = _paths(store, entry)
+    old_sidecar = sidecar.read_bytes()
+    validate = store_module.validate_library
+
+    def concurrent_edit(library, *args):
+        validate(library, *args)
+        content.write_text("Saved outside Study\n")
+        raise StoreError("interrupted edit")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(store_module, "validate_library", concurrent_edit)
+        with pytest.raises(StoreError, match="interrupted edit"):
+            store.update_variant(
+                entry["id"], entry["formulations"][0]["id"],
+                {"label": "Updated", "content": "Inside Study"},
+            )
+    assert content.read_text() == "Saved outside Study\n"
+    assert sidecar.read_bytes() == old_sidecar
+
+
+def test_failed_v1_variant_metadata_write_rolls_back_markdown(tmp_path, monkeypatch):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "library.json").write_text('{"version":1,"folders":[],"entries":[]}')
+    store = LibraryStore(data)
+    folder = store.create_folder("Algebra", "algebra", None)
+    entry = store.create_entry(folder["id"], "pb", "Trial", "trial", "", "Statement")
+    solution = {"kind": "sl", "label": "Solution", "content": "First"}
+    bodies = {path: path.read_bytes() for path in store.content_dir.rglob("*.md")}
+
+    def fail_write(*args):
+        raise StoreError("aggregate write failed")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(store, "_write", fail_write)
+        with pytest.raises(StoreError, match="aggregate write failed"):
+            store.add_supplement(entry["id"], solution)
+        with pytest.raises(StoreError, match="aggregate write failed"):
+            store.write_variant_content(entry["id"], entry["formulations"][0]["id"], "Changed")
+    assert {path: path.read_bytes() for path in store.content_dir.rglob("*.md")} == bodies
+    assert LibraryStore(data).get_entry(entry["id"]) == entry

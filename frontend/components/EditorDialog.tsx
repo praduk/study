@@ -24,6 +24,7 @@ const KINDS: { value: EntryKind; label: string }[] = [
   { value: 'ax', label: 'Axiom' }, { value: 'df', label: 'Definition' }, { value: 'rk', label: 'Remark' },
   { value: 'th', label: 'Theorem' }, { value: 'pb', label: 'Problem' },
 ];
+const EDITOR_SETUP = { lineNumbers: true, foldGutter: true, autocompletion: true };
 
 editorVimCommands.forEach(({ name, prefix, run }) => Vim.defineEx(name, prefix, run));
 
@@ -32,19 +33,23 @@ interface Props {
   entry: EntryDetail | null;
   folderId: string | null;
   initialKind?: EntryKind;
+  initialVariantId?: string | null;
   insertIndex?: number | null;
   dark: boolean;
   onClose: () => void;
-  onSaved: (entry: EntryDetail) => void;
+  onSaved: (entry: EntryDetail, variantId?: string | null, notice?: string) => void | Promise<void>;
 }
 
-function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insertIndex = null, dark, onClose, onSaved }: Props) {
+function EditorDialogSession({ open, entry, folderId, initialKind = 'df', initialVariantId, insertIndex = null, dark, onClose, onSaved }: Props) {
   const [working, setWorking] = useState<EntryDetail | null>(entry);
   const [title, setTitle] = useState(entry?.title || '');
   const [tag, setTag] = useState(entry?.tag || '');
   const [kind, setKind] = useState<EntryKind>(entry?.kind || initialKind);
   const [header, setHeader] = useState(entry?.header || '');
-  const [activeId, setActiveId] = useState(entry ? (entry.formulations.find((item) => item.main)?.id || entry.formulations[0]?.id) : 'new');
+  const [activeId, setActiveId] = useState(() => entry
+    ? [...entry.formulations, ...entry.supplements].find((item) => item.id === initialVariantId)?.id
+      || entry.formulations.find((item) => item.main)?.id || entry.formulations[0].id
+    : 'new');
   const [drafts, setDrafts] = useState<Record<string, string>>(() => {
     if (!entry) return { new: '' };
     return Object.fromEntries([...entry.formulations, ...entry.supplements].map((item) => [item.id, item.content || '']));
@@ -72,6 +77,9 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
   const variants = useMemo(() => working ? [...working.formulations, ...working.supplements] : [], [working]);
   const active = variants.find((variant) => variant.id === activeId);
   const currentContent = drafts[activeId] || '';
+  const changeContent = useCallback((value: string) => {
+    setDrafts((current) => ({ ...current, [activeId]: value }));
+  }, [activeId]);
   const hasMainProof = kind === 'th' && working?.supplements.some((item) => item.kind === 'pf' && item.main);
   const hasMainSolution = kind === 'pb' && working?.supplements.some((item) => item.kind === 'sl' && item.main);
   const reviewPolicy = kind === 'th'
@@ -174,7 +182,7 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
         setTag(created.tag);
         setHeader(created.header);
         setActiveId(createdActiveId);
-        onSaved(created);
+        await onSaved(created);
         if (closeAfter) onClose();
         return;
       }
@@ -193,7 +201,7 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
         setDrafts(Object.fromEntries([...refreshed.formulations, ...refreshed.supplements].map(
           (item) => [item.id, item.content || ''],
         )));
-        onSaved(refreshed);
+        await onSaved(refreshed, activeId);
       }
       if (closeAfter) onClose();
     } catch (reason) {
@@ -205,7 +213,7 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
       savingRef.current = false;
       setSaving(false);
     }
-  }, [drafts, folderId, header, insertIndex, kind, onClose, onSaved, tag, title, working]);
+  }, [activeId, drafts, folderId, header, insertIndex, kind, onClose, onSaved, tag, title, working]);
 
   useEffect(() => {
     if (!open) return;
@@ -216,21 +224,53 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
     });
   }, [onClose, open, save]);
 
+  const changeVariant = async (change: () => Promise<{ updated: EntryDetail; nextId: string; notice: string }>) => {
+    if (!working || savingRef.current || uploadsRef.current) return;
+    savingRef.current = true;
+    setSaving(true);
+    setError('');
+    try {
+      const { updated, nextId, notice } = await change();
+      // A second editor may have changed other fields before this mutation.
+      // Adopt its saved values wherever this editor has no outstanding draft.
+      const retryAll = retryAllRef.current;
+      if (!retryAll) {
+        if (title === working.title) setTitle(updated.title);
+        if (tag === working.tag) setTag(updated.tag);
+        if (kind === working.kind) setKind(updated.kind);
+        if (header === working.header) setHeader(updated.header);
+      }
+      const previous = new Map([...working.formulations, ...working.supplements].map(
+        (variant) => [variant.id, variant.content ?? ''],
+      ));
+      setDrafts((current) => Object.fromEntries([...updated.formulations, ...updated.supplements].map((variant) => {
+        const draft = current[variant.id];
+        const dirty = draft !== undefined && (retryAll || draft !== previous.get(variant.id));
+        return [variant.id, dirty ? draft : variant.content ?? ''];
+      })));
+      setWorking(updated);
+      setActiveId(nextId);
+      await onSaved(updated, nextId, notice);
+    } catch (reason) {
+      setError((reason as Error).message);
+    } finally {
+      savingRef.current = false;
+      setSaving(false);
+    }
+  };
+
   const addFormulation = async () => {
     if (!working || savingRef.current) return;
     const label = window.prompt('Alternative formulation label (for example, Category-theoretic)');
     if (!label) return;
     const subtag = window.prompt('Unique subtag (for example, category)');
     if (!subtag) return;
-    try {
+    await changeVariant(async () => {
       const updated = await api<EntryDetail>(`/api/entries/${working.id}/formulations`, {
         method: 'POST', body: JSON.stringify({ label, subtag, content: '', main: false }),
       });
-      const added = updated.formulations.at(-1)!;
-      setWorking(updated);
-      setDrafts((current) => ({ ...current, [added.id]: '' }));
-      setActiveId(added.id);
-    } catch (reason) { setError((reason as Error).message); }
+      return { updated, nextId: updated.formulations.at(-1)!.id, notice: 'Formulation added.' };
+    });
   };
 
   const addSupplement = async () => {
@@ -241,25 +281,39 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
     const hasOne = working.supplements.some((item) => item.kind === supplementKind);
     const subtag = hasOne ? window.prompt('Alternative subtag') : null;
     if (hasOne && !subtag) return;
-    try {
+    await changeVariant(async () => {
       const updated = await api<EntryDetail>(`/api/entries/${working.id}/supplements`, {
         method: 'POST', body: JSON.stringify({ kind: supplementKind, label, subtag, content: '', main: !hasOne }),
       });
-      const added = updated.supplements.at(-1)!;
-      setWorking(updated);
-      setDrafts((current) => ({ ...current, [added.id]: '' }));
-      setActiveId(added.id);
-    } catch (reason) { setError((reason as Error).message); }
+      return { updated, nextId: updated.supplements.at(-1)!.id, notice: supplementKind === 'pf' ? 'Proof added.' : 'Solution added.' };
+    });
   };
 
   const makeMain = async () => {
     if (!working || !active || savingRef.current) return;
-    try {
+    await changeVariant(async () => {
       const updated = await api<EntryDetail>(`/api/entries/${working.id}/variants/${active.id}`, {
         method: 'PATCH', body: JSON.stringify({ main: true }),
       });
-      setWorking(updated);
-    } catch (reason) { setError((reason as Error).message); }
+      return { updated, nextId: active.id, notice: `“${active.label}” is now main.` };
+    });
+  };
+
+  const removeSupplement = async () => {
+    if (!working || !active?.kind || savingRef.current || uploadsRef.current) return;
+    const name = active.kind === 'pf' ? 'proof' : 'solution';
+    const remaining = working.supplements.filter((item) => item.id !== active.id);
+    const main = remaining.find((item) => item.main) || remaining[0];
+    const consequence = !main
+      ? `This removes the ${name} review task, its schedule, pending attempts, and review history.`
+      : active.main ? `“${main.label}” will become the main ${name}.` : '';
+    if (!window.confirm([`Permanently remove the ${name} “${active.label}” from “${working.title}”?`, consequence].filter(Boolean).join('\n\n'))) return;
+    await changeVariant(async () => {
+      const query = new URLSearchParams({ expected_main_id: main?.id ?? '' });
+      const updated = await api<EntryDetail>(`/api/entries/${working.id}/supplements/${active.id}?${query}`, { method: 'DELETE' });
+      const nextId = updated.supplements.find((item) => item.main)?.id || updated.formulations.find((item) => item.main)!.id;
+      return { updated, nextId, notice: active.kind === 'pf' ? 'Proof removed.' : 'Solution removed.' };
+    });
   };
 
   return (
@@ -289,9 +343,10 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
               ))}
             </div>
             <div className="variant-actions">
-              {['ax', 'df', 'th'].includes(working.kind) && <Button size="xs" variant="ghost" disabled={saving} onClick={addFormulation}><Plus /> Formulation</Button>}
-              {['th', 'pb'].includes(working.kind) && <Button size="xs" variant="ghost" disabled={saving} onClick={addSupplement}><Plus /> {working.kind === 'th' ? 'Proof' : 'Solution'}</Button>}
-              {active && !active.main && <Button size="xs" variant="ghost" disabled={saving} onClick={makeMain}>Make main</Button>}
+              {['ax', 'df', 'th'].includes(working.kind) && <Button size="xs" variant="ghost" disabled={saving || uploads > 0} onClick={addFormulation}><Plus /> Formulation</Button>}
+              {['th', 'pb'].includes(working.kind) && <Button size="xs" variant="ghost" disabled={saving || uploads > 0} onClick={addSupplement}><Plus /> {working.kind === 'th' ? 'Proof' : 'Solution'}</Button>}
+              {active && !active.main && <Button size="xs" variant="ghost" disabled={saving || uploads > 0} onClick={makeMain}>Make main</Button>}
+              {active?.kind && <Button size="xs" variant="destructive" disabled={saving || uploads > 0} onClick={removeSupplement}>Remove {active.kind === 'pf' ? 'proof' : 'solution'}</Button>}
             </div>
           </div>
         )}</div>
@@ -310,6 +365,7 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
               <input ref={fileInput} className="visually-hidden" type="file" accept="image/png,image/jpeg,image/webp" onChange={(event) => event.target.files?.[0] && void uploadImage(event.target.files[0])} />
             </div>
             <CodeMirror
+              key={activeId}
               ref={editorRef}
               className="study-markdown-editor"
               value={currentContent}
@@ -318,8 +374,8 @@ function EditorDialogSession({ open, entry, folderId, initialKind = 'df', insert
               height="100%"
               theme={dark ? 'dark' : 'light'}
               extensions={editorExtensions}
-              onChange={(value) => setDrafts((current) => ({ ...current, [activeId]: value }))}
-              basicSetup={{ lineNumbers: true, foldGutter: true, autocompletion: true }}
+              onChange={changeContent}
+              basicSetup={EDITOR_SETUP}
               aria-label="Markdown editor with Vim keybindings"
             />
           </div>

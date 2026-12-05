@@ -1,10 +1,12 @@
 import type {
   Bootstrap,
   BootstrapPayload,
+  EntryDetail,
   EntrySummary,
   Folder,
   FolderNode,
   ReaderLibraryPayload,
+  VariantSummary,
 } from '@/lib/types';
 
 function compareCodePoints(left: string, right: string) {
@@ -109,23 +111,40 @@ export function updateBootstrapEntryReview(
   const current = snapshot.entries.find((entry) => entry.id === id);
   if (!current || (current[preference] !== false) === enabled) return snapshot;
   if (preference === 'proof_review_enabled' && current.kind !== 'th') return snapshot;
-  const updated = { ...current, [preference]: enabled };
-  const entries = snapshot.entries.map((entry) => entry.id === id ? updated : entry);
-  const replaceEntry = (nodes: FolderNode[]): FolderNode[] => {
+  return replaceEntry(snapshot, { ...current, [preference]: enabled });
+}
+
+/** Keep only navigation metadata in the library. Markdown belongs in the open entry. */
+export function applySavedEntry(snapshot: Bootstrap, saved: EntryDetail): Bootstrap {
+  const { id, folder_id, kind, title, tag, order, canonical_tag, review_enabled, review_modes } = saved;
+  const summarize = ({ id, main, subtag, kind }: VariantSummary) => ({ id, main, subtag, kind });
+  return replaceEntry(snapshot, {
+    id, folder_id, kind, title, tag, order, canonical_tag, review_enabled, review_modes,
+    proof_review_enabled: saved.proof_review_enabled,
+    formulations: saved.formulations.filter((variant) => !variant.main).map(summarize),
+    supplements: saved.supplements.map(summarize),
+  });
+}
+
+function replaceEntry(snapshot: Bootstrap, updated: EntrySummary): Bootstrap {
+  const entries = snapshot.entries.map((entry) => entry.id === updated.id ? updated : entry);
+  const replaceInTree = (nodes: FolderNode[]): FolderNode[] => {
     let changed = false;
     const next = nodes.map((node) => {
       if (node.id === updated.folder_id) {
         changed = true;
-        return { ...node, entries: node.entries.map((entry) => entry.id === id ? updated : entry) };
+        const siblings = entries.filter((entry) => entry.folder_id === node.id);
+        siblings.sort((left, right) => compareOrderThenLabel(left, right, left.title, right.title));
+        return { ...node, entries: siblings };
       }
-      const children = replaceEntry(node.children);
+      const children = replaceInTree(node.children);
       if (children === node.children) return node;
       changed = true;
       return { ...node, children };
     });
     return changed ? next : nodes;
   };
-  return { ...snapshot, entries, tree: replaceEntry(snapshot.tree) };
+  return { ...snapshot, entries, tree: replaceInTree(snapshot.tree) };
 }
 
 export function proofReviewAvailable(entry: EntrySummary): boolean {

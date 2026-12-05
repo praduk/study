@@ -16,7 +16,8 @@ request for navigation and the selected entry. Other entry bodies, repository st
 previews, and drawing tools load on demand. MathJax starts when a view needs math. Large static
 scripts and styles support browser caching, conditional requests, and prebuilt Brotli transfers.
 Content-changing actions batch reader refreshes, and move responses omit unused library copies.
-See the [November 2026 performance measurements](docs/performance/2026-11-13.md).
+See the [solution editing benchmarks](docs/performance/2026-12-04.md) and the
+[November 2026 performance measurements](docs/performance/2026-11-13.md).
 
 The interactive app does not copy the whole library for rollback before a multi-file write.
 Individual metadata and Markdown files are still written atomically, but interrupted multi-file
@@ -38,6 +39,9 @@ a full reload. Moves that change the special deep-folder storage layout retain t
 - Axioms (`ax`), definitions (`df`), remarks (`rk`), theorems (`th`), and problems (`pb`).
 - Alternative formulations for axioms, definitions, and theorems, with one main formulation.
 - Proofs (`pf`) for theorems and solutions (`sl`) for problems, including tagged alternatives.
+  To remove one, open **Edit**, select its tab, and choose **Remove proof** or **Remove solution**.
+  Removing the main promotes the first remaining alternative. Removing the last also clears that
+  review task's schedule, pending attempts, and history.
 - GitHub-flavored Markdown in the web reader, local MathJax, global LaTeX macros, and custom
   Markdown headers with a full-width, vertically resizable input. PDF export currently uses portable
   CommonMark.
@@ -388,11 +392,12 @@ authentication tokens. `config.local.toml`, dependencies, and intermediate front
 are ignored. The complete release frontend and its local runtime assets are tracked under
 `study_app/web/`.
 
-The editor saves only changed fields and formulations. In v2, ordinary text, title, and header
-edits atomically replace just the affected entry files, with a small recovery journal under
-`data/runtime/`. Interrupted writes can restore those files without reverting unrelated entries;
-displaced bytes are retained there for inspection. Structural changes such as renaming a tag or
-moving a folder retain the full-tree transaction. Unchanged saves do not rewrite timestamps.
+The editor saves only changed fields and variants. In v2, adding or editing a formulation,
+proof, or solution writes only the affected Markdown and entry metadata. Promoting a variant
+updates that entry's metadata. These edits share the small recovery journal used for title
+and header changes under `data/runtime/`. After an interruption, Study can restore the
+entry and retain displaced bytes there for inspection. Saving unchanged values preserves the
+entry's timestamp.
 
 Bayesian posterior grids are derived from `review-log.jsonl` and cached only in memory. They are not
 duplicated in `review.json`, which keeps ordinary grade diffs small and avoids versioning a large

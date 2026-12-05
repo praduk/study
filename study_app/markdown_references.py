@@ -7,6 +7,7 @@ are extracted. An escaped or encoded @ must never become an incoming link.
 from __future__ import annotations
 
 import re
+import threading
 import unicodedata
 from functools import lru_cache
 
@@ -17,6 +18,7 @@ from mdit_py_plugins.dollarmath import dollarmath_plugin
 REFERENCE_PATTERN = re.compile(r"@(?:\[([^\[\]\r\n]+)\])?([a-z][a-z0-9-]*(?::[a-z][a-z0-9-]*)*)")
 CONTINUATION = frozenset("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789:_-")
 IDENTIFIER = frozenset(".!#$%&'*+/=?^_`{|}~@-\\")
+_thread_parsers = threading.local()
 
 
 def _identifier_character(value: str) -> bool:
@@ -175,7 +177,11 @@ def markdown_references(source: str) -> tuple[str, ...]:
 @lru_cache(maxsize=8192)
 def _cached_markdown_references(source: str) -> tuple[str, ...]:
     references: set[str] = set()
-    parser = _parser()
+    # Each parse gets fresh document state. Reuse the configured rules within
+    # a worker, keeping the linkifier's mutable state local to that thread.
+    parser = getattr(_thread_parsers, "parser", None)
+    if parser is None:
+        parser = _thread_parsers.parser = _parser()
     for block in parser.parse(_normalize_slash_math(source, parser)):
         if block.type != "inline":
             continue

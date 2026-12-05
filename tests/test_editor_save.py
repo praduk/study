@@ -4,6 +4,7 @@ import asyncio
 import json
 import socket
 import threading
+import time
 
 import pytest
 import uvicorn
@@ -150,6 +151,86 @@ def test_packaged_editor_waits_for_all_saves_and_keeps_failed_drafts(settings_fa
     thread.start()
     try:
         asyncio.run(exercise())
+    finally:
+        server.should_exit = True
+        thread.join(timeout=5)
+        sock.close()
+
+
+def test_solution_creation_merges_other_saved_changes_with_local_drafts(settings_factory):
+    playwright_api = pytest.importorskip("playwright.sync_api")
+    app = create_app(settings_factory(), local_mode=True)
+    store = app.state.store
+    folder = store.create_folder("Drafts", "drafts", None)
+    entry = store.create_entry(folder["id"], "pb", "Problem", "problem", "Old header", "Old prompt")
+    main_formulation = entry["formulations"][0]["id"]
+    entry = store.add_supplement(entry["id"], {"kind": "sl", "label": "First", "content": "Old solution"})
+    main_solution = entry["supplements"][0]["id"]
+    sock = socket.socket()
+    sock.bind(("127.0.0.1", 0))
+    port = sock.getsockname()[1]
+    server = uvicorn.Server(uvicorn.Config(app, log_level="error", ws="none"))
+    thread = threading.Thread(target=server.run, kwargs={"sockets": [sock]}, daemon=True)
+    thread.start()
+    try:
+        for _ in range(500):
+            if server.started:
+                break
+            time.sleep(0.01)
+        assert server.started
+        with playwright_api.sync_playwright() as playwright:
+            try:
+                browser = playwright.chromium.launch()
+            except playwright_api.Error as exc:
+                if "Executable doesn't exist" in str(exc):
+                    pytest.skip("Playwright Chromium is not installed")
+                raise
+            try:
+                page = browser.new_page(viewport={"width": 1440, "height": 1000})
+                page.goto(f"http://127.0.0.1:{port}/library/drafts/pb/problem")
+                page.get_by_role("button", name="Edit", exact=True).click()
+                dialog = page.locator(".editor-dialog")
+                editor = dialog.locator(".cm-content")
+                header = dialog.get_by_label("Custom Markdown header")
+                header.fill("Local header draft")
+                dialog.get_by_role("button", name="sl: First · main", exact=True).click()
+                editor.fill("Local solution draft")
+
+                # Another writer commits while this editor is still open.
+                store.update_entry(entry["id"], {"title": "New saved title", "header": "New saved header"})
+                store.write_variant_content(entry["id"], main_formulation, "New saved prompt")
+                store.add_supplement(entry["id"], {
+                    "kind": "sl", "label": "Other writer", "subtag": "other", "content": "Other saved solution",
+                })
+                labels = iter(["Another method", "another-method"])
+                page.on("dialog", lambda prompt: prompt.accept(next(labels)))
+                dialog.get_by_role("button", name="Solution", exact=True).click()
+                expect = playwright_api.expect
+                expect(dialog.locator(".variant-tabs .selected")).to_have_text("sl: Another method")
+                expect(dialog.get_by_label("Title", exact=True)).to_have_value("New saved title")
+                expect(header).to_have_value("Local header draft")
+                dialog.get_by_role("button", name="sl: Other writer", exact=True).click()
+                expect(editor).to_have_text("Other saved solution")
+                dialog.get_by_role("button", name="Main · main", exact=True).click()
+                expect(editor).to_have_text("New saved prompt")
+                dialog.get_by_role("button", name="sl: First · main", exact=True).click()
+                expect(editor).to_have_text("Local solution draft")
+
+                writes = []
+                page.on("request", lambda request: writes.append(request.url)
+                        if request.method == "PUT" else None)
+                dialog.get_by_role("button", name="Save", exact=True).click()
+                expect(dialog).to_have_count(0)
+                saved = store.get_entry(entry["id"])
+                assert saved["title"] == "New saved title"
+                assert saved["header"] == "Local header draft"
+                assert saved["formulations"][0]["content"] == "New saved prompt\n"
+                assert [item["content"] for item in saved["supplements"]] == [
+                    "Local solution draft\n", "Other saved solution\n", "\n",
+                ]
+                assert len(writes) == 1 and writes[0].endswith(f"/content/{main_solution}")
+            finally:
+                browser.close()
     finally:
         server.should_exit = True
         thread.join(timeout=5)

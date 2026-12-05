@@ -83,6 +83,23 @@ def test_reader_routes_defer_git_status(settings_factory, monkeypatch):
         assert response.json()["review"]["due"] == 0
 
 
+def test_review_stats_are_current_without_serializing_navigation(settings_factory, monkeypatch):
+    app = create_app(settings_factory(), local_mode=True)
+    store = app.state.store
+    folder = store.create_folder("Algebra", "algebra", None)
+    problem = store.create_entry(folder["id"], "pb", "Problem", "problem", "", "Statement")
+    with _client(app) as client:
+        expected = client.get("/api/bootstrap?reader=true").json()["review"]
+
+        def reject_snapshot(*args, **kwargs):
+            pytest.fail("review counts must not construct a library response")
+
+        monkeypatch.setattr(store, "snapshot", reject_snapshot)
+        assert client.get("/api/review/stats").json() == expected
+        store.add_supplement(problem["id"], {"kind": "sl", "label": "Solution", "content": "Answer"})
+        assert client.get("/api/review/stats").json()["due"] == expected["due"] + 1
+
+
 def test_interactive_authored_writes_do_not_back_up_the_whole_library(settings_factory, monkeypatch):
     app = create_app(settings_factory(), local_mode=True)
     store = app.state.store

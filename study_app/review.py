@@ -607,6 +607,20 @@ class ReviewEngine:
             self.prune_to_current_library(library)
         return current_cards
 
+    def finish_removed_card_cleanup(self, entry_id: str, mode: str) -> None:
+        """Never reattach a removed card's history if cleanup failed before a new supplement."""
+        with self._lock:
+            state = self._read()
+            self._sync_state_with_log(state)
+            card_id = self.card_id(entry_id, mode)
+            if card_id in state["cards"] or any(
+                attempt["card_id"] == card_id for attempt in state["pending_attempts"].values()
+            ):
+                library = self.store._read_view()
+                entry = self.store._entry(library, entry_id)
+                if not self.store.review_mode_available(entry, mode):
+                    self.prune_to_current_library(library)
+
     def prune_to_current_library(
         self, snapshot: dict[str, Any] | None = None
     ) -> dict[str, int]:

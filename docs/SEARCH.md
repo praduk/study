@@ -80,7 +80,8 @@ entity-encoded reference syntax. GFM tables and strikethrough are prose. The par
 literal-tag boundary rules as the reader. Only uniquely resolved targets form edges: missing,
 ambiguous, and shadowed farther matches do not produce guessed links. The source-text parse cache
 holds at most 8,192 documents across snapshots; its keys are exact content, so edits cannot reuse
-stale parsing. Lexical resolution is recomputed for every new snapshot.
+stale parsing. Each worker configures its Markdown parser once and uses fresh document state
+for each source. Lexical resolution is recomputed for every new snapshot.
 
 After the first incoming-map build, linked-items queries retrieve one precomputed list and copy
 only the requested page. They do not scan Markdown or resolve the whole library on every page view.
@@ -113,14 +114,14 @@ directories that reveal added or removed paths, must still match after loading. 
 index construction publishes the replacement content cache and prunes removed paths.
 This cache contains at most the Markdown paths in one completed
 library snapshot; v1 builds retain full reads and clear it. A metadata-only edit therefore rereads
-no unchanged Markdown, while an edit to one body rereads that file. Every rebuild still creates new
-metadata, ranking, scope-resolution, and incoming-reference indexes so title, namespace, and link
-changes cannot inherit old results.
+no unchanged Markdown, while an edit to one body rereads that file.
 
-The previous completed index may supply immutable trigram posting memberships for the new build.
-Only documents whose normalized searchable text changed, including added or removed document keys,
-require membership updates; unchanged posting sets are shared. The new index still constructs its
-current titles, tags, authored order, targets, and lexical scopes, starts with empty query caches,
+The builder reuses a variant's immutable search document when all its target fields match,
+including its Markdown, title, tags, label, main formulation and authored position. It reuses
+the entry-wide document only when every variant matches and the variant count is the same.
+This keeps ordinary edits from normalizing all other entries again. The previous index can
+also supply immutable trigram postings for documents whose searchable text is unchanged.
+Each new index builds current lexical scopes, starts with empty ranking and resolution caches,
 and builds its own incoming links lazily. It retains no predecessor link. The store keeps only the
 last completed index for this reuse, and never serves that retained index after invalidation.
 For broad replacements, the builder compares the amount of old/new text that would need
@@ -135,8 +136,11 @@ beforehand and the validated library-cache refresh finds no unexpected concurren
 otherwise it invalidates the snapshot normally. Entry preferences retain the same recovery journal
 and rollback checks as other entry edits.
 
-Ordinary v2 entry edits retain the validated library cache only after checking the exact saved
-bytes and confirming that all other file signatures are unchanged. Content and other metadata edits
+Adding, updating, promoting, or removing a v2 proof or solution edits its owning entry.
+Adding or updating a formulation follows the same path. Study validates the changed entry and
+checks new IDs against the complete library. To retain the validated cache, it verifies the
+written bytes, inspects the names in changed directories, and checks every other recorded
+signature. A new body and its sidecar share a small recovery journal. Content and other metadata edits
 still invalidate the search snapshot immediately. The editor sends only changed fields and
 variants and defers mounted-reader refresh until all requests in that save have settled, including
 partially successful saves. This prevents reference and linked-item reads from repeatedly rebuilding
@@ -163,7 +167,8 @@ match the upload.
 Snapshot, entry, and search-index reads inspect the validated metadata without copying the whole
 library before copying their returned entries. Compact bootstrap and review snapshots omit the derived
 tree, and batched entry reads validate once before loading only the selected entries. The public
-results remain independent copies; writes use their own mutable metadata copy. Ordinary metadata
+results remain independent copies. Single-entry writers detach the affected entry for editing.
+Structural writers use a separate mutable library snapshot. Ordinary metadata
 and entry reads still check disk signatures on every operation. Signature walks use directory
 entries to avoid redundant file-type checks while retaining every file and directory signature,
 symlink rejection during validation, and before/after checks around index construction.

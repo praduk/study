@@ -746,7 +746,22 @@ def create_app(settings: Settings, local_mode: bool = False) -> FastAPI:
 
     @app.post("/api/entries/{entry_id}/supplements")
     def add_supplement(entry_id: str, payload: SupplementCreate, _session: Mutation):
-        return store.add_supplement(entry_id, payload.model_dump())
+        with store.mutation_lock:
+            if not payload.subtag:
+                review.finish_removed_card_cleanup(entry_id, "solve" if payload.kind == "sl" else "proof-plan")
+            return store.add_supplement(entry_id, payload.model_dump())
+
+    @app.delete("/api/entries/{entry_id}/supplements/{supplement_id}")
+    def delete_supplement(
+        entry_id: str, supplement_id: str, _session: Mutation,
+        expected_main_id: Annotated[str | None, Query()] = None,
+    ):
+        with store.mutation_lock:
+            review.validate_log()
+            entry = store.delete_supplement(entry_id, supplement_id, expected_main_id)
+            if not entry["supplements"]:
+                review.prune_to_current_library()
+            return entry
 
     @app.patch("/api/entries/{entry_id}/variants/{variant_id}")
     def update_variant(entry_id: str, variant_id: str, payload: VariantUpdate, _session: Mutation):
@@ -997,6 +1012,10 @@ def create_app(settings: Settings, local_mode: bool = False) -> FastAPI:
             media_type=media_type,
             headers={"Cache-Control": "private, max-age=31536000, immutable"},
         )
+
+    @app.get("/api/review/stats")
+    def review_stats(_session: Auth) -> dict[str, Any]:
+        return review.stats()
 
     @app.get("/api/review/queue")
     def review_queue(_session: Auth, include_not_due: bool = False, limit: int = 100):

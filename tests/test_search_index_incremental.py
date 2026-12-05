@@ -103,6 +103,12 @@ def test_incremental_index_reuses_immutable_sets_without_retokenizing_unchanged_
     monkeypatch.setattr(search_module, "_trigrams", record_trigrams)
     current = LibrarySearchIndex(*inputs, previous=previous)
     assert calls and all("untouched" not in text for text in calls)
+    untouched_id = next(key for key in current.entry_documents if key != edited["id"])
+    assert current.entry_documents[untouched_id] is previous.entry_documents[untouched_id]
+    assert current.entry_documents[edited["id"]] is not previous.entry_documents[edited["id"]]
+    for key, document in previous.target_documents.items():
+        if document.target.entry_id == untouched_id:
+            assert current.target_documents[key] is document
     assert current.entry_postings is not previous.entry_postings
     assert current.entry_postings["zeb"] is previous.entry_postings["zeb"]
     assert current.target_postings["zeb"] is previous.target_postings["zeb"]

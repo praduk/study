@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from itertools import pairwise
 from pathlib import Path
 from types import TracebackType
-from typing import Any, BinaryIO
+from typing import Any, BinaryIO, Literal
 
 try:
     import fcntl
@@ -380,19 +380,20 @@ class LibraryStore:
         if not self.macros_path.exists():
             _atomic_json(self.macros_path, {"version": 1, "macros": {}})
 
-    def _entry_journal_files(self, value: dict[str, Any]) -> dict[Path, str]:
+    def _entry_journal_files(self, value: dict[str, Any]) -> dict[Path, str | None]:
         """Validate a small before-image journal before trusting any recovery path."""
         if (
             set(value) != {"version", "state", "files"}
-            or value.get("version") != 1
+            or value.get("version") not in {1, 2}
             or value.get("state") not in {"prepared", "committed"}
             or not isinstance(value.get("files"), dict)
             or not value["files"]
         ):
             raise StoreError("entry write journal is invalid")
-        files: dict[Path, str] = {}
+        files: dict[Path, str | None] = {}
         for relative, text in value["files"].items():
-            if not isinstance(relative, str) or not isinstance(text, str):
+            new_file = value["version"] == 2 and text is None
+            if not isinstance(relative, str) or not (isinstance(text, str) or new_file):
                 raise StoreError("entry write journal is invalid")
             path = self.data_dir / relative
             if (
@@ -422,14 +423,45 @@ class LibraryStore:
             }
         except (KeyError, TypeError, ValueError) as exc:
             raise StoreError("entry write journal metadata is invalid") from exc
-        if any(
-            path != metadata_path and (path.suffix.casefold() != ".md" or path.name not in names)
-            for path in files
-        ):
-            raise StoreError("entry write journal contains an unrelated file")
+        for path, text in files.items():
+            if path == metadata_path:
+                continue
+            if text is None:
+                # An absent before-image is allowed only for a new, generated
+                # variant in this entry. Never unlink a pre-existing variant.
+                if (path.name in names
+                        or not re.fullmatch(r"(?:formulation|proof|solution)\.[a-f0-9]{32}\.md", path.name)):
+                    raise StoreError("entry write journal contains an unrelated new file")
+            elif path.suffix.casefold() != ".md" or path.name not in names:
+                raise StoreError("entry write journal contains an unrelated file")
         return files
 
-    def _restore_v2_entry_files(self, files: dict[Path, str]) -> None:
+    @staticmethod
+    def _apply_entry_before_image(path: Path, text: str | None) -> None:
+        if text is None:
+            path.unlink(missing_ok=True)
+        else:
+            _atomic_text(path, text)
+
+    def _retain_externally_registered_files(
+        self, metadata_path: Path, rollback: dict[Path, str | None],
+    ) -> None:
+        if not any(prior is None for prior in rollback.values()):
+            return
+        try:
+            metadata = self._read_json_object(metadata_path, "changed entry metadata")
+            names = {
+                variant["file"] for group in ("formulations", "supplements")
+                for variant in metadata[group]
+            }
+        except (KeyError, TypeError, StoreError):
+            # With unreadable external metadata, preserve the new bytes.
+            names = {path.name for path in rollback}
+        for path in list(rollback):
+            if rollback[path] is None and path.name in names:
+                del rollback[path]
+
+    def _restore_v2_entry_files(self, files: dict[Path, str | None]) -> None:
         # Retain displaced bytes for inspection, including a direct edit made
         # after interruption. Unrelated entries are never part of this rollback.
         failed = self.runtime_dir / f"library-entry-failed-{uuid.uuid4().hex}.tmp"
@@ -437,8 +469,10 @@ class LibraryStore:
         for path in files:
             if path.exists():
                 _atomic_bytes(failed / path.name, path.read_bytes())
-        for path, text in files.items():
-            _atomic_text(path, text)
+        for path, text in sorted(
+            files.items(), key=lambda item: (item[1] is None, item[0].name == V2_ENTRY_METADATA)
+        ):
+            self._apply_entry_before_image(path, text)
         _fsync_directory(next(iter(files)).parent)
         self._invalidate_library_cache()
         self._invalidate_search_index()
@@ -458,7 +492,7 @@ class LibraryStore:
             try:
                 shutil.copytree(self.library_dir, check_root, symlinks=True)
                 for path, text in files.items():
-                    _atomic_text(check_root / path.relative_to(self.library_dir), text)
+                    self._apply_entry_before_image(check_root / path.relative_to(self.library_dir), text)
                 self._read_v2(check_root)
             finally:
                 shutil.rmtree(check_root, ignore_errors=True)
@@ -569,11 +603,7 @@ class LibraryStore:
         if any(relocated(old) != entry_paths[key] for key, old in self._v2_entry_paths.items()):
             return False
         # New IDs must not alias any existing entry, variant, asset, or folder.
-        known_ids = set(old_folders)
-        for entry in old_entries.values():
-            known_ids.add(entry["id"])
-            known_ids.update(record["id"] for group in ("formulations", "supplements", "assets")
-                             for record in entry[group])
+        known_ids = set(self._record_ids(previous))
         new_ids = [key for key in folders if key not in old_folders]
         new_entries = [entry for key, entry in entries.items() if key not in old_entries]
         for entry in new_entries:
@@ -842,6 +872,7 @@ class LibraryStore:
         library: dict[str, Any],
         *,
         signatures: dict[Path, tuple[int, int, int, int, int] | None],
+        take_ownership: bool = False,
     ) -> None:
         # Version 1 keeps authored files in several separate legacy roots.
         # Revalidating it preserves the existing fail-closed behavior; the
@@ -851,7 +882,7 @@ class LibraryStore:
             return
         if any(signature is None for signature in signatures.values()):
             raise StoreError("library changed while loading")
-        self._library_cache = copy.deepcopy(library)
+        self._library_cache = library if take_ownership else copy.deepcopy(library)
         # Publish the exact signatures that bracketed validation. Never rescan
         # here: doing so could attach post-validation signatures to stale data.
         self._library_signatures = dict(signatures)
@@ -892,13 +923,29 @@ class LibraryStore:
         """Read under the store lock without copying metadata that callers only inspect.
 
         The view must never escape or be mutated. Public readers decorate/copy
-        their results; writers continue to use the independent `_read` copy.
+        their results. Writers detach the affected record or take a full `_read` copy.
         Disk signatures are still checked on every read.
         """
         if self._library_cache_is_current():
             assert self._library_cache is not None
             return self._library_cache
         return self._read()
+
+    def _read_record_for_edit(
+        self, group: Literal["folders", "entries"], record_id: str,
+    ) -> tuple[dict[str, Any], dict[str, Any]]:
+        """Detach the single folder or entry being edited. Neighbors remain read-only."""
+        view = self._read_view()
+        for position, record in enumerate(view[group]):
+            if record["id"] == record_id:
+                if view["version"] == 1:
+                    # V1 reads always parse an independent aggregate from disk.
+                    return view, record
+                edited = copy.deepcopy(record)
+                records = view[group].copy()
+                records[position] = edited
+                return {**view, group: records}, edited
+        raise StoreError("folder not found" if group == "folders" else "entry not found")
 
     def _read_uncached(self) -> dict[str, Any]:
         try:
@@ -1840,8 +1887,9 @@ class LibraryStore:
         contents: dict[Path, str],
         *,
         preserve_search: bool = False,
+        remove_content: Path | None = None,
     ) -> None:
-        """Save existing entry files without copying or reloading the whole library."""
+        """Commit one entry’s metadata and changed Markdown with a shared recovery journal."""
         preserved_index = None
         preserved_signatures = {}
         if preserve_search and not contents and self._search_snapshot_matches_disk():
@@ -1854,27 +1902,23 @@ class LibraryStore:
             **contents,
             metadata_path: json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",
         }
-        # IDs, paths, kinds, ordering, variants, and assets are unchanged here.
-        # Validate the edited fields against the already-validated folders.
-        try:
-            validate_library(
-                {"version": 2, "folders": library["folders"], "entries": [entry]},
-                self.data_dir, self.library_dir, self.media_dir, self.diagram_dir,
-            )
-        except LibraryValidationError as exc:
-            raise StoreError(str(exc)) from exc
         prior_signatures = dict(self._library_signatures)
-        originals: dict[Path, str] = {}
-        for path in replacements:
+        originals: dict[Path, str | None] = {}
+        affected = [*replacements] if remove_content is None else [remove_content, *replacements]
+        for path in affected:
             expected = prior_signatures.get(path)
-            before = self._file_signature(path)
-            originals[path] = path.read_text(encoding="utf-8")
-            if expected is None or before != expected or self._file_signature(path) != expected:
+            if path in contents and expected is None:
+                originals[path] = None
+            else:
+                if expected is None or self._file_signature(path) != expected:
+                    raise StoreError("entry changed before saving; reopen it and try again")
+                originals[path] = path.read_text(encoding="utf-8")
+            if path.is_symlink() or self._file_signature(path) != expected:
                 self._invalidate_library_cache()
                 self._invalidate_search_index()
                 raise StoreError("entry changed before saving; reopen it and try again")
         value = {
-            "version": 1, "state": "prepared",
+            "version": 2 if None in originals.values() else 1, "state": "prepared",
             "files": {self._v2_data_relative(path): text for path, text in originals.items()},
         }
         self._entry_journal_files(value)
@@ -1884,15 +1928,57 @@ class LibraryStore:
         _atomic_json(journal, value)
         _fsync_directory(self.runtime_dir)
         self._invalidate_search_index()
+        written: dict[Path, tuple[int, int, int, int, int] | None] = {}
         try:
-            for path, text in replacements.items():
-                if self._file_signature(path) != prior_signatures[path]:
-                    raise StoreError("entry changed while saving")
-                _atomic_text(path, text)
+            for path, text in contents.items():
+                if originals[path] is None:
+                    # Exclusive creation protects a file added outside Study
+                    # between planning and this write.
+                    with path.open("x", encoding="utf-8") as stream:
+                        try:
+                            stream.write(text)
+                            stream.flush()
+                            os.fsync(stream.fileno())
+                        finally:
+                            written[path] = self._file_signature(path)
+                else:
+                    if self._file_signature(path) != prior_signatures[path]:
+                        raise StoreError("entry changed while saving")
+                    _atomic_text(path, text)
+                    written[path] = self._file_signature(path)
+            try:
+                validate_library(
+                    {"version": 2, "folders": library["folders"], "entries": [entry]},
+                    self.data_dir, self.library_dir, self.media_dir, self.diagram_dir,
+                )
+            except LibraryValidationError as exc:
+                raise StoreError(str(exc)) from exc
+            if self._file_signature(metadata_path) != prior_signatures[metadata_path]:
+                raise StoreError("entry metadata changed while saving")
+            _atomic_text(metadata_path, replacements[metadata_path])
+            written[metadata_path] = self._file_signature(metadata_path)
+            if remove_content is not None:
+                if (remove_content.is_symlink()
+                        or self._file_signature(remove_content) != prior_signatures[remove_content]):
+                    raise StoreError("solution or proof changed while removing it")
+                remove_content.unlink()
+                written[remove_content] = None
             _fsync_directory(entry_path)
             _atomic_json(journal, {**value, "state": "committed"})
         except BaseException:
-            self._restore_v2_entry_files(originals)
+            self._invalidate_library_cache()
+            self._invalidate_search_index()
+            rollback = {
+                path: originals[path] for path, signature in written.items()
+                if path.resolve() == path and self._file_signature(path) == signature
+            }
+            # A direct sidecar edit may have registered our newly created
+            # file before our commit. Respect that ownership even on failure.
+            metadata_changed = self._file_signature(metadata_path) != prior_signatures[metadata_path]
+            if metadata_changed and metadata_path not in rollback:
+                self._retain_externally_registered_files(metadata_path, rollback)
+            if rollback:
+                self._restore_v2_entry_files(rollback)
             journal.unlink(missing_ok=True)
             raise
         # A committed write must not look failed because journal cleanup failed.
@@ -1901,7 +1987,11 @@ class LibraryStore:
         except OSError:
             pass
         self._invalidate_search_index()
-        cache_refreshed = self._refresh_v2_entry_cache(library, replacements, prior_signatures)
+        if remove_content is not None:
+            self._v2_signature_paths.discard(remove_content)
+            del prior_signatures[remove_content]
+        self._v2_signature_paths.update(path for path, prior in originals.items() if prior is None)
+        cache_refreshed = self._refresh_v2_file_cache(library, replacements, prior_signatures)
         if preserved_index is not None and cache_refreshed:
             # Only the review preference changed. Restore the previous index
             # after verifying the exact saved bytes and every unchanged neighbor.
@@ -1909,7 +1999,7 @@ class LibraryStore:
             self._search_signatures = preserved_signatures
             self._refresh_search_signatures({*replacements, entry_path})
 
-    def _refresh_v2_entry_cache(
+    def _refresh_v2_file_cache(
         self,
         library: dict[str, Any],
         replacements: dict[Path, str],
@@ -1929,38 +2019,27 @@ class LibraryStore:
                     self._invalidate_library_cache()
                     return False
                 written_signatures[path] = after
-            signatures = {
-                self.library_path: self._file_signature(self.library_path),
-                **self._v2_tree_signatures(),
-            }
-            signatures.update({
-                path: self._file_signature(path)
-                for path in self._v2_signature_paths if path not in signatures
-            })
-            changed_paths = {*written_signatures, *(path.parent for path in written_signatures)}
+            # Unchanged directory signatures account for all their children.
+            # Only directories where we replaced/created a file can legitimately
+            # have new timestamps, so only those need their names enumerated.
+            signatures = {**prior_signatures, **written_signatures}
             new_dirs = added_dirs or {}
-            expected_paths = set(prior_signatures) | set(written_signatures) | set(new_dirs)
-            if (
-                set(signatures) != expected_paths
-                or any(path.is_symlink() for path in (*written_signatures, *new_dirs))
-                or any(
-                    signatures[path] is None or signatures[path][:2] != identity
-                    for path, identity in new_dirs.items()
-                )
-                or any(
-                    signatures[path] is None or signatures[path][:2] != signature[:2]
-                    for path, signature in prior_signatures.items()
-                    if path in changed_paths and path not in written_signatures
-                )
-                or any(signatures[path] != signature for path, signature in written_signatures.items())
-                or any(
-                    signatures[path] != signature
-                    for path, signature in prior_signatures.items() if path not in changed_paths
-                )
-            ):
+            modified_dirs = {path.parent for path in written_signatures} | new_dirs.keys()
+            for directory in modified_dirs:
+                actual = self._file_signature(directory)
+                identity = new_dirs.get(directory) or prior_signatures[directory][:2]
+                if (actual is None or actual[:2] != identity or directory.is_symlink()
+                        or any(child.is_symlink() or (child not in signatures and child not in new_dirs)
+                               for child in directory.iterdir())):
+                    self._invalidate_library_cache()
+                    return False
+                signatures[directory] = actual
+            if (any(path.is_symlink() for path in written_signatures)
+                    or any(self._file_signature(path) != expected for path, expected in signatures.items())):
                 self._invalidate_library_cache()
                 return False
-            self._cache_validated_library(library, signatures=signatures)
+            # Callers own the edited record and return independent copies.
+            self._cache_validated_library(library, signatures=signatures, take_ownership=True)
             return True
         except (OSError, StoreError, UnicodeDecodeError):
             self._invalidate_library_cache()
@@ -2014,10 +2093,11 @@ class LibraryStore:
         variant_id: str,
         supplement_kind: str | None = None,
     ) -> str:
-        if self._format_version() == 1:
+        if library["version"] == 1:
             return f"content/{entry_id}/{variant_id}.md"
-        folder_paths = self._desired_v2_folder_paths(library)
-        entry_path = folder_paths[folder_id] / V2_ITEMS_DIRECTORY / kind / tag
+        entry_path = self._v2_entry_paths.get(entry_id)
+        if entry_path is None:
+            entry_path = self._v2_folder_paths[folder_id] / V2_ITEMS_DIRECTORY / kind / tag
         role = (
             "proof"
             if supplement_kind == "pf"
@@ -2297,9 +2377,8 @@ class LibraryStore:
 
     def update_folder(self, folder_id: str, updates: dict[str, Any]) -> dict[str, Any]:
         with self._lock:
-            library = self._read()
-            folder = self._folder(library, folder_id)
             if set(updates) == {"review_enabled"} and updates["review_enabled"] is not None:
+                library, folder = self._read_record_for_edit("folders", folder_id)
                 folder["review_enabled"] = bool(updates["review_enabled"])
                 folder["updated_at"] = _now()
                 if library["version"] == 2:
@@ -2312,6 +2391,8 @@ class LibraryStore:
                     **copy.deepcopy(folder),
                     "namespace": self.folder_namespace(library, folder_id),
                 }
+            library = self._read()
+            folder = self._folder(library, folder_id)
             new_parent = updates.get("parent_id", folder.get("parent_id"))
             if new_parent == folder_id:
                 raise StoreError("a folder cannot contain itself")
@@ -2373,49 +2454,10 @@ class LibraryStore:
             self._invalidate_search_index()
             raise
 
-        cache_refreshed = False
-        try:
-            target_before = self._file_signature(metadata_path)
-            target_metadata = self._read_json_object(
-                metadata_path, f"folder metadata at {folder_path.name}"
-            )
-            target_after = self._file_signature(metadata_path)
-            if target_metadata != expected_metadata or target_before != target_after:
-                raise StoreError("folder metadata changed while saving its review preference")
-            tree_signatures = self._v2_tree_signatures()
-            next_signatures = {
-                self.library_path: self._file_signature(self.library_path),
-                **tree_signatures,
-            }
-            next_signatures.update(
-                {
-                    path: self._file_signature(path)
-                    for path in self._v2_signature_paths
-                    if path not in next_signatures
-                }
-            )
-            unchanged_paths = set(prior_library_signatures) - expected_changes
-            no_unexpected_change = (
-                set(next_signatures) == set(prior_library_signatures)
-                and next_signatures.get(metadata_path.resolve()) == target_after
-                and all(
-                    next_signatures[path] == prior_library_signatures[path]
-                    for path in unchanged_paths
-                )
-            )
-            if no_unexpected_change:
-                self._cache_validated_library(
-                    library,
-                    signatures=next_signatures,
-                )
-                cache_refreshed = True
-            else:
-                self._invalidate_library_cache()
-        except StoreError:
-            # The single atomic sidecar write already committed. Force the next
-            # read to validate from disk instead of reporting a false failure.
-            self._invalidate_library_cache()
-
+        text = json.dumps(expected_metadata, ensure_ascii=False, indent=2) + "\n"
+        cache_refreshed = self._refresh_v2_file_cache(
+            library, {metadata_path: text}, prior_library_signatures,
+        )
         if preserve_search and cache_refreshed:
             self._refresh_search_signatures(expected_changes)
         else:
@@ -3004,8 +3046,11 @@ class LibraryStore:
 
     def update_entry(self, entry_id: str, updates: dict[str, Any]) -> dict[str, Any]:
         with self._lock:
-            library = self._read()
-            entry = self._entry(library, entry_id)
+            if {"folder_id", "kind", "tag"}.intersection(updates):
+                library = self._read()
+                entry = self._entry(library, entry_id)
+            else:
+                library, entry = self._read_record_for_edit("entries", entry_id)
             original = copy.deepcopy(entry)
             folder_id = updates.get("folder_id") or entry["folder_id"]
             kind = updates.get("kind") or entry["kind"]
@@ -3097,28 +3142,58 @@ class LibraryStore:
 
     def write_variant_content(self, entry_id: str, variant_id: str, content: str) -> dict[str, Any]:
         with self._lock:
-            library = self._read()
-            entry = self._entry(library, entry_id)
+            library, entry = self._read_record_for_edit("entries", entry_id)
             variant = self._variant(entry, variant_id)
             normalized = content.rstrip() + "\n"
             if self._read_content(variant["file"]) == normalized:
                 return self._decorate_entry(library, entry, True)
-            if library["version"] == 2:
-                entry["updated_at"] = _now()
-                self._write_v2_entry_files(
-                    library, entry, {self._safe_content_path(variant["file"]): normalized}
-                )
-                return self.get_entry(entry_id)
-            with self._v2_write_transaction():
-                self._write_content(variant["file"], content)
-                entry["updated_at"] = _now()
+            return self._save_variant_edit(library, entry, variant["file"], content)
+
+    @staticmethod
+    def _record_ids(library: dict[str, Any]) -> Iterator[str]:
+        yield from (folder["id"] for folder in library["folders"])
+        for entry in library["entries"]:
+            yield entry["id"]
+            for group in ("formulations", "supplements", "assets"):
+                yield from (item["id"] for item in entry[group])
+
+    def _new_variant_id(self, library: dict[str, Any]) -> str:
+        variant_id = uuid.uuid4().hex
+        if variant_id in self._record_ids(library):
+            raise StoreError(f"duplicate record id: {variant_id}")
+        return variant_id
+
+    def _save_variant_edit(
+        self, library: dict[str, Any], entry: dict[str, Any], relative: str, content: str | None,
+    ) -> dict[str, Any]:
+        entry["updated_at"] = _now()
+        if library["version"] == 2:
+            contents = {} if content is None else {self.data_dir / relative: content.rstrip() + "\n"}
+            self._write_v2_entry_files(library, entry, contents)
+            if self._library_cache is None:
+                return self.get_entry(entry["id"])
+        else:
+            path = self._safe_content_path(relative)
+            signature = self._file_signature(self.library_path)
+            if content is not None:
+                original = path.read_bytes() if path.exists() else None
+                self._write_content(relative, content)
+                written = self._file_signature(path)
+            try:
                 self._write(library)
-            return self._decorate_entry(library, entry, True)
+            except BaseException:
+                if (content is not None and self._file_signature(self.library_path) == signature
+                        and self._file_signature(path) == written):
+                    if original is None:
+                        path.unlink()
+                    else:
+                        _atomic_bytes(path, original)
+                raise
+        return self._decorate_entry(library, entry, True)
 
     def add_formulation(self, entry_id: str, value: dict[str, Any]) -> dict[str, Any]:
         with self._lock:
-            library = self._read()
-            entry = self._entry(library, entry_id)
+            library, entry = self._read_record_for_edit("entries", entry_id)
             if entry["kind"] not in ALT_KINDS:
                 raise StoreError("this content type cannot have alternative formulations")
             label = value["label"].strip()
@@ -3132,7 +3207,7 @@ class LibraryStore:
                 raise StoreError("an alternative formulation needs a subtag")
             if any(item.get("subtag") == subtag and subtag for item in entry["formulations"]):
                 raise StoreError("that formulation subtag is already used")
-            variant_id = uuid.uuid4().hex
+            variant_id = self._new_variant_id(library)
             relative = self._new_variant_relative(
                 library,
                 entry_id=entry_id,
@@ -3155,17 +3230,12 @@ class LibraryStore:
                         existing["subtag"] = self._demotion_subtag(
                             entry["formulations"], existing["id"]
                         )
-            with self._v2_write_transaction():
-                entry["formulations"].append(variant)
-                self._write_content(relative, value.get("content", ""))
-                entry["updated_at"] = _now()
-                self._write(library)
-            return self._decorate_entry(library, entry, True)
+            entry["formulations"].append(variant)
+            return self._save_variant_edit(library, entry, relative, value.get("content", ""))
 
     def add_supplement(self, entry_id: str, value: dict[str, Any]) -> dict[str, Any]:
         with self._lock:
-            library = self._read()
-            entry = self._entry(library, entry_id)
+            library, entry = self._read_record_for_edit("entries", entry_id)
             expected = SUPPLEMENT_BY_ENTRY.get(entry["kind"])
             if value["kind"] != expected:
                 raise StoreError("only theorems have proofs and only problems have solutions")
@@ -3181,7 +3251,7 @@ class LibraryStore:
                 raise StoreError("an alternative proof or solution needs a subtag")
             if any(item.get("subtag") == subtag and subtag for item in same_kind):
                 raise StoreError("that supplement subtag is already used")
-            variant_id = uuid.uuid4().hex
+            variant_id = self._new_variant_id(library)
             relative = self._new_variant_relative(
                 library,
                 entry_id=entry_id,
@@ -3204,20 +3274,16 @@ class LibraryStore:
                     existing["main"] = False
                     if not existing.get("subtag"):
                         existing["subtag"] = self._demotion_subtag(same_kind, existing["id"])
-            with self._v2_write_transaction():
-                entry["supplements"].append(supplement)
-                entry["review_modes"] = self.review_modes_for_entry(entry)
-                self._write_content(relative, value.get("content", ""))
-                entry["updated_at"] = _now()
-                self._write(library)
-            return self._decorate_entry(library, entry, True)
+            entry["supplements"].append(supplement)
+            entry["review_modes"] = self.review_modes_for_entry(entry)
+            return self._save_variant_edit(library, entry, relative, value.get("content", ""))
 
     def update_variant(
         self, entry_id: str, variant_id: str, updates: dict[str, Any]
     ) -> dict[str, Any]:
         with self._lock:
-            library = self._read()
-            entry = self._entry(library, entry_id)
+            library, entry = self._read_record_for_edit("entries", entry_id)
+            original = copy.deepcopy(entry)
             variant = self._variant(entry, variant_id)
             group_name = "formulations" if variant in entry["formulations"] else "supplements"
             group = entry[group_name]
@@ -3252,11 +3318,48 @@ class LibraryStore:
                 variant["subtag"] = None
             if not variant.get("main") and not variant.get("subtag"):
                 raise StoreError("an alternative variant needs a subtag")
-            with self._v2_write_transaction():
-                if updates.get("content") is not None:
-                    self._write_content(variant["file"], updates["content"])
-                entry["updated_at"] = _now()
+            content = updates.get("content")
+            if content is not None and self._read_content(variant["file"]) == content.rstrip() + "\n":
+                content = None
+            if entry == original and content is None:
+                return self._decorate_entry(library, entry, True)
+            return self._save_variant_edit(library, entry, variant["file"], content)
+
+    def delete_supplement(
+        self, entry_id: str, supplement_id: str, expected_main_id: str | None = None,
+    ) -> dict[str, Any]:
+        """Remove a proof or solution, promoting the first remaining one in authored order."""
+        with self._lock:
+            library, entry = self._read_record_for_edit("entries", entry_id)
+            supplements = entry["supplements"]
+            target = next((item for item in supplements if item["id"] == supplement_id), None)
+            if target is None:
+                if any(item["id"] == supplement_id for item in entry["formulations"]):
+                    raise StoreError("only proofs and solutions can be removed here")
+                # A response or the subsequent review cleanup can fail after commit.
+                # A retry must return the current entry without removing its new main.
+                return self._decorate_entry(library, entry, True)
+            path = self._safe_owned_file(target["file"], self.content_dir, {".md"})
+            supplements.remove(target)
+            if target["main"] and supplements:
+                supplements[0].update(main=True, subtag=None)
+            main_id = next((item["id"] for item in supplements if item["main"]), "")
+            if expected_main_id is not None and expected_main_id != main_id:
+                raise StoreError("the proofs or solutions changed; reopen the editor before removing one")
+            entry["review_modes"] = self.review_modes_for_entry(entry)
+            entry["updated_at"] = _now()
+            if library["version"] == 2:
+                self._write_v2_entry_files(library, entry, {}, remove_content=path)
+                if self._library_cache is None:
+                    return self.get_entry(entry_id)
+            else:
+                original_metadata = self.library_path.read_bytes()
                 self._write(library)
+                try:
+                    path.unlink(missing_ok=True)
+                except OSError:
+                    _atomic_bytes(self.library_path, original_metadata)
+                    raise
             return self._decorate_entry(library, entry, True)
 
     def move_item(
@@ -3724,7 +3827,7 @@ class LibraryStore:
             raise StoreError(str(exc)) from exc
         self._invalidate_search_index()
         text = json.dumps(metadata, ensure_ascii=False, indent=2) + "\n"
-        self._refresh_v2_entry_cache(
+        self._refresh_v2_file_cache(
             library, {metadata_path: text}, prior_signatures,
             added_files=created,
             added_dirs={assets_dir: created_dir_identity} if created_dir_identity else None,

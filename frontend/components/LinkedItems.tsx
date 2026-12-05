@@ -7,19 +7,19 @@ import { Button } from '@/components/ui/button';
 import { api, getLibraryReadVersion, getServerLibraryReadVersion, subscribeLibraryReads } from '@/lib/api';
 import { appendLinkedItems, linkedItemPath, type LinkedItemsPage } from '@/lib/linked-items';
 
-export function LinkedItems({ entryId, onOpenEntry }: {
+interface LinkedItemsProps {
   entryId: string;
+  editing: boolean;
   onOpenEntry: (entryId: string, variantId?: string) => void;
-}) {
-  const version = useSyncExternalStore(subscribeLibraryReads, getLibraryReadVersion, getServerLibraryReadVersion);
-  // Changing the key also cancels a pending continuation and removes the old entry's list immediately.
-  return <LinkedItemsList key={`${entryId}:${version}`} entryId={entryId} onOpenEntry={onOpenEntry} />;
 }
 
-function LinkedItemsList({ entryId, onOpenEntry }: {
-  entryId: string;
-  onOpenEntry: (entryId: string, variantId?: string) => void;
-}) {
+export function LinkedItems(props: LinkedItemsProps) {
+  const version = useSyncExternalStore(subscribeLibraryReads, getLibraryReadVersion, getServerLibraryReadVersion);
+  // Changing the key also cancels a pending continuation and removes the old entry's list immediately.
+  return <LinkedItemsList key={`${props.entryId}:${version}`} {...props} />;
+}
+
+function LinkedItemsList({ entryId, editing, onOpenEntry }: LinkedItemsProps) {
   const [page, setPage] = useState<LinkedItemsPage | null>(null);
   const [loading, setLoading] = useState(true);
   const [activated, setActivated] = useState(false);
@@ -58,9 +58,12 @@ function LinkedItemsList({ entryId, onOpenEntry }: {
     void load(offset, current);
   }
 
+  // An editor mutation invalidates this list. Start the replacement lookup
+  // when its reader is visible again. Opening an editor keeps loaded results.
+  const waitingForEditor = editing && !activated;
   useEffect(() => {
     const element = section.current;
-    if (!element) return;
+    if (!element || waitingForEditor) return;
     const start = () => {
       setActivated(true);
       void load(0, null);
@@ -76,7 +79,7 @@ function LinkedItemsList({ entryId, onOpenEntry }: {
     }, { rootMargin: '120px' });
     observer.observe(element);
     return () => { observer.disconnect(); currentRequest.current?.abort(); };
-  }, [load]);
+  }, [load, waitingForEditor]);
 
   return <section ref={section} className="linked-items" aria-labelledby={`linked-items-${entryId}`} aria-busy={activated && loading}>
     <div className="linked-items-heading">

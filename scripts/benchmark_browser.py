@@ -5,6 +5,8 @@ Cold means a fresh browser context; the server stays running between samples.
 Reported timings include Playwright actionability checks, API work and UI render.
 Readiness polls the DOM every 10 ms; slow assertion retry intervals are excluded.
 No latency thresholds are asserted. Only synthetic entries receive review grades.
+The solutions scenario adds, types and saves a first solution on a synthetic
+problem. Transfer totals use same-origin API encoded body sizes, excluding headers.
 """
 from __future__ import annotations
 
@@ -30,8 +32,8 @@ def main():
     parser.add_argument("--git-root", type=Path, help="Read-only Git status root; defaults to source root")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--samples", type=int, default=3)
-    parser.add_argument("--focus", choices=("everyday", "deletion"), default="everyday",
-                        help="Run all everyday actions or a focused synthetic deletion benchmark")
+    parser.add_argument("--focus", choices=("everyday", "deletion", "solutions"), default="everyday",
+                        help="Run everyday actions or a focused desktop benchmark on synthetic records")
     args = parser.parse_args()
     if args.samples < 1:
         parser.error("--samples must be positive")
@@ -88,30 +90,31 @@ def main():
         store = app.state.store
         snapshot = store.snapshot()
         results["library"] = {"entries": len(snapshot["entries"]), "folders": len(snapshot["folders"])}
-        # Select a real theorem with a proof, mathematics, and actual references.
-        candidates = sorted((item for item in snapshot["entries"] if item["kind"] == "th" and item["supplements"]),
-                            key=lambda item: item["canonical_tag"])
-        siblings = {}
-        for item in snapshot["entries"]:
-            siblings.setdefault(item["folder_id"], []).append(item)
-        with_next_sibling = {
-            item["id"] for group in siblings.values()
-            for item in sorted(group, key=lambda entry: (entry["order"], entry["title"].lower()))[:-1]
-        }
-        target = None
-        for candidate in candidates:
-            if candidate["id"] not in with_next_sibling:
-                continue
-            detail = store.get_entry(candidate["id"])
-            content = "\n".join(item.get("content", "") for item in detail["formulations"] + detail["supplements"])
-            if "@" in content and "$" in content:
-                target = detail
-                break
-        if target is None:
-            raise RuntimeError("The benchmark requires a theorem with math, a proof, and references")
-        results["target"] = {"entry_id": target["id"], "canonical_tag": target["canonical_tag"]}
-        path = "/library/" + target["canonical_tag"].replace(":", "/")
-        target_folder = next(item for item in snapshot["folders"] if item["id"] == target["folder_id"])
+        if args.focus != "solutions":
+            # Select a real theorem with a proof, mathematics, and actual references.
+            candidates = sorted((item for item in snapshot["entries"] if item["kind"] == "th" and item["supplements"]),
+                                key=lambda item: item["canonical_tag"])
+            siblings = {}
+            for item in snapshot["entries"]:
+                siblings.setdefault(item["folder_id"], []).append(item)
+            with_next_sibling = {
+                item["id"] for group in siblings.values()
+                for item in sorted(group, key=lambda entry: (entry["order"], entry["title"].lower()))[:-1]
+            }
+            target = None
+            for candidate in candidates:
+                if candidate["id"] not in with_next_sibling:
+                    continue
+                detail = store.get_entry(candidate["id"])
+                content = "\n".join(item.get("content", "") for item in detail["formulations"] + detail["supplements"])
+                if "@" in content and "$" in content:
+                    target = detail
+                    break
+            if target is None:
+                raise RuntimeError("The benchmark requires a theorem with math, a proof, and references")
+            results["target"] = {"entry_id": target["id"], "canonical_tag": target["canonical_tag"]}
+            path = "/library/" + target["canonical_tag"].replace(":", "/")
+            target_folder = next(item for item in snapshot["folders"] if item["id"] == target["folder_id"])
         fixture_folder = store.create_folder("Browser performance fixture", "browser-performance-fixture", None, index=0)
         sock = socket.socket()
         sock.bind(("127.0.0.1", 0))
@@ -132,7 +135,8 @@ def main():
                     async def exercise_sample(phone, sample):
                         label = "phone" if phone else "desktop"
                         fixture = store.create_entry(
-                            fixture_folder["id"], "df", f"Synthetic browser fixture {label} {sample + 1}",
+                            fixture_folder["id"], "pb" if args.focus == "solutions" else "df",
+                            f"Synthetic browser fixture {label} {sample + 1}",
                             f"synthetic-{label}-{sample + 1}", "", "The synthetic value is $1$.", index=0,
                             review_enabled=args.focus != "deletion")
                         if args.focus == "deletion":
@@ -257,6 +261,56 @@ def main():
                             save()
 
                         try:
+                            if args.focus == "solutions":
+                                await page.goto(base + "/library/" + fixture["canonical_tag"].replace(":", "/"))
+                                await text_ready(".document-heading h1", fixture["title"])
+                                await page.get_by_role("button", name="Edit", exact=True).click()
+                                editor = page.locator(".editor-dialog")
+                                markdown = editor.locator(".cm-content")
+                                await visible(".editor-dialog .cm-content")
+                                await page.wait_for_load_state("networkidle")
+                                page.once("dialog", lambda dialog: dialog.accept("Main"))
+                                content = "An independently verified solution with an explicit final answer."
+
+                                async def solution_phase(name, action):
+                                    # Wait for trailing responses after the visible endpoint,
+                                    # outside the measured time, before counting encoded bodies.
+                                    await page.evaluate("performance.clearResourceTimings()")
+                                    await measure(name, action)
+                                    await page.wait_for_load_state("networkidle")
+                                    return await page.evaluate("""() => performance.getEntriesByType('resource')
+                                      .filter(entry => new URL(entry.name).pathname.startsWith('/api/'))
+                                      .reduce((bytes, entry) => bytes + entry.encodedBodySize, 0)""")
+
+                                async def add_solution():
+                                    await editor.get_by_role("button", name="Solution", exact=True).click()
+                                    await text_ready(".editor-variant-tabs .selected", "sl: Main · main")
+                                    await locator_ready(markdown, "el => el.isContentEditable && !el.innerText.trim()")
+
+                                async def type_solution():
+                                    await page.keyboard.type(content)
+                                    await locator_ready(markdown, "(el, text) => el.innerText.trim() === text", content)
+
+                                async def save_solution():
+                                    await editor.get_by_role("button", name="Save", exact=True).click()
+                                    await missing(".editor-dialog")
+                                    await text_ready(".supplement-list", content, contains=True)
+
+                                added = await solution_phase("solution_add", add_solution)
+                                await markdown.focus()
+                                await page.keyboard.press("i")
+                                edited = await solution_phase("solution_type", type_solution)
+                                saved = await solution_phase("solution_save", save_solution)
+                                samples = results.setdefault("solution_api_body_bytes", [])
+                                samples.append({"add": added, "edit": edited, "save": saved, "total": added + edited + saved})
+                                results["median_solution_api_body_bytes"] = {
+                                    key: statistics.median(row[key] for row in samples) for key in samples[0]
+                                }
+                                main, = store.get_entry(fixture["id"])["supplements"]
+                                assert main["content"].strip() == content and main["main"]
+                                assert not results["browser_errors"] and not results["api_errors"], results
+                                save()
+                                return
                             if args.focus == "deletion":
                                 results["deletion_method"] = "Desktop confirmation submit to dialog close, correct surviving selection, math/backlinks settled; only synthetic records are deleted."
                                 await page.goto(base + "/library/" + fixture["canonical_tag"].replace(":", "/"), wait_until="domcontentloaded")
@@ -573,7 +627,7 @@ def main():
                         finally:
                             await context.close()
 
-                    for phone in ((False,) if args.focus == "deletion" else (False, True)):
+                    for phone in ((False, True) if args.focus == "everyday" else (False,)):
                         for sample in range(args.samples):
                             await exercise_sample(phone, sample)
                 finally:

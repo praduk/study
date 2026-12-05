@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 
 import {
+  applySavedEntry,
   buildLibraryTree,
   entryReviewStatus,
   hydrateBootstrap,
@@ -63,6 +64,30 @@ function compactPayload(folders, entries) {
     capabilities: {},
   };
 }
+
+test('saved entries update navigation and solution links while keeping Markdown out of the tree', () => {
+  const folders = [folder('math', 'Math', 0), folder('other', 'Other', 1)];
+  const original = entry('problem', 'math', 'Before', 0);
+  const peer = entry('peer', 'math', 'Middle', 0);
+  const snapshot = hydrateBootstrap(compactPayload(folders, [original, peer]));
+  const saved = {
+    ...original, kind: 'pb', title: 'Renamed', canonical_tag: 'math:pb:problem',
+    formulations: [{ id: 'statement', main: true, subtag: null, content: 'Prompt' }],
+    supplements: [{ id: 'answer', kind: 'sl', main: true, subtag: null, content: 'Solution' }],
+    review_modes: ['solve'],
+  };
+
+  const next = applySavedEntry(snapshot, saved);
+  const summary = next.entries[0];
+  assert.deepEqual(next.tree[0].entries, [peer, summary]);
+  assert.strictEqual(next.tree[1], snapshot.tree[1]);
+  assert.equal(summary.canonical_tag, saved.canonical_tag);
+  assert.deepEqual(summary.formulations, []);
+  assert.deepEqual(summary.supplements, [{ id: 'answer', kind: 'sl', main: true, subtag: null }]);
+  assert.deepEqual(summary.review_modes, ['solve']);
+  assert.equal('header' in summary, false);
+  assert.deepEqual(snapshot.entries[0].supplements, []);
+});
 
 test('compact bootstrap hydration reproduces backend authored tree order', () => {
   const folders = [

@@ -116,10 +116,14 @@ def test_v2_review_preference_updates_only_its_folder_sidecar(
         if path.is_file()
     }
 
-    def reject_generic_transaction() -> None:
-        pytest.fail("a review-only update must not start a whole-library transaction")
+    store.snapshot(include_tree=False)
 
-    monkeypatch.setattr(store, "_begin_v2_transaction", reject_generic_transaction)
+    def reject_full_tree_work() -> None:
+        pytest.fail("a review-only update must only open the affected folder")
+
+    monkeypatch.setattr(store, "_begin_v2_transaction", reject_full_tree_work)
+    monkeypatch.setattr(store, "_read", reject_full_tree_work)
+    monkeypatch.setattr(store, "_v2_tree_signatures", reject_full_tree_work)
     updated = store.update_folder(target["id"], {"review_enabled": False})
 
     after = {
