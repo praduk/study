@@ -62,9 +62,13 @@ a full reload. Moves that change the special deep-folder storage layout retain t
   subtrees, then fall back across the full library. `@[replacement text]tag` customizes the inline
   wording while previews retain the entry title. References include fully rendered hover/focus/tap
   previews and a `Cmd/Ctrl+Shift+K` insertion picker.
-- A hideable, resizable library panel and an uncluttered single reading panel.
-- Canonical entry URLs that survive reloads and browser Back/Forward navigation. The library tree
-  starts collapsed except for the folders needed to show the entry in the current URL.
+- A hideable, resizable library panel and an uncluttered single reading panel. Select a folder and
+  click **Focus** to make it the root of the tree. Click child folders to browse their contents
+  while keeping the same root. Click
+  **Focus** again to make the selected child the root, or **All folders** to restore the full tree.
+  The tab remembers its focus after a reload. Search and reading links still reach the whole library.
+- Canonical entry URLs that survive reloads and browser Back/Forward navigation. On startup, Study
+  expands the path to the current entry and any focused root.
 - Fast full-library search over titles, tags, headers, formulations, proofs, and solutions.
 - PDF export for the whole library or a folder, recursively or not, filtered by entry type, in the
   same authored order as the library.

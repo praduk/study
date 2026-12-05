@@ -30,7 +30,7 @@ import { useIsMobile } from '@/hooks/use-mobile';
 import { api, batchLibraryWrites, setCsrfToken } from '@/lib/api';
 import { folderPathIds, libraryPathForEntry, resolveLibraryPath, tagFromLibraryPath } from '@/lib/library-path';
 import { acceptLibraryDrag, LIBRARY_DRAG_TYPE } from '@/lib/library-drag';
-import { applySavedEntry, hydrateReaderLibrary, entryReviewStatus, proofReviewAvailable, updateBootstrapEntryReview, updateBootstrapFolder } from '@/lib/library-tree';
+import { applySavedEntry, findFolderNode, hydrateReaderLibrary, entryReviewStatus, proofReviewAvailable, updateBootstrapEntryReview, updateBootstrapFolder } from '@/lib/library-tree';
 import { configureMathJax } from '@/lib/mathjax';
 import { readingVariantSelection } from '@/lib/reference-navigation';
 import type { Bootstrap, ReaderLibraryPayload, EntryDetail, EntryKind, EntrySummary, Folder, FolderNode, ReviewStats, StartupPayload } from '@/lib/types';
@@ -52,6 +52,7 @@ const ReviewCalendar = lazy(async () => {
 
 const KIND_LABEL: Record<EntryKind, string> = { ax: 'Axiom', df: 'Definition', rk: 'Remark', th: 'Theorem', pb: 'Problem' };
 const ENTRY_KINDS = Object.entries(KIND_LABEL) as [EntryKind, string][];
+const FOCUSED_FOLDER_KEY = 'study-focused-folder';
 interface DragPayload { type: 'folder' | 'entry'; id: string }
 interface SearchResult { id: string; title: string; kind: EntryKind; canonical_tag: string; folder_id?: string }
 interface DeleteResponse { deletion: { next_entry_id?: string | null; next_folder_id?: string | null } }
@@ -227,10 +228,11 @@ function TreeNode({ node, selectedEntry, selectedFolder, expanded, pendingReview
   </div>;
 }
 
-const LibraryTree = memo(function LibraryTree(props: Omit<React.ComponentProps<typeof TreeNode>, 'node'> & { tree: FolderNode[] }) {
-  return <nav aria-label="Content library" className="tree">
-    {!props.readOnly && <InsertionPoint parentFolderId={null} folderName="the library" folderIndex={0} empty={!props.tree.length} onInsertEntry={props.onInsertEntry} onInsertFolder={props.onInsertFolder} onMove={props.onMove} />}
-    {props.tree.map((node, index) => <div className="folder-row-group" key={node.id}><TreeNode {...props} node={node} />
+const LibraryTree = memo(function LibraryTree({ tree, focusedFolder, ...props }: Omit<React.ComponentProps<typeof TreeNode>, 'node'> & { tree: FolderNode[]; focusedFolder: FolderNode | null }) {
+  if (focusedFolder) return <nav id="study-library-tree" aria-label="Content library" className="tree"><TreeNode {...props} node={focusedFolder} /></nav>;
+  return <nav id="study-library-tree" aria-label="Content library" className="tree">
+    {!props.readOnly && <InsertionPoint parentFolderId={null} folderName="the library" folderIndex={0} empty={!tree.length} onInsertEntry={props.onInsertEntry} onInsertFolder={props.onInsertFolder} onMove={props.onMove} />}
+    {tree.map((node, index) => <div className="folder-row-group" key={node.id}><TreeNode {...props} node={node} />
       {!props.readOnly && <InsertionPoint parentFolderId={null} folderName="the library" folderIndex={index + 1} onInsertEntry={props.onInsertEntry} onInsertFolder={props.onInsertFolder} onMove={props.onMove} />}
     </div>)}
   </nav>;
@@ -307,6 +309,7 @@ function ReadingPane({ entry, folders, onReviewToggle, onProofReviewToggle, canE
 export default function Home() {
   const isMobile = useIsMobile();
   const [session, setSession] = useState({ loading: true, authenticated: false, authRequired: false });
+  const [focusedFolderId, setFocusedFolderId] = useState<string | null>(null);
   const [data, setData] = useState<Bootstrap | null>(null); const [selectedEntryId, setSelectedEntryId] = useState<string | null>(null); const [selectedFolderId, setSelectedFolderId] = useState<string | null>(null); const [selectedVariantId, setSelectedVariantId] = useState<string | null>(null); const [entry, setEntry] = useState<EntryDetail | null>(null);
   const [expanded, setExpanded] = useState<Set<string>>(new Set()); const dark = useSyncExternalStore(subscribeTheme, getThemeSnapshot, () => false); const [mode, setMode] = useState<'library' | 'review' | 'calendar'>('library'); const [editorOpen, setEditorOpen] = useState(false); const [createEntry, setCreateEntry] = useState(false); const [createKind, setCreateKind] = useState<EntryKind>('df'); const [createIndex, setCreateIndex] = useState<number | null>(null);
   const [pendingReviewPreferences, setPendingReviewPreferences] = useState<Set<string>>(new Set());
@@ -324,6 +327,19 @@ export default function Home() {
   const pendingPopstate = useRef(false);
   const mobileLibraryTriggerRef = useRef<HTMLButtonElement>(null);
   const mobileLibraryCloseRef = useRef<HTMLButtonElement>(null);
+  const focusButtonRef = useRef<HTMLButtonElement>(null);
+  const allFoldersRef = useRef<HTMLButtonElement>(null);
+  const tree = data?.tree;
+  const focusedFolder = useMemo(() => tree && focusedFolderId ? findFolderNode(tree, focusedFolderId) : null, [tree, focusedFolderId]);
+  const hasLibrary = data !== null;
+  const validFocusId = focusedFolder?.id ?? null;
+  useEffect(() => {
+    if (!hasLibrary) return;
+    try {
+      if (validFocusId) window.sessionStorage.setItem(FOCUSED_FOLDER_KEY, validFocusId);
+      else window.sessionStorage.removeItem(FOCUSED_FOLDER_KEY);
+    } catch { /* Focus still works when browser storage is unavailable. */ }
+  }, [hasLibrary, validFocusId]);
 
   const writeEntryPath = useCallback((target: EntrySummary, variantId: string | null, mode: 'push' | 'replace') => {
     if (pendingPopstate.current) return;
@@ -333,25 +349,26 @@ export default function Home() {
     else window.history.replaceState(null, '', path);
   }, []);
 
-  const selectFromPath = useCallback((snapshot: Bootstrap, pathname: string, initialEntry?: EntryDetail | null) => {
+  const selectFromPath = useCallback((snapshot: Bootstrap, pathname: string, focusId: string | null, initialEntry?: EntryDetail | null) => {
     const resolution = resolveLibraryPath(pathname, snapshot.entries);
+    const target = resolution.kind === 'root' ? snapshot.entries[0] : resolution.kind === 'entry' ? resolution.entry : null;
+    const pathIds = target ? folderPathIds(target.folder_id, snapshot.folders) : new Set<string>();
+    if (focusId) pathIds.add(focusId);
+    setExpanded(pathIds);
     if (resolution.kind === 'missing') {
       setEntry(null);
       setSelectedEntryId(null);
       setSelectedFolderId(null);
       setSelectedVariantId(null);
-      setExpanded(new Set());
       setLocationError('No Study entry matches this URL.');
       return;
     }
 
-    const target = resolution.kind === 'root' ? snapshot.entries[0] : resolution.entry;
     if (!target) {
       setEntry(null);
       setSelectedEntryId(null);
       setSelectedFolderId(snapshot.folders[0]?.id || null);
       setSelectedVariantId(null);
-      setExpanded(new Set());
       setLocationError('');
       return;
     }
@@ -369,7 +386,6 @@ export default function Home() {
     setSelectedEntryId(target.id);
     setSelectedFolderId(target.folder_id);
     setSelectedVariantId(variantId);
-    setExpanded(folderPathIds(target.folder_id, snapshot.folders));
     setLocationError('');
     if (window.location.pathname !== path) window.history.replaceState(null, '', path);
   }, []);
@@ -394,6 +410,7 @@ export default function Home() {
   const applyLibrary = useCallback((next: Bootstrap) => {
     dataRef.current = next;
     configureMathJax(next.macros);
+    setFocusedFolderId((id) => id && next.folders.some((folder) => folder.id === id) ? id : null);
     setData(next);
   }, []);
 
@@ -440,9 +457,12 @@ export default function Home() {
     if (signal?.aborted) return;
     if (result.library) {
       const next = hydrateReaderLibrary(result.library);
+      let focusId: string | null = null;
+      try { focusId = window.sessionStorage.getItem(FOCUSED_FOLDER_KEY); } catch { /* Storage is optional. */ }
+      setFocusedFolderId(focusId);
       applyLibrary(next);
       locationInitialized.current = true;
-      selectFromPath(next, window.location.pathname, result.entry);
+      selectFromPath(next, window.location.pathname, focusId, result.entry);
     }
     setCsrfToken(result.session.csrf);
     setSession({ loading: false, authenticated: result.session.authenticated, authRequired: result.session.auth_required });
@@ -467,17 +487,17 @@ export default function Home() {
         pendingPopstate.current = true;
         return;
       }
-      selectFromPath(snapshot, window.location.pathname);
+      selectFromPath(snapshot, window.location.pathname, validFocusId);
     };
     window.addEventListener('popstate', handlePopstate);
     return () => window.removeEventListener('popstate', handlePopstate);
-  }, [selectFromPath]);
+  }, [selectFromPath, validFocusId]);
   useEffect(() => {
     editorOpenRef.current = editorOpen;
     if (editorOpen || !pendingPopstate.current || !dataRef.current) return;
     pendingPopstate.current = false;
-    selectFromPath(dataRef.current, window.location.pathname);
-  }, [editorOpen, selectFromPath]);
+    selectFromPath(dataRef.current, window.location.pathname, validFocusId);
+  }, [editorOpen, selectFromPath, validFocusId]);
   useEffect(() => {
     if (!locationInitialized.current || !data || !selectedEntryId) return;
     const target = data.entries.find((item) => item.id === selectedEntryId);
@@ -585,9 +605,7 @@ export default function Home() {
         || (selectedFolderId && next.folders.some((item) => item.id === selectedFolderId) ? selectedFolderId : null)
         || next.folders[0]?.id
         || null;
-      configureMathJax(next.macros);
-      dataRef.current = next;
-      setData(next);
+      applyLibrary(next);
       setExpanded((current) => {
         const valid = new Set(next.folders.map((folder) => folder.id));
         const expandedFolders = new Set([...current].filter((id) => valid.has(id)));
@@ -607,7 +625,7 @@ export default function Home() {
       setPullReloadError(message);
       throw new Error(message);
     }
-  }, [selectedEntryId, selectedFolderId]);
+  }, [applyLibrary, selectedEntryId, selectedFolderId]);
   const updateReviewPreference = useCallback(async (type: 'folder' | 'entry' | 'proof', id: string, enabled: boolean) => {
     if ((type === 'folder' && isMobile) || !librarySynchronized || pendingReviewPreferencesRef.current.size > 0) return;
     const snapshot = dataRef.current;
@@ -819,16 +837,52 @@ export default function Home() {
 
   const resizeLibrary = (width: number) => setLibraryWidth(width);
   const selectedFolder = data?.folders.find((folder) => folder.id === selectedFolderId) || null;
+  const sidebarFolder = !focusedFolder || selectedFolder?.id === focusedFolder.id
+    || selectedFolder?.namespace.startsWith(focusedFolder.namespace + ':') ? selectedFolder : null;
+  const folderActionsDisabled = !librarySynchronized || reviewPreferencePending || !sidebarFolder;
+  const focusSelectedFolder = () => {
+    if (!sidebarFolder) return;
+    setFocusedFolderId(sidebarFolder.id);
+    setExpanded((current) => new Set(current).add(sidebarFolder.id));
+    window.requestAnimationFrame(() => allFoldersRef.current?.focus());
+  };
+  const showAllFolders = () => {
+    setFocusedFolderId(null);
+    window.requestAnimationFrame(() => focusButtonRef.current?.focus());
+  };
   const selectedEntryIndex = orderedEntries.findIndex((item) => item.id === selectedEntryId);
   const selectedEntrySummary = data?.entries.find((item) => item.id === entry?.id);
   const previousEntry = selectedEntryIndex > 0 ? orderedEntries[selectedEntryIndex - 1] : null;
   const nextEntry = selectedEntryIndex >= 0 && selectedEntryIndex < orderedEntries.length - 1 ? orderedEntries[selectedEntryIndex + 1] : null;
-  const treeProps = { tree: data?.tree || [], selectedEntry: selectedEntryId, selectedFolder: selectedFolderId, expanded, pendingReviewPreferences, readOnly: isMobile || !librarySynchronized, onToggle: toggleFolder, onSelectEntry: chooseEntry, onSelectFolder: setSelectedFolderId, onReviewToggle: toggleFolderReview,
+  const treeProps = { tree: tree || [], focusedFolder, selectedEntry: selectedEntryId, selectedFolder: sidebarFolder?.id ?? null, expanded, pendingReviewPreferences, readOnly: isMobile || !librarySynchronized, onToggle: toggleFolder, onSelectEntry: chooseEntry, onSelectFolder: setSelectedFolderId, onReviewToggle: toggleFolderReview,
     onEntryReviewToggle: toggleEntryReview, onMove: moveItem, onInsertEntry: beginCreateEntry, onInsertFolder: addFolder };
   return <main className={`app-frame ${libraryOpen ? '' : 'library-closed'}`} style={{ '--library-width': `${libraryWidth}px` } as CSSProperties}><header className="topbar" inert={isMobile && mobileLibrary ? true : undefined}><div className="brand-cluster"><Button className="library-toggle" variant="ghost" size="icon-sm" aria-label={libraryOpen ? 'Hide library panel' : 'Show library panel'} onClick={() => setLibraryOpen((value) => !value)}>{libraryOpen ? <PanelLeftClose /> : <PanelLeftOpen />}</Button><button ref={mobileLibraryTriggerRef} className="brand" aria-label="Open Study library" aria-controls="study-library-sidebar" aria-expanded={isMobile ? mobileLibrary : libraryOpen} onClick={() => { if (isMobile) { setQuery(''); setSearchResults([]); setMobileLibrary(true); } else setLibraryOpen(true); }}><span className="brand-mark"><Sigma className="desktop-brand-icon" /><Menu className="mobile-brand-icon" /></span><span>Study</span></button></div>
     <div className="searchbox"><Search /><input ref={searchRef} type="search" maxLength={1000} aria-label="Search your library" aria-controls="study-search-results" placeholder="Search definitions, theorems, problems…" value={query} onChange={(event) => { const value = event.target.value; setQuery(value); setSearchResults([]); setSearching(Boolean(value.trim())); }} onKeyDown={(event) => { if (event.key === 'Enter' && searchResults[0]) { event.preventDefault(); chooseSearchResult(searchResults[0]); } else if (event.key === 'Escape') { setQuery(''); setSearchResults([]); setSearching(false); } }} /><kbd>⌘ K</kbd>{query.trim() && <section id="study-search-results" className="search-results" aria-label="Search results"><div className="search-status" aria-live="polite">{searching ? 'Searching…' : `${searchResults.length} result${searchResults.length === 1 ? '' : 's'}`}</div>{!searching && searchResults.map((result) => <button key={result.id} type="button" onMouseDown={(event) => event.preventDefault()} onClick={() => chooseSearchResult(result)}><span className={`type-chip type-${result.kind}`}>{result.kind}</span><span><strong>{result.title}</strong><code>{result.canonical_tag}</code></span></button>)}</section>}</div>
     <div className="top-actions"><Button variant="ghost" size="icon" aria-label="Edit global LaTeX macros" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => setMacrosOpen(true)}><Braces /></Button>{data?.capabilities.pdf_export && <Button variant="ghost" size="icon" aria-label="Export PDF" onClick={() => setExportOpen(true)}><Download /></Button>}<Button variant="ghost" size="icon" aria-label="Toggle dark mode" onClick={toggleTheme}>{dark ? <Sun /> : <Moon />}</Button><Button variant="outline" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => setGitOpen(true)}><GitBranch /> Git</Button><Button variant="outline" className="calendar-button" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => setMode('calendar')}><CalendarDays /> Calendar</Button><Button className="review-button" disabled={!librarySynchronized || reviewPreferencePending} aria-label={`Start review, ${data?.review.due || 0} due`} onClick={() => setMode('review')}><BookOpen /><span className="review-label">Review</span><span className="review-count-badge">{data?.review.due || 0}</span></Button>{session.authRequired && <Button variant="ghost" size="icon" aria-label="Log out" onClick={() => void logout()}><LogOut /></Button>}</div></header>
-    <aside id="study-library-sidebar" className={`library-sidebar ${mobileLibrary ? 'mobile-open' : ''}`} role={isMobile && mobileLibrary ? 'dialog' : 'complementary'} aria-label="Study library" aria-modal={isMobile && mobileLibrary ? true : undefined} aria-hidden={isMobile && !mobileLibrary ? true : undefined}><div className="sidebar-heading"><span>Library</span><Button ref={mobileLibraryCloseRef} className="mobile-close" variant="ghost" size="icon-sm" aria-label="Close library" onClick={() => { setMobileLibrary(false); window.requestAnimationFrame(() => mobileLibraryTriggerRef.current?.focus()); }}><X /></Button></div><div className="mobile-sidebar-actions"><Button disabled={!librarySynchronized || reviewPreferencePending} onClick={() => { setMobileLibrary(false); setMode('review'); }}><BookOpen /> Review <span className="review-count-badge">{data?.review.due || 0}</span></Button><Button variant="outline" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => { setMobileLibrary(false); setMode('calendar'); }}><CalendarDays /> Calendar</Button><Button variant="outline" onClick={toggleTheme}>{dark ? <Sun /> : <Moon />} {dark ? 'Light mode' : 'Dark mode'}</Button>{session.authRequired && <Button variant="outline" onClick={() => void logout()}><LogOut /> Log out</Button>}</div>{data && <LibraryTree {...treeProps} />}<div className="sidebar-create desktop-write"><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => void addFolder(null)}><FolderPlus /> Top-level</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={() => void addFolder(selectedFolderId)}><FolderInput /> Subfolder</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={() => selectedFolderId && beginCreateEntry(selectedFolderId, null)}><FilePlus2 /> Entry</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={() => setMoveFolderOpen(true)}><FolderTree /> Move</Button><Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={renameFolder}><FolderPen /> Rename</Button><Button size="sm" variant="destructive" disabled={!librarySynchronized || reviewPreferencePending || !selectedFolderId} onClick={beginDeleteFolder}><Trash2 /> Delete</Button></div></aside>
+    <aside id="study-library-sidebar" className={`library-sidebar ${mobileLibrary ? 'mobile-open' : ''}`} role={isMobile && mobileLibrary ? 'dialog' : 'complementary'} aria-label="Study library" aria-modal={isMobile && mobileLibrary ? true : undefined} aria-hidden={isMobile && !mobileLibrary ? true : undefined}>
+      <div className="sidebar-heading">
+        {focusedFolder
+          ? <Button ref={allFoldersRef} variant="ghost" size="xs" aria-controls="study-library-tree" onClick={showAllFolders}><ChevronLeft /> All folders</Button>
+          : <span>Library</span>}
+        <div className="sidebar-heading-actions">
+          <Button ref={focusButtonRef} variant="outline" size="xs" aria-controls="study-library-tree"
+            disabled={!sidebarFolder || sidebarFolder.id === validFocusId}
+            title={sidebarFolder ? `Focus on ${sidebarFolder.name}` : 'Select a folder to focus'}
+            onClick={focusSelectedFolder}>Focus</Button>
+          <Button ref={mobileLibraryCloseRef} className="mobile-close" variant="ghost" size="icon-sm" aria-label="Close library" onClick={() => { setMobileLibrary(false); window.requestAnimationFrame(() => mobileLibraryTriggerRef.current?.focus()); }}><X /></Button>
+        </div>
+      </div>
+      <div className="mobile-sidebar-actions"><Button disabled={!librarySynchronized || reviewPreferencePending} onClick={() => { setMobileLibrary(false); setMode('review'); }}><BookOpen /> Review <span className="review-count-badge">{data?.review.due || 0}</span></Button><Button variant="outline" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => { setMobileLibrary(false); setMode('calendar'); }}><CalendarDays /> Calendar</Button><Button variant="outline" onClick={toggleTheme}>{dark ? <Sun /> : <Moon />} {dark ? 'Light mode' : 'Dark mode'}</Button>{session.authRequired && <Button variant="outline" onClick={() => void logout()}><LogOut /> Log out</Button>}</div>
+      {data && <LibraryTree key={validFocusId ?? 'library'} {...treeProps} />}
+      <div className="sidebar-create desktop-write">
+        {!focusedFolder && <Button size="sm" variant="ghost" disabled={!librarySynchronized || reviewPreferencePending} onClick={() => void addFolder(null)}><FolderPlus /> Top-level</Button>}
+        <Button size="sm" variant="ghost" disabled={folderActionsDisabled} onClick={() => sidebarFolder && void addFolder(sidebarFolder.id)}><FolderInput /> Subfolder</Button>
+        <Button size="sm" variant="ghost" disabled={folderActionsDisabled} onClick={() => sidebarFolder && beginCreateEntry(sidebarFolder.id, null)}><FilePlus2 /> Entry</Button>
+        <Button size="sm" variant="ghost" disabled={folderActionsDisabled} onClick={() => setMoveFolderOpen(true)}><FolderTree /> Move</Button>
+        <Button size="sm" variant="ghost" disabled={folderActionsDisabled} onClick={renameFolder}><FolderPen /> Rename</Button>
+        <Button size="sm" variant="destructive" disabled={folderActionsDisabled} onClick={beginDeleteFolder}><Trash2 /> Delete</Button>
+      </div>
+    </aside>
     {libraryOpen && <LibraryResizeHandle value={libraryWidth} onChange={resizeLibrary} />}
     <ReadingPane entry={entry ? { ...entry, review_enabled: selectedEntrySummary?.review_enabled ?? entry.review_enabled, proof_review_enabled: selectedEntrySummary?.proof_review_enabled ?? entry.proof_review_enabled } : null} onReviewToggle={toggleEntryReview} onProofReviewToggle={toggleProofReview} folders={data?.folders || []} canEdit={librarySynchronized && !reviewPreferencePending} editing={editorOpen} inactive={isMobile && mobileLibrary} previousEntry={previousEntry} nextEntry={nextEntry} selectedVariantId={selectedVariantId} onSelectVariant={chooseVariant} onEdit={() => { setCreateEntry(false); setCreateIndex(null); setEditorOpen(true); }} onDelete={() => entry && setDeleteTarget({ type: 'entry', id: entry.id, title: entry.title, canonicalTag: entry.canonical_tag })} onOpenEntry={openEntryReference} onNavigate={(target) => chooseEntry(target.id, target.folder_id)} />
     {notice && <button className="toast-notice" onClick={() => setNotice('')}>{notice}</button>}{pullReloadError ? <button className="toast-error" onClick={() => window.location.reload()}>{pullReloadError} Reload Study.</button> : locationError ? <button className="toast-error" onClick={() => setLocationError('')}>{locationError}</button> : error && <button className="toast-error" onClick={() => setError('')}>{error}</button>}

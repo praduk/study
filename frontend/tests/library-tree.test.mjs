@@ -5,6 +5,7 @@ import {
   applySavedEntry,
   buildLibraryTree,
   entryReviewStatus,
+  findFolderNode,
   hydrateBootstrap,
   proofReviewAvailable,
   updateBootstrapEntryReview,
@@ -130,6 +131,43 @@ test('compact bootstrap hydration reproduces backend authored tree order', () =>
     'stable-entry-first',
   ]);
   assert.strictEqual(hydrated.tree[0].entries[0], entries[4]);
+});
+
+test('folder focus selects the original subtree by ID and preserves authored order', () => {
+  const folders = [
+    folder('archive', 'Archive', 0),
+    folder('old-prelims', 'Prelims', 0, 'archive'),
+    folder('math', 'Math', 1),
+    folder('prelims', 'Prelims', 0, 'math'),
+    folder('rings', 'Rings', 1, 'prelims'),
+    folder('groups', 'Groups', 0, 'prelims'),
+  ];
+  const entries = [
+    entry('later', 'prelims', 'Later', 1),
+    entry('earlier', 'prelims', 'Earlier', 0),
+    entry('sylow', 'groups', 'Sylow', 0),
+    entry('archived', 'old-prelims', 'Archived', 0),
+  ];
+  const tree = buildLibraryTree(folders, entries);
+
+  const focused = findFolderNode(tree, 'prelims');
+  assert.strictEqual(focused, tree[1].children[0]);
+  assert.deepEqual(focused.entries.map((item) => item.id), ['earlier', 'later']);
+  assert.deepEqual(focused.children.map((child) => child.id), ['groups', 'rings']);
+  assert.deepEqual(focused.children[0].entries, [entries[2]]);
+});
+
+test('folder focus follows a moved or renamed empty folder and detects its removal', () => {
+  const parent = folder('course', 'Course', 0);
+  const original = folder('prelims', 'Prelims', 1);
+  const tree = buildLibraryTree([parent, original], []);
+  const focusedId = findFolderNode(tree, original.id).id;
+
+  const moved = { ...original, name: 'Final practice', parent_id: parent.id };
+  const next = buildLibraryTree([parent, moved], []);
+  assert.strictEqual(findFolderNode(next, focusedId), next[0].children[0]);
+  assert.equal(findFolderNode(buildLibraryTree([parent], []), focusedId), null);
+  assert.equal(findFolderNode([], focusedId), null);
 });
 
 test('hydration preserves a full bootstrap tree supplied by the server', () => {

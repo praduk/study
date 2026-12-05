@@ -56,6 +56,15 @@ export function buildLibraryTree(folders: Folder[], entries: EntrySummary[]): Fo
   return roots;
 }
 
+export function findFolderNode(nodes: FolderNode[], id: string): FolderNode | null {
+  for (const node of nodes) {
+    if (node.id === id) return node;
+    const child = findFolderNode(node.children, id);
+    if (child) return child;
+  }
+  return null;
+}
+
 export function hydrateBootstrap(payload: BootstrapPayload): Bootstrap {
   return {
     ...payload,
