@@ -1,0 +1,1 @@
+For each odd prime $p$, the groups of order $p^3$ comprise three abelian types, $C_{p^3}$, $C_{p^2}\times C_p$ and $C_p^3$, and two nonabelian types. The nonabelian groups are $C_{p^2}\rtimes C_p$ with a generator acting by $x\mapsto x^{1+p}$, and $C_p^2\rtimes C_p$ with a generator acting by a nonidentity shear $(a,b)\mapsto(a+b,b)$.

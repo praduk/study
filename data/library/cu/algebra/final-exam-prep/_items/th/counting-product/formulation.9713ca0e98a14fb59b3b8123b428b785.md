@@ -1,0 +1,1 @@
+Suppose an object corresponds bijectively to a sequence of $k$ choices. If choice $i$ has exactly $n_i$ possibilities for **every** allowed history of the first $i-1$ choices, then the number of objects is $n_1\cdots n_k$.

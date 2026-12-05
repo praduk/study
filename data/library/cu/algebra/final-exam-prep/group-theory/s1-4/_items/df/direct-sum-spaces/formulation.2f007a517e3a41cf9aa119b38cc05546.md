@@ -1,0 +1,1 @@
+The @[sum of subspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:subspace-sum $U+W$ is **direct**, written $U\oplus W$, when each vector in the sum has exactly one expression $u+w$ with $u\in U$ and $w\in W$.

@@ -1,0 +1,1 @@
+The identity is a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit, and the inverse of a unit is itself a unit. If $u,v$ are units, $(uv)(v^{-1}u^{-1})=(v^{-1}u^{-1})(uv)=1$. Associativity is inherited from the @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms.

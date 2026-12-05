@@ -1,7 +1,1 @@
-For commuting elements $a,b$ of a unital ring and $n\ge1$,
-
-$$
-(a+b)^n=\sum_{j=0}^n\binom nj a^j b^{n-j}.
-$$
-
-If the ring has prime characteristic $p$, then $(a+b)^{p^k}=a^{p^k}+b^{p^k}$ for every positive integer $k$.
+For commuting elements $a,b$ in a unital @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms and integer $n\ge1$, $(a+b)^n=\sum_{j=0}^n\binom{n}{j}a^jb^{n-j}$.

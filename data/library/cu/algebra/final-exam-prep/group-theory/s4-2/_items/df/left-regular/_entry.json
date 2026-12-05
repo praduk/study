@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5ddebcc7ae7f408ebe7c776e43b192eb",
+  "title": "Left regular representation",
+  "rank": 1900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "10fa52d59ab645c4afb23bafed479887",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.10fa52d59ab645c4afb23bafed479887.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.785403+00:00",
+  "updated_at": "2026-12-05T06:44:06.785403+00:00"
+}

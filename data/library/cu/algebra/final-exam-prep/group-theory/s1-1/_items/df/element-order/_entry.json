@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d905d32c9c6f4825a04525bddf746f11",
+  "title": "Order of a group and order of an element",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e18ec07cbf0045c68c66e120156b28bb",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.e18ec07cbf0045c68c66e120156b28bb.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

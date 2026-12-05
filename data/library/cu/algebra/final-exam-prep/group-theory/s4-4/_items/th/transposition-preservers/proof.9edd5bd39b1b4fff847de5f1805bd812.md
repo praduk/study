@@ -1,0 +1,5 @@
+1. **Recover incidence.** View a transposition as an edge on $n$ letters. Distinct transpositions fail to commute exactly when their edges meet. A maximal family of at least three pairwise intersecting edges is a star (edges through one vertex) or a triangle: a third edge must contain the common vertex of the first two or close their triangle.
+
+2. **Recover letters.** For $n\ge5$ the full stars have size $n-1>3$. At $n=4$ a star generates $S_4$, since conjugates give the other edges, while a triangle generates only the permutations of its three vertices. Thus the stars are permuted. An edge is determined by its two incident stars, so the automorphism relabels the transpositions. They generate $S_n$ and conjugation relabels them by @[the cycle conjugation rule]cu:algebra:final-exam-prep:group-theory:s4-3:th:cycle-classes.
+
+3. **Small degrees.** At $n=3$ conjugation already acts as all six permutations of the three edges: the action is faithful since a permutation fixing all pairs fixes their intersections, hence every letter. At $n=1,2$ the automorphism group is trivial.

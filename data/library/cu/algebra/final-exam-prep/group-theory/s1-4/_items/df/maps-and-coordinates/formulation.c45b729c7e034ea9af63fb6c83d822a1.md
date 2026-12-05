@@ -1,7 +1,5 @@
-Fix a field $F$. A vector space over $F$ is an abelian additive group with scalar multiplication satisfying the two distributive laws, $(ab)v=a(bv)$ and $1v=v$. A subspace contains zero and is closed under linear combinations. The span of a family consists of its finite linear combinations. A family is independent when every finite linear relation on distinct members has all coefficients zero. A basis is an independent family spanning the space. Dimension is its cardinality. Here the spaces are finite dimensional unless stated otherwise. A sum $U+W$ is direct exactly when $U\cap W=0$, so each vector in it has a unique expression $u+w$.
+A **vector space** over a @[field]cu:algebra:final-exam-prep:group-theory:s1-4:df:field $F$ is an abelian group $(V,+)$ with a scalar multiplication $F\times V\to V$. For $a,b\in F$ and $u,v\in V$ it satisfies
 
-A linear map $T:V\to W$ preserves linear combinations. Its kernel is the set sent to zero, its image the set attained. Its rank is the dimension of its image and its nullity the dimension of its kernel. Fix ordered bases and use column vectors. The $j$th column of the matrix of $T$ lists the coordinates of the image of the $j$th basis vector.
-
-The dual $V^*=\operatorname{Hom}_F(V,F)$ consists of linear functionals. The dual basis $e^i$ reads off coordinate $i$. The dual map $T^*:W^*\to V^*$ sends $\ell$ to $\ell\circ T$. In dual bases the matrix of $T^*$ is the transpose: $(T^*e^i)(e_j)=e^i(Te_j)=A_{ij}$, using $e_j$ in the domain and $e^i$ in the dual of the codomain. If $S$ has the new basis vectors as its columns in old coordinates, an endomorphism with old matrix $A$ has new matrix $S^{-1}AS$. Two square matrices are **similar** exactly when they represent the same operator in suitable bases. Independent changes of row and column bases give **equivalent** matrices instead.
-
-Dummit and Foote, §§11.1–11.3, pp. 408–419, 431–434.
+$$
+1v=v,\quad (ab)v=a(bv),\quad a(u+v)=au+av,\quad (a+b)v=av+bv.
+$$

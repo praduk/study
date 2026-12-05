@@ -1,0 +1,1 @@
+For an @[equivalence relation]cu:algebra:final-exam-prep:df:equivalence on $X$, every element belongs to exactly one distinct equivalence class. In particular, two classes are either equal or disjoint.

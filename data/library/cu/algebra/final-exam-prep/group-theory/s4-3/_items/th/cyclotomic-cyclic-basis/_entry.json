@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "7feddc8b849646fd996da63e8cc38a5c",
+  "title": "Independent iterates for a prime cyclotomic relation",
+  "rank": 18700000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8d9cca6b443a4a8eb5b96dc66a1b872f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8d9cca6b443a4a8eb5b96dc66a1b872f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8f1ae3a4b1184f2aae72ff7ce731ef51",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.8f1ae3a4b1184f2aae72ff7ce731ef51.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.522946+00:00",
+  "updated_at": "2026-12-05T06:50:44.522946+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+A Boolean ring is a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms in which every element is @[idempotent]cu:algebra:final-exam-prep:ring-theory:s7-1:df:idempotent, so $x^2=x$ for all $x$.

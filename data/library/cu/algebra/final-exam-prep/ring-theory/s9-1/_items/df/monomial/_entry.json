@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "4888179f409d455aa15803bb8df26fb1",
+  "title": "Monomial and exponent tuple",
+  "rank": 1600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "101be8f8235c4d91921c7e1d7bdecd61",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.101be8f8235c4d91921c7e1d7bdecd61.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:56:42.813510+00:00",
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

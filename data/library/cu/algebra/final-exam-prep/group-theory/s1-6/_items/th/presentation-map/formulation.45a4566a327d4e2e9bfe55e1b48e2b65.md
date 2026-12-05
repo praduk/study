@@ -1,0 +1,1 @@
+For $G=\langle S\mid R\rangle$ and any group $H$, a choice of one image in $H$ per generator extends to a homomorphism $G\to H$ if and only if it makes all defining relations $R$ hold in $H$. The extension is unique.

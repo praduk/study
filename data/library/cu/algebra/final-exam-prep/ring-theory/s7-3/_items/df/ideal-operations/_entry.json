@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "b5bd708507b241a3b98f6b7bda3ca9d1",
-  "title": "Sums, products, powers and annihilators",
-  "rank": 9000000,
+  "title": "Product and powers of ideals",
+  "rank": 13000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.796380+00:00",
-  "updated_at": "2026-11-29T22:35:35.796382+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "6fe2542c372544af948c1d1cdd7c071c",
+  "title": "Nonzero residues modulo a prime form a cyclic group",
+  "rank": 8119999,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7e8d2ed693b94ad8b06b3f72f5fb1e77",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7e8d2ed693b94ad8b06b3f72f5fb1e77.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2a99704f79e7491c8417de2b4884cad1",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.2a99704f79e7491c8417de2b4884cad1.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:55:10.207500+00:00",
+  "updated_at": "2026-12-05T06:55:10.207500+00:00",
+  "proof_review_enabled": true
+}

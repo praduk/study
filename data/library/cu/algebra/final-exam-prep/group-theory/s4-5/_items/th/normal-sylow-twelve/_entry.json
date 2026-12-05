@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "352f1f6e82414d109b53373de297ae60",
+  "title": "A group of order twelve has a normal Sylow subgroup",
+  "rank": 24600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "787986f8d74e4af2a131689f896c8358",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.787986f8d74e4af2a131689f896c8358.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3c23826a9cea4d6fa05f9015d6890fb8",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3c23826a9cea4d6fa05f9015d6890fb8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.524726+00:00",
+  "updated_at": "2026-12-05T06:50:44.524726+00:00",
+  "proof_review_enabled": true
+}

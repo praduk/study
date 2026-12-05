@@ -1,0 +1,1 @@
+An @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I$ is nilpotent if $I^n=(0)$ for one integer $n\ge1$. Thus every product of $n$ elements of $I$ vanishes by @[ideal multiplication]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations. This implies each element of $I$ is @[nilpotent]cu:algebra:final-exam-prep:ring-theory:s7-1:df:nilpotent.

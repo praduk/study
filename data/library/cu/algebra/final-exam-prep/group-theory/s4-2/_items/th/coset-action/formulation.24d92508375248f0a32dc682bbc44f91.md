@@ -1,3 +1,3 @@
-The action on $G/H$ is transitive, with stabilizer $xHx^{-1}$ at $xH$ and kernel $\operatorname{core}_G(H)$, the largest normal subgroup contained in $H$. Every group embeds in $\Sym(G)$; for finite order $n$ this gives an embedding into $S_n$.
+Let $H\le G$. In the left action of $G$ on the set $G/H$ of left cosets, the stabilizer of $xH$ is $xHx^{-1}$ and the kernel is the @[core of H]cu:algebra:final-exam-prep:group-theory:s4-2:df:regular-core.
 
 Dummit and Foote, §4.2, pp. 119–120, Thm. 3, Cor. 4.

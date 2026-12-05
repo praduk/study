@@ -1,0 +1,1 @@
+A $G$-action on $X$ is **faithful** if different elements of $G$ give different permutations of $X$. Equivalently its @[action kernel]cu:algebra:final-exam-prep:group-theory:s1-7:df:action-kernel is $\{1\}$, since $gx=hx$ for all $x$ holds exactly when $h^{-1}g$ fixes every point. The left regular action is faithful: evaluating at $1_G$ recovers the acting element.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "8c087d19734e4ebdb46f826d24805d60",
+  "title": "The power of a product with central commutator",
+  "rank": 15800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "af9eb85b4ccd4eea953519f65f0633bd",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.af9eb85b4ccd4eea953519f65f0633bd.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2076d0f86b2f4714b0aed65d85730da9",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.2076d0f86b2f4714b0aed65d85730da9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.526952+00:00",
+  "updated_at": "2026-12-05T06:50:44.526952+00:00",
+  "proof_review_enabled": true
+}

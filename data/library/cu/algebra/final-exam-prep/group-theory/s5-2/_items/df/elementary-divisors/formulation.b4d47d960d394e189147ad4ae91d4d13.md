@@ -1,0 +1,1 @@
+For a finite abelian group $A$ and prime $p$, its **$p$-primary component** consists of the elements of $p$-power order, including the identity. In a decomposition of $A$ into cyclic groups of prime-power orders, those orders (with multiplicity) are its **elementary divisors**. For instance $C_{12}$ has elementary divisors $4$ and $3$, and invariant-factor list $(12)$.

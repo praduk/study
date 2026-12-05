@@ -1,0 +1,3 @@
+For the Jordan matrix $J$, the matrix $tI-J$ is upper triangular with diagonal entries $t-\lambda_i$ repeated $k_i$ times by @[the definition of Jordan form]cu:algebra:final-exam-prep:group-theory:s1-4:df:jordan-form. Its determinant is their product by the permutation expansion in @[the triangular determinant formula]cu:algebra:final-exam-prep:group-theory:s1-4:th:triangular-determinant, valid over the commutative polynomial ring. By @[basis independence]cu:algebra:final-exam-prep:group-theory:s1-4:th:characteristic-similarity the same formula holds for $A$.
+
+In positive size there is at least one block. Its $\lambda_i$ would be a root in $F$, hence an eigenvalue by @[the characteristic-root criterion]cu:algebra:final-exam-prep:group-theory:s1-4:th:eigenvalue-root.

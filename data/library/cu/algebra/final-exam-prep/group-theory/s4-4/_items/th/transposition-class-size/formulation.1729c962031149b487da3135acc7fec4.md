@@ -1,0 +1,1 @@
+Let $n\ge2$. Among involutions of $S_n$, the class of a single transposition is the only class of its size, except at $n=6$, where the product of three disjoint transpositions gives one other class of that size.

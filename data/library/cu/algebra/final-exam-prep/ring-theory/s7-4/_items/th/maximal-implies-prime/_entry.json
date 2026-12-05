@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b036435188a047fbbce849b9f7766cf8",
+  "title": "Maximal ideals are prime",
+  "rank": 12000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "27ec2c04e0644a8a88da97858dbb9008",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.27ec2c04e0644a8a88da97858dbb9008.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4365ea50b7794e08b76b1cf04f22a69c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.4365ea50b7794e08b76b1cf04f22a69c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0d4ba876795c4a65871072d3098a35de",
+  "title": "Normal closure of relators",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "76e36a89350747e880c87354f685a905",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.76e36a89350747e880c87354f685a905.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.802204+00:00",
+  "updated_at": "2026-12-05T06:44:06.802204+00:00"
+}

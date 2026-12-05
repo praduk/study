@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c60472de6c4f434e90925cbeb8a46ce1",
+  "title": "Word in formal generators",
+  "rank": 1580000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4a57173153a2487eaba9534e4b7d1394",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4a57173153a2487eaba9534e4b7d1394.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "d264440971cd45c1bc778c1d29e207de",
-  "title": "Quotient tests for maximality and primality",
-  "rank": 5000000,
+  "title": "Prime ideals and integral domain quotients",
+  "rank": 10000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.803017+00:00",
-  "updated_at": "2026-11-29T22:35:35.817432+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "87058aa9beda48d5a3b40e64b3fc24e0",
+  "title": "Abelian group",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8b3b6224e44b4c739247f934742eccf8",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.8b3b6224e44b4c739247f934742eccf8.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

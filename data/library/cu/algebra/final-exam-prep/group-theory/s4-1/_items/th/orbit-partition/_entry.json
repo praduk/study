@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "a7e42824f4864f62a78156963cc0ab04",
+  "title": "Orbits partition an action set",
+  "rank": 2400000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9d60a7e9cc924291b8d7e60433597d08",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9d60a7e9cc924291b8d7e60433597d08.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d7975c8fcff94ea3b9a0071e5b3d745a",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.d7975c8fcff94ea3b9a0071e5b3d745a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.784135+00:00",
+  "updated_at": "2026-12-05T06:44:06.784135+00:00",
+  "proof_review_enabled": true
+}

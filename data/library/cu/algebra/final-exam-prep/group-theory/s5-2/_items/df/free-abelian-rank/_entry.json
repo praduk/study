@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8f0160d4ebc94977b14f79694251ed78",
+  "title": "Free abelian group of finite rank",
+  "rank": 1800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3190ea88ca444039b2e2a1bd084941d4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3190ea88ca444039b2e2a1bd084941d4.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.792820+00:00",
+  "updated_at": "2026-12-05T06:44:06.792820+00:00"
+}

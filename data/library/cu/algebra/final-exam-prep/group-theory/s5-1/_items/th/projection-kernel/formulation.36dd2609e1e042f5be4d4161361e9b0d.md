@@ -1,0 +1,1 @@
+For $G=\prod_{i\in I}G_i$, each @[coordinate projection]cu:algebra:final-exam-prep:group-theory:s5-1:df:coordinate-subgroup $\pi_j:G\to G_j$ is onto. Its kernel consists of tuples with $j$th coordinate $1$ and is isomorphic to $\prod_{i\ne j}G_i$.

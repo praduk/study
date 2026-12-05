@@ -1,0 +1,1 @@
+Every @[irreducible element]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element in a @[unique factorization domain]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition is a @[prime element]cu:algebra:final-exam-prep:ring-theory:s8-1:df:prime-element.

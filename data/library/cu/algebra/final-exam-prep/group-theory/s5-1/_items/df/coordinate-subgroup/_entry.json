@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "51931fd9d5ab4a778e58cdc8a6dd0191",
+  "title": "Coordinate subgroup and projection",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2dfbfd9a6c624bc5b814b3679ab38b8b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2dfbfd9a6c624bc5b814b3679ab38b8b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.791723+00:00",
+  "updated_at": "2026-12-05T06:44:06.791723+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e7e1963fd9834bc9af6e50520f79ae24",
+  "rank": 202000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0070d75e324e4f0ebc903a3d32465a22",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0070d75e324e4f0ebc903a3d32465a22.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "40c3a3c3233a41b396a2b4fde0df5bb7",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.40c3a3c3233a41b396a2b4fde0df5bb7.md",
+      "main": true,
+      "kind": "pf"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Integer division with remainder",
+  "updated_at": "2026-12-05T06:50:46.219965+00:00"
+}

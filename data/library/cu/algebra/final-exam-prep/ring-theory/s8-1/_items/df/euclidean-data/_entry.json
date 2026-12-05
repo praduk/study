@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "4aa860cb895e486c9705449ccd3e4745",
-  "title": "Norms, Euclidean division, divisibility and gcds",
-  "rank": 2000000,
+  "title": "Euclidean domain",
+  "rank": 3000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.821301+00:00",
-  "updated_at": "2026-11-29T22:35:35.821302+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

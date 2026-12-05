@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "6cbb968ac9624dc49a81b987d016c56f",
+  "title": "Kernel, image and fiber of a group homomorphism",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a17a83cfdaf644e9937e48f107d72956",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.a17a83cfdaf644e9937e48f107d72956.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

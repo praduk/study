@@ -1,0 +1,1 @@
+Elements $a,b$ of a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group **commute** if $ab=ba$. A group $G$ is **abelian** if **every** pair of its elements commutes. For instance, permuting three letters gives a nonabelian group: $(12)(23)$ sends $1$ to $2$, but $(23)(12)$ sends $1$ to $3$, when the rightmost permutation acts first.

@@ -1,0 +1,1 @@
+Two elements $a,b$ of a domain, at least one nonzero, are relatively prime if $1$ is a @[greatest common divisor]cu:algebra:final-exam-prep:ring-theory:s8-1:df:ring-gcd of $a,b$. This condition says that every common divisor is a unit.

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "d33bfa409c394dc6ba608e138d82d010",
+  "title": "Odd-order theorem",
+  "rank": 17200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9b71b3e4c68a49688a0e4a271a40d62b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9b71b3e4c68a49688a0e4a271a40d62b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.800422+00:00",
+  "updated_at": "2026-12-05T06:44:06.800422+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+The center of $G$ is $Z(G)=C_G(G)=\{z\in G:zg=gz\text{ for every }g\in G\}$. Thus $G$ is abelian exactly when $Z(G)=G$ by @[abelian group]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group. See @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal.

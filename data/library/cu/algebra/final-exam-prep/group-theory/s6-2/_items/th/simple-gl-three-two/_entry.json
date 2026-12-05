@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2e730d788cb1442f8b7938afd2d70c94",
+  "title": "Simplicity of the general linear group in dimension three over F₂",
+  "rank": 4720000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "43b47f4c33974831b4748e674b56b8f3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.43b47f4c33974831b4748e674b56b8f3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e3fb847565244c1cbcf851aeda72fa14",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e3fb847565244c1cbcf851aeda72fa14.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:59:59.043384+00:00"
+}

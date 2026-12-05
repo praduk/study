@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "e23b6e4aca214a9da1f7d7a18d33e6bf",
-  "title": "Degree, polynomial units and the domain property",
-  "rank": 4000000,
+  "title": "Degree of a product over a domain",
+  "rank": 8000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.495134+00:00",
-  "updated_at": "2026-11-29T22:35:35.509534+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

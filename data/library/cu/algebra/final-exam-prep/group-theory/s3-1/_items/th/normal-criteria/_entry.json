@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "fdb45a2455fe466aa6c6d242b45c0cec",
-  "title": "Equivalent tests for normality and quotient multiplication",
-  "rank": 6000000,
+  "title": "Tests for normality",
+  "rank": 7000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:34.671032+00:00",
-  "updated_at": "2026-11-29T22:35:34.683660+00:00"
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
 }

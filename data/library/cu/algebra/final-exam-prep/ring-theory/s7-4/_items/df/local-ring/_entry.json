@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2fc83c1a76b043e5bcf5474f2b57bc77",
+  "title": "Local ring",
+  "rank": 18000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fa8f7ffd17fb4df1a448d63d573de98b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fa8f7ffd17fb4df1a448d63d573de98b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

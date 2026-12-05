@@ -1,0 +1,7 @@
+1. **Multiply primitive polynomials.** A polynomial in $\Z[t]$ is primitive when its coefficients have greatest common divisor one. A product of primitive polynomials is primitive: reduction modulo any prime $\ell$ gives two nonzero polynomials, with nonzero product by their leading coefficients.
+
+2. **Reduce to integral factors.** Clear rational denominators and divide each factor by its coefficient gcd to write a putative factorization of a monic integer polynomial as $cuv$, with $u,v$ primitive and $c\in\Q$. The gcd of the coefficients of $uv$ is one, so the denominator of $c$ is one. The monic leading coefficient then forces $c=\pm1$ and monic integral factors after changing signs.
+
+3. **Shift by one.** The geometric-sum identity $t\Phi_p(t+1)=(t+1)^p-1$ gives a monic shifted polynomial with all lower coefficients divisible by $p$ and constant coefficient exactly $p$. The intermediate binomial coefficients are multiples of $p$ since their denominators in the @[binomial coefficient formula]cu:algebra:final-exam-prep:th:binomial-coefficients are prime to $p$.
+
+4. **Rule out factors.** Modulo $p$ a monic factorization yields two positive-degree monic factors of $t^{p-1}$. Each must be a power of $t$: factor out the largest power of $t$ from each, and the remaining product must be constant. Both integer factors would thus have constant coefficient divisible by $p$, making their product’s constant divisible by $p^2$. The contradiction excludes a factorization; substitution $t\mapsto t-1$ undoes the shift.

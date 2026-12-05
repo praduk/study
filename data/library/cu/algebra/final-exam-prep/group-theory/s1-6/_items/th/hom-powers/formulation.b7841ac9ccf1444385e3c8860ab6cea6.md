@@ -1,0 +1,1 @@
+If $f:G\to H$ is a @[group homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms, then $f(1_G)=1_H$ and $f(a^m)=f(a)^m$ for each integer $m$. An @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism preserves element orders and commutativity.

@@ -1,0 +1,3 @@
+1. An involution has $k\ge1$ disjoint transpositions. By the @[permutation centralizer formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:permutation-centralizer-size and @[class-size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-size, its class size divided by the single-transposition class size is $(n-2)!/(2^{k-1}k!(n-2k)!)$.
+
+2. For fixed $k\ge2$ this ratio increases strictly with $n\ge2k$. At $k=2$ it jumps from $1/2$ to $3/2$; at $k=3$ it equals one at $n=6$ and increases thereafter. For $k\ge4$ its minimum is $(2k-2)!/(2^{k-1}k!)$, already $15/4$ at $k=4$ and increasing with $k$, since the ratio between successive minima is $(2k)(2k-1)/(2(k+1))>1$.

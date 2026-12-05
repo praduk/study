@@ -1,3 +1,3 @@
-If $H\le F(S)$, then $H$ is free. A concrete free basis comes from the edges outside a spanning tree of the graph of right cosets.
+Let $H\le F(S)$. Choose a rooted spanning tree in its @[right-coset graph]cu:algebra:final-exam-prep:group-theory:s6-3:df:coset-graph. The edges outside the tree give a free basis of $H$.
 
 Dummit and Foote, §6.3, p. 218, Thm. 19.

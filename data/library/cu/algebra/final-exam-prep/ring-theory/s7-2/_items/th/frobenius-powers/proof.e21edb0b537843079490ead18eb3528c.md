@@ -1,0 +1,1 @@
+For $0<j<p$, the identity $j\binom pj=p\binom{p-1}{j-1}$ and @[Euclid's prime divisor lemma]cu:algebra:final-exam-prep:th:euclid-prime-divisor show $p\mid\binom pj$. These coefficients vanish in the expansion given by the @[binomial theorem]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial. Iterating the $k=1$ identity proves the result.

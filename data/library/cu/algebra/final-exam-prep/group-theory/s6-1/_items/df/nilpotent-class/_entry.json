@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8b05c89f071d42f28fb8d96462f521ab",
+  "title": "Nilpotent group and its class",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0e9b5f02292141e0862451e13c8607f4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0e9b5f02292141e0862451e13c8607f4.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.797741+00:00",
+  "updated_at": "2026-12-05T06:44:06.797741+00:00"
+}

@@ -1,0 +1,1 @@
+A **subspace** of a @[vector space]cu:algebra:final-exam-prep:group-theory:s1-4:df:maps-and-coordinates $V$ over $F$ is a subset containing $0$ that is closed under addition and under multiplication by each scalar in $F$.

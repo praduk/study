@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "8cc48538b8d1429cb3dd5877c43e83c5",
+  "title": "Irreducibility of the prime cyclotomic polynomial over the rationals",
+  "rank": 18600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "697ab8069e3a4d349dad08ee5ac80425",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.697ab8069e3a4d349dad08ee5ac80425.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ed88cdd0b8d841cbbe83b167e90939b3",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ed88cdd0b8d841cbbe83b167e90939b3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.522539+00:00",
+  "updated_at": "2026-12-05T06:50:44.522539+00:00",
+  "proof_review_enabled": true
+}

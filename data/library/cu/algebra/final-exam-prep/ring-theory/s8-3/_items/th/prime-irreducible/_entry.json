@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "538b90c396b74dafb63acf25ff3d5329",
-  "title": "When irreducible and prime agree",
+  "title": "Prime elements are irreducible",
   "rank": 6000000,
   "header": "",
   "problem_family": "",
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.955543+00:00",
-  "updated_at": "2026-11-29T22:35:35.967948+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

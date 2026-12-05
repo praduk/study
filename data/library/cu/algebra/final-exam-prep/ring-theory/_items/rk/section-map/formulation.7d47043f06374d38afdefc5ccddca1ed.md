@@ -1,4 +1,6 @@
-Start with rings and ideals, then move through localization, factorization and polynomial quotients. Calculations over a field belong here when the work is polynomial arithmetic, factorization or counting roots.
+**75 prelim problems · §§7.1–9.5.** Choose a section below. Each section lists its definitions, theorems and prelim problems in reading order.
+
+For a polynomial problem, write down the coefficient ring first. The ring determines which elements are units, when division with remainder is available, and which irreducibility criteria apply.
 
 ### Chapter 7
 

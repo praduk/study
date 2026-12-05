@@ -2,7 +2,7 @@
   "version": 1,
   "id": "4646c0ab4c78409fbd08d42b21e0623c",
   "title": "Computing gcds from prime exponents",
-  "rank": 9000000,
+  "rank": 11000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.999811+00:00",
-  "updated_at": "2026-11-29T22:35:36.013334+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

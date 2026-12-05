@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "bcc0e48137e1439284ad544abd82a562",
-  "title": "Kernel, image and the two descriptions of a fiber",
-  "rank": 3000000,
+  "title": "Nonempty fibers are cosets of the kernel",
+  "rank": 4000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:34.569668+00:00",
-  "updated_at": "2026-11-29T22:35:34.581822+00:00"
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
 }

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0fca19808738474b9709c7cd5f8eb0e0",
+  "rank": 201000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0b33604f6616499a8a802f0e8c2bcd11",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0b33604f6616499a8a802f0e8c2bcd11.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Divisibility in the integers",
+  "updated_at": "2026-12-05T06:45:39.606448+00:00"
+}

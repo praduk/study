@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d9eb96892fb94a8abc92e979f14b83cd",
+  "title": "Factor theorem",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1ffa3369c1f44311a38ab1b1fe2db43e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1ffa3369c1f44311a38ab1b1fe2db43e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ccc4f6bc84684bd7891eaada5fae34c8",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ccc4f6bc84684bd7891eaada5fae34c8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

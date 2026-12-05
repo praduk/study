@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d0fba94eec7748e5a3b1c3c1d148b558",
+  "title": "Irreducible ideal",
+  "rank": 25000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "219c01e0430e421983332f3e525d5769",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.219c01e0430e421983332f3e525d5769.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

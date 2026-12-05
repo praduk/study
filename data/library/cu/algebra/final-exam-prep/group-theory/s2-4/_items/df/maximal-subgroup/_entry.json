@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "348c51ddc0e24f8a90bbb45e66758727",
+  "title": "Maximal subgroup",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f938b14d3042475c80288b180a5d1d3e",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.f938b14d3042475c80288b180a5d1d3e.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

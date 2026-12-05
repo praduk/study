@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "3015f05774c1423b9448ef6a6f9d912b",
+  "title": "Element orders divide the group order",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "83aa63c567e84f379e96a6cc77af8244",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.83aa63c567e84f379e96a6cc77af8244.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a2568899d749476cb3fb41b974195960",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.a2568899d749476cb3fb41b974195960.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

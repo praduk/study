@@ -1,3 +1,5 @@
-Matrix multiplication makes $\GL_n(F)$ a group. If $F$ has $q$ elements, its order is $\prod_{j=0}^{n-1}(q^n-q^j)$.
+For a finite field $F$ of size $q$ and $n\ge1$,
 
-Dummit and Foote, third edition, §1.4, pp. 34–35.
+$$
+|\GL_n(F)|=\prod_{j=0}^{n-1}(q^n-q^j).
+$$

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ebb9e91b0e954255889cc272a2d3912e",
+  "title": "Polynomial quotient by an irreducible is a field",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "81d3097c210e4cb08e30a4123b1c5aa2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.81d3097c210e4cb08e30a4123b1c5aa2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3804a8ee8ca84ef3a3b185b9a407e910",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3804a8ee8ca84ef3a3b185b9a407e910.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

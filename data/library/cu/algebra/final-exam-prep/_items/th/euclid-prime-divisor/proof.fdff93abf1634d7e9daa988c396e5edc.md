@@ -1,0 +1,1 @@
+If $p\nmid a$, the only possible common positive divisor of $p$ and $a$ is $1$. By @[Bézout’s identity]cu:algebra:final-exam-prep:th:integer-bezout, write $up+va=1$. Multiplying by $b$ expresses $b$ as $upb+vab$. Both terms are divisible by $p$, so $p\mid b$.

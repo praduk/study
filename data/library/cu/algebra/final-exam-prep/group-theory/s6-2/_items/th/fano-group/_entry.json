@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "aca6f628165f443da5979eec299d9579",
-  "title": "The unique simple group of order 168",
+  "title": "Uniqueness of the simple group of order 168",
   "rank": 5000000,
   "header": "",
   "problem_family": "",
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.475803+00:00",
-  "updated_at": "2026-11-29T22:35:35.489928+00:00"
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
 }

@@ -1,0 +1,1 @@
+An algebraic closure of a field $F$ is a containing field $\overline F$ in which every element is an @[algebraic element]cu:algebra:final-exam-prep:ring-theory:s9-4:df:algebraic-element over $F$ and every nonconstant polynomial over $\overline F$ splits into linear factors. This gives a common setting to describe roots of polynomials over $F$.

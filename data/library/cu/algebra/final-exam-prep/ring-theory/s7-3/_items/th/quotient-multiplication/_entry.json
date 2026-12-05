@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f869f65ffb1c4e098031918dbdf3b83d",
+  "title": "Well-defined multiplication on cosets",
+  "rank": 10000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "50d38073fa2c494dba5c758c8db2d603",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.50d38073fa2c494dba5c758c8db2d603.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d03ce041437e4db79763de20b3a7ab46",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.d03ce041437e4db79763de20b3a7ab46.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

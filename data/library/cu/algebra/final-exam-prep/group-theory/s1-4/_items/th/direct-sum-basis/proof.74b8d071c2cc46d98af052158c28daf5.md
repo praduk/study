@@ -1,0 +1,3 @@
+Decompose a vector as $u+w$ by @[the direct sum definition]cu:algebra:final-exam-prep:group-theory:s1-4:df:direct-sum-spaces and expand the components in their own bases. Thus the concatenated list spans.
+
+In a dependence relation, the sum of the terms from $U$ equals the negative of the sum from $W$. This vector lies in the zero intersection by @[the zero-intersection test]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-intersection. The independence of each original basis forces all coefficients to vanish, as required by @[the basis definition]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis.

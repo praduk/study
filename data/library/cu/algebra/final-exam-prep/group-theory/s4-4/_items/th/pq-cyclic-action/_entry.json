@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d5d548999dcf4293902fd405bcee28bc",
+  "title": "Triviality of an action at order pq",
+  "rank": 8100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9b0f12d2bcd04f1b8de2b71e94a9a8db",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9b0f12d2bcd04f1b8de2b71e94a9a8db.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "79adce97f1a14b18ad5fd20873eee62e",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.79adce97f1a14b18ad5fd20873eee62e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.788582+00:00",
+  "updated_at": "2026-12-05T06:44:06.788582+00:00",
+  "proof_review_enabled": true
+}

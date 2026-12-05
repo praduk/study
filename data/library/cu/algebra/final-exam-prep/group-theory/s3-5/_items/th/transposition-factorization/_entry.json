@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5843748ee14d4ce0802a352c9dcdcec6",
+  "title": "Transposition factorizations and their parity",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fa888a443d4b4541b653b77f441e31e6",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.fa888a443d4b4541b653b77f441e31e6.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9260d81004a04b3bb18a4ab714b593b0",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.9260d81004a04b3bb18a4ab714b593b0.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+Let $H\le G$. A **complement** to $H$ is a subgroup $K\le G$ with $HK=G$ and $H\cap K=1$. Complementarity requires neither subgroup to be normal. If $H$ is normal, the expression $g=hk$ is unique and conjugation by $K$ preserves $H$.

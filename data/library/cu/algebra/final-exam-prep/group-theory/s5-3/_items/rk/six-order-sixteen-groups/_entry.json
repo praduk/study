@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "59d7c6c6e3d1440fbd81aa022b8ae997",
+  "title": "Distinguishing six nonabelian groups of order sixteen",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9c2a460c0efb4423badf213fe13cc9a8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9c2a460c0efb4423badf213fe13cc9a8.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:52:24.130103+00:00",
+  "updated_at": "2026-12-05T06:52:24.130103+00:00"
+}

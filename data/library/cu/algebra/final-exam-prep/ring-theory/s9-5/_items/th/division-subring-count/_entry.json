@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f8d107b8aa8d4acabc2b787ef040cd0c",
+  "rank": 24000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3a0f3b2d6ce74f9b8bd8b6c513992a52",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3a0f3b2d6ce74f9b8bd8b6c513992a52.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "90085ab2c3884216b89174a737f37571",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.90085ab2c3884216b89174a737f37571.md",
+      "main": true,
+      "kind": "pf"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:48:57.220826+00:00",
+  "title": "Counting a finite division ring over a division subring",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

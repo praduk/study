@@ -1,0 +1,1 @@
+In a bijection the first point has $n$ possible images, the second $n-1$ available images, and the last one. Multiplication gives $n!$ by @[permutations]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations. On the empty set only the empty bijection occurs.

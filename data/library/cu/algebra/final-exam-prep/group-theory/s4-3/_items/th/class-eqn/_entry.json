@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "4bb651564c4d4b00a6afee9e8f3f49bf",
-  "title": "Sizes of conjugacy classes and the class equation",
+  "title": "Class equation of a finite group",
   "rank": 6000000,
   "header": "",
   "problem_family": "",
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:34.930269+00:00",
-  "updated_at": "2026-11-29T22:35:34.942740+00:00"
+  "updated_at": "2026-12-05T06:58:03.716628+00:00"
 }

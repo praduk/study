@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "6ce395d5d5904199b75016f1b153a325",
+  "title": "Cancellation and solving a one-sided group equation",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c2795c2b6d1b4fafb1865c7ed4d1605e",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.c2795c2b6d1b4fafb1865c7ed4d1605e.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1b3c5b4dab2f4675b32efa8a4fa712ad",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.1b3c5b4dab2f4675b32efa8a4fa712ad.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

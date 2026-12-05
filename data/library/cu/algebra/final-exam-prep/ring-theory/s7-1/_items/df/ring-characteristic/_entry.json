@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a556620e600d40a09817115b7457f751",
+  "title": "Characteristic of a ring",
+  "rank": 24000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "103e8dc75bbe4516870503bd90c7f2c6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.103e8dc75bbe4516870503bd90c7f2c6.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

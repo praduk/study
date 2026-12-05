@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "663c9c8577804b86bdc2b20839ee6190",
+  "title": "Generalized quaternion group",
+  "rank": 15100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "81097f47c42945f98af52c9101fb9ff6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.81097f47c42945f98af52c9101fb9ff6.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.796158+00:00",
+  "updated_at": "2026-12-05T06:44:06.796158+00:00"
+}

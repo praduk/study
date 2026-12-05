@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "be5f01661c594572a5c8f14fe006a160",
+  "title": "The three maximal-subgroup classes at order 168",
+  "rank": 3600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a8e5b0bce80643f0bec91b2a515ae7a3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a8e5b0bce80643f0bec91b2a515ae7a3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "16cc8c4740874896bfe90421b1d7020d",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.16cc8c4740874896bfe90421b1d7020d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

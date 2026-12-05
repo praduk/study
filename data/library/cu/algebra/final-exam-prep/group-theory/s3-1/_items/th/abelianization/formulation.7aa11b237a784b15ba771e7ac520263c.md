@@ -1,3 +1,1 @@
-$[G,G]$ is normal. For $N\trianglelefteq G$, $G/N$ is abelian exactly when $[G,G]\le N$. Every homomorphism from $G$ to an abelian group factors uniquely through the abelianization.
-
-Dummit and Foote, third edition, §3.1, Exs. 40–41, p. 89.
+For $N\trianglelefteq G$, $G/N$ is abelian if and only if $[G,G]\le N$. In particular $G/[G,G]$ is abelian and is called the **abelianization** of $G$.

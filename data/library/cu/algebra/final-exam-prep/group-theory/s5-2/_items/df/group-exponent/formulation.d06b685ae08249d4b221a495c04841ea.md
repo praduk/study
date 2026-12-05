@@ -1,0 +1,1 @@
+The **exponent** of a group $G$ is the least positive integer $m$ with $g^m=1$ for all $g\in G$, or infinity if no such integer exists. In a finite group it is the least common multiple of all element orders. This number need not be the order of an element: $S_3$ has exponent six but has no element of order six.

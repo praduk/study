@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "aa1112eb92f84a1c808fd540702217d8",
+  "title": "Unit",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "219f2a27ddfd4863aa4b25ffffb92abb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.219f2a27ddfd4863aa4b25ffffb92abb.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

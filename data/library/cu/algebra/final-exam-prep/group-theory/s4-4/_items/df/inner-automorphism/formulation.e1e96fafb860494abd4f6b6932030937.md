@@ -1,0 +1,1 @@
+For $h$ in a group $H$, the **inner automorphism** $c_h$ sends $x$ to $hxh^{-1}$. Its inverse is $c_{h^{-1}}$. The set $\operatorname{Inn}(H)=\{c_h:h\in H\}$ is a subgroup of @[the automorphism group]cu:algebra:final-exam-prep:group-theory:s4-4:df:automorphisms since $c_gc_h=c_{gh}$.

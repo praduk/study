@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1ea734ec83e747a0a88e2137fe5bee51",
+  "title": "Geometric multiplicity is at most algebraic multiplicity",
+  "rank": 17450000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "78a953d91917425ca70f2952aa42a45d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.78a953d91917425ca70f2952aa42a45d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7dd938263377400880e1be48d4d0aa30",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.7dd938263377400880e1be48d4d0aa30.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:12.603783+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

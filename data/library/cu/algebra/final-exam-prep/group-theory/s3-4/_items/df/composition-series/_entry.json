@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "20860be0b12b4fb2bd1fe1011c0c321e",
+  "title": "Composition series and composition factor",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f1a09d4bd8e34266ad78c176e6e5d308",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.f1a09d4bd8e34266ad78c176e6e5d308.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:44:23.379289+00:00"
+}

@@ -1,0 +1,1 @@
+In a commutative unital ring, the Jacobson radical of an ideal $I$ is the intersection of the @[maximal ideals]cu:algebra:final-exam-prep:ring-theory:s7-4:df:maximal-ideal containing $I$, with the empty intersection equal to the ring. For $I=(0)$ this is the Jacobson radical of the ring.

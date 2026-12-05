@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8791311dbed944de9f849a80adb85e0d",
+  "title": "Complement of a subgroup",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "657787a8b4994d04a4c75c1ed6479e69",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.657787a8b4994d04a4c75c1ed6479e69.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.795257+00:00",
+  "updated_at": "2026-12-05T06:44:06.795257+00:00"
+}

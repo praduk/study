@@ -1,0 +1,1 @@
+Let $\lambda_1,\ldots,\lambda_r$ be distinct eigenvalues of a linear operator $T$. If $v_i\in E_{\lambda_i}(T)$ and $\sum_i v_i=0$, then every $v_i=0$. In particular eigenvectors chosen from distinct eigenspaces are linearly independent.

@@ -1,3 +1,5 @@
-In $\GL_2(\mathbb C)$ put $U=\mathrm{diag}(\mathrm i,-\mathrm i)$ and $V=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$, where $\mathrm i^2=-1$. Then $U^2=V^2=-I$ and $VU=-UV$. The eight matrices $\pm I,\pm U,\pm V,\pm UV$ are distinct by their entries. Assign $i,j,k$ to $U,V,UV$. The two displayed identities yield the @[quaternion products]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions and preserve this eight-element set, so associativity follows from matrix multiplication. All six matrices outside $\{\pm I\}$ square to $-I$ and have order four.
+Inside $\GL_2(\C)$ put $U=\operatorname{diag}(\mathrm i,-\mathrm i)$ and $V=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, with $\mathrm i^2=-1$. Direct multiplication gives $U^2=V^2=-I$ and $VU=-UV$.
 
-**Uses** · @[invertible matrices]cu:algebra:final-exam-prep:group-theory:s1-4:th:linear-group-laws
+Every product of the eight distinct matrices $\pm I,\pm U,\pm V,\pm UV$ stays on the list by these rules. Each inverse lies there as well, since the squares are $I$ or $-I$.
+
+The assignment $i\mapsto U,\ j\mapsto V,\ k\mapsto UV$ realizes exactly the quaternion products. Matrix multiplication supplies associativity by @[the general linear group laws]cu:algebra:final-exam-prep:group-theory:s1-4:th:linear-group-laws.

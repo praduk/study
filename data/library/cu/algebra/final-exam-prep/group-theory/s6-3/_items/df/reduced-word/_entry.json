@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0bfe212c57a740b098b1f859c6abc779",
+  "title": "Reduced word",
+  "rank": 1800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5efc2b28fd2541a58ced016c04dfd1f6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5efc2b28fd2541a58ced016c04dfd1f6.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.801986+00:00",
+  "updated_at": "2026-12-05T06:44:06.801986+00:00"
+}

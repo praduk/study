@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "40b76ec00b1c46b6b12a7512b919c173",
+  "title": "Evaluating words subject to defining relations",
+  "rank": 2230000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8272b6eaa717431eb8a907c8ade57cd8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8272b6eaa717431eb8a907c8ade57cd8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "71393a29d6b14754b5f27f35412327a4",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.71393a29d6b14754b5f27f35412327a4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:01:57.108432+00:00",
+  "proof_review_enabled": true
+}

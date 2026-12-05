@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a57a267d5abc4aed88ae4a32287d0dcd",
+  "rank": 11100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "aa4c16493c36431da92c3882d18a1f06",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.aa4c16493c36431da92c3882d18a1f06.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "df671b1d2fa14b7cbbfbf6c1d13c0b34",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.df671b1d2fa14b7cbbfbf6c1d13c0b34.md",
+      "main": true,
+      "kind": "pf"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:58:03.538856+00:00",
+  "title": "The Thompson subgroup is characteristic",
+  "updated_at": "2026-12-05T06:58:03.538856+00:00"
+}

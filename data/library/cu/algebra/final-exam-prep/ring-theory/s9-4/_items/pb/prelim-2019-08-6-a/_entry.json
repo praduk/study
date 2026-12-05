@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "d933ff39545241b0b134ec79ded2f19c",
-  "rank": 21000000,
+  "rank": 28000000,
   "header": "[CU Boulder algebra prelim, August 2019, problem 6(a)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2019.pdf#page=2).",
   "problem_family": "",
   "confusable_with": [],
@@ -28,5 +28,5 @@
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
   "title": "August 2019 · 6(a) · Identifying a reciprocal quartic from a radical",
-  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "ca79efade7c944bc89e3c250f7cd52b8",
+  "title": "Conjugating an element or subset",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c2e9756a655a4b8daecb8e5c5281d1ad",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.c2e9756a655a4b8daecb8e5c5281d1ad.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

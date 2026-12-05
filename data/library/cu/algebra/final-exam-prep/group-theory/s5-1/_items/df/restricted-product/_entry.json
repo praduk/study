@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "08110c1413f34d1796b89f712f53603a",
+  "title": "Restricted direct product",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "13ec4258241b45d49fd0e77111bea4d3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.13ec4258241b45d49fd0e77111bea4d3.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.791913+00:00",
+  "updated_at": "2026-12-05T06:44:06.791913+00:00"
+}

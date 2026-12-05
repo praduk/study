@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "63c94d33afef41c888c6be3833df457e",
+  "title": "Irreducibility over a fraction field",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "aa506867f8be40d39f9bcc73e9aa990f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.aa506867f8be40d39f9bcc73e9aa990f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c6f9f59208194059a6df5468fb8757a1",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c6f9f59208194059a6df5468fb8757a1.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

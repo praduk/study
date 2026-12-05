@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "7ace5bc41af54dc4b76e7869593f16f5",
+  "title": "Similarity of square matrices",
+  "rank": 7000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8868d0048fed461bb4bfc826d4fdc431",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.8868d0048fed461bb4bfc826d4fdc431.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

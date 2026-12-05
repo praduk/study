@@ -1,0 +1,1 @@
+For $G=\prod_{i\in I}G_i$, the **coordinate projection** $\pi_j:G\to G_j$ sends $(g_i)$ to $g_j$. The **coordinate subgroup** in position $j$ consists of elements with every coordinate except $j$ equal to the identity. Inserting an element in position $j$ gives a homomorphism $G_j\to G$ whose composite with $\pi_j$ is the identity.

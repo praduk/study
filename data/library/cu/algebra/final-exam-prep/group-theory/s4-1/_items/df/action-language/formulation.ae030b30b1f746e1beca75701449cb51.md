@@ -1,3 +1,5 @@
-A left action of $G$ on a nonempty set $X$ satisfies $1x=x$ and $(gh)x=g(hx)$. The homomorphism into $\Sym(X)$ describing it is its permutation representation. A subgroup of $\Sym(X)$ is a permutation group. Write $G_x=\{g:gx=x\}$, $Gx=\{gx:g\in G\}$ and $K=\bigcap_xG_x$ for the point stabilizer, orbit and kernel. Faithfulness means $K=1$, transitivity means there is one orbit, and regularity means transitivity with trivial point stabilizers. A fixed point is fixed by all of $G$. A block for a transitive action is a nonempty $B\subseteq X$ whose translates equal $B$ or are disjoint from it. An action is primitive if its only blocks are singletons and the whole set (Ex. 7–8).
+Let $G$ act on a set $X$. Its **permutation representation** is the homomorphism $\rho:G\to\Sym(X)$ with $\rho(g)(x)=g\cdot x$. The action law gives $\rho(gh)=\rho(g)\rho(h)$. A subgroup of $\Sym(X)$ is a **permutation group** on $X$.
+
+The @[action kernel]cu:algebra:final-exam-prep:group-theory:s1-7:df:action-kernel consists of elements represented by the identity permutation.
 
 Dummit and Foote, §4.1, pp. 112–116.

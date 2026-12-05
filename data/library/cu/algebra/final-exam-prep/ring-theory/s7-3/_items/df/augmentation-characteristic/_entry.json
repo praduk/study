@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "26cc1c9b4d914a4aac70f430c09f9e3b",
-  "title": "Evaluation, augmentation and characteristic",
-  "rank": 10000000,
+  "title": "Augmentation homomorphism",
+  "rank": 22000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.809634+00:00",
-  "updated_at": "2026-11-29T22:35:35.809636+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2890067a3f214ea289b17c049ed9fd33",
+  "title": "Discriminant of a polynomial",
+  "rank": 22000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b6d304dd98994512bd4610b9b672b489",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b6d304dd98994512bd4610b9b672b489.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

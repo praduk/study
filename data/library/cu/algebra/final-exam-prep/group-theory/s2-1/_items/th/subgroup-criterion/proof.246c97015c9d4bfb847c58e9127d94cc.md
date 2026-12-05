@@ -1,3 +1,1 @@
-A subgroup satisfies the difference test by closure. Conversely, $xx^{-1}=1$ belongs to $H$. Then $1y^{-1}=y^{-1}\in H$, and applying the test to $x,y^{-1}$ yields $xy\in H$. For the finite test, if $x\in H$, multiplication by $x$ sends $H$ injectively into $H$ @[by cancellation]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws. It is surjective by finiteness. Solving $xh=x$ shows $1\in H$; solving $xk=1$ then shows $x^{-1}\in H$. The converse follows from the definition.
-
-**Uses** · @[subgroup definition]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup · @[equal-size finite sets]cu:algebra:final-exam-prep:group-theory:s1-1:rk:section-guide
+A subgroup has both closure properties. Conversely take $x\in H$ to get $xx^{-1}=1\in H$. Then $1y^{-1}\in H$ gives all inverses. Apply the same test to $x$ and $y^{-1}$ to obtain $xy\in H$ by @[inverse laws]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws.

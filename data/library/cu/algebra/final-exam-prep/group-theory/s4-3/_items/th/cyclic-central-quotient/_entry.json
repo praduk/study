@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1c109fd5d0e04f7e8f33efb5a0624167",
+  "title": "A cyclic central quotient forces commutativity",
+  "rank": 8900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5e70ed80c036433890637bf8db06881c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5e70ed80c036433890637bf8db06881c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6edb2614328d4e3f83737b451c312b5d",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.6edb2614328d4e3f83737b451c312b5d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.786187+00:00",
+  "updated_at": "2026-12-05T06:44:06.786187+00:00",
+  "proof_review_enabled": true
+}

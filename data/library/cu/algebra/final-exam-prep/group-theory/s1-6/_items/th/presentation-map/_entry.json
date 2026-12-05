@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "121bdd3a1d8f410e893eaebdfdbbe79b",
+  "title": "Defining a map on a presented group",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "45a4566a327d4e2e9bfe55e1b48e2b65",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.45a4566a327d4e2e9bfe55e1b48e2b65.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c380470d325a4bd5ab2fcef9caa69a3e",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.c380470d325a4bd5ab2fcef9caa69a3e.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

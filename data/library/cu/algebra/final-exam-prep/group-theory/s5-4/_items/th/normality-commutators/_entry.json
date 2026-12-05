@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "56fe3daae91e4cddaf500f78f0ec80fb",
+  "title": "Normality tested by commutators",
+  "rank": 4800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f84cf8c48b5e449382198b2fe25acbd9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f84cf8c48b5e449382198b2fe25acbd9.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "eb4cdb842928433d8b6349c191d72225",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.eb4cdb842928433d8b6349c191d72225.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.794638+00:00",
+  "updated_at": "2026-12-05T06:44:06.794638+00:00",
+  "proof_review_enabled": true
+}

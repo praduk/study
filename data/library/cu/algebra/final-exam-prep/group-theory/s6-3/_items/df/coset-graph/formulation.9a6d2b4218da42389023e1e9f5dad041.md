@@ -1,0 +1,1 @@
+Let $F(S)$ be a free group, $H\le F(S)$. The **right-coset graph** has vertices $Hw$ and an oriented edge labeled $s$ from $Hw$ to $Hws$ for every $s\in S$. Traverse this edge backwards to read $s^{-1}$. A **spanning tree** joins all vertices with no cycles when directions are forgotten. Each pair of its vertices is connected by a unique path without backtracking.

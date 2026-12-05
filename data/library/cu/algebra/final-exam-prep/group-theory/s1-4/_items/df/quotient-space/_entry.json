@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "6e75160c22e84d91bbc7ec9667fcac18",
+  "title": "Quotient of a vector space by a subspace",
+  "rank": 9800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0869aecd928241738a3feff92b30f184",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0869aecd928241738a3feff92b30f184.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "865998a814194800baf6945e3009c661",
+  "title": "A finite abelian group and its character dual are isomorphic",
+  "rank": 9100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d531f783b1d94348bcdc0a333a6dba11",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d531f783b1d94348bcdc0a333a6dba11.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c39182502ec04e71a9fd514e53cef3e7",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c39182502ec04e71a9fd514e53cef3e7.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.793668+00:00",
+  "updated_at": "2026-12-05T06:44:06.793668+00:00",
+  "proof_review_enabled": true
+}

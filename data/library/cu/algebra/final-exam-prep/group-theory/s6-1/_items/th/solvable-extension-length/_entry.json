@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2da11eecc71e47a3a880a3f6493e4d9d",
+  "title": "Derived length in an extension",
+  "rank": 14200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "82184cb30d474fcdbc1f56f8a63406d5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.82184cb30d474fcdbc1f56f8a63406d5.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "851e336690e74516a2cb7fba90dc0cdc",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.851e336690e74516a2cb7fba90dc0cdc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.799969+00:00",
+  "updated_at": "2026-12-05T06:44:06.799969+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+An action of $G$ on a set $X$ of at least two points is **doubly transitive** if it acts transitively on ordered pairs of distinct points. For a transitive action this means the stabilizer of each $x$ is transitive on $X\setminus\{x\}$. To move $(x,y)$ to $(u,v)$, first move $x$ to $u$, then use $G_u$ to move the image of $y$ to $v$.

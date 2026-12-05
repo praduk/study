@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "5079b04eb4304a74b9fab709618de99e",
-  "title": "Determinants, eigenvalues and polynomials in an operator",
-  "rank": 4000000,
+  "title": "Polynomial evaluation at a linear operator",
+  "rank": 16000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T23:18:57.230552+00:00",
-  "updated_at": "2026-11-29T23:18:57.230559+00:00"
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
 }

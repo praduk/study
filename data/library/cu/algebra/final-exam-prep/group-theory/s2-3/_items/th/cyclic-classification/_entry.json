@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "aa681ec62a564d1e8aa7c4f2ca3c7e75",
+  "title": "Cyclic groups of the same order are isomorphic",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d5026740c61147c69657a6c6087caf5e",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.d5026740c61147c69657a6c6087caf5e.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2ce7de0e04564c12802ad14962189a6e",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.2ce7de0e04564c12802ad14962189a6e.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

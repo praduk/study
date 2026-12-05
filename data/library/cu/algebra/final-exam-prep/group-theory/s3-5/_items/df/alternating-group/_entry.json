@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a8ddf84941b240c595077be75ca29ad4",
+  "title": "Alternating group",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e5141ff41a22414bb5f9ffaef3ad7696",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.e5141ff41a22414bb5f9ffaef3ad7696.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "4150a8e687044632bd62a93b403ee395",
+  "title": "Combining bases in a direct sum",
+  "rank": 8420000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "14be1c8842be47c6b76b5718983f5cbc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.14be1c8842be47c6b76b5718983f5cbc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "74b8d071c2cc46d98af052158c28daf5",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.74b8d071c2cc46d98af052158c28daf5.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

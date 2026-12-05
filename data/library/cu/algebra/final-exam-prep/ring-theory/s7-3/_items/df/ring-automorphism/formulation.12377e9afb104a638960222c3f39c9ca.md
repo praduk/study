@@ -1,0 +1,1 @@
+A ring automorphism is a @[ring isomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-isomorphism $R\to R$. It preserves every equation in the ring operations in both directions. In a unital ring an automorphism fixes $1$, and therefore permutes the solutions of $e^2=e$ while fixing $0$ and $1$.

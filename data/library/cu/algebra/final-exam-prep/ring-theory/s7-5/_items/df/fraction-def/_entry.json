@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "c7a024ee40a8427696cb4e0b8109efa5",
-  "title": "Rings and fields of fractions; generated subfields",
+  "title": "Localization at regular denominators",
   "rank": 2000000,
   "header": "",
   "problem_family": "",
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.687220+00:00",
-  "updated_at": "2026-11-29T22:35:35.687222+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

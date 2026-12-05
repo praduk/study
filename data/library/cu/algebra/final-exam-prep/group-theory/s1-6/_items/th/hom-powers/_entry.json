@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5b886c01fc6e4d919a7cd8aacfc0e64b",
+  "title": "Homomorphisms preserve powers",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b7841ac9ccf1444385e3c8860ab6cea6",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.b7841ac9ccf1444385e3c8860ab6cea6.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9ae4406ac10a46bc8c3c629be676c14c",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.9ae4406ac10a46bc8c3c629be676c14c.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

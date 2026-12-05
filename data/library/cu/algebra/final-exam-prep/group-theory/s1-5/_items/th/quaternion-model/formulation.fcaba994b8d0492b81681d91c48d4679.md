@@ -1,3 +1,1 @@
-The quaternion multiplication rules define an associative, nonabelian group of order eight. Its only element of order two is $-1$.
-
-Dummit and Foote, third edition, §1.5, p. 36, matrix verification.
+The multiplication rules in @[quaternion multiplication]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions define an associative group of order eight.

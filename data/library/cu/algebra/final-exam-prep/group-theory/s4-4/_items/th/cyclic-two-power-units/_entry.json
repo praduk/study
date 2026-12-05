@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "65fa33813c6443d88a35377ed4f8aac3",
+  "title": "Units modulo a power of two",
+  "rank": 8300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6de80d8b75594db993475260b8da2e29",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6de80d8b75594db993475260b8da2e29.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ad2abda709c641e29dfe85577b6403ba",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ad2abda709c641e29dfe85577b6403ba.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.789159+00:00",
+  "updated_at": "2026-12-05T06:44:06.789159+00:00",
+  "proof_review_enabled": true
+}

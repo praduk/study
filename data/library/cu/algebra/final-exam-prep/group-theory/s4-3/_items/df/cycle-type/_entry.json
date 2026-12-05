@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "e73d8b28d57e49458281d91d37814ae6",
+  "title": "Cycle type of a permutation",
+  "rank": 12900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ffb18625b5b647c9a607bb1b4a02a503",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ffb18625b5b647c9a607bb1b4a02a503.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.786736+00:00",
+  "updated_at": "2026-12-05T06:44:06.786736+00:00"
+}

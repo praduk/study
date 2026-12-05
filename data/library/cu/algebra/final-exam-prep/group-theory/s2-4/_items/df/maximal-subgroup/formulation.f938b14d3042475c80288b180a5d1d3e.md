@@ -1,0 +1,1 @@
+A proper subgroup $M<G$ is **maximal** if for every subgroup $K$ with $M\le K\le G$ one has $K=M$ or $K=G$. Maximality is with respect to inclusion. Maximal among proper *normal* subgroups restricts the intermediate subgroups tested and is a different condition. See @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup.

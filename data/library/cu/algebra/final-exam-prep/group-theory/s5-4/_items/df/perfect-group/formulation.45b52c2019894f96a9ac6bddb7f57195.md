@@ -1,0 +1,1 @@
+A group $G$ is **perfect** if $G=[G,G]$. Equivalently its abelianization $G/[G,G]$ is trivial. Under a surjective homomorphism the image of a commutator is the commutator of the images, so every quotient of a perfect group is perfect.

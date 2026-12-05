@@ -1,0 +1,1 @@
+Let $p$ be prime and write the order of a finite group as $|G|=p^am$ with $p\nmid m$. A Sylow $p$-subgroup is a subgroup of order $p^a$, the full $p$-part of $|G|$. If $a=0$ the trivial subgroup satisfies this convention. Every $p$-subgroup has order at most $p^a$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.

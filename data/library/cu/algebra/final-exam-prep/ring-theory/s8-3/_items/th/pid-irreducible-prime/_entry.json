@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "8917bd7156724fa2a97fa734dd4986b4",
+  "title": "Irreducible elements are prime in a PID",
+  "rank": 7000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7c44815382fe4ef0b4220b67665d6a44",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7c44815382fe4ef0b4220b67665d6a44.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8895a5185681468bb303d4efa3a54cf6",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.8895a5185681468bb303d4efa3a54cf6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

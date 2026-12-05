@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9e47db908f89452ab8a72e325e2818c2",
+  "title": "Chinese remainder theorem for unit groups",
+  "rank": 3400000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "444ca25dd7414bb0968adbfbd1642788",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.444ca25dd7414bb0968adbfbd1642788.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2e5510559cc14c12880ba517f9a4c7d8",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.2e5510559cc14c12880ba517f9a4c7d8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:56:42.813510+00:00",
+  "proof_review_enabled": true,
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

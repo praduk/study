@@ -1,0 +1,1 @@
+Let $R$ be commutative with identity and $h\in R[x]$ monic of degree $n\ge1$. Each class in $R[x]/(h)$ has a unique representative of degree $<n$, including zero. If $R=F$ is a field, the classes of $1,x,\ldots,x^{n-1}$ form an $F$-basis.

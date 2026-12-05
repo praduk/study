@@ -1,0 +1,1 @@
+Assume the axiom of choice. Let $(S,\le)$ be a nonempty @[partially ordered set]cu:algebra:final-exam-prep:df:partial-order. If every @[chain has an upper bound]cu:algebra:final-exam-prep:df:chain-bound in $S$, then $S$ contains a @[maximal element]cu:algebra:final-exam-prep:df:maximal-element.

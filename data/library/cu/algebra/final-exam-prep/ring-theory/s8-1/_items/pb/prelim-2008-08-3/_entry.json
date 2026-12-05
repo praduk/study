@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "8debd2e09baa49c0bd3fb9ceaef8d031",
-  "rank": 3000000,
+  "rank": 11000000,
   "header": "[CU Boulder algebra prelim, August 2008, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2008.pdf#page=2).",
   "problem_family": "",
   "confusable_with": [],
@@ -28,5 +28,5 @@
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
   "title": "August 2008 · 3 · Euclidean division in the integers localized at a prime",
-  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

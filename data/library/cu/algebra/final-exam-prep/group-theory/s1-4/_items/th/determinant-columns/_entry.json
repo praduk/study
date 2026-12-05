@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "be31dcb9cb4d49408ce39c608ae163cc",
+  "title": "The determinant is the normalized alternating multilinear form",
+  "rank": 14200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b09e290186dd4b22926e3d6680c196fb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b09e290186dd4b22926e3d6680c196fb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "118106f39cba425e983ea267876cf3f4",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.118106f39cba425e983ea267876cf3f4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

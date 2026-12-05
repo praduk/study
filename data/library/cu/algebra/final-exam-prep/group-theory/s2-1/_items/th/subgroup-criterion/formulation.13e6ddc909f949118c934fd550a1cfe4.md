@@ -1,3 +1,1 @@
-A nonempty $H\subseteq G$ is a subgroup if and only if $xy^{-1}\in H$ for every $x,y\in H$. A nonempty finite subset is a subgroup if and only if it is closed under multiplication.
-
-Dummit and Foote, third edition, §2.1, Prop. 1, pp. 47–48.
+A subset $H$ of a group is a @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup exactly when $H\ne\varnothing$ and $xy^{-1}\in H$ for every $x,y\in H$.

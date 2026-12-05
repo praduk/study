@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "cedfbd9fefcb4bb2a1d6cee2e4fdaf65",
+  "title": "Type-preserving automorphisms of the Fano plane are linear",
+  "rank": 4510000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "90c5e91e1952451b89e24c3c9b150845",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.90c5e91e1952451b89e24c3c9b150845.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b862a19e3ed743fda3c5a7da4e7cbd41",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.b862a19e3ed743fda3c5a7da4e7cbd41.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:58:03.737577+00:00"
+}

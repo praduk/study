@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b3cea739679a472f84ed5cf5595c601d",
+  "title": "Uniqueness of the reduced representative",
+  "rank": 2300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1bc5636721e84fc3a7199c516a1b2a4d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1bc5636721e84fc3a7199c516a1b2a4d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a7deeaa8a0824b75a552a8bc83fe19a8",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.a7deeaa8a0824b75a552a8bc83fe19a8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.802590+00:00",
+  "updated_at": "2026-12-05T06:44:06.802590+00:00",
+  "proof_review_enabled": true
+}

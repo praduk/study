@@ -1,0 +1,1 @@
+The **dimension** of a finite-dimensional vector space $V$, written $\dim V$, is the number of vectors in a basis. This number is well-defined by @[equality of basis sizes]cu:algebra:final-exam-prep:group-theory:s1-4:th:basis-cardinality. In particular $\dim\{0\}=0$.

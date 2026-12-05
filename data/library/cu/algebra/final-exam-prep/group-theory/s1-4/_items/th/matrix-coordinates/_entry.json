@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b55d8bd47c1546b58459339310621045",
+  "title": "Matrix multiplication computes image coordinates",
+  "rank": 6550000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "91d2819de0024d85acbc9fb877016c31",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.91d2819de0024d85acbc9fb877016c31.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "cfbd7b6a80d544c492acaf9f89641a1b",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.cfbd7b6a80d544c492acaf9f89641a1b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

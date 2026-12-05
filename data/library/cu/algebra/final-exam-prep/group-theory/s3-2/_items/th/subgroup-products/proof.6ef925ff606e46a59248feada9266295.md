@@ -1,3 +1,5 @@
-$HK$ is the union of the cosets $hK$. For $h,h'\in H$, these are equal exactly when $(h')^{-1}h\in H\cap K$, so there are $[H:H\cap K]$ distinct ones. Count and @[apply Lagrange]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. If $HK$ is a subgroup, $HK=(HK)^{-1}=KH$. Conversely if $KH=HK$, then $(HK)(HK)=H(KH)K=HK$ and $(HK)^{-1}=HK$, while $1\in HK$. If $H$ @[normalizes]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $K$ then $hK=Kh$ for every $h\in H$ and their unions agree.
+If $HK$ is a subgroup then it equals its set of inverses, $(HK)^{-1}=KH$. If $HK=KH$, then $(HK)(HK)=H(KH)K=HK$ and $(HK)^{-1}=HK$; it also contains $1$. This proves the equivalence by the @[subgroup definition]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup.
 
-**Uses** · @[index and subgroup products]cu:algebra:final-exam-prep:group-theory:s3-2:df:index · @[coset equality]cu:algebra:final-exam-prep:group-theory:s3-1:th:coset-equality · @[subgroup tests]cu:algebra:final-exam-prep:group-theory:s2-1:th:subgroup-criterion
+If $H$ normalizes $K$, then $hK=Kh$ for every $h\in H$ by @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer.
+
+Taking unions gives equality. If $K$ is @[normal]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality in $G$, then every member of $H$ normalizes $K$.

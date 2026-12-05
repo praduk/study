@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "276f82cb4d0842899725f8fc865ad5b9",
+  "title": "Defining relation",
+  "rank": 1740000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d18596b566c84f80b48659b48a7f9ea0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d18596b566c84f80b48659b48a7f9ea0.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

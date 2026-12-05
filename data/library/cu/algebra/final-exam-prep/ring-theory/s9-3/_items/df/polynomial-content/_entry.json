@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "bef15c60e65f4a6fa88d9b3d7324e36b",
+  "title": "Content of a polynomial",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "84174489a39142c7a8eb8b42bf4b3d99",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.84174489a39142c7a8eb8b42bf4b3d99.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

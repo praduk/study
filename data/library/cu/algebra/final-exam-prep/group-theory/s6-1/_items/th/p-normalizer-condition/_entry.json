@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1ca2169091534ea68af61c2e4302f950",
+  "title": "The normalizer condition in a finite p-group",
+  "rank": 4200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "59d7d01ceeb44a16bd48b984138e5c7d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.59d7d01ceeb44a16bd48b984138e5c7d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f8761dd23853418196017d744d41779a",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.f8761dd23853418196017d744d41779a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.798595+00:00",
+  "updated_at": "2026-12-05T06:44:06.798595+00:00",
+  "proof_review_enabled": true
+}

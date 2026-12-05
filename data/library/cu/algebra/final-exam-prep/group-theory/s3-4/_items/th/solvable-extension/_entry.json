@@ -2,7 +2,7 @@
   "version": 1,
   "id": "e3378e817ab44f22b3b3f9dbc391b588",
   "title": "Solvable groups are closed under extensions",
-  "rank": 7000000,
+  "rank": 12000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:34.813380+00:00",
-  "updated_at": "2026-11-29T22:35:34.830916+00:00"
+  "updated_at": "2026-12-05T06:44:17.798818+00:00"
 }

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f27e6104ebef4537b118771936d8f3a5",
+  "rank": 4050000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c2624ab3444f48fdbec75e44fed28a85",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c2624ab3444f48fdbec75e44fed28a85.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "aa7a2ad6da174cbb9d324197b6d9216c",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.aa7a2ad6da174cbb9d324197b6d9216c.md",
+      "main": true,
+      "kind": "pf"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:58:25.521284+00:00",
+  "title": "Incidences in the seven-point plane",
+  "updated_at": "2026-12-05T06:58:25.521284+00:00"
+}

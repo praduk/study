@@ -1,5 +1,1 @@
-A Hall subgroup of a finite group has order relatively prime to its index. For $|G|=p^a m$ with $p$ prime and $p\nmid m$, a Sylow $p$-subgroup has order $p^a$. In particular it is a Hall subgroup.
-
-**Earlier material** · @[index and subgroup products]cu:algebra:final-exam-prep:group-theory:s3-2:df:index · @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s3-2:th:sylow-existence
-
-Dummit and Foote, third edition, §3.3, Exs. 9–10, p. 101.
+A Hall subgroup of a finite group $G$ is a subgroup $H$ with $\gcd(|H|,[G:H])=1$. Thus every prime dividing $|H|$ occurs to its full power from $|G|$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. For instance an order-eight subgroup of a group of order $24$ is Hall, whereas an order-four subgroup is not.

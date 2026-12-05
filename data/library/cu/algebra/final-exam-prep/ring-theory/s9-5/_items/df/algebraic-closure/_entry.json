@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "59ddf1ab07ab47c0bbe1c74145d48331",
+  "title": "Algebraic closure",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8de17a607f424fc88d58e439e82c7a07",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8de17a607f424fc88d58e439e82c7a07.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

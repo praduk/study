@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "91c2aba9e8db44269dd2417e804fb76d",
+  "title": "Automorphisms of the square’s symmetry group",
+  "rank": 9100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a64879b19f8d4098bd21208e2e922dc8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a64879b19f8d4098bd21208e2e922dc8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "00f6026105084795b677f65d28fbce72",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.00f6026105084795b677f65d28fbce72.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.789635+00:00",
+  "updated_at": "2026-12-05T06:44:06.789635+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+Suppose an irreducible $p$ divides $ab$. For $ab=0$ one factor is zero, which $p$ divides. Otherwise compare a factorization $ab=pc$ with the combined irreducible factorizations of $a$ and $b$, treating a unit as having no factors. Uniqueness forces an associate of $p$ among the factors of $a$ or $b$, and hence $p$ divides that element.

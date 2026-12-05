@@ -1,0 +1,1 @@
+Begin with one empty history. Every history of length $i-1$ extends in $n_i$ ways, and extensions of different histories are disjoint. The @[sum rule]cu:algebra:final-exam-prep:th:counting-sum multiplies the current count by $n_i$. Repeat for $i=1,\ldots,k$.

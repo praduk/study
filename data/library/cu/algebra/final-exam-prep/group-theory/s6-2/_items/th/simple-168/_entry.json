@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "2c9b8472118945a387cb308e04a1df03",
-  "title": "Sylow subgroups and conjugacy classes at order 168",
+  "title": "Conjugacy class table of a simple group of order 168",
   "rank": 3000000,
   "header": "",
   "problem_family": "",
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.412939+00:00",
-  "updated_at": "2026-11-29T22:35:35.424185+00:00"
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
 }

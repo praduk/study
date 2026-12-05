@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8cd7881f52a94d2f99f7897dfcec619b",
+  "title": "Sylow p-complement",
+  "rank": 13100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4cb269957e82431c832036c480d7cb06",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4cb269957e82431c832036c480d7cb06.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.799456+00:00",
+  "updated_at": "2026-12-05T06:44:06.799456+00:00"
+}

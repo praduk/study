@@ -2,7 +2,7 @@
   "version": 1,
   "id": "549ba529dde34cc2b710dac71bd53482",
   "title": "Bézout gcds in a PID",
-  "rank": 5000000,
+  "rank": 8000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.849545+00:00",
-  "updated_at": "2026-11-29T22:35:35.865149+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

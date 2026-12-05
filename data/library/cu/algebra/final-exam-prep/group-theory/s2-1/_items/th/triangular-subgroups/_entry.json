@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9ae0c44fa6764542961957acee4e2445",
+  "title": "Closure of triangular and unitriangular groups",
+  "rank": 7430000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "85dc678bc3e74750bd87b9200894c7d0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.85dc678bc3e74750bd87b9200894c7d0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "399b6c276b7d40c58c67bbc63a7d2599",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.399b6c276b7d40c58c67bbc63a7d2599.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

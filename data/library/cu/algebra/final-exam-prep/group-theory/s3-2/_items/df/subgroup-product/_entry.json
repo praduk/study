@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "78b331f0f7af4adea1301e23e61a452a",
+  "title": "Set product of subgroups",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a7d22406f9ed46a58bf7f33088dbee8c",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.a7d22406f9ed46a58bf7f33088dbee8c.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

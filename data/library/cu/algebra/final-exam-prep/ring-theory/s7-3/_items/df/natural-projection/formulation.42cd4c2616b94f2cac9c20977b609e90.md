@@ -1,0 +1,1 @@
+For a two-sided @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I$ of $R$, the natural projection $\pi:R\to R/I$ sends $r$ to $r+I$. This is a surjective @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals by the @[quotient ring]cu:algebra:final-exam-prep:ring-theory:s7-3:df:quotient-ring operations, and $\ker\pi=I$.

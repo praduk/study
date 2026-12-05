@@ -1,0 +1,1 @@
+For $n$ commuting variables $r_1,\ldots,r_n$, the elementary symmetric polynomial $e_k$ is the sum of the products of every $k$ distinct variables, for $1\le k\le n$. For instance $e_1=\sum_i r_i$ and $e_n=\prod_i r_i$.

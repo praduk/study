@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a9b36ad9433c4fd4be920d572bce31a4",
+  "title": "The odd-order theorem and simple groups",
+  "rank": 9000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "58a28874fab5488f8c0b60b5fd18f16c",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.58a28874fab5488f8c0b60b5fd18f16c.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:17.798818+00:00",
+  "updated_at": "2026-12-05T06:44:17.798818+00:00"
+}

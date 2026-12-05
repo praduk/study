@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "42abd4aca70c49858188154f49ef5c58",
+  "title": "Formal Laurent series",
+  "rank": 12000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bdac41cb22974489abc741b54a8be32c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bdac41cb22974489abc741b54a8be32c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

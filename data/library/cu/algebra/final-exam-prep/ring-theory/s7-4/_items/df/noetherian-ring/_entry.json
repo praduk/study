@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "49fa6f3bd7b44d65b40fabc7e8b7bbbe",
+  "title": "Noetherian ring",
+  "rank": 21000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "23b7c5c4ee084424bbc791e5b881ebf0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.23b7c5c4ee084424bbc791e5b881ebf0.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

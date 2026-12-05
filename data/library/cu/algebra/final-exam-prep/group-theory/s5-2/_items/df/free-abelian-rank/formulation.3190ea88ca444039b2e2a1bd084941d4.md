@@ -1,0 +1,1 @@
+A group is **free abelian of rank $r$** if it is isomorphic to $(\Z^r,+)$, where $r\ge0$. A basis $b_1,\ldots,b_r$ means each element is expressible uniquely as $\sum_i n_i b_i$, $n_i\in\Z$. Rank zero gives the trivial group.

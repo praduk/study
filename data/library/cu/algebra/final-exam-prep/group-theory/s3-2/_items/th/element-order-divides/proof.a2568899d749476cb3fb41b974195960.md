@@ -1,0 +1,1 @@
+Apply @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange to $\langle x\rangle$. Its size equals $|x|$ by @[the period criterion]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents. Any multiple of this period yields the identity.

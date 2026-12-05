@@ -1,0 +1,1 @@
+A product equal to $1$ gives $a_0b_0=1$ by @[formal power series]cu:algebra:final-exam-prep:ring-theory:s7-2:df:series-definitions. Conversely take $b_0=a_0^{-1}$ and choose $b_n=-a_0^{-1}\sum_{i=1}^n a_ib_{n-i}$ for each $n\ge1$. This makes the constant coefficient of the product $1$ and each later coefficient zero.

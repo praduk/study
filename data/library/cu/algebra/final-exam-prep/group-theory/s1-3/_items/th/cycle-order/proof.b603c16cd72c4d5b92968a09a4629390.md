@@ -1,0 +1,1 @@
+On a cycle of length $d_i$, the $k$th power shifts $k$ positions and fixes its points precisely when $d_i\mid k$. By @[disjoint cycle decomposition]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition, $\sigma^k$ is the identity exactly when every cycle is fixed pointwise. The least positive common multiple gives the order.

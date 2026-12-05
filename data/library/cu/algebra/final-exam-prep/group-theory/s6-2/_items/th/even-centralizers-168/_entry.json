@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "a3eb4329f7f14442b664403013003269",
+  "title": "Centralizers of a central involution and a rotation at order 168",
+  "rank": 2650000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "95c5fe5903304139a8e61aeb7aff2cd4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.95c5fe5903304139a8e61aeb7aff2cd4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "68ff7b3855f7488d82943daf47d6f024",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.68ff7b3855f7488d82943daf47d6f024.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

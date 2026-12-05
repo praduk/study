@@ -1,0 +1,1 @@
+In an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings $R$, two elements $a,b$ are associates if $a=ub$ for a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit $u\in R$.

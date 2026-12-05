@@ -1,5 +1,3 @@
-In the convention of Exercise 19, a divisible group is a nontrivial abelian group $A$ in which $x\mapsto x^k$ is onto for every nonzero integer $k$. For example, $(\mathbb Q,+)$ is divisible since $q/k$ solves $kx=q$. For a prime $p$, the group of all complex roots of $p$-power order is the union of the groups of $p^k$th roots of unity over $k\ge0$.
+In the convention of Dummit and Foote, §2.4, Exercise 19, a nontrivial @[abelian group]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group $A$ is **divisible** if, for every $a\in A$ and every nonzero integer $k$, there exists $x\in A$ with $x^k=a$.
 
-**Earlier material** · @[cyclic groups]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic · @[standard groups]cu:algebra:final-exam-prep:group-theory:s1-1:df:group-examples
-
-Dummit and Foote, third edition, §2.4, Exs. 18–20, p. 66.
+In additive notation the equation is $kx=a$. For example, in $(\mathbb Q,+)$ take $x=a/k$.

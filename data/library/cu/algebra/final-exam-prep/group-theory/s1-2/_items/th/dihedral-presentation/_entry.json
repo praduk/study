@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ee19d0424fed487596572b42f8568d8d",
+  "title": "Completeness of the dihedral presentation",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1e8198be42814407b4f76043daf5a617",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.1e8198be42814407b4f76043daf5a617.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fb36a4853a364d26bc3ee091c24e8ecd",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.fb36a4853a364d26bc3ee091c24e8ecd.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

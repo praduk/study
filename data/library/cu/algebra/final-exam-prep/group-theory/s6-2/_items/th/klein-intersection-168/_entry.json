@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "750af7718528456b917900fb1fdce1b1",
+  "title": "Maximal Sylow 2-intersections have normalizer S₄",
+  "rank": 2530000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "797fd92208a843dfaf6b89b06db4f221",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.797fd92208a843dfaf6b89b06db4f221.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c0998b5e0a68423fa41b31c30fda18a3",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c0998b5e0a68423fa41b31c30fda18a3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

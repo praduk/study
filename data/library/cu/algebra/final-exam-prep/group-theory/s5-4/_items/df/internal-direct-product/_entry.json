@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "641e4e90328a4df7acc487ad83399e55",
+  "title": "Internal direct product",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "86c310c3a7ee4246abb1b9eb22b37905",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.86c310c3a7ee4246abb1b9eb22b37905.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.794344+00:00",
+  "updated_at": "2026-12-05T06:44:06.794344+00:00"
+}

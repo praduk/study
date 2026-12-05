@@ -1,0 +1,1 @@
+In @[quaternion multiplication]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions the unique element of order two is $-1$. Every nontrivial subgroup contains $-1$. The three cyclic subgroups of order four are $\{\pm1,\pm i\}$, $\{\pm1,\pm j\}$ and $\{\pm1,\pm k\}$.

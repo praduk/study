@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "1d358c1e1ee9435aa1f65800d682721b",
+  "title": "Doubly transitive action",
+  "rank": 10800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "27e64d070d54407cb3de8c0219d54d00",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.27e64d070d54407cb3de8c0219d54d00.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.785015+00:00",
+  "updated_at": "2026-12-05T06:44:06.785015+00:00"
+}

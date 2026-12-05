@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "7312ea2098ca466b88acc6c81b44149a",
+  "title": "Minimal polynomial of an operator",
+  "rank": 16350000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "51d1d2c3d7e64d59863ddc0ef683ba2b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.51d1d2c3d7e64d59863ddc0ef683ba2b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

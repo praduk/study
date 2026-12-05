@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "11e31278842a4e4db7e91e11b568c664",
+  "title": "Two distinct conjugacy classes of Klein four-subgroups",
+  "rank": 3230000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1106efcd561849dba445a77e975b6319",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1106efcd561849dba445a77e975b6319.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7ae36567ed284673a9be7e077461a7b7",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.7ae36567ed284673a9be7e077461a7b7.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

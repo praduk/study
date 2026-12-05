@@ -1,1 +1,5 @@
-A basis of an $n$-dimensional vector space is an ordered list of $n$ independent vectors spanning the space. Independent lists have at most $n$ entries: express their vectors as columns in a basis and eliminate the $n$ rows; more than $n$ columns leaves a free variable and a nonzero dependence. An independent list of exactly $n$ vectors spans, since otherwise adjoining a vector outside its span would violate this bound. Consequently an injective linear map from a finite-dimensional space to itself is onto: it maps a basis to an independent list of the full size. For vectors over $\Q$ with integral coordinates, a rational dependence can be multiplied by a common denominator to produce an integral dependence.
+Let $V$ have dimension $n$, and express the proposed vectors as columns in one @[ordered basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis. A relation is a vector in the kernel of this column matrix.
+
+- More than $n$ columns force a nonzero relation by @[rank–nullity]cu:algebra:final-exam-prep:group-theory:s1-4:th:dimension-and-rank.
+- Exactly $n$ independent columns form a basis. An injective endomorphism therefore takes a basis to a basis and is onto.
+- For integer columns, multiply any rational relation by a common denominator to get an integer relation. Nonzero rational coefficients remain nonzero after scaling.

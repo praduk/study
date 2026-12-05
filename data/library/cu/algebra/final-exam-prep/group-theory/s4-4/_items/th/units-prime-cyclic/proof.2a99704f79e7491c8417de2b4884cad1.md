@@ -1,0 +1,5 @@
+1. **Construct an element of largest possible order.** Let $m$ be the least common multiple of all element orders. For each prime power $q^e$ exactly dividing $m$, choose an element with order divisible by $q^e$, then raise it to the complementary part of its order to obtain order $q^e$. These elements commute. Their product has order $m$: raise a power of the product equal to one to $m/q^e$ to see that the original power is divisible by $q^e$ for every $q$.
+
+2. **Bound the number of units.** Every nonzero residue is a root of $t^m-1$. A nonzero polynomial of degree $d$ over a field has at most $d$ roots: if $r$ is a root, the identity $t^j-r^j=(t-r)\sum_{i=0}^{j-1}t^{j-1-i}r^i$ factors off $t-r$; divide off one root at a time. Thus $p-1\le m$.
+
+3. **Compare orders.** An element of order $m$ lies in a group with $p-1$ elements. Hence $m=p-1$ by @[element order and group order]cu:algebra:final-exam-prep:group-theory:s3-2:th:element-order-divides, and the element is a generator. For $p=2$ the identity generates the trivial group.

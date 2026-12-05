@@ -1,0 +1,1 @@
+An **ordered basis** of $V$ is an ordered family of vectors that is @[linearly independent]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-independence and whose @[span]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-span equals $V$. A space is **finite-dimensional** if it admits a finite basis. For the zero space the empty list is a basis.

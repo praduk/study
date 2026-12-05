@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "161bd28eb1c1451cb78eaed70716679e",
+  "title": "Quadratic integer ring",
+  "rank": 14000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ab0391b1ad4e4aaaa5b2e47471060e71",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ab0391b1ad4e4aaaa5b2e47471060e71.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

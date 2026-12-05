@@ -1,0 +1,1 @@
+Send $r+I$ to $r+J$. The rule is well defined because $I\subseteq J$ and is a surjective @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals with kernel $J/I$. Apply @[the first isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso.

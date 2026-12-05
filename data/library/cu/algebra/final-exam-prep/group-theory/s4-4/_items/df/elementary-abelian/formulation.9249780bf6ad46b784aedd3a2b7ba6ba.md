@@ -1,0 +1,1 @@
+Let $p$ be prime. An **elementary abelian $p$-group** is an abelian group $V$ satisfying $pv=0$ for all $v\in V$ in additive notation. Scalar multiplication by a residue $n\bmod p$ is repeated addition $v\mapsto nv$. This makes $V$ a vector space over $\F_p$. The trivial group has dimension zero.

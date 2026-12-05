@@ -1,0 +1,1 @@
+A ring isomorphism is a bijective @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals. The inverse preserves the operations by applying the original map to representatives. An isomorphism between unital rings carries $1$ to $1$ since it is onto and the image of $1$ acts as identity on every image.

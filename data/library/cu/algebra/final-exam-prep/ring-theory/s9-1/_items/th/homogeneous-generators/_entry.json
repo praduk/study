@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "6a77ecb903e543dc93ee3814d82a4e36",
+  "title": "Homogeneous generator criterion",
+  "rank": 10200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "81e92ad45f3b49e08242be0eac7e8ac9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.81e92ad45f3b49e08242be0eac7e8ac9.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "902dab954a9a41c58ae1f59d4d9b9484",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.902dab954a9a41c58ae1f59d4d9b9484.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:56:42.813510+00:00",
+  "proof_review_enabled": true,
+  "updated_at": "2026-12-05T06:58:03.710483+00:00"
+}

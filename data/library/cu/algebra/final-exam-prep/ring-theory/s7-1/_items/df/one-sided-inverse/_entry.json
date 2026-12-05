@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "cb7357a0422449b0bdae8f29e1bc7a0a",
+  "title": "Left and right inverses",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7ce87179f61c4775a8a6bff707365e4c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7ce87179f61c4775a8a6bff707365e4c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

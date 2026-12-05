@@ -1,0 +1,1 @@
+For a @[left action]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions of $G$ on $X$, the orbit of $x\in X$ is $Gx=\{gx:g\in G\}$. Orbits partition $X$: $x=1x$ gives reflexivity; $y=gx$ gives $x=g^{-1}y$; composing the group elements gives transitivity. Apply @cu:algebra:final-exam-prep:th:equivalence-partition.

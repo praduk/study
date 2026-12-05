@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f6ae759003ff417c9a56bc458768c513",
+  "title": "Recognizing transpositions by their conjugacy class size",
+  "rank": 9400000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1729c962031149b487da3135acc7fec4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1729c962031149b487da3135acc7fec4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ef39195179fa4741ad8a9da3f4a4efe7",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ef39195179fa4741ad8a9da3f4a4efe7.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.523243+00:00",
+  "updated_at": "2026-12-05T06:50:44.523243+00:00",
+  "proof_review_enabled": true
+}

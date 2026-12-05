@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9d170a23ce274572b0c730c7a536691e",
+  "title": "Nilpotent groups satisfy the normalizer condition",
+  "rank": 5700000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5128f2a22dd84c598fbc02fa8b039b15",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5128f2a22dd84c598fbc02fa8b039b15.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "200e0636dc87410786bcce64708324ef",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.200e0636dc87410786bcce64708324ef.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.798884+00:00",
+  "updated_at": "2026-12-05T06:44:06.798884+00:00",
+  "proof_review_enabled": true
+}

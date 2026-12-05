@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b2bffe8d05b74e7daa873da86528b970",
+  "title": "A p-subgroup intersected with a Sylow normalizer",
+  "rank": 2400000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ee84cb548c90413899e9adc6d845a2bf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ee84cb548c90413899e9adc6d845a2bf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4c1ac82c4769454fb5f73980bc546d6c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.4c1ac82c4769454fb5f73980bc546d6c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.791207+00:00",
+  "updated_at": "2026-12-05T06:44:06.791207+00:00",
+  "proof_review_enabled": true
+}

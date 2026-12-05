@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "dfa6bbcfeaf54010b23ac8dca0fc74bd",
+  "title": "Universal side divisor",
+  "rank": 9000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1e99fe5000024a52b0318821946f78b7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1e99fe5000024a52b0318821946f78b7.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

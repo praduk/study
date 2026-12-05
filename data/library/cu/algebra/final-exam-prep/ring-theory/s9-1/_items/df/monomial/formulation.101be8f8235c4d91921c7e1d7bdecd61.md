@@ -1,0 +1,1 @@
+For commuting indeterminates $x_1,\ldots,x_n$, $n\ge1$, an exponent tuple $\alpha=(\alpha_1,\ldots,\alpha_n)$ of nonnegative integers specifies the monomial $x^\alpha=x_1^{\alpha_1}\cdots x_n^{\alpha_n}$. The tuple determines the monomial. Multiplication adds tuples, $x^\alpha x^\beta=x^{\alpha+\beta}$, and $x^{(0,\ldots,0)}=1$.

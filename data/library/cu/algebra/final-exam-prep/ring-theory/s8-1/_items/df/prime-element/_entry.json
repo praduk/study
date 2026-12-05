@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "d265d400690249f6a82a8577185cac75",
+  "title": "Prime element",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9205cfc61c2a49a0ac4a36b1beecea63",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9205cfc61c2a49a0ac4a36b1beecea63.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

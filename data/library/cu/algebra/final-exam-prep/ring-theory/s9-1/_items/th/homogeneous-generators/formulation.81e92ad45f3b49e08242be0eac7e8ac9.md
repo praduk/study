@@ -1,0 +1,1 @@
+In $R[x_1,\ldots,x_n]$ over a commutative unital ring $R$, an ideal is @[homogeneous]cu:algebra:final-exam-prep:ring-theory:s9-1:df:homogeneous-ideals if and only if it has a generating set consisting of @[homogeneous polynomials]cu:algebra:final-exam-prep:ring-theory:s9-1:df:homogeneous-polynomial.

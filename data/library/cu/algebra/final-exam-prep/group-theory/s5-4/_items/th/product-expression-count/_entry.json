@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "c6d79f0c2b2d4cfca52a8179bccef826",
+  "title": "Number of ways to write a subgroup product",
+  "rank": 5900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2930f2b3bdd5455d86724563c0069a42",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2930f2b3bdd5455d86724563c0069a42.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b58158f731ef4763a001abb1e270070e",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.b58158f731ef4763a001abb1e270070e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.794975+00:00",
+  "updated_at": "2026-12-05T06:44:06.794975+00:00",
+  "proof_review_enabled": true
+}

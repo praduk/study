@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "70d9b23557a6409ab9f46093adfc102c",
+  "title": "Fixed-point congruence for a p-group",
+  "rank": 7900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "08183d4a8d914d04bd76b96a67295fa2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.08183d4a8d914d04bd76b96a67295fa2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6d6673ecee7f4de3a23fbeed0485f337",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.6d6673ecee7f4de3a23fbeed0485f337.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.784736+00:00",
+  "updated_at": "2026-12-05T06:44:06.784736+00:00",
+  "proof_review_enabled": true
+}

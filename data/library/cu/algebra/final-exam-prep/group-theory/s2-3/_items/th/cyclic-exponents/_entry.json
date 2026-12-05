@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "f532826382b84dca85ea396eddaf7734",
-  "title": "Periods, divisibility and classification of cyclic groups",
-  "rank": 3000000,
+  "title": "Equality of powers and divisibility of exponents",
+  "rank": 4000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:34.450029+00:00",
-  "updated_at": "2026-11-29T22:35:34.460624+00:00"
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
 }

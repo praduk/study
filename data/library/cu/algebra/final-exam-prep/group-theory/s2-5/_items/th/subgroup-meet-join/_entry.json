@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "18c6fdf0181a43a2a8b24522c1e4dd1e",
+  "title": "Computing the meet and join of two subgroups",
+  "rank": 2380000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "765e89288b194c628c60c52dae4d6590",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.765e89288b194c628c60c52dae4d6590.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "37c6483b9e2e4fe4b58bca8f47eb3834",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.37c6483b9e2e4fe4b58bca8f47eb3834.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:02:35.901690+00:00",
+  "proof_review_enabled": true
+}

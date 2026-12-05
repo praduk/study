@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5d03a7ff71e74722aff61cdd0f7aa962",
+  "title": "Germ of a function",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1339b218c39f4651818070e5348e0c0f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1339b218c39f4651818070e5348e0c0f.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c03ceb3b730e4e0a9d1ab631e09c6512",
+  "title": "Zero divisor",
+  "rank": 10000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c0e4c32d6e594dbc999ec992558596e8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c0e4c32d6e594dbc999ec992558596e8.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

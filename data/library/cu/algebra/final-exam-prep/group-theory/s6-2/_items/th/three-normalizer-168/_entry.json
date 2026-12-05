@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2f4f2bad48b1480984e23dbf5c008456",
+  "title": "There are 28 Sylow 3-subgroups at order 168",
+  "rank": 2370000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "73a1f77771bf4fd0a0546664076dd78a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.73a1f77771bf4fd0a0546664076dd78a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fe92b08f5d3e4850acc1d95f1b19c804",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.fe92b08f5d3e4850acc1d95f1b19c804.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

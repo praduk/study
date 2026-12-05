@@ -1,0 +1,1 @@
+A subring of a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms $R$ is a nonempty subset closed under subtraction and multiplication. Closure under subtraction makes it an additive subgroup. This convention allows a subring to omit the identity of $R$. Rings of functions $X\to R$ use pointwise addition and multiplication.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8445276cf5cc414e9bf1c1b9dfd7992c",
+  "title": "Divisibility",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4c6cc38f981647d8835509883b3eae0c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4c6cc38f981647d8835509883b3eae0c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

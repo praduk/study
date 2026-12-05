@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "eb3d516658284ae89003e1538f73ba7a",
-  "title": "Existence, containment, conjugacy and counting of Sylow subgroups",
+  "title": "Third Sylow theorem: counting",
   "rank": 3000000,
   "header": "",
   "problem_family": "",
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.058938+00:00",
-  "updated_at": "2026-11-29T22:35:35.071162+00:00"
+  "updated_at": "2026-12-05T06:58:03.722300+00:00"
 }

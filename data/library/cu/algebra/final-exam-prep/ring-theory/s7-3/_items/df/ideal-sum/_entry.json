@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "edc4860c08774525babcae23afaa61cc",
+  "title": "Sum of ideals",
+  "rank": 12000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "79cb57a92c194383b97d031001c6f548",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.79cb57a92c194383b97d031001c6f548.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

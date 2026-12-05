@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a087162e336449429d92d2cd9f4d1d35",
+  "title": "Diagonal subgroup of a direct square",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9f096c1a265d4dba9e50da1f9be92a7d",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.9f096c1a265d4dba9e50da1f9be92a7d.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a988311cca854b1dba1439b72d10148a",
+  "title": "Inverse system",
+  "rank": 8600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9443b3e9139e4d7aa71afcb11882b8f1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9443b3e9139e4d7aa71afcb11882b8f1.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:56:42.813510+00:00",
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

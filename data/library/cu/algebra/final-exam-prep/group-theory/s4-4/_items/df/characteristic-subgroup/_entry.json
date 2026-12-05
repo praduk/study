@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0a671ec1edb74187bf2e8de07156c492",
+  "title": "Characteristic subgroup",
+  "rank": 2150000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a317dc5f77d247788a2aa359b315a1a7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a317dc5f77d247788a2aa359b315a1a7.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.787736+00:00",
+  "updated_at": "2026-12-05T06:44:06.787736+00:00"
+}

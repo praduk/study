@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "402809fa0c3340408fecea642baf7c8f",
+  "title": "Nonzero maps from a field are injective",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "815a030d4d694a24b069593264618fb9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.815a030d4d694a24b069593264618fb9.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2b934a662adc4c9d8ffe0dce7e05ac53",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.2b934a662adc4c9d8ffe0dce7e05ac53.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

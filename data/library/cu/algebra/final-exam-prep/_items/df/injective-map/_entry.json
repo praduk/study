@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "96b486a53f114b50a0b840ec4166902d",
+  "rank": 100300,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "67ce20a7aedc46218489a325e85da1f9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.67ce20a7aedc46218489a325e85da1f9.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:45:39.606448+00:00",
+  "title": "Injective map",
+  "updated_at": "2026-12-05T06:50:46.217757+00:00"
+}

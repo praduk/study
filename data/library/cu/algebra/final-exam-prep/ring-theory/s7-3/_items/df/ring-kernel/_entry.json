@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0dec530a52b348c58d4344938f288f06",
+  "title": "Kernel of a ring homomorphism",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "90ade01872e64e6fa60f0b4871faa6ed",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.90ade01872e64e6fa60f0b4871faa6ed.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

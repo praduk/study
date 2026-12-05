@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "66518b8cd12244008623c6af718cfd80",
+  "title": "Minimal normal subgroups in finite solvable groups",
+  "rank": 18200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d440398c2202415b9f1bd798a5df2684",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d440398c2202415b9f1bd798a5df2684.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e5057e9b945c47c6acab17b889309227",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e5057e9b945c47c6acab17b889309227.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.801124+00:00",
+  "updated_at": "2026-12-05T06:44:06.801124+00:00",
+  "proof_review_enabled": true
+}

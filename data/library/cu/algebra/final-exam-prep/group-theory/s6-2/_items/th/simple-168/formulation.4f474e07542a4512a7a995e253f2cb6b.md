@@ -1,3 +1,13 @@
-In a simple group $G$ of order 168 the Sylow counts $(n_2,n_3,n_7)$ are $(21,28,8)$. The respective subgroup types are $D_8,C_3,C_7$. The conjugacy classes have sizes $1,21,56,42,24,24$ at orders $1,2,3,4,7,7$, with inversion exchanging the order-seven classes. The group embeds in $A_7$ and has no proper subgroup of index below seven. The two Klein four-subgroups of a Sylow $2$-subgroup are not conjugate in $G$; both normalizers are $S_4$. The maximal subgroups form three classes, represented by those two normalizers and by $C_7\rtimes C_3$ with nontrivial action. The printed $n_3=7$ in Prop. 14(1) contradicts both the proof on p. 208 and the class count on p. 209.
+In a simple group of order $168$, the six conjugacy classes have the element orders and class sizes shown below. Inversion exchanges the two classes of order seven.
 
-Dummit and Foote, §6.2, pp. 207–210, Prop. 14.
+$$
+\begin{array}{c|rrrrrr}
+\text{Element order}&1&2&3&4&7&7\\
+\hline
+\text{Class size}&1&21&56&42&24&24
+\end{array}
+$$
+
+Equivalently the class equation is $168=1+21+56+42+24+24$. In particular all nonidentity element orders are prime powers.
+
+Dummit and Foote, §6.2, p. 209.

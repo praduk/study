@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9d8ded6168fe45bf8ed873e03eb1726d",
+  "title": "Units of a polynomial ring over a domain",
+  "rank": 9000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e68ca8c0f3d9444399e92496b0fc361d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e68ca8c0f3d9444399e92496b0fc361d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fb1e7b53d95e43b58ff19e9a3f6e4109",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.fb1e7b53d95e43b58ff19e9a3f6e4109.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

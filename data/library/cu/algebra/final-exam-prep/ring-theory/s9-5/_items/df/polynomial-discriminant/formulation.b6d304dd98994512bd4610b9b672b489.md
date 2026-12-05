@@ -1,0 +1,1 @@
+For $f(x)=a\prod_{i=1}^d(x-r_i)$ of positive degree over a field, the discriminant is $\Delta(f)=a^{2d-2}\prod_{i<j}(r_i-r_j)^2$. The product is computed in a field containing the roots. It vanishes exactly when at least two roots in the factorization coincide.

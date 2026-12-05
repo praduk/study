@@ -1,8 +1,8 @@
-Let $N_d$ count the monic irreducibles of degree $d$ in $\F_q[x]$. There are $q^m$ monic degree-$m$ polynomials. In a formal power series, the coefficient of $t^m$ records only choices of total degree $m$, so all products below make sense one coefficient at a time. @[Unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division into monic irreducibles, with multiplicity, gives
+Let $N_d$ count the monic irreducibles of degree $d$ in $\F_q[x]$. There are $q^m$ monic degree-$m$ polynomials. In a formal power series, the coefficient of $t^m$ records only choices of total degree $m$, so all products below make sense one coefficient at a time. @[Unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean into monic irreducibles, with multiplicity, gives
 
 $$
 A(t)=\sum_{m\ge0}q^mt^m=\frac1{1-qt}
- =\prod_{d\ge1}(1-t^d)^{-N_d}.
+=\prod_{d\ge1}(1-t^d)^{-N_d}.
 $$
 
 Indeed each degree-$d$ irreducible contributes a choice $1+t^d+t^{2d}+\cdots$. Differentiate the product formally, by differentiating each monomial $t^j$ to $jt^{j-1}$ and using the product rule; all operations may be truncated to the degree in question. Then

@@ -1,0 +1,1 @@
+In a commutative unital ring $R$, $b\mid a$ means $a=bc$ for some $c\in R$. Equivalently, $a\in(b)$ by @[principal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal. In a domain, divisors of $1$ are precisely the units.

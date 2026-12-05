@@ -1,0 +1,1 @@
+An **isomorphism** $f:G\to H$ is a bijective @[group homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms. Write $G\cong H$ if such a map exists. An automorphism is an isomorphism of a group with itself. An isomorphism's inverse preserves products: for $u=f(a), v=f(b)$ we have $f^{-1}(uv)=ab=f^{-1}(u)f^{-1}(v)$.

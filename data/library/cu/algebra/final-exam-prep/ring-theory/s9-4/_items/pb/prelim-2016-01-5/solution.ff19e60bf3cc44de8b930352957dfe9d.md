@@ -1,1 +1,12 @@
-An irreducible quartic has no linear factor. Its constant term must therefore be $1$, and evaluation at $1$ eliminates those with an even number of nonzero coefficients (@[the factor and low-degree irreducibility tests]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small). This leaves $x^4+x+1,\ x^4+x^2+1,\ x^4+x^3+1,\ x^4+x^3+x^2+x+1$. A reducible quartic without a linear factor must be the product of two irreducible quadratics by @[unique factorization in polynomial rings]cu:algebra:final-exam-prep:ring-theory:s9-3:th:polynomial-ufd. The only monic irreducible quadratic is $x^2+x+1$, by checking $0,1$. Its square in characteristic two is $x^4+x^2+1$, eliminating exactly the second candidate. The other **three** displayed polynomials are the complete list.
+**1. Remove the polynomials with a linear factor.** In $\mathbb F_2[x]$ a quartic is monic. For irreducibility, $f(0)$ and $f(1)$ must both be one by the @[factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem. Thus the constant term is one and the total number of nonzero coefficients is odd. These restrictions leave
+
+$$
+\begin{gathered}
+x^4+x+1,\quad x^4+x^2+1,\quad x^4+x^3+1,\\
+x^4+x^3+x^2+x+1.
+\end{gathered}
+$$
+
+**2. Test the only remaining factor pattern.** With no linear factor, a reducible quartic must be a product of two irreducible quadratics. The @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small gives exactly one monic irreducible quadratic over $\mathbb F_2$: testing zero forces its constant term to be one and testing one forces its linear coefficient to be one. Its square is $(x^2+x+1)^2=x^4+x^2+1$.
+
+**3. Read off the list.** Only the second candidate is that square. The three irreducibles are $x^4+x+1$, $x^4+x^3+1$ and $x^4+x^3+x^2+x+1$.

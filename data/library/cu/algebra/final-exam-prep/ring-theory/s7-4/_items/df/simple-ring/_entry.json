@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "75275562112e4c029684bfd0dae76733",
+  "title": "Simple ring",
+  "rank": 22000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6020b6fc96874e36bb99ac8801ad5378",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6020b6fc96874e36bb99ac8801ad5378.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

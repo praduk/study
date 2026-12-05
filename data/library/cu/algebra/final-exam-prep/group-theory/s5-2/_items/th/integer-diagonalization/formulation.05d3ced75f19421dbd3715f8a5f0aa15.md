@@ -1,0 +1,1 @@
+An integer matrix can be made diagonal by invertible integer row and column operations, with positive nonzero diagonal entries $d_1,\ldots,d_k$ satisfying $d_i\mid d_{i+1}$ and all remaining entries zero.

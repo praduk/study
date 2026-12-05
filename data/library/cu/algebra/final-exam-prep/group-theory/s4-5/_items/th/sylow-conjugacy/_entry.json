@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "8bed162aca7040738afa2b431f086cc2",
+  "title": "Second Sylow theorem: conjugacy",
+  "rank": 2300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2a88a0e16d9b413db8be14df5a5ac8df",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2a88a0e16d9b413db8be14df5a5ac8df.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ce35626fc92249289c73c60030c0919f",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ce35626fc92249289c73c60030c0919f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.790950+00:00",
+  "updated_at": "2026-12-05T06:44:06.790950+00:00",
+  "proof_review_enabled": true
+}

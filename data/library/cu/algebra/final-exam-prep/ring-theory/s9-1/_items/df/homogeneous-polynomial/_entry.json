@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c05b3e541a134ed58e72c8c476de4b1e",
+  "title": "Homogeneous polynomial",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "90bd8c38ceb04a4fba570ebbed624d23",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.90bd8c38ceb04a4fba570ebbed624d23.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

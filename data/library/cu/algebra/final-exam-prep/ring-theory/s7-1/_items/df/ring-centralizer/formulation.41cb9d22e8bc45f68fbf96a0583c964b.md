@@ -1,0 +1,1 @@
+The centralizer of $a$ in a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms $R$ is $C_R(a)=\{r\in R:ra=ar\}$. It is a @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring by distributivity and associativity. When $R$ has an identity, $1\in C_R(a)$.

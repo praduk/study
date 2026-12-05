@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ace26d1e20164d5aba99b2a1619a8bd3",
+  "title": "Size of a conjugacy class",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a6eec490e4804768bfa258b814e1bdc1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a6eec490e4804768bfa258b814e1bdc1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ecc530e02ecf4bed80bb00e485f3b7b5",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.ecc530e02ecf4bed80bb00e485f3b7b5.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.785923+00:00",
+  "updated_at": "2026-12-05T06:44:06.785923+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b4b41b72500a4fd183768004d2c48f81",
+  "title": "Normal subgroups of prescribed order inside a p-group",
+  "rank": 4099999,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2598cabe456b4ac985ed1185ff6b16d3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2598cabe456b4ac985ed1185ff6b16d3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c56a05ae38f84cccb6704176d69d3338",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c56a05ae38f84cccb6704176d69d3338.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.798274+00:00",
+  "updated_at": "2026-12-05T06:44:06.798274+00:00",
+  "proof_review_enabled": true
+}

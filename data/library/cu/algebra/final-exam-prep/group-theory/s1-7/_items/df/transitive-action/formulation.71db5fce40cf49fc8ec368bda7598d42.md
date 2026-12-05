@@ -1,0 +1,1 @@
+A left action on a nonempty set $X$ is **transitive** when for every $x,y\in X$ there exists $g\in G$ with $gx=y$. Equivalently some (and then every) @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit is $X$. For example left multiplication on $G$ is transitive: $yx^{-1}$ takes $x$ to $y$.

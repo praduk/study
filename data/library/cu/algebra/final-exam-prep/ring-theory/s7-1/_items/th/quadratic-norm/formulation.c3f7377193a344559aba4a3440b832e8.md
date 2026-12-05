@@ -1,0 +1,1 @@
+For $\alpha\in\Z[\omega]$ in a @[quadratic integer ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:quadratic-integers, $N(\alpha)=\alpha\bar\alpha$ is an integer, $N(\alpha\beta)=N(\alpha)N(\beta)$, and $\alpha$ is a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit exactly when $N(\alpha)=\pm1$.

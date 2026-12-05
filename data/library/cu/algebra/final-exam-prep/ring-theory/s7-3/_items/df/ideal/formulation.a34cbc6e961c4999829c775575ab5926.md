@@ -1,0 +1,1 @@
+A left ideal of a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms $R$ is an additive subgroup $I$ such that $ri\in I$ for all $r\in R$ and $i\in I$. For a right ideal require $ir\in I$. An ideal without qualification is two-sided. An ideal is proper if $I\ne R$.

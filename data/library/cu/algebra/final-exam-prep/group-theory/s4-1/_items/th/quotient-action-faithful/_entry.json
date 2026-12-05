@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "179cfb024b724b4aa725684eb8af94d6",
+  "title": "Factoring an action through its kernel",
+  "rank": 3100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "309c69a8e83c4c0bb49fb02c34b25d94",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.309c69a8e83c4c0bb49fb02c34b25d94.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3cc74a65274841d5940f1f3e0c4decab",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3cc74a65274841d5940f1f3e0c4decab.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.784405+00:00",
+  "updated_at": "2026-12-05T06:44:06.784405+00:00",
+  "proof_review_enabled": true
+}

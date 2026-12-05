@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "cc2a62ee45f245648c46e23a99849d4c",
+  "title": "Norm and units in a quadratic integer ring",
+  "rank": 15000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c3f7377193a344559aba4a3440b832e8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c3f7377193a344559aba4a3440b832e8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c63f596cbcb44034802bd2812322889f",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c63f596cbcb44034802bd2812322889f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

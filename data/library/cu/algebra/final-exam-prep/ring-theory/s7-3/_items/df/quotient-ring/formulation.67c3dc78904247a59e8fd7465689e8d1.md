@@ -1,0 +1,1 @@
+Given a two-sided @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I$ of $R$, $R/I$ consists of additive cosets $r+I$ with $(r+I)+(s+I)=r+s+I$ and $(r+I)(s+I)=rs+I$. Two cosets coincide if and only if the difference of their representatives lies in $I$.

@@ -1,0 +1,5 @@
+Extend a kernel basis of $x\mapsto Ax$ to a domain basis. The images of the added vectors are an image basis by the proof of @[rank–nullity]cu:algebra:final-exam-prep:group-theory:s1-4:th:dimension-and-rank. Extend them to a basis of the codomain by @[basis extension]cu:algebra:final-exam-prep:group-theory:s1-4:th:basis-extension.
+
+In those bases the matrix has an identity block of size $\operatorname{rank}A$ and zeros elsewhere, after reordering basis vectors. Independent changes of basis in the domain and the codomain are called **matrix equivalence**. Returning to the original coordinates multiplies this block matrix on either side by invertible matrices by @[the coordinate formula]cu:algebra:final-exam-prep:group-theory:s1-4:th:matrix-coordinates. Those multiplications preserve rank because the right map is onto and the left map is injective.
+
+Transposing this expression also multiplies the transposed block matrix on either side by invertible matrices, since $(S^{-1})^{\mathsf T}$ inverts $S^{\mathsf T}$. The block size stays the same, proving the equality.

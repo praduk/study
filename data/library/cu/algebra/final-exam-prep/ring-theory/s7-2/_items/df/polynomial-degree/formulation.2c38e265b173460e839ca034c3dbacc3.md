@@ -1,0 +1,1 @@
+For a nonzero @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions $f=\sum a_ix^i$, its degree $n$ is the greatest index with $a_n\ne0$, its leading coefficient is $a_n$, and its leading term is $a_nx^n$. It is monic if $a_n=1$. Here the zero polynomial has no assigned degree.

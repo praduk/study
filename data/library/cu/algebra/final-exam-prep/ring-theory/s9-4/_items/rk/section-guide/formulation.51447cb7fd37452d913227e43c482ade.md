@@ -2,12 +2,16 @@ Dummit and Foote, third edition, §9.4, printed pp. 307–313.
 
 Choose a test matched to the polynomial. Absence of a root suffices in degrees two and three. For a quartic also rule out two quadratic factors. A translation can reveal an Eisenstein prime that is invisible in the original coefficients.
 
-**Prior material** · @[Polynomial division over a field]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division · @[Gauss's lemma and primitive irreducibility]cu:algebra:final-exam-prep:ring-theory:s9-3:th:gauss.
-
-
 ## Reading order
 
-- @[Linear factors and the degree-two-or-three test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small
+- @[Factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem
+- @[Root test in degrees two and three]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small
+- @[Translation preserves polynomial irreducibility]cu:algebra:final-exam-prep:ring-theory:s9-4:th:polynomial-translation
+- @[Formal derivative]cu:algebra:final-exam-prep:ring-theory:s9-4:df:polynomial-derivative
+- @[Algebraic element]cu:algebra:final-exam-prep:ring-theory:s9-4:df:algebraic-element
+- @[Minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:df:minimal-polynomial
+- @[Cyclotomic polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:df:cyclotomic-polynomial
+- @[Cyclotomic factors of a difference of powers]cu:algebra:final-exam-prep:ring-theory:s9-4:th:cyclotomic-factorization
 - @[January 2007 · 3 · Localizing a polynomial ring away from a quadratic]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2007-01-3
 - @[August 2010 · 6(a) · A quartic irreducibility test over the binary field]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2010-08-6-a
 - @[January 2016 · 5 · Listing all binary irreducible quartics]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2016-01-5
@@ -17,14 +21,14 @@ Choose a test matched to the polynomial. Absence of a root suffices in degrees t
 - @[Rational-root divisibility test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:rational-root
 - @[August 2011 · 6(a,b) · A cubic and the substitution x² − 2]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2011-08-6-a-b
 - @[A certificate by reduction modulo an ideal]cu:algebra:final-exam-prep:ring-theory:s9-4:th:reduction-test
-- @[Eisenstein's criterion and shifts]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein
+- @[Eisenstein’s criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein
 - @[January 2015 · 5(a) · Eisenstein over a rational function field]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2015-01-5-a
-- @[August 2015 · 5 · An irreducible quartic sharing a root with its square substitution]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2015-08-5
 - @[January 2019 · 5 · A cyclotomic polynomial over the Gaussian rationals]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2019-01-5
 - @[January 2021 · 6(a), irreducibility · Irreducibility of a fourth-root polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2021-01-6-a-irreducibility
 - @[August 2025 · 6(a,b) · The five roots of a quintic and a shifted irreducibility test]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2025-08-6-a-b
-- @[Detecting multiple roots by a derivative]cu:algebra:final-exam-prep:ring-theory:s9-4:th:formal-derivative
-- @[Certifying a least-degree polynomial by irreducibility]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test
+- @[Repeated roots and the derivative]cu:algebra:final-exam-prep:ring-theory:s9-4:th:formal-derivative
+- @[Recognizing a minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test
+- @[August 2015 · 5 · An irreducible quartic sharing a root with its square substitution]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2015-08-5
 - @[August 2014 · 6(a) · The polynomial of a nested radical]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2014-08-6-a
 - @[August 2019 · 6(a) · Identifying a reciprocal quartic from a radical]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2019-08-6-a
 - @[January 2022 · 6(a), minimal polynomial · A minimal polynomial for a nested radical]cu:algebra:final-exam-prep:ring-theory:s9-4:pb:prelim-2022-01-6-a-minimal-polynomial

@@ -1,0 +1,1 @@
+**Powers of two.** Repeated squaring gives $v_2(5^{2^k}-1)=k+2$, since each $5^{2^k}+1$ is $2\bmod4$. Thus $5$ generates all units $1\bmod4$ and $-1$ gives their other coset. Their cyclic subgroups intersect trivially.

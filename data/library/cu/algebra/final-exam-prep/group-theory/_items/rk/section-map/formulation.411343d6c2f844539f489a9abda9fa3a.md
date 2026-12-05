@@ -1,4 +1,6 @@
-Read the theory in chapter order. A problem appears after the last definition or method it needs in its section. When a matrix group occurs, the relevant changes of basis and counting arguments are developed alongside the group theory.
+**97 prelim problems · Chapters 1–6.** Choose a section below. Each section lists its definitions, theorems and prelim problems in reading order.
+
+For a matrix-group problem, identify the underlying operation first. Counting matrices by their columns, finding a conjugation stabilizer, and recognizing a presentation are different tasks. The section introducing each method gives the precise criterion before the problem uses it.
 
 ### Chapter 1
 

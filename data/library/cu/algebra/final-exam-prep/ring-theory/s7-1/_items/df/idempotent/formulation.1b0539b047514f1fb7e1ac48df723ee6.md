@@ -1,0 +1,1 @@
+An element $e$ of a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms is idempotent if $e^2=e$. A central idempotent also belongs to the @[center]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-terminology.

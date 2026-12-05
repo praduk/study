@@ -1,0 +1,1 @@
+For $x\ne1$, its order exceeds one and divides $p$ by @[element orders divide the group order]cu:algebra:final-exam-prep:group-theory:s3-2:th:element-order-divides. Therefore $|x|=p$, so $\langle x\rangle$ exhausts $G$ and @[cyclic group classification]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-classification gives the claimed isomorphism.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "7002bd313f1a4b87b3a3b0cfd9363120",
+  "title": "Standard factors of a semidirect product",
+  "rank": 4900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f4d6ed7f336a4946a5e4a37fbc6a24b4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f4d6ed7f336a4946a5e4a37fbc6a24b4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "084aab47d74e4b91a80acfc14605bbe0",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.084aab47d74e4b91a80acfc14605bbe0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.795875+00:00",
+  "updated_at": "2026-12-05T06:44:06.795875+00:00",
+  "proof_review_enabled": true
+}

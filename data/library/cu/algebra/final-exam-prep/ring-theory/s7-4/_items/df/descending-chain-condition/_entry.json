@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b06afffc86734396b1ccbbb37007f3c7",
+  "title": "Descending chain condition on ideals",
+  "rank": 23000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "addfa42e03554530baac0fec92e6d065",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.addfa42e03554530baac0fec92e6d065.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

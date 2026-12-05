@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5623e7b02465442aab8921b979f67384",
+  "title": "Third isomorphism theorem for rings",
+  "rank": 21000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5018be9745034693bfe88e3c518b4642",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5018be9745034693bfe88e3c518b4642.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "07533bc121b44f69a92b7d54ee7c0d6c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.07533bc121b44f69a92b7d54ee7c0d6c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

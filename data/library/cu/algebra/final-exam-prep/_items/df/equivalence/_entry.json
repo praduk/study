@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "1816bf754f95461cb781db92189b960b",
+  "rank": 103000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7ebdf048649e4629a448357c5a134016",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7ebdf048649e4629a448357c5a134016.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Equivalence relation and equivalence class",
+  "updated_at": "2026-12-05T06:45:39.606448+00:00"
+}

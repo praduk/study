@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "a481db1552d64e689b3577d9f53fd7ee",
+  "title": "Normal forms modulo a monic polynomial",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6b129b04064b4003b4371e9122b8579f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6b129b04064b4003b4371e9122b8579f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d724e9e3eddb46b78e7b0f2503dfa47c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.d724e9e3eddb46b78e7b0f2503dfa47c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "a481401a24ce43e18796aed9e559eeac",
+  "title": "Every finite integral domain is a field",
+  "rank": 17000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e19ba28ca75445bcb07ac4707329447c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e19ba28ca75445bcb07ac4707329447c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e9b520239aec4108b833eabb51eb7eeb",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e9b520239aec4108b833eabb51eb7eeb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

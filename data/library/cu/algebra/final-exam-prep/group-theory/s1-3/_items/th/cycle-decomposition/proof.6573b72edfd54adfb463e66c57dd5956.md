@@ -1,3 +1,5 @@
-Choose successive images of $1,\ldots,n$ in $n,n-1,\ldots,1$ ways. Starting at any unused letter $a$, iterate the permutation until a letter repeats. Injectivity forces the first repeat to be $a$. Repeat with unused letters. The resulting cycles give the same image on each letter as the original permutation. Starting elsewhere on the same cycle gives a cyclic shift. No other choice changes the list of successors. Disjoint cycles commute by testing on each letter. The $m$th power fixes the points in a cycle of length $d$ exactly when $d\mid m$. All points are fixed precisely at common multiples of the lengths.
+Start at $a$ and repeatedly apply the permutation $\sigma$. Finiteness forces a repetition. Since $\sigma$ is invertible the first repeated point must be $a$. Record its successive letters in @[cycle notation]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation.
 
-**Uses** · @[cycle notation]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations · @[inverse and cancellation laws]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws · @[integer divisibility and gcd]math:num:divisibility:df:divisibility-gcd
+Repeat on the unused letters. The product agrees with $\sigma$ on every point.
+
+In any disjoint decomposition the cycle containing $a$ must list exactly these successive images, so only its starting point and the ordering of disjoint cycles can vary.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b59f892a271b4bce813699e41b81c244",
+  "title": "Field",
+  "rank": 2000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "256b1c84a3d64071b25f978e89623411",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.256b1c84a3d64071b25f978e89623411.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

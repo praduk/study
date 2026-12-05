@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "31f123fa4fd549d38f568074bdb3d683",
+  "title": "Maximal ideals and field quotients",
+  "rank": 11000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8446c49dc07c4a799621a1d1a6cba733",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8446c49dc07c4a799621a1d1a6cba733.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "18b2c619350546ff9eed58ce872da212",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.18b2c619350546ff9eed58ce872da212.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

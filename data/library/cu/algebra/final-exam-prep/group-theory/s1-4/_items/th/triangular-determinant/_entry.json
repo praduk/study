@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "e479c8c9bf0140218db38063df8cafb5",
+  "title": "Determinant of a triangular matrix",
+  "rank": 14600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c50315a2286e4e079a45103ee78cdcf9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c50315a2286e4e079a45103ee78cdcf9.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "86eb88727abd4540b3602961f34dce0e",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.86eb88727abd4540b3602961f34dce0e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

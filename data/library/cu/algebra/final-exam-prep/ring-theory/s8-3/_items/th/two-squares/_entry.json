@@ -2,7 +2,7 @@
   "version": 1,
   "id": "eed733d63de248f0ba45dbe6979fd8c0",
   "title": "Counting representations as a sum of two squares",
-  "rank": 15000000,
+  "rank": 17000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:36.254106+00:00",
-  "updated_at": "2026-11-29T22:35:36.272417+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

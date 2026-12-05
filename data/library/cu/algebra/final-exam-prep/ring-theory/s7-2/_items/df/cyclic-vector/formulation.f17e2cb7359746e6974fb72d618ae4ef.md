@@ -1,0 +1,1 @@
+For an $n\times n$ matrix $A$ over a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field, a cyclic vector is a column $v$ such that $v,Av,\ldots,A^{n-1}v$ form a basis. A linear operator is determined by its values on a basis.

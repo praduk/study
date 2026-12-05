@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "e0c060b105af4677aee12220e2e2cd05",
+  "title": "Elementary abelian p-group",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9249780bf6ad46b784aedd3a2b7ba6ba",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9249780bf6ad46b784aedd3a2b7ba6ba.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.788001+00:00",
+  "updated_at": "2026-12-05T06:44:06.788001+00:00"
+}

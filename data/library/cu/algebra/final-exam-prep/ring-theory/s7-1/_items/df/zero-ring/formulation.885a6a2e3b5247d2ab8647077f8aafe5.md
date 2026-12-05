@@ -1,0 +1,1 @@
+The zero ring is the ring with exactly one element. In a unital ring this is equivalent to $1=0$, because then $a=1a=0a=0$ for every $a$ by @[the ring sign identities]cu:algebra:final-exam-prep:ring-theory:s7-1:th:ring-signs.

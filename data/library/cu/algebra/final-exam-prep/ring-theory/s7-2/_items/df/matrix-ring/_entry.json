@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0255d2ac0fba49e9b399c48d6e4e8559",
+  "title": "Matrix ring",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2afc565bd8ec44789bc3317717a7ab84",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2afc565bd8ec44789bc3317717a7ab84.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

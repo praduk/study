@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "0fa37b4cbca94f1fb039785281c6de46",
+  "title": "A normal Sylow subgroup contains every p-element",
+  "rank": 3200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eb95f9c0d7a44a08808399f07663e0fa",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eb95f9c0d7a44a08808399f07663e0fa.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "988a555e8c464e15bdcfb968da8bb921",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.988a555e8c464e15bdcfb968da8bb921.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.791459+00:00",
+  "updated_at": "2026-12-05T06:44:06.791459+00:00",
+  "proof_review_enabled": true
+}

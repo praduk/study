@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "508a2888809741cfa0b1ca7b64bee20d",
+  "title": "Stabilizers of points in one orbit",
+  "rank": 2950000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ceeb7e9631044e41a57fd2edc6b73f02",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ceeb7e9631044e41a57fd2edc6b73f02.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7859d5f368c644ee9d4ee2f9fb735c60",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.7859d5f368c644ee9d4ee2f9fb735c60.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.521680+00:00",
+  "updated_at": "2026-12-05T06:50:44.521680+00:00",
+  "proof_review_enabled": true
+}

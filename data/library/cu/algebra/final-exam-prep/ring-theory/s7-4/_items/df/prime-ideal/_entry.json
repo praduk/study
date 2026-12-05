@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "fbfc6a53370e44779fb02bd4fa3ec2be",
+  "title": "Prime ideal",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e4ad23f7ed0b4293a6423fc7e4540ade",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e4ad23f7ed0b4293a6423fc7e4540ade.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

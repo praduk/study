@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "acbed322d11b4d35840577999b95ff55",
+  "title": "Unique coordinates in a basis",
+  "rank": 4200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b7981a5993874c16bbb719df93b190b6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b7981a5993874c16bbb719df93b190b6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "942fe4081cc2458a99e3fb278eebb26c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.942fe4081cc2458a99e3fb278eebb26c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

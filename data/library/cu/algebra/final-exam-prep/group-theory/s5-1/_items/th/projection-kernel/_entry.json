@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ac511357f60e45d39c4073bc97d43aa3",
+  "title": "Kernel of a coordinate projection",
+  "rank": 2300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "36dd2609e1e042f5be4d4161361e9b0d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.36dd2609e1e042f5be4d4161361e9b0d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a9db083d845f4798bb9c6216256c02b2",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.a9db083d845f4798bb9c6216256c02b2.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.792136+00:00",
+  "updated_at": "2026-12-05T06:44:06.792136+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f424b5e87095413ea28ffb4feba2ee21",
+  "title": "Sylow containment theorem",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "25547461823a450e926e3dfebe0f281d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.25547461823a450e926e3dfebe0f281d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3393790cb7e349b88dba4357d7929753",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3393790cb7e349b88dba4357d7929753.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.790688+00:00",
+  "updated_at": "2026-12-05T06:44:06.790688+00:00",
+  "proof_review_enabled": true
+}

@@ -2,12 +2,12 @@ Dummit and Foote, third edition, §9.5, printed pp. 313–315.
 
 Factor the modulus before discussing a polynomial quotient. Distinct irreducible factors give separate components, while a repeated factor may leave a nonzero nilpotent residue. Keep multiplicities when differentiating or counting roots.
 
-**Prior material** · @[Quotient tests for maximality and primality]cu:algebra:final-exam-prep:ring-theory:s7-4:th:quotient-tests · @[Polynomial division over a field]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division · @[Linear factors and the degree-two-or-three test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small.
-
-
 ## Reading order
 
-- @[Maximal ideals and primary factors in a polynomial quotient]cu:algebra:final-exam-prep:ring-theory:s9-5:th:poly-quotient
+- @[Decomposition of a polynomial quotient]cu:algebra:final-exam-prep:ring-theory:s9-5:th:polynomial-primary-factors
+- @[Algebraic closure]cu:algebra:final-exam-prep:ring-theory:s9-5:df:algebraic-closure
+- @[Maximal ideals of a polynomial ring over a field]cu:algebra:final-exam-prep:ring-theory:s9-5:th:poly-quotient
+- @[Polynomial quotient by an irreducible is a field]cu:algebra:final-exam-prep:ring-theory:s9-5:th:poly-irreducible-quotient-note
 - @[August 2017 · 5 · Three quadratic quotient rings over the field of three elements]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2017-08-5
 - @[Multiplicity of a polynomial root]cu:algebra:final-exam-prep:ring-theory:s9-5:df:multiplicity
 - @[January 2024 · 5 · Removing all repeated roots with one gcd]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2024-01-5
@@ -23,9 +23,11 @@ Factor the modulus before discussing a polynomial quotient. Distinct irreducible
 - @[August 2018 · 4 · Counting isomorphisms from a cubic quotient onto a product]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2018-08-4
 - @[August 2020 · 5(a,b) · Roots of power-of-two order and an irreducible quadratic]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2020-08-5-a-b
 - @[Structure of the units modulo an integer]cu:algebra:final-exam-prep:ring-theory:s9-5:th:modular-units
-- @[Wedderburn's little theorem]cu:algebra:final-exam-prep:ring-theory:s9-5:th:finite-division-rings
-- @[Minimal polynomial and arithmetic at a specified algebraic root]cu:algebra:final-exam-prep:ring-theory:s9-5:df:early-quotient-roots
+- @[Polynomial expressions in an algebraic element]cu:algebra:final-exam-prep:ring-theory:s9-5:df:early-quotient-roots
+- @[Discriminant of a polynomial]cu:algebra:final-exam-prep:ring-theory:s9-5:df:polynomial-discriminant
 - @[January 2007 · 5 · Inverse and roots in a cubic polynomial quotient]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2007-01-5
+- @[Counting a finite division ring over a division subring]cu:algebra:final-exam-prep:ring-theory:s9-5:th:division-subring-count
+- @[Every finite division ring is a field]cu:algebra:final-exam-prep:ring-theory:s9-5:th:finite-division-rings
 - @[January 2008 · 6(ii) · Constructing a polynomial with no root in a given finite field]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2008-01-6-ii
 - @[January 2011 · 5 · Orders of roots of unity in characteristic two]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2011-01-5
 - @[Reading a discriminant from root permutations]cu:algebra:final-exam-prep:ring-theory:s9-5:rk:discriminant-sign

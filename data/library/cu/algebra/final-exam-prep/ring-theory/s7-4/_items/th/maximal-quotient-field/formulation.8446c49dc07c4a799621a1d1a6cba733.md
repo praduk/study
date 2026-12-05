@@ -1,0 +1,1 @@
+For an ideal $I$ of a nonzero commutative unital ring $R$, $I$ is a @[maximal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:maximal-ideal exactly when $R/I$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field.

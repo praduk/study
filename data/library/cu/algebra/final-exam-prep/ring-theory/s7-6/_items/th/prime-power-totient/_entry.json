@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "0fe88d18045a408b8a72ffafd74e49d0",
+  "title": "Euler’s totient of a prime power",
+  "rank": 3200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e8a7981aa8ba46688960a0fc62ab3afb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e8a7981aa8ba46688960a0fc62ab3afb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "77bc1c0c759c46759b86e10423c96401",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.77bc1c0c759c46759b86e10423c96401.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:56:42.813510+00:00",
+  "proof_review_enabled": true,
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

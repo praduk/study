@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a11e746010b44cf4aed004419c583be2",
+  "title": "Zero ring",
+  "rank": 27000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "885a6a2e3b5247d2ab8647077f8aafe5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.885a6a2e3b5247d2ab8647077f8aafe5.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

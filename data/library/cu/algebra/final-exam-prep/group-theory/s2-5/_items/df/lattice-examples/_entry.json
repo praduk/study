@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "3517e9af9e194e0ea2592c181e925128",
-  "title": "Klein, quasidihedral and modular examples",
+  "title": "Klein four-group",
   "rank": 4000000,
   "header": "",
   "problem_family": "",
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:34.571153+00:00",
-  "updated_at": "2026-11-29T22:35:34.571155+00:00"
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
 }

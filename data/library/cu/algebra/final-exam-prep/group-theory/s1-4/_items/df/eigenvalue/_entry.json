@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "e141e1ab1cd74a8a9bea22a87d923590",
+  "title": "Eigenvalue and eigenvector",
+  "rank": 16800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b21088bd49974eb0b4fc0433ffcdedac",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b21088bd49974eb0b4fc0433ffcdedac.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

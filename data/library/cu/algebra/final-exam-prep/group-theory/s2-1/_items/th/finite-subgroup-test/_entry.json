@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9ce284bf2bbd40588012fe6c22e103ab",
+  "title": "Finite subgroup test",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c9e4160a34a34c46a9de6c4c06d6ffab",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.c9e4160a34a34c46a9de6c4c06d6ffab.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "68411ea9824341ad889e8ed0fd1c8ad3",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.68411ea9824341ad889e8ed0fd1c8ad3.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "857e095034234be487ab85548fca2bf6",
+  "title": "Eigenspaces for distinct eigenvalues are independent",
+  "rank": 17400000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "db508811152d4f52b463cc9308ac1e76",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.db508811152d4f52b463cc9308ac1e76.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "37cce6c4eed3440d9234a53324af17aa",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.37cce6c4eed3440d9234a53324af17aa.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:12.603783+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

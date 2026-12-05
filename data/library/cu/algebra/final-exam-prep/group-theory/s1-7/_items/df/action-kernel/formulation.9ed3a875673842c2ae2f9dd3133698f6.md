@@ -1,0 +1,1 @@
+The kernel of a $G$-action on $X$ consists of all elements fixing every point, namely $\bigcap_{x\in X}G_x$. On the empty set every group element fixes every point vacuously. See @[the point stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "fa0d6bd0422246ec9258a56765fdf290",
+  "title": "Permutation matrix",
+  "rank": 4099999,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0fc014be47bf46d3b112b33cbd391046",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0fc014be47bf46d3b112b33cbd391046.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.792623+00:00",
+  "updated_at": "2026-12-05T06:44:06.792623+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "4d4c7d8127b44dd88faa20e4f6ecd7bb",
+  "title": "The Sylow 7-normalizer at order 168",
+  "rank": 2300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "807d720a26b442deaf21dbe31e460461",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.807d720a26b442deaf21dbe31e460461.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e38bc89abaea476ab9e7cd60da54adf4",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e38bc89abaea476ab9e7cd60da54adf4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

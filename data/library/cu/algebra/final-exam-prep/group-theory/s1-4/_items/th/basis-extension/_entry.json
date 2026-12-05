@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "974e40a306ff495096be983a2c489d05",
+  "title": "Extending an independent family to a basis",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ca42a93c0b564e95891053a6f59b5858",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.ca42a93c0b564e95891053a6f59b5858.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2139833e624e4deda75c4fd22e824def",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.2139833e624e4deda75c4fd22e824def.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

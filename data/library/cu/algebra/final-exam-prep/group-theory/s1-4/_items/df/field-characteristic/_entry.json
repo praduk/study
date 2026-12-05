@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a41232e253744490862a35498b87b524",
+  "title": "Characteristic of a field",
+  "rank": 2280000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "11917912aac547388e01b7ce836f9f08",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.11917912aac547388e01b7ce836f9f08.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

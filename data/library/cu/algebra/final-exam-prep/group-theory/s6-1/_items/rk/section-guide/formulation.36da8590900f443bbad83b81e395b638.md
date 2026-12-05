@@ -2,26 +2,72 @@ Dummit and Foote, third edition, §6.1, printed pp. 188–201.
 
 In a finite prime-power group, the center supplies a smaller quotient for induction. In more general groups, distinguish the derived series, which tests solvability, from the central series, which tests nilpotence.
 
-**Prior material** · @[Solvable groups are closed under extensions]cu:algebra:final-exam-prep:group-theory:s3-4:th:solvable-extension · @[Center of a p-group and groups of order p²]cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p · @[Existence, containment, conjugacy and counting of Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow.
-
-
 ## Reading order
 
-- @[Maximal subgroups, central series, nilpotence and the Frattini subgroup]cu:algebra:final-exam-prep:group-theory:s6-1:df:central-series
+- @[Maximal subgroup]cu:algebra:final-exam-prep:group-theory:s6-1:df:maximal-subgroup
+
+- @[Frattini subgroup]cu:algebra:final-exam-prep:group-theory:s6-1:df:frattini-subgroup
+
+- @[Upper central series]cu:algebra:final-exam-prep:group-theory:s6-1:df:central-series
+
+- @[Nilpotent group and its class]cu:algebra:final-exam-prep:group-theory:s6-1:df:nilpotent-class
+
+- @[Lower central series]cu:algebra:final-exam-prep:group-theory:s6-1:df:lower-central-series
+
 - @[August 2009 · 1 · Three existence questions for finite groups]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2009-08-1
-- @[Normal subgroups and normalizers inside a finite p-group]cu:algebra:final-exam-prep:group-theory:s6-1:th:p-group-structure
+
+- @[A nontrivial normal subgroup meets the center of a p-group]cu:algebra:final-exam-prep:group-theory:s6-1:th:p-group-structure
+
+- @[Normal subgroups of prescribed order inside a p-group]cu:algebra:final-exam-prep:group-theory:s6-1:th:p-normal-chain
+
+- @[The normalizer condition in a finite p-group]cu:algebra:final-exam-prep:group-theory:s6-1:th:p-normalizer-condition
+
 - @[Nilpotence-class bound for finite p-groups]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-p
-- @[Four characterizations of finite nilpotence]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-finite
+
+- @[Nilpotent groups satisfy the normalizer condition]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-normalizer-condition
+
+- @[A finite group is nilpotent exactly when its Sylow subgroups are normal]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-finite
+
 - @[January 2013 · 2 · Sylow intersections and a product of nilpotent normal subgroups]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2013-01-2
+
 - @[August 2021 · 1 · Normal complements and nilpotence]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2021-08-1
+
 - @[Detecting cyclicity by counting roots of the identity]cu:algebra:final-exam-prep:group-theory:s6-1:th:cyclic-roots
-- @[Frattini’s argument and maximal subgroups in a nilpotent group]cu:algebra:final-exam-prep:group-theory:s6-1:th:frattini
+
+- @[Frattini’s argument]cu:algebra:final-exam-prep:group-theory:s6-1:th:frattini
+
+- @[Maximal subgroups detect finite nilpotence]cu:algebra:final-exam-prep:group-theory:s6-1:th:maximal-normal-nilpotent
+
 - @[January 2017 · 2 · Prime indices of maximal subgroups]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2017-01-2
+
 - @[Agreement of central-series lengths and the printed inclusion]cu:algebra:final-exam-prep:group-theory:s6-1:th:central-equivalence
-- @[Derived series, solvable length and Sylow complements]cu:algebra:final-exam-prep:group-theory:s6-1:df:derived
-- @[Derived length, subgroups, quotients and extensions]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-series
+
+- @[Derived series and derived length]cu:algebra:final-exam-prep:group-theory:s6-1:df:derived
+
+- @[Sylow p-complement]cu:algebra:final-exam-prep:group-theory:s6-1:df:sylow-complement
+
+- @[Derived-series test for solvability]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-series
+
+- @[Subgroups and quotients of solvable groups]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-subgroup-image
+
+- @[Derived length in an extension]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-extension-length
+
 - @[January 2008 · 2 · Normal abelian subgroups and indices in solvable groups]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2008-01-2
+
 - @[August 2010 · 2 · A perfect quotient and a solvable image]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2010-08-2
-- @[Four deep finite-group solvability criteria stated in the book]cu:algebra:final-exam-prep:group-theory:s6-1:th:deep-solvability
-- @[Hall subgroups and minimal normal subgroups]cu:algebra:final-exam-prep:group-theory:s6-1:df:hall
+
+- @[Burnside’s two-prime solvability theorem]cu:algebra:final-exam-prep:group-theory:s6-1:th:deep-solvability
+
+- @[Hall’s complement criterion]cu:algebra:final-exam-prep:group-theory:s6-1:th:hall-solvability
+
+- @[Odd-order theorem]cu:algebra:final-exam-prep:group-theory:s6-1:th:odd-order-solvability
+
+- @[Thompson’s two-generator solvability criterion]cu:algebra:final-exam-prep:group-theory:s6-1:th:two-generator-solvability
+
+- @[Hall subgroup]cu:algebra:final-exam-prep:group-theory:s6-1:df:hall
+
+- @[Minimal normal subgroup]cu:algebra:final-exam-prep:group-theory:s6-1:df:minimal-normal
+
+- @[Minimal normal subgroups in finite solvable groups]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-minimal-normal
+
 - @[August 2012 · 2 · Solvability at order 104]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2012-08-2

@@ -1,0 +1,1 @@
+Let $\phi:R\to S$ be a unital homomorphism of commutative unital rings. Applying $\phi$ coefficientwise defines a unital homomorphism $R[x]\to S[x]$. If $\phi$ is an isomorphism, the resulting map is an isomorphism, preserves degrees of nonzero polynomials, and preserves irreducibility between domains.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b9eef6fd5d7a4c4b8051355c933fbc0b",
+  "title": "Full rank and invertibility",
+  "rank": 11000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fb2de3486a194266bca5ce15621916b7",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.fb2de3486a194266bca5ce15621916b7.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2b3dba8871434ebf8ebaad8a6c7a134d",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.2b3dba8871434ebf8ebaad8a6c7a134d.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

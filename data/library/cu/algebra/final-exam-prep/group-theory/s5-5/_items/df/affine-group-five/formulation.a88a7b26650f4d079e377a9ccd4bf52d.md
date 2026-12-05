@@ -1,0 +1,1 @@
+The group of functions $x\mapsto ax+b$ on $\F_5$, $a\in\F_5^\times$, $b\in\F_5$, has order $20$. Composition in coordinates gives $(b,a)(d,c)=(b+ad,ac)$, so it is $C_5\rtimes C_4$ with faithful multiplication action. This group is often denoted $F_{20}$.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "126b7752f14249408f67d29a77e79cb3",
+  "title": "Regular action",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e7e89aa23e2144659e3c47ff19c0a6a1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e7e89aa23e2144659e3c47ff19c0a6a1.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.783212+00:00",
+  "updated_at": "2026-12-05T06:44:06.783212+00:00"
+}

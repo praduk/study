@@ -1,0 +1,1 @@
+For groups $A,B$, the external **direct product** $A\times B$ consists of ordered pairs with $(a,b)(c,d)=(ac,bd)$. The identity is $(1_A,1_B)$ and $(a,b)^{-1}=(a^{-1},b^{-1})$. Associativity holds in each coordinate by @[group axioms]cu:algebra:final-exam-prep:group-theory:s1-1:df:group.

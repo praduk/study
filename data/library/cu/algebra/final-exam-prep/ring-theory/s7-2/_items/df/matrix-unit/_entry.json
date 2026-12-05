@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a26bb30507df4b50a3054473b3e20411",
+  "title": "Matrix unit",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5d26bb0cb01844999cf5956d961bb732",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5d26bb0cb01844999cf5956d961bb732.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

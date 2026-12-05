@@ -1,0 +1,1 @@
+In the @[direct limit]cu:algebra:final-exam-prep:ring-theory:s7-6:df:directed-limits of a direct system of rings, add or multiply two classes represented by $a\in A_i$ and $b\in A_j$ by choosing $k\ge i,j$, performing the operation on $f_{ik}(a)$ and $f_{jk}(b)$ in $A_k$, and taking the resulting class. These operations are well defined and give a ring.

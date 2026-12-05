@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f89f5e9171ef481ba7b10156bfe90c24",
+  "title": "Generators of a cyclic group",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c57b5bc7a45f436494922b2f8634fef2",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.c57b5bc7a45f436494922b2f8634fef2.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "067c333b64f94439a4ee92d1d42c0b03",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.067c333b64f94439a4ee92d1d42c0b03.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

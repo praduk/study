@@ -1,0 +1,1 @@
+The **support** of $g=(g_i)\in\prod_i G_i$ is $\{i:g_i\ne1\}$. The **restricted direct product** consists of tuples of finite support. It is a normal subgroup: products have support contained in the union of the supports, and coordinatewise inverse or conjugation preserves support. For finitely many factors it equals the whole product.

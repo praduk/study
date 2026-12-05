@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "8babcf5aeed84d168dc90affb5fc9360",
+  "title": "The characteristic polynomial is independent of the basis",
+  "rank": 16600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0aaba9f4fa4e4b6e8086d063374775d8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0aaba9f4fa4e4b6e8086d063374775d8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "881c02be47854e0d9421695feb0bc45e",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.881c02be47854e0d9421695feb0bc45e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

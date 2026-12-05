@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "02ebb2e6730748908f3e04253308ca5a",
+  "title": "Hall’s complement criterion",
+  "rank": 17100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "36ae45de886b4cb398ac118e1c19f925",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.36ae45de886b4cb398ac118e1c19f925.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.800249+00:00",
+  "updated_at": "2026-12-05T06:44:06.800249+00:00",
+  "proof_review_enabled": true
+}

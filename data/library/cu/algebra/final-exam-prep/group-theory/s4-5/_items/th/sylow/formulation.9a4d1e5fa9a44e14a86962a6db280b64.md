@@ -1,3 +1,7 @@
-For $|G|=p^a m$, $p\nmid m$, Sylow $p$-subgroups exist. Every $p$-subgroup lies in a conjugate of any fixed Sylow subgroup $P$. Consequently all Sylow $p$-subgroups are conjugate, and $n_p=[G:N_G(P)]$ divides $m$ and is $1\bmod p$. For any $p$-subgroup $Q$, $Q\cap N_G(P)=Q\cap P$.
+Write $|G|=p^a m$ with $G$ finite, $p$ prime and $p\nmid m$. For $P\in\Syl_p(G)$, the number $n_p$ satisfies
+
+$$
+n_p=[G:N_G(P)],\qquad n_p\mid m,\qquad n_p\equiv1\pmod p.
+$$
 
 Dummit and Foote, §4.5, pp. 139–142, Thm. 18, Lemma 19.

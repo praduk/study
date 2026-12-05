@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "802d74af164d4f9e858df8ad370a6477",
+  "title": "Eigenspace of a linear operator",
+  "rank": 17000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "db221d02d596402ebef2d3c8452cc987",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.db221d02d596402ebef2d3c8452cc987.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T07:02:35.916176+00:00"
+}

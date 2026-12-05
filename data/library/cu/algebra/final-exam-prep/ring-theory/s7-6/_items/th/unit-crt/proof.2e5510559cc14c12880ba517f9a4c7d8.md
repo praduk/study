@@ -1,0 +1,3 @@
+**Split the residue ring.** The @[integer Bézout identity]cu:algebra:final-exam-prep:th:integer-bezout makes $(m)$ and $(n)$ comaximal. Their product is $(mn)$, so the @[Chinese remainder theorem]cu:algebra:final-exam-prep:ring-theory:s7-6:th:crt identifies $\Z/mn\Z$ with the product of the two residue rings.
+
+**Restrict to units.** A ring isomorphism and its inverse preserve inverses. In a @[direct product of rings]cu:algebra:final-exam-prep:ring-theory:s7-1:df:product-ring, a pair is invertible exactly when both entries are invertible. Restricting the isomorphism gives the claimed isomorphism of @[unit groups]cu:algebra:final-exam-prep:ring-theory:s7-1:th:unit-group.

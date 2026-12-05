@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "81208e09293a43ac9dbcb29cf4289771",
+  "title": "Conjugacy classes in the alternating group on five letters",
+  "rank": 16900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "979a7f92b65743a39c1c3e1bcc7a7ced",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.979a7f92b65743a39c1c3e1bcc7a7ced.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "56a19e4264044676b439f2b22f2fb8fb",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.56a19e4264044676b439f2b22f2fb8fb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:55:10.206786+00:00",
+  "updated_at": "2026-12-05T06:55:10.206786+00:00",
+  "proof_review_enabled": true
+}

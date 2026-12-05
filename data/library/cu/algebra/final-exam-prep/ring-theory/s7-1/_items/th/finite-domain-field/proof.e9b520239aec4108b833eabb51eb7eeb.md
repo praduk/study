@@ -1,0 +1,1 @@
+Fix $a\ne0$. By @[cancellation]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite multiplication by $a$ injects the finite set $D$ into itself. Its $|D|$ distinct images exhaust $D$, so $ab=1$ for some $b\in D$. Commutativity gives $ba=1$.

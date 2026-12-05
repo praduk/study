@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "ec9cd76eff5a43549a5ed060a71c85a4",
-  "title": "Direct limits, germs, inverse limits and p-adic integers",
-  "rank": 6000000,
+  "title": "Direct limit",
+  "rank": 7000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.858029+00:00",
-  "updated_at": "2026-11-29T22:35:35.858031+00:00"
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "71855d57d2e04092a1e8da017512797e",
-  "title": "Four tests for a normal Sylow subgroup",
-  "rank": 16000000,
+  "title": "A Sylow subgroup is normal exactly when unique",
+  "rank": 3100000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],

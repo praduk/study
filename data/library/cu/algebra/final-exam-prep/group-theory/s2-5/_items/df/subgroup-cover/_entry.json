@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "822f7cde5b7f4fd0bf421cc99235381c",
+  "title": "Cover relation and subgroup diagram",
+  "rank": 2600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2c55918848114b6bb83d74217f7e61e3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2c55918848114b6bb83d74217f7e61e3.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

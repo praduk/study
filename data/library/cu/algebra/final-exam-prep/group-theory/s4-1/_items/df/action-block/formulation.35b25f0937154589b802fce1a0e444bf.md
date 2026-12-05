@@ -1,0 +1,1 @@
+Suppose $G$ acts transitively on $X$. A **block** is a nonempty subset $B\subseteq X$ such that for every $g\in G$, either $gB=B$ or $gB\cap B=\varnothing$, where $gB=\{g\cdot b:b\in B\}$. An action is **primitive** if its only blocks are singletons and $X$ itself.

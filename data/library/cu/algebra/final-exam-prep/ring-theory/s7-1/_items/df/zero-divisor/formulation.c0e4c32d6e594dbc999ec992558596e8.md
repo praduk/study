@@ -1,0 +1,1 @@
+In a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms a nonzero $a$ is a left zero divisor if $ab=0$ for some $b\ne0$, and a right zero divisor if $ba=0$ for some $b\ne0$. A zero divisor satisfies at least one of these conditions.

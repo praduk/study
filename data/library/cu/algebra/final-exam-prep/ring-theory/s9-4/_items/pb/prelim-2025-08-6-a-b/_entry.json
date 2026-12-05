@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "f4d43ae32bfa43f29425c131c77b7255",
-  "rank": 17000000,
+  "rank": 23000000,
   "header": "[CU Boulder algebra prelim, August 2025, problem 6(a,b)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2025.pdf#page=2).",
   "problem_family": "",
   "confusable_with": [],
@@ -28,5 +28,5 @@
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
   "title": "August 2025 · 6(a,b) · The five roots of a quintic and a shifted irreducibility test",
-  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+  "updated_at": "2026-12-05T06:50:46.203394+00:00"
 }

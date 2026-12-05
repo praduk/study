@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "6d72457e29c14fdfadc37e5af4b59a47",
-  "rank": 12000000,
+  "rank": 29000000,
   "header": "[CU Boulder algebra prelim, August 2013, problem 4(b)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2013.pdf#page=1).",
   "problem_family": "",
   "confusable_with": [],
@@ -28,5 +28,5 @@
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
   "title": "August 2013 · 4(b) · Involutions in a general linear group",
-  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+  "updated_at": "2026-12-05T06:50:46.257128+00:00"
 }

@@ -1,0 +1,1 @@
+A rational function over a domain $R$ is an element of the @[fraction field]cu:algebra:final-exam-prep:ring-theory:s7-5:df:fraction-field of $R[x]$, represented by $f/g$ with $f,g\in R[x]$ and $g\ne0$. Equality means $f/g=h/k$ if and only if $fk=gh$.

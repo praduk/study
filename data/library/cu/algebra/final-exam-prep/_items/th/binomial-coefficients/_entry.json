@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "05268107e5454eb4be268f92962915f7",
+  "rank": 107000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9763712951934806ae17ccd781bacc5f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9763712951934806ae17ccd781bacc5f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a7a942a827814830bcf35ee8613bb108",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.a7a942a827814830bcf35ee8613bb108.md",
+      "main": true,
+      "kind": "pf"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Counting subsets and ordered selections",
+  "updated_at": "2026-12-05T06:50:46.221123+00:00"
+}

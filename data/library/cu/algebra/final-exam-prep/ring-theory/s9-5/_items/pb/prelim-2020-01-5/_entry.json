@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "8803cf8cae2842ba849273494a493f05",
-  "rank": 25000000,
+  "rank": 30000000,
   "header": "[CU Boulder algebra prelim, January 2020, problem 5](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2020.pdf#page=2).",
   "problem_family": "",
   "confusable_with": [],
@@ -28,5 +28,5 @@
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
   "title": "January 2020 · 5 · The discriminant of an irreducible polynomial of even degree",
-  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

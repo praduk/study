@@ -1,0 +1,1 @@
+The **outer automorphism group** of $H$ is $\operatorname{Out}(H)=\Aut(H)/\operatorname{Inn}(H)$. This quotient exists because $\alpha c_h\alpha^{-1}=c_{\alpha(h)}$ for all $\alpha\in\Aut(H)$ and $h\in H$, so the @[inner automorphisms]cu:algebra:final-exam-prep:group-theory:s4-4:df:inner-automorphism form a normal subgroup.

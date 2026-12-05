@@ -1,5 +1,1 @@
-A simple group is nontrivial and has no normal subgroups other than $1$ and itself. A composition series is a finite chain $1=G_0\triangleleft G_1\triangleleft\cdots\triangleleft G_r=G$ with simple successive quotients $G_{i+1}/G_i$, its composition factors. Each term must be normal in the next term. A maximal proper **normal** subgroup means maximal among proper normal subgroups of its ambient group.
-
-**Earlier material** · @[normal subgroups and quotients]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality · @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso
-
-Dummit and Foote, third edition, §3.4, pp. 102–103.
+A group $G$ is **simple** if $G\ne1$ and for every normal subgroup $N\trianglelefteq G$, either $N=1$ or $N=G$. A subgroup which is only assumed proper need not be normal. The kernel of any nontrivial homomorphism out of a simple group is trivial by @[kernel, image and fiber of a group homomorphism]cu:algebra:final-exam-prep:group-theory:s3-1:df:group-kernel-image and @[tests for normality]cu:algebra:final-exam-prep:group-theory:s3-1:th:normal-criteria.

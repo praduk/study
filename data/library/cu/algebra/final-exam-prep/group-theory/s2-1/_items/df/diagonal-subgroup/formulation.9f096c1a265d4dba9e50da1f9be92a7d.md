@@ -1,0 +1,1 @@
+For a group $A$, the diagonal subgroup is $\Delta_A=\{(a,a):a\in A\}\le A\times A$. It contains $(1,1)$, and $(a,a)(b,b)^{-1}=(ab^{-1},ab^{-1})$ stays diagonal. See @[coordinatewise multiplication]cu:algebra:final-exam-prep:group-theory:s1-1:df:coordinate-product and @[one-step subgroup test]cu:algebra:final-exam-prep:group-theory:s2-1:th:subgroup-criterion.

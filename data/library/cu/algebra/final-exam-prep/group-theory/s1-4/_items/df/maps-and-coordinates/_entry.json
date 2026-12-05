@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "30a506d5814845c8a3001876573739fe",
-  "title": "Vector spaces, linear maps and coordinates",
-  "rank": 2000000,
+  "title": "Vector space over a field",
+  "rank": 3000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T23:18:54.844022+00:00",
-  "updated_at": "2026-11-29T23:18:54.844029+00:00"
+  "updated_at": "2026-12-05T07:02:35.915820+00:00"
 }

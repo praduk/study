@@ -1,0 +1,3 @@
+**Construct a chain.** By the @[well-ordering theorem]math:set:axiom-choice:th:well-ordering-choice, choice permits a well-order of $S$. Traverse that order by @[transfinite recursion]math:set:ordinals:th:transfinite-recursion. Retain an element whenever it bounds all elements retained earlier in the original partial order. Any two retained elements are comparable, so they form a chain $C$.
+
+**Show a bound is maximal.** Choose an upper bound $u$ of $C$ as in the hypothesis. If $u<v$ in $S$, every element retained before the turn of $v$ was at most $u$, hence at most $v$. The rule would retain $v$, contradicting $v\le u$. Thus $u$ is maximal.

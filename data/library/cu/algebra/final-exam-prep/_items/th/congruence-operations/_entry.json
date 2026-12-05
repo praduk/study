@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "5b88be4fbd754ec9b80f0334ef6e56b6",
+  "rank": 204000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b2a1bc1dde1d4a4a9dc0a1b2a1932057",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b2a1bc1dde1d4a4a9dc0a1b2a1932057.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "dd8b25f9e2614ce69e326b02e524b639",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.dd8b25f9e2614ce69e326b02e524b639.md",
+      "main": true,
+      "kind": "pf"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Addition and multiplication of residues",
+  "updated_at": "2026-12-05T06:50:46.218702+00:00"
+}

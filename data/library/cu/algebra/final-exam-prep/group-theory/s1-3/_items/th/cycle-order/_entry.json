@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "e494f7e51fd542cea14ef536ffc03239",
+  "title": "Order from disjoint cycle lengths",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e1955ab37021416ead1d635a46833ca1",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.e1955ab37021416ead1d635a46833ca1.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b603c16cd72c4d5b92968a09a4629390",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.b603c16cd72c4d5b92968a09a4629390.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

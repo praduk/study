@@ -1,0 +1,1 @@
+For an action of $G$ on $X$ and $x\in X$, the stabilizer is $G_x=\{g\in G:gx=x\}$. It records what fixes this particular point. For a conjugation action on elements it consists of the elements commuting with $x$. See @[the action axioms]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions.

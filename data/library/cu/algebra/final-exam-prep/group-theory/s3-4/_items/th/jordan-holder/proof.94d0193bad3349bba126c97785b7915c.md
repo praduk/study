@@ -1,5 +1,9 @@
-Give the trivial group the empty list of factors and induct on group order. Choose a maximal proper normal subgroup $M$ of $G$ by finiteness. By @[correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso, $G/M$ is simple. Append $G$ to a @[composition series]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series of $M$ from induction. This proves existence.
+Induct on $|G|$, starting with the empty series for $1$. Compare penultimate terms $M,N$ of two series. Each is maximal proper normal by @[maximal proper normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-4:df:maximal-normal-subgroup. If $M=N$, induct on that group and append the common final factor $G/M$.
 
-Compare two series with penultimate subgroups $M,N$. If $M=N$, apply induction there. Otherwise both are maximal proper normal by correspondence. Neither contains the other, and $MN$ is a normal subgroup properly containing $M$, so $MN=G$. Put $D=M\cap N$. The @[diamond theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:second-iso gives $M/D\cong G/N$ and $N/D\cong G/M$, both simple. Take a composition series of $D$. Appending $M$ gives a series of $M$ whose final factor is $G/N$; appending $N$ instead gives one of $N$ whose final factor is $G/M$. By induction these give the same factor lists as the original series inside $M,N$, respectively, up to ordering. After appending $G$ both full lists consist of the factors of $D$ and one copy each of $G/M$ and $G/N$.
+Otherwise neither contains the other. The normal product $MN$ strictly contains $M$ and so equals $G$: it is a subgroup by @[the subgroup product criterion]cu:algebra:final-exam-prep:group-theory:s3-2:th:subgroup-products, and conjugation preserves both factors.
 
-**Uses** · @[the subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:subgroup-products · @[induction]math:set:naturals-recursion:th:natural-induction
+Put $D=M\cap N$. @[The second isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:second-iso gives $M/D\cong G/N$ and $N/D\cong G/M$. Both are simple.
+
+By @[existence of a composition series]cu:algebra:final-exam-prep:group-theory:s3-4:th:composition-existence take a series of $D$; appending $M$ or $N$ yields series for the respective subgroup.
+
+Induction applied inside each identifies its factors with those of the original series up to that point. Appending $G$, both complete lists contain the factors of $D$ plus one copy each of $G/M$ and $G/N$.

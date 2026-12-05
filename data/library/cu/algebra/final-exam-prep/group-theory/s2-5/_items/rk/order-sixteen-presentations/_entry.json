@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "997afdcbd52343cd8b1b6164edd07cc3",
+  "title": "Two order-sixteen subgroup-lattice examples",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c3c49df3be9a43ad996f807c12243810",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.c3c49df3be9a43ad996f807c12243810.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

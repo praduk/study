@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "35e16180a8414a1095ecfd4b0810b887",
+  "title": "Field of fractions",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5cc77e9e63444c5da1b0fc7f37b5ef7b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5cc77e9e63444c5da1b0fc7f37b5ef7b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

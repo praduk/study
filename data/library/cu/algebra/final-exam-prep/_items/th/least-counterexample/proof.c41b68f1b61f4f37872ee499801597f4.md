@@ -1,0 +1,1 @@
+By the well-ordering of the nonnegative integers, a nonempty set of counterexamples has a least member (subtract $n_0$ first). The base case excludes $n_0$, and the descent hypothesis contradicts minimality. See also @[induction on the natural numbers]math:set:naturals-recursion:th:natural-induction.

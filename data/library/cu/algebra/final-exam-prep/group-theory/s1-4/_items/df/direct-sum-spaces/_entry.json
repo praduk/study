@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "05bd90c1f6b141388c2be6ce3c37e3b3",
+  "title": "Direct sum of two subspaces",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2f007a517e3a41cf9aa119b38cc05546",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.2f007a517e3a41cf9aa119b38cc05546.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

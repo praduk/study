@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5f88a3bbe4b5498681ca3550f2bc3fbf",
+  "title": "Relatively prime elements",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "89cd8a73446d423d9795d6404fce5520",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.89cd8a73446d423d9795d6404fce5520.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

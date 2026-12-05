@@ -1,0 +1,13 @@
+**Produce an intersection of maximal size.** A Sylow $2$-subgroup has order eight. By @[the Sylow counting theorem]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow its count divides $21$, so simplicity and @[the lower bound on proper indices]cu:algebra:final-exam-prep:group-theory:s6-2:th:small-index-168 leave $7$ or $21$. Neither is $1\bmod4$. By @[the index-p Sylow intersection theorem]cu:algebra:final-exam-prep:group-theory:s6-2:th:sylow-index-p-intersection there are $T_1\ne T_2$ whose intersection has index two in each. An intersection of order four is as large as possible for distinct groups of order eight by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.
+
+**Compute its normalizer.** For any such pair, $U=T_1\cap T_2$ is normal in both groups by @[the index-two theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-two. Thus $N=N_G(U)$ contains both and $8\mid |N|$ with $|N|>8$.
+
+An element of order seven in $N$ would permute the three nonidentity elements of $U$ trivially by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, hence would commute with an involution of $U$ (which exists by @[Cauchy’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:cauchy).
+
+If commuting elements $a,b$ have coprime orders $m,n$, then $(ab)^k=1$ gives $a^k=b^{-k}$ in the trivial intersection of their cyclic groups by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. Thus $mn\mid k$, while $(ab)^{mn}=1$. Here the product would have order $14$, contrary to @[the Sylow 7-normalizer calculation]cu:algebra:final-exam-prep:group-theory:s6-2:th:seven-normalizer-168.
+
+Thus $7\nmid |N|$. As $|N|\mid168$, the only possibility is $24$; $12$ is already impossible because both full groups of order eight lie in $N$.
+
+**Read the subgroups in $S_4$.** The two $T_i$ are distinct Sylow $2$-subgroups of $N$, so @[the four-point Sylow action]cu:algebra:final-exam-prep:group-theory:s6-2:th:four-sylow-action-168 gives $N\cong S_4$. A normal subgroup of order four there consists of the identity and three double transpositions: the nonidentity classes have sizes $6,3,8,6$ by @[conjugation of cycles]cu:algebra:final-exam-prep:group-theory:s4-3:th:cycle-classes and counting cycle types. These four permutations form $V_4$.
+
+The square symmetries acting on four vertices give a $D_8$ of full $2$-power order by @[the dihedral normal form]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form. Sylow conjugacy in $N$, then in $G$, gives the type of every Sylow $2$-subgroup of $G$. Finally $N$ has index seven, so @[the lower bound on proper indices]cu:algebra:final-exam-prep:group-theory:s6-2:th:small-index-168 embeds $G$ in $A_7$.

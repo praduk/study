@@ -1,0 +1,1 @@
+An ideal containing $(p)$ is $(m)$ for some $m$, with $p=mt$. Irreducibility forces either $m$ to be a unit, giving $(m)=R$, or $t$ to be a unit, giving $(m)=(p)$. Thus $(p)$ is maximal and hence prime by @[the fact that maximal ideals are prime]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-implies-prime.

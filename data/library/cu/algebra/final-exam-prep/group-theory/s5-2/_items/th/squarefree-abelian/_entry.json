@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d9600d895f634d2bb71d508eae30fba2",
+  "title": "A finite abelian group of squarefree order is cyclic",
+  "rank": 4099999,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3971b8c069a84c32bf82c6df51522306",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3971b8c069a84c32bf82c6df51522306.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "5bca09bf2bc84145a518bd640d826d1d",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.5bca09bf2bc84145a518bd640d826d1d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.526614+00:00",
+  "updated_at": "2026-12-05T06:50:44.526614+00:00",
+  "proof_review_enabled": true
+}

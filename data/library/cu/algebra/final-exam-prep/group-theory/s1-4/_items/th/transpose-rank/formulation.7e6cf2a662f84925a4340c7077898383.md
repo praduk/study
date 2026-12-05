@@ -1,0 +1,1 @@
+For every matrix $A$ over a field, rectangular or square, $\operatorname{rank}(A^{\mathsf T})=\operatorname{rank}A$. Equivalently the span of its rows and the span of its columns have the same dimension.

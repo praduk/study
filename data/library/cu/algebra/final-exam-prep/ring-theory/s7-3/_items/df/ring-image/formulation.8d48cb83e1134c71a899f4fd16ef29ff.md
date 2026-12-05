@@ -1,0 +1,1 @@
+For a @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals $f:R\to S$, its image is $f(R)=\{f(r):r\in R\}$. It is a @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring because differences and products of images are the images of differences and products.

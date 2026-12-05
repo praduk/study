@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1e3f6bdbb431405680d960b0d5ae540b",
+  "title": "Irreducible elements are prime in a UFD",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d6bac03616f044c3a46244af67a39a66",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d6bac03616f044c3a46244af67a39a66.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0ae57590cd94497f889c7e144564b837",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.0ae57590cd94497f889c7e144564b837.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

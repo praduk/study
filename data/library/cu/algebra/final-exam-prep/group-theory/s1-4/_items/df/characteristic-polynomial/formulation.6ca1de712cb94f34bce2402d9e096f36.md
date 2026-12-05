@@ -1,0 +1,1 @@
+For $A\in M_n(F)$, the **characteristic polynomial** is $\chi_A(t)=\det(tI_n-A)\in F[t]$, using @[the determinant formula]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace. This convention makes its leading coefficient one. In size zero it is the constant polynomial $1$.

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "e32b0b353a2543f7b3f8ac8e954e02e7",
-  "title": "Gauss's lemma and primitive irreducibility",
-  "rank": 3000000,
+  "title": "Gauss's lemma for primitive products",
+  "rank": 4000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:36.011095+00:00",
-  "updated_at": "2026-11-29T22:35:36.023748+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

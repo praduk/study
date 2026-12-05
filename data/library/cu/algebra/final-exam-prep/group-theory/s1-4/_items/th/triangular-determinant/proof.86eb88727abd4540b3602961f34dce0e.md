@@ -1,0 +1,1 @@
+In the sum defining @[the determinant formula]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace, a nonzero term of an upper triangular matrix requires $\sigma(i)\ge i$ for every $i$. Since a permutation preserves the sum of the indices, each inequality must be equality. Only the identity term can contribute. For a lower triangular matrix use $\sigma(i)\le i$ instead.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8ebf62c3523b496ba0b6c46f46e62644",
+  "title": "Sylow subgroup of a finite group",
+  "rank": 11000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6ec095e17dbc40d69bd59257d9c83398",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.6ec095e17dbc40d69bd59257d9c83398.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:44:23.379289+00:00"
+}

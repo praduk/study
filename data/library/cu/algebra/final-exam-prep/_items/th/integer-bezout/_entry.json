@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "7407a994548c4cff933b8cbd7c5711f6",
+  "rank": 206000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7df8498cd67840f7a9c8b65e95b785ab",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7df8498cd67840f7a9c8b65e95b785ab.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "dab949e61f4d4613aff166d94efc0e3d",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.dab949e61f4d4613aff166d94efc0e3d.md",
+      "main": true,
+      "kind": "pf"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Bézout’s identity for integers",
+  "updated_at": "2026-12-05T06:50:46.220751+00:00"
+}

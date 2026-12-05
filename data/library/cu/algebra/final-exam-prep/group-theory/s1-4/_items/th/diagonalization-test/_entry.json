@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9c38b4d356f14b908064cb3b338127d1",
+  "title": "Diagonalization by comparing multiplicities",
+  "rank": 17750000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "53d4608e153344e4be34edc64a50af0c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.53d4608e153344e4be34edc64a50af0c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "534a724626f44af48fa06c7799aedbbf",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.534a724626f44af48fa06c7799aedbbf.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:12.603783+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+In an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings, an irreducible element is a nonzero nonunit $r$ for which every $r=ab$ has a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit factor. A nonzero nonunit that admits a product of two nonunits is reducible.

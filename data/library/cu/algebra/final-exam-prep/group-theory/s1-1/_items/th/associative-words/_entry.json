@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "c1b0af8671d3490b8dfd07ac1d6b1e24",
+  "title": "Reparenthesizing a product",
+  "rank": 7000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b9ffa26903f94e79800cde12715dc7f3",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.b9ffa26903f94e79800cde12715dc7f3.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1f50115264614f1e8bbe832a2b3e18d0",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.1f50115264614f1e8bbe832a2b3e18d0.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

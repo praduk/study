@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "fb945ad7892c4b06bda1d2e793adf7b0",
-  "title": "Ring maps, kernels, ideals and quotients",
+  "title": "Ring homomorphism",
   "rank": 2000000,
   "header": "",
   "problem_family": "",
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.618997+00:00",
-  "updated_at": "2026-11-29T22:35:35.618998+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

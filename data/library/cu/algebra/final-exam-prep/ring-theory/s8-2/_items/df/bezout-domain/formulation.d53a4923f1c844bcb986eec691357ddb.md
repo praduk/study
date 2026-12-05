@@ -1,0 +1,1 @@
+A Bézout domain is an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings in which every two-generated @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal is principal. By induction every ideal with finitely many generators is principal: replace the first two generators by a single generator of their ideal and repeat.

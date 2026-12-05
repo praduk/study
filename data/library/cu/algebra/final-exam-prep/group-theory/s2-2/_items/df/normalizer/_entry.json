@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "9b2be3a9f9124c0a896fbdd8bed8767e",
+  "title": "Normalizer",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f942dddc65f84dda95c8c9661c791349",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.f942dddc65f84dda95c8c9661c791349.md"
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
+}

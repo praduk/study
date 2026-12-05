@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "82d5be29609d4e309d67d71dce007d14",
+  "title": "Commutative ring",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "255cbd10ed1d4a9d85d00c91c66afb34",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.255cbd10ed1d4a9d85d00c91c66afb34.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

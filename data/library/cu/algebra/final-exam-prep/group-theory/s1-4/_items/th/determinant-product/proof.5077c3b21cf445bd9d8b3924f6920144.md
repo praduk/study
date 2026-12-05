@@ -1,0 +1,3 @@
+As a function of the columns of $B$, $\det(AB)$ is alternating and multilinear and equals $\det A$ on the standard basis. The uniqueness in @[the alternating multilinear characterization]cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-columns gives the product formula.
+
+If $A$ is invertible, applying the formula to $AA^{-1}$ gives a nonzero determinant. If its columns are dependent, express one as a linear combination of the others; every determinant term obtained has a repeated column and vanishes. By @[the rank criterion]cu:algebra:final-exam-prep:group-theory:s1-4:th:matrix-rank, this covers exactly the noninvertible matrices.

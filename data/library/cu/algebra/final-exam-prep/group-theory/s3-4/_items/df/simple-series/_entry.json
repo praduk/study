@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "8adda2a7558941fd8f083c1819814c1b",
-  "title": "Simplicity, composition series and factors",
-  "rank": 3000000,
+  "title": "Simple group",
+  "rank": 2000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:34.718849+00:00",
-  "updated_at": "2026-11-29T22:35:34.718856+00:00"
+  "updated_at": "2026-12-05T06:42:44.893233+00:00"
 }

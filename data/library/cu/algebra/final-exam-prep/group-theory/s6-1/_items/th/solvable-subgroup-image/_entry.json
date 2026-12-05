@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "93dec7d7d4284759a33580798b9dcce1",
+  "title": "Subgroups and quotients of solvable groups",
+  "rank": 14100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9759739bab95491b9f48e731eb70e6df",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9759739bab95491b9f48e731eb70e6df.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "28e491ccece94e5cb333d7c34705a249",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.28e491ccece94e5cb333d7c34705a249.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.799679+00:00",
+  "updated_at": "2026-12-05T06:44:06.799679+00:00",
+  "proof_review_enabled": true
+}

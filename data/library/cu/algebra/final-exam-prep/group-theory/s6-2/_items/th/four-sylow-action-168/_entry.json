@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b15cdfbc64d146409eb19ccceab9f658",
+  "title": "Recognizing an order-24 subgroup by its Sylow 3-action",
+  "rank": 2440000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "02bf1207843041658781eccc691e227c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.02bf1207843041658781eccc691e227c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "330bd04b46e9405e9d69bcee370a740b",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.330bd04b46e9405e9d69bcee370a740b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

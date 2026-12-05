@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1cbf29034186499ba847c268914a56e5",
+  "title": "Translation preserves polynomial irreducibility",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "31f5ba0a491f4ed9b7f0f5885ed4ac91",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.31f5ba0a491f4ed9b7f0f5885ed4ac91.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "16ca1f29e66545f68fbb6e49223b1181",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.16ca1f29e66545f68fbb6e49223b1181.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

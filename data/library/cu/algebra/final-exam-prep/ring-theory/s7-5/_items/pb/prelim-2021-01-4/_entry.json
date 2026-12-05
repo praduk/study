@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "e0ea51d4a97743ddbab2a6284fd1ebe6",
-  "rank": 6000000,
+  "rank": 8000000,
   "header": "[CU Boulder algebra prelim, January 2021, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2021.pdf#page=2).",
   "problem_family": "",
   "confusable_with": [],
@@ -28,5 +28,5 @@
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
   "title": "January 2021 · 4 · The dimension of the centralizer of a matrix",
-  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+  "updated_at": "2026-12-05T06:59:59.010372+00:00"
 }

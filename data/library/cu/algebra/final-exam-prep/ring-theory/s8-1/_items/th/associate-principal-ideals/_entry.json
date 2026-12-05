@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ea812dccbf114fafa53b48e4ed796ea2",
+  "title": "Equality of principal ideals",
+  "rank": 10000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9d1cc4f9ebf84672856dce17009facbc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9d1cc4f9ebf84672856dce17009facbc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3b91d715a6324411a4223fbd638aef17",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3b91d715a6324411a4223fbd638aef17.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

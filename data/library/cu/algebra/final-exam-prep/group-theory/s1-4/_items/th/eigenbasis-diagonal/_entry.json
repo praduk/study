@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "3136d5a54b314490b866d77452e9f6f1",
+  "title": "An eigenbasis gives a diagonal matrix",
+  "rank": 17600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ed79676e2ebb428789216774999777c0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ed79676e2ebb428789216774999777c0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fde562572de94aacbc67a6530683827b",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.fde562572de94aacbc67a6530683827b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

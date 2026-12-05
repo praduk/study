@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "b411801a059245e599b97ecd9bb4ac85",
-  "title": "Direct products and comaximal ideals",
+  "title": "Comaximal ideals",
   "rank": 2000000,
   "header": "",
   "problem_family": "",
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.800895+00:00",
-  "updated_at": "2026-11-29T22:35:35.800896+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

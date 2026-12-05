@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "4de26af1c1af4c89afdbc6739c8dc533",
+  "title": "Centralizer in a ring",
+  "rank": 19000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "41cb9d22e8bc45f68fbf96a0583c964b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.41cb9d22e8bc45f68fbf96a0583c964b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

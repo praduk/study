@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2c198c1643a64989a8efbe2f5ef101a4",
+  "title": "Discrete valuation ring",
+  "rank": 23000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bb273934467a483cb08023dfef5d9073",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bb273934467a483cb08023dfef5d9073.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

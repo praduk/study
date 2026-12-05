@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "0891e4996dd34243b803bfdcf7c24a75",
+  "title": "Counting lines and hyperplanes",
+  "rank": 13000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "601d29943c5148e2bf77f6e38db71488",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.601d29943c5148e2bf77f6e38db71488.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "be272708f5014d139079eb2d8d8cd7bf",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.be272708f5014d139079eb2d8d8cd7bf.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

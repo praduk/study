@@ -1,3 +1,3 @@
-Solvability is equivalent to termination of the derived series. If $H\le G$ then $H^{(i)}\le G^{(i)}$. For a surjection $f:G\to K$, $f(G^{(i)})=K^{(i)}$. In particular subgroups and quotients of a solvable group are solvable; an extension of a solvable group by a solvable normal subgroup is solvable.
+A group $G$ is @[solvable]cu:algebra:final-exam-prep:group-theory:s3-4:df:solvability if and only if $G^{(d)}=1$ for some finite $d$ in its @[derived series]cu:algebra:final-exam-prep:group-theory:s6-1:df:derived.
 
 Dummit and Foote, §6.1, pp. 195–196, Thm. 9 and Prop. 10.

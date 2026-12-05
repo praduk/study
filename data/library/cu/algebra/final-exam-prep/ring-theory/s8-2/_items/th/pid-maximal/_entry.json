@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "7076f94f93a34a95980bec4dcb56143b",
-  "title": "Nonzero prime ideals in a PID; polynomial PIDs",
-  "rank": 6000000,
+  "title": "Nonzero prime ideals in a PID are maximal",
+  "rank": 9000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.897272+00:00",
-  "updated_at": "2026-11-29T22:35:35.913092+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

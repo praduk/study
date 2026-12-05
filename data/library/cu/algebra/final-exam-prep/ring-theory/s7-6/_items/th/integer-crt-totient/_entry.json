@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2f96e2052f1b4628854b82595a7d6e21",
+  "title": "Euler’s totient from prime factorization",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1a443f5a3f7e42de836f93808b786a5e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1a443f5a3f7e42de836f93808b786a5e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0229f2c36b1a464dbb5ae3d536d058af",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.0229f2c36b1a464dbb5ae3d536d058af.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T06:58:03.712784+00:00",
+  "proof_review_enabled": true
+}

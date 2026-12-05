@@ -1,5 +1,3 @@
-Modulo $B$, the inverse image of the subring which is the image of $A$ is $A+B$. The restricted projection on $A$ has @[kernel]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals $A\cap B$ and the same image as the restriction on $A+B$. Apply @[the first isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso twice.
+**Construct the maps.** Take the image under the natural projection of a subring containing $I$. In reverse, take the inverse image of a quotient subring. Closure under differences and products follows from the @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals laws.
 
-For the third isomorphism theorem, the onto map $r+I\mapsto r+J$ is well defined with kernel $J/I$.
-
-For the correspondence, send $A$ to its image and a quotient subring to its inverse image. Lifting an image representative changes it only by something in $I\subseteq A$. Surjectivity proves the opposite composition is the identity. Multiplication by arbitrary representatives proves that ideal absorption is preserved in both directions.
+**Check the inverses.** Each element with the same image as $a$ differs from $a$ by an element of $I$. The projection is onto, giving the other composition. Multiplication by arbitrary representatives preserves the ideal condition in both directions.

@@ -1,3 +1,3 @@
-There are five isomorphism types at order $12$, four at order $30$, and five at order $p^3$ for each odd prime $p$. Recognize the normal factor, list possible actions and then distinguish the resulting groups.
+Up to isomorphism there are five groups of order twelve: $C_{12}$, $C_6\times C_2$, $C_3\rtimes C_4$ with inversion action, $S_3\times C_2$, and $A_4$.
 
 Dummit and Foote, §5.5, pp. 182–184, classification examples.

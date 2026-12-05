@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "cbb8a945fa6e4335ae490f09e46c482c",
+  "title": "Frattini subgroup",
+  "rank": 1800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2bdaf1d393c340cab0b3e4969536028a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2bdaf1d393c340cab0b3e4969536028a.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.797490+00:00",
+  "updated_at": "2026-12-05T06:44:06.797490+00:00"
+}

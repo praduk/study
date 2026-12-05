@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "9c679e8613004041acc76d89bd0611b7",
+  "title": "Minimal polynomial",
+  "rank": 7000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8fca06318ca045e9907a2262fbc40317",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8fca06318ca045e9907a2262fbc40317.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

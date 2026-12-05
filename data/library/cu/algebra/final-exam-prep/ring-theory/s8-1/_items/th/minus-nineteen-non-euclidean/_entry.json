@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "cade70109878445faf7c50775ca39416",
+  "title": "A quadratic integer ring with no Euclidean norm",
+  "rank": 18000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1675b59b44064e749cbaeb0b8121de68",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1675b59b44064e749cbaeb0b8121de68.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "cb9647122f9240c18a6e73b0dda06762",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.cb9647122f9240c18a6e73b0dda06762.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

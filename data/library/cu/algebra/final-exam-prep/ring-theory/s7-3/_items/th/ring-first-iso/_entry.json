@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "2b518d801195475d847ecdd4ed388874",
-  "title": "First isomorphism theorem and natural projection",
-  "rank": 7000000,
+  "title": "First isomorphism theorem for rings",
+  "rank": 19000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.678745+00:00",
-  "updated_at": "2026-11-29T22:35:35.690642+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

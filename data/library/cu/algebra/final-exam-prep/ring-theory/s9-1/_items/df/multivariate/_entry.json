@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "6283bb2d84c747cb968c0a817f58a4fd",
-  "title": "Rational functions, monomials and homogeneous components",
+  "title": "Multivariable polynomial ring",
   "rank": 2000000,
   "header": "",
   "problem_family": "",
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:35.972324+00:00",
-  "updated_at": "2026-11-29T22:35:35.972326+00:00"
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
 }

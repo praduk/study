@@ -1,0 +1,1 @@
+For a generating alphabet $S$, a **word** is a finite sequence of letters $s$ or $s^{-1}$ with $s\in S$. The empty word has length zero. A word is **reduced** if it has no adjacent pair $ss^{-1}$ or $s^{-1}s$. The free monoid on $S$ instead uses only letters from $S$ and multiplies by concatenation.

@@ -1,0 +1,1 @@
+The **span** of a family $(v_i)_{i\in I}$ in a vector space $V$ over $F$ consists of all finite linear combinations $\sum_{i\in J}a_i v_i$, with $J\subseteq I$ finite and $a_i\in F$. The empty sum is $0$. The family **spans** $V$ when its span equals $V$.

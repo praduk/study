@@ -1,0 +1,1 @@
+A presentation $\langle S\mid R\rangle$ is the quotient $F(S)/\langle\!\langle R\rangle\!\rangle_{F(S)}$ with the images of the named generators specified. A **finitely presented** group admits a presentation with finitely many generators and relators. A **finitely generated** group only needs the generating set to be finite.

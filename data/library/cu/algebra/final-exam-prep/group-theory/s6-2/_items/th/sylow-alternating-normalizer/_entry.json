@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "adce1688f8ba4f1db28f5a3064d2d35b",
+  "title": "Odd Sylow subgroups of a symmetric and an alternating group",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e85796808fe34bee8b03b45226892498",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e85796808fe34bee8b03b45226892498.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "68ec002eb16c4cc98053249e4f58c78d",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.68ec002eb16c4cc98053249e4f58c78d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.801404+00:00",
+  "updated_at": "2026-12-05T06:44:06.801404+00:00",
+  "proof_review_enabled": true
+}

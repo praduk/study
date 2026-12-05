@@ -1,0 +1,1 @@
+If $\sigma$ is a permutation of a finite set and its disjoint cycle lengths are $d_1,\ldots,d_t$, its @[element order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order is $\operatorname{lcm}(d_1,\ldots,d_t)$. The identity has order one.

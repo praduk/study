@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "2f196d4bb061464ca1469825e617ebaf",
+  "title": "Rational function",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8945fb72f755453b86d34b8b4bc016af",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8945fb72f755453b86d34b8b4bc016af.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

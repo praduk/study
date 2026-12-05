@@ -1,0 +1,1 @@
+The **holomorph** of a group $H$ is $\operatorname{Hol}(H)=H\rtimes\Aut(H)$ where each automorphism acts on $H$ by evaluation. Its elements act on $H$ by the affine-type maps $x\mapsto h\alpha(x)$, whose compositions give the @[semidirect multiplication law]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect.

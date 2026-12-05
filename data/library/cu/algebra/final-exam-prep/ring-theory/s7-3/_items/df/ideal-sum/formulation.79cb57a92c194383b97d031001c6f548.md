@@ -1,0 +1,1 @@
+For two-sided @[ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I,J$ of $R$, $I+J=\{i+j:i\in I,j\in J\}$. It is the smallest ideal containing both, since closure under addition is necessary and all such sums are closed under differences and absorption.

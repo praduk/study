@@ -1,0 +1,1 @@
+If $fg=1$, then $\deg f+\deg g=0$ by @[degree additivity]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree. Both are constants multiplying to $1$ in $R$. Conversely a constant @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit has its inverse in the constant subring.

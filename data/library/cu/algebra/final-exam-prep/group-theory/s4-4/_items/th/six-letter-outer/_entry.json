@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "d0573205941145218decd5da94a7dad8",
+  "title": "An outer automorphism of the symmetric group on six letters",
+  "rank": 9700000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f86acfa1dcd946a098cf7c0fd841e967",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f86acfa1dcd946a098cf7c0fd841e967.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3410eb5eff7649b99db1c7d3a2d825a2",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3410eb5eff7649b99db1c7d3a2d825a2.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.524288+00:00",
+  "updated_at": "2026-12-05T06:50:44.524288+00:00",
+  "proof_review_enabled": true
+}

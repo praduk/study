@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "df5bbf8c199d484597ecc8cc8315f42a",
+  "title": "Kernel and image are subspaces",
+  "rank": 6200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2079189f8b414f2abd2f9d9e8dd6f25e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2079189f8b414f2abd2f9d9e8dd6f25e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6c06585f5a9f4e48afe168b8b7ff4cd0",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.6c06585f5a9f4e48afe168b8b7ff4cd0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

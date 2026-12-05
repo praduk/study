@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "000e4371250f4317b791cb5866e235ac",
+  "rank": 301000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "39b5cde2a4bb4ae3945f1d72cde4f62c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.39b5cde2a4bb4ae3945f1d72cde4f62c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Partial order",
+  "updated_at": "2026-12-05T06:45:39.606448+00:00"
+}

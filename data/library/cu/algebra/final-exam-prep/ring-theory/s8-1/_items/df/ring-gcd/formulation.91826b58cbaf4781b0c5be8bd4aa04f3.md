@@ -1,0 +1,1 @@
+For $a,b$ in a commutative unital ring, at least one nonzero, a greatest common divisor is a nonzero element $d$ with $d\mid a$, $d\mid b$, and $c\mid d$ for every common divisor $c$ of $a,b$. The word greatest refers to @[divisibility]cu:algebra:final-exam-prep:ring-theory:s8-1:df:divisibility.

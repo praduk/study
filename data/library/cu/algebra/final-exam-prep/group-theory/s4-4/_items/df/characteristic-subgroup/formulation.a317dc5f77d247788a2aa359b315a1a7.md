@@ -1,0 +1,1 @@
+A subgroup $K\le H$ is **characteristic** in $H$ if $\alpha(K)=K$ for every $\alpha\in\Aut(H)$. A unique subgroup of its order in a finite $H$ is characteristic because automorphisms preserve order. Characteristic implies normal: apply the condition to each @[inner automorphism]cu:algebra:final-exam-prep:group-theory:s4-4:df:inner-automorphism.

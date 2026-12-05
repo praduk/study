@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "a3fef9c9a2144beaa3ca58a9024329cf",
-  "title": "PID implies UFD; integer factorization and a multiplicative norm",
-  "rank": 11000000,
+  "title": "Every principal ideal domain is a UFD",
+  "rank": 13000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:36.049733+00:00",
-  "updated_at": "2026-11-29T22:35:36.062405+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

@@ -1,0 +1,1 @@
+The rule $(aN)(bN)=abN$ on the left cosets of $N\le G$ is independent of representatives if and only if $N\trianglelefteq G$. In that case it defines the quotient group $G/N$, with identity $N$ and inverse $(aN)^{-1}=a^{-1}N$.

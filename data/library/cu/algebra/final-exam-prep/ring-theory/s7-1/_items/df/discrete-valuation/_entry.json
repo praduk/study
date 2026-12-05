@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a28ec632f6f84ef5b2f9de1cbe3d07e8",
+  "title": "Discrete valuation",
+  "rank": 22000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2a711517ca2242aaab6185683f150cd3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2a711517ca2242aaab6185683f150cd3.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

@@ -1,0 +1,1 @@
+The upper triangular and upper unitriangular matrices specified in @[the triangular definition]cu:algebra:final-exam-prep:group-theory:s2-1:df:triangular-groups and @[the unitriangular definition]cu:algebra:final-exam-prep:group-theory:s2-1:df:unitriangular-group are subgroups of $\GL_n(F)$. The lower triangular versions are subgroups as well.

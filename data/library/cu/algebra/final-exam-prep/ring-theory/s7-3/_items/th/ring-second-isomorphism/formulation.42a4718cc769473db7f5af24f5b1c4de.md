@@ -1,0 +1,1 @@
+For a @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring $A$ and two-sided @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $B$ of $R$, $A+B$ is a subring, $A\cap B$ is an ideal of $A$, and $(A+B)/B\cong A/(A\cap B)$.

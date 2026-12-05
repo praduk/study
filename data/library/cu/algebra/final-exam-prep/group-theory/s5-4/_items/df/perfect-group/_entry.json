@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c53839228c084c6b914e98800ef0fec8",
+  "title": "Perfect group",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "45b52c2019894f96a9ac6bddb7f57195",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.45b52c2019894f96a9ac6bddb7f57195.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.794060+00:00",
+  "updated_at": "2026-12-05T06:44:06.794060+00:00"
+}

@@ -1,0 +1,1 @@
+For each finite group $P$, the @[Thompson subgroup]cu:algebra:final-exam-prep:group-theory:s4-4:df:thompson-subgroup $J(P)$ is @[characteristic]cu:algebra:final-exam-prep:group-theory:s4-4:df:characteristic-subgroup in $P$.

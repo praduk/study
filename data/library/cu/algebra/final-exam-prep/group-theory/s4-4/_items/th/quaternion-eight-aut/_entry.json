@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "982f9d4755264650a2d7f439c46f2de2",
+  "title": "Automorphisms of the quaternion group",
+  "rank": 9200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fc719f1e74264d3083fad2e18ea730e4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fc719f1e74264d3083fad2e18ea730e4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "70fb84db5296409698f1d0a6f52914d9",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.70fb84db5296409698f1d0a6f52914d9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.789955+00:00",
+  "updated_at": "2026-12-05T06:44:06.789955+00:00",
+  "proof_review_enabled": true
+}

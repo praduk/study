@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "0a3c6d55614b45cb82fedaa7e9a815c2",
+  "title": "Classification of groups of order a prime square",
+  "rank": 10200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f017ef2fb6f246289750dfcb2ea9c2b8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f017ef2fb6f246289750dfcb2ea9c2b8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3301f482c06a4b71bdf8687186d60a75",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3301f482c06a4b71bdf8687186d60a75.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.786475+00:00",
+  "updated_at": "2026-12-05T06:44:06.786475+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "6d07386d0d8345afb0d8c25a0aa4643e",
+  "title": "Counting the product of two finite subgroups",
+  "rank": 15000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fba406ec0a9b4b00bd388d3284a3ab22",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.fba406ec0a9b4b00bd388d3284a3ab22.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0d7a4444e3e743feb44675cec2d6bdb2",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.0d7a4444e3e743feb44675cec2d6bdb2.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:50:46.238621+00:00",
+  "proof_review_enabled": true
+}

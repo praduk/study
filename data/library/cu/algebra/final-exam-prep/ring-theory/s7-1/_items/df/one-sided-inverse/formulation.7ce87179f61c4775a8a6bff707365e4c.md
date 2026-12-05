@@ -1,0 +1,1 @@
+In a ring with @[multiplicative identity]cu:algebra:final-exam-prep:ring-theory:s7-1:df:multiplicative-identity, a left inverse of $u$ is an element $s$ with $su=1$. A right inverse $t$ satisfies $ut=1$. If both exist then $s=s(ut)=(su)t=t$, so $u$ is a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0274a83b1cea4280b1f95c10801ca912",
+  "title": "Elementary symmetric polynomials",
+  "rank": 5000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e8c0e641f20c40739242dd79a1428d90",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e8c0e641f20c40739242dd79a1428d90.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

@@ -1,0 +1,1 @@
+A linear operator on a finite-dimensional space over $F$ is **diagonalizable over $F$** if the space has a basis of eigenvectors with eigenvalues in $F$. Such a basis is an **eigenbasis**. See @[the basis definition]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis and @[the eigenvalue definition]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue.

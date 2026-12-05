@@ -1,0 +1,1 @@
+The replacement argument of @[basis extension]cu:algebra:final-exam-prep:group-theory:s1-4:th:basis-extension bounds the size of any independent family by the length of any finite spanning list. Both bases are independent and both span by @[the basis definition]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis. Applying the bound in both directions proves equality.

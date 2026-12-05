@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a49d051332564c6581d00246f43eb6d4",
+  "title": "Affine group on five elements",
+  "rank": 15200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a88a7b26650f4d079e377a9ccd4bf52d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a88a7b26650f4d079e377a9ccd4bf52d.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.796352+00:00",
+  "updated_at": "2026-12-05T06:44:06.796352+00:00"
+}

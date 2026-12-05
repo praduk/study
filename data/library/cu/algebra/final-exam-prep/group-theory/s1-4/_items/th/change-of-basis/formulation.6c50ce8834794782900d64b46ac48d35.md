@@ -1,0 +1,1 @@
+Two matrices of the same size over $F$ represent the same operator in two ordered bases exactly when they are similar over $F$. The columns of the change-of-basis matrix $S$ are the new basis vectors in old coordinates.

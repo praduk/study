@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "3241cad2d83e40c3b1b30fabbe97c2d9",
+  "title": "Fixed points of an action",
+  "rank": 2300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "725a1220676d4d58a2ba42269052c123",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.725a1220676d4d58a2ba42269052c123.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.783931+00:00",
+  "updated_at": "2026-12-05T06:44:06.783931+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "51bd7f97a1d74caead3117331c070c9a",
+  "title": "Degree and leading coefficient",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2c38e265b173460e839ca034c3dbacc3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2c38e265b173460e839ca034c3dbacc3.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

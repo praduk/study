@@ -1,0 +1,1 @@
+The kernel is an ideal by @[the kernel and image theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:maps-kernels. Since $f$ is nonzero, its kernel is proper and therefore zero by @[the field criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:fields-and-ideals. The @[kernel]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-kernel test gives injectivity.

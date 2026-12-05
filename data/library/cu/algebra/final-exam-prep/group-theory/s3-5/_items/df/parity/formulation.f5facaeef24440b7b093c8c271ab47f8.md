@@ -1,5 +1,1 @@
-A transposition interchanges two distinct letters and fixes every other letter. For $\sigma\in S_n$, set $\varepsilon(\sigma)=(-1)^{I(\sigma)}$ where $I(\sigma)$ counts pairs $i<j$ with $\sigma(i)>\sigma(j)$. A permutation is even if its sign is $+1$, odd if it is $-1$. The alternating group $A_n$ consists of all even permutations. The inversion formula is the sign obtained by reordering the factors in the book’s difference product.
-
-**Earlier material** · @[cycle notation]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations
-
-Dummit and Foote, third edition, §3.5, pp. 107–109.
+For $\sigma\in S_n$ let $I(\sigma)$ count the inversions, pairs $i<j$ for which $\sigma(i)>\sigma(j)$. The sign of $\sigma$ is $\varepsilon(\sigma)=(-1)^{I(\sigma)}$. It is even if its sign is $1$ and odd if its sign is $-1$. See @[permutations]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations.

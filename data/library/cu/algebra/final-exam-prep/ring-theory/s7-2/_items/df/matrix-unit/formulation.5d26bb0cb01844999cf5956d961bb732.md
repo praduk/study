@@ -1,0 +1,1 @@
+In the @[matrix ring]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-ring $M_n(S)$ over a ring with identity, $E_{ij}$ has $1$ in position $(i,j)$ and zeros elsewhere. Matrix multiplication gives $E_{ij}E_{k\ell}=E_{i\ell}$ if $j=k$ and zero otherwise.

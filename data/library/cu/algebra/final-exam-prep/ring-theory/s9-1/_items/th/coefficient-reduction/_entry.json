@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "4c458626594f417fa4bdfc64167c1aae",
-  "title": "Leading terms and reduction of coefficients",
-  "rank": 3000000,
+  "title": "Coefficient reduction modulo an ideal",
+  "rank": 7000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:35.982600+00:00",
-  "updated_at": "2026-11-29T22:35:35.994601+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "408549dbb0f84ab18531272d0f034829",
+  "title": "Second isomorphism theorem for rings",
+  "rank": 20000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "42a4718cc769473db7f5af24f5b1c4de",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.42a4718cc769473db7f5af24f5b1c4de.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d9a154f5b9a34a8da945eda12b436b7c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.d9a154f5b9a34a8da945eda12b436b7c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

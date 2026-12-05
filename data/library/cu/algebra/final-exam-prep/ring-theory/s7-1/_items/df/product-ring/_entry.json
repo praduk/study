@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "f8c9af74e4a4445d84e6de2294a8773a",
+  "title": "Direct product of rings",
+  "rank": 26000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "62ddb5ef8f4b4825b323da18f69d8016",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.62ddb5ef8f4b4825b323da18f69d8016.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

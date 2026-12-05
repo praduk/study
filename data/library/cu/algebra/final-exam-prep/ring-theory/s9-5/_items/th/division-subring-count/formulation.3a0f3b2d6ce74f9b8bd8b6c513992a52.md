@@ -1,0 +1,1 @@
+Let $D$ be a finite @[division ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:division-ring and $E\subseteq D$ a division subring with the same identity. Then $|D|=|E|^k$ for some positive integer $k$.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f39c2f824a1e4680beca9781225c3e3f",
+  "title": "All finite bases have the same size",
+  "rank": 5200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "18fb7f5fe61448bbb9dd9e0f5719116d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.18fb7f5fe61448bbb9dd9e0f5719116d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b1767fe5338148e0b99eb98135747c20",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.b1767fe5338148e0b99eb98135747c20.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+Every @[irreducible element]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element $p$ in a @[principal ideal domain]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh is a @[prime element]cu:algebra:final-exam-prep:ring-theory:s8-1:df:prime-element.

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "07099d69bf374e418920c74928d62c17",
+  "title": "A two-generator presentation of the quaternion group",
+  "rank": 4000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e999cc12aa814135944522abc5270e5d",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.e999cc12aa814135944522abc5270e5d.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c5cd043e071948e5bdce00daec54b6e4",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.c5cd043e071948e5bdce00daec54b6e4.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:50:46.251867+00:00",
+  "proof_review_enabled": true
+}

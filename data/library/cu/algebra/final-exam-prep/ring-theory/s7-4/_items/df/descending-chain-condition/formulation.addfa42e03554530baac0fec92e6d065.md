@@ -1,0 +1,1 @@
+A ring satisfies the descending chain condition on ideals when every chain $I_1\supseteq I_2\supseteq\cdots$ of two-sided ideals eventually stabilizes. Equivalently there is no infinite strictly descending chain: from any chain that fails to stabilize, recursively select a later, strictly smaller ideal.

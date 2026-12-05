@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "076a9f3f76f84077a997333df37d0419",
+  "title": "An invariant subspace gives an operator on the quotient",
+  "rank": 18200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ab701f41d542441982d03f2604f42369",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ab701f41d542441982d03f2604f42369.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b2d96b319c974c19afc64703b8096994",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.b2d96b319c974c19afc64703b8096994.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

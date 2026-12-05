@@ -1,0 +1,1 @@
+For $A\subseteq R$, the left annihilator is $\{r\in R:ra=0\text{ for all }a\in A\}$. The right annihilator uses $ar=0$. In a @[commutative ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring the sets agree and form an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal by distributivity.

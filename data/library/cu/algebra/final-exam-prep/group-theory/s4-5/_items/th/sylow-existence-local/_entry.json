@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "663d10ee973b4188b230740392b6b505",
+  "title": "First Sylow theorem: existence",
+  "rank": 2100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c00f8706610a495cb635d8beffd2c487",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c00f8706610a495cb635d8beffd2c487.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "13461bca54ec4522a109d341fb946ef1",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.13461bca54ec4522a109d341fb946ef1.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.790431+00:00",
+  "updated_at": "2026-12-05T06:44:06.790431+00:00",
+  "proof_review_enabled": true
+}

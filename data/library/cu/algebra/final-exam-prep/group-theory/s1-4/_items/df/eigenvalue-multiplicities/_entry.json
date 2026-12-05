@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c3aa3f956ba942ae8ce49810b642a671",
+  "title": "Algebraic and geometric multiplicity",
+  "rank": 17300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ea16b8853bc041038313e341987d27f1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ea16b8853bc041038313e341987d27f1.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

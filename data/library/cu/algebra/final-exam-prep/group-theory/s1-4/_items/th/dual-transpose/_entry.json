@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "538f5605bea740f6be1c1333c4b3ddf1",
+  "title": "The transpose represents the dual map",
+  "rank": 9630000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fdfdcb6939ef4b1a9881c4f9fa73d434",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fdfdcb6939ef4b1a9881c4f9fa73d434.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "dda8233af33447efb7cabf56bad3f558",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.dda8233af33447efb7cabf56bad3f558.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

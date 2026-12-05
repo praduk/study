@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "8213c4c150bf4a718ced0249bdb4783b",
+  "title": "Dimension of a finite-dimensional space",
+  "rank": 5400000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0c352df1b7ab4561bfa74fdce077c8ba",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0c352df1b7ab4561bfa74fdce077c8ba.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

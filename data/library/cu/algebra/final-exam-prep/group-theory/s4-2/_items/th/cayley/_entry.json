@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "5044c86f02854211859e3e36f730c8e4",
+  "title": "Cayley’s embedding theorem",
+  "rank": 2900000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ebcf2cb4241543a4aa8d42246203e32e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ebcf2cb4241543a4aa8d42246203e32e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9e805c9aeceb47829b1062fef5babe45",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.9e805c9aeceb47829b1062fef5babe45.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.785690+00:00",
+  "updated_at": "2026-12-05T06:44:06.785690+00:00",
+  "proof_review_enabled": true
+}

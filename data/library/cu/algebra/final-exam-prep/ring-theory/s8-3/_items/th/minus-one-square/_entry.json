@@ -2,7 +2,7 @@
   "version": 1,
   "id": "410c5f18dffa471f8dd8ce1cfb49a00d",
   "title": "When minus one is a square modulo a prime",
-  "rank": 13000000,
+  "rank": 15000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -29,5 +29,5 @@
   "review_enabled": false,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:36.110921+00:00",
-  "updated_at": "2026-11-29T22:35:36.125789+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

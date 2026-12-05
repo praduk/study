@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "9c281dca87024d729bc64a70ddabad4f",
-  "rank": 7000000,
+  "rank": 11000000,
   "header": "[CU Boulder algebra prelim, August 2015, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2015.pdf#page=2).",
   "problem_family": "",
   "confusable_with": [],
@@ -28,5 +28,5 @@
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
   "title": "August 2015 · 3 · When a map out of a PID must be injective",
-  "updated_at": "2026-12-05T05:26:35.877324+00:00"
+  "updated_at": "2026-12-05T07:00:00+00:00"
 }

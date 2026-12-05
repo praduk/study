@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "154242451bbc4cb4a12367319d43c49c",
-  "title": "The subgroup lattice, meet, join and cover relations",
+  "title": "Subgroup lattice",
   "rank": 2000000,
   "header": "",
   "problem_family": "",
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:34.514609+00:00",
-  "updated_at": "2026-11-29T22:35:34.514610+00:00"
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
 }

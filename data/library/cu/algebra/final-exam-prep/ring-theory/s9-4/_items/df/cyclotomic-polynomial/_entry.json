@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "e148055a123b48fa937d710f906b52f6",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "74543fbe45394a6794b06b0cb7da6dd4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.74543fbe45394a6794b06b0cb7da6dd4.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:48:57.220826+00:00",
+  "title": "Cyclotomic polynomial",
+  "updated_at": "2026-12-05T06:50:46.207396+00:00"
+}

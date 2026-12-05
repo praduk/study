@@ -1,0 +1,1 @@
+A **field** $F$ is a set with addition and multiplication such that $(F,+)$ is an abelian group with identity $0$, the nonzero elements form an abelian group under multiplication with identity $1\ne0$, and multiplication distributes over addition.

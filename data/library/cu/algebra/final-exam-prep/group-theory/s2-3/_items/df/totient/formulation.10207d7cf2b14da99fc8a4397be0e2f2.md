@@ -1,0 +1,1 @@
+For a positive integer $n$, $\varphi(n)$ is the number of integers $1\le a\le n$ that are relatively prime to $n$. Equivalently it counts the invertible classes modulo $n$ by @cu:algebra:final-exam-prep:th:invertible-residue. In particular $\varphi(1)=1$.

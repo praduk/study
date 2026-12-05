@@ -1,0 +1,1 @@
+Let $A$ be a $2\times2$ matrix over a field $F$ with characteristic polynomial $(t-\lambda)^2$ and $A\ne\lambda I$. In some basis its matrix is $\left(\begin{smallmatrix}\lambda&1\\0&\lambda\end{smallmatrix}\right)$.

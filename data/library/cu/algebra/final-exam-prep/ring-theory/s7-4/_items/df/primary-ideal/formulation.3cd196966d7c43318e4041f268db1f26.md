@@ -1,0 +1,1 @@
+A proper @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $Q$ in a commutative ring is primary if $ab\in Q$ and $a\notin Q$ imply $b^n\in Q$ for some $n\ge1$. In the @[quotient ring]cu:algebra:final-exam-prep:ring-theory:s7-3:df:quotient-ring this says precisely that every zero divisor is @[nilpotent]cu:algebra:final-exam-prep:ring-theory:s7-1:df:nilpotent.

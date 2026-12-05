@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "fea120cbace746c2993c6cd10d1878be",
+  "rank": 2000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ad1c383ab16145d3933184179ad3b6cd",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ad1c383ab16145d3933184179ad3b6cd.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:38:08.262318+00:00",
+  "title": "Prelim problem counts by cutoff year",
+  "updated_at": "2026-12-05T06:45:39.606448+00:00"
+}

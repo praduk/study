@@ -1,3 +1,3 @@
-The image of a ring map is a subring and its kernel is a two-sided ideal. For an additive subgroup $I$ of $R$, the rule $(r+I)(s+I)=rs+I$ is well defined exactly when $I$ is a two-sided ideal. The cosets then form a ring.
+For a @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals $f:R\to S$, $\ker f$ is a two-sided @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal of $R$ and $f(R)$ is a @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring of $S$.
 
 *Dummit and Foote, 3rd ed., §7.3, Props. 5–6, pp. 240, 242.*

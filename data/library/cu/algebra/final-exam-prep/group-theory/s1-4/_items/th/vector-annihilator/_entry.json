@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "52ea6139e4f745c5bf827520427d8594",
+  "title": "Least-degree polynomial annihilating a vector",
+  "rank": 26000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a05ec0053fa24d3b84f73b8d440598fd",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.a05ec0053fa24d3b84f73b8d440598fd.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "008f59767f3e46be910133f765057a8b",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.008f59767f3e46be910133f765057a8b.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:44:23.379289+00:00",
+  "proof_review_enabled": true
+}

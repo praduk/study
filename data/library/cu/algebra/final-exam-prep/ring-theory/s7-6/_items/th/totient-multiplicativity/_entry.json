@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f0d2dc4810f94e6d8265cc34c3539b99",
+  "title": "Multiplicativity of Euler’s totient",
+  "rank": 3600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "263b0ecf431b4ef9b3a258491d66e533",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.263b0ecf431b4ef9b3a258491d66e533.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "438dab3702c94e09ab8bcaeb4203adac",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.438dab3702c94e09ab8bcaeb4203adac.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:56:42.813510+00:00",
+  "proof_review_enabled": true,
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

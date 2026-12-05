@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "1518d2711176420882d5475932f8ed3f",
+  "title": "Holomorph of a group",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2662b1e95a3342719d3c6d252b29371e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2662b1e95a3342719d3c6d252b29371e.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.795466+00:00",
+  "updated_at": "2026-12-05T06:44:06.795466+00:00"
+}

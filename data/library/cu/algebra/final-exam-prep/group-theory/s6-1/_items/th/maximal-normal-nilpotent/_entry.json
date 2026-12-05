@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "b83cba9fb3834f00a5175896f9b0ee43",
+  "title": "Maximal subgroups detect finite nilpotence",
+  "rank": 10100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ced9b30725bf4b49ba5a9ec5f967bdac",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ced9b30725bf4b49ba5a9ec5f967bdac.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0fb339963e7c41cf923ec2d54b776af9",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.0fb339963e7c41cf923ec2d54b776af9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.799178+00:00",
+  "updated_at": "2026-12-05T06:44:06.799178+00:00",
+  "proof_review_enabled": true
+}

@@ -1,0 +1,1 @@
+For $n\ge2$, the **generalized quaternion group** $Q_{2^{n+1}}$ has generators $h,x$ with relations $h^{2^n}=1$, $x^2=h^{2^{n-1}}$, $xhx^{-1}=h^{-1}$. It is obtained from $C_{2^n}\rtimes C_4$ with inversion action by identifying the square of the $C_4$ generator with the unique involution of $C_{2^n}$. For $n=2$ this is $Q_8$.

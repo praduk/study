@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b8981c17c4584072a68b7bd8f07fb685",
+  "title": "Division ring",
+  "rank": 8000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "656a0ac3faf247cdbadb4a2ff6eff57c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.656a0ac3faf247cdbadb4a2ff6eff57c.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

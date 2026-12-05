@@ -1,0 +1,1 @@
+A function $f:X\to Y$ is **bijective** if it is both @[injective]cu:algebra:final-exam-prep:df:injective-map and @[surjective]cu:algebra:final-exam-prep:df:surjective-map. Equivalently, each $y\in Y$ has exactly one preimage in $X$.

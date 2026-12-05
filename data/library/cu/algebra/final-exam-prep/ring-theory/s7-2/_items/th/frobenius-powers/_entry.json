@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "c1b21f947dc449dfb444b0cabe6f9f2a",
+  "title": "Frobenius power identity",
+  "rank": 15000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2247136d76c64d91b0950e530109c6c0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2247136d76c64d91b0950e530109c6c0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e21edb0b537843079490ead18eb3528c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.e21edb0b537843079490ead18eb3528c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

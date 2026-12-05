@@ -1,3 +1,1 @@
-$D_{2n}=\langle r,s\mid r^n=s^2=1,\ srs=r^{-1}\rangle$. Its $2n$ distinct elements are $r^j$ and $sr^j$ for $0\le j<n$.
-
-Dummit and Foote, third edition, §1.2, pp. 23–27, equation (1.1).
+For $n\ge3$, each element of @[the dihedral group]cu:algebra:final-exam-prep:group-theory:s1-2:df:dihedral has exactly one form $r^a s^\epsilon$ with $0\le a<n$ and $\epsilon\in\{0,1\}$. Thus its action on vertex labels is $j\mapsto a+(-1)^\epsilon j$.

@@ -1,0 +1,1 @@
+A subgroup $M<G$ is **maximal** if $M\le H\le G$ implies $H=M$ or $H=G$. The condition concerns containment among all subgroups. A maximal normal subgroup instead tests containment only among normal subgroups.

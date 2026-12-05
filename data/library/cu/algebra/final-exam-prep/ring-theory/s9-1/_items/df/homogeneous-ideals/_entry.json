@@ -1,8 +1,8 @@
 {
   "version": 1,
   "id": "1bd85086f00744cbb4f945d8990fcd38",
-  "title": "Homogeneous ideals",
-  "rank": 6000000,
+  "title": "Homogeneous ideal",
+  "rank": 10000000,
   "header": "",
   "problem_family": "",
   "confusable_with": [],
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-11-29T22:35:36.021831+00:00",
-  "updated_at": "2026-11-29T22:35:36.021832+00:00"
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
 }

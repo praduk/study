@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "9ecdd74f2cd3422bbb3a0c45e1b9df5e",
+  "title": "Generators and relators",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bfe507e5e29a441d8accbf48692e6837",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bfe507e5e29a441d8accbf48692e6837.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.802391+00:00",
+  "updated_at": "2026-12-05T06:44:06.802391+00:00"
+}

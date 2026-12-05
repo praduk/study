@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2c9fb130adfe472abf450bca380fca68",
+  "title": "A simple group of order sixty has a subgroup of index five",
+  "rank": 24800000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e6a20748ee5a4ca18e2591dc2e916075",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e6a20748ee5a4ca18e2591dc2e916075.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0482fe5c74404f63aa8f57e2723c6f89",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.0482fe5c74404f63aa8f57e2723c6f89.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:52:24.129801+00:00",
+  "updated_at": "2026-12-05T06:52:24.129801+00:00",
+  "proof_review_enabled": true
+}

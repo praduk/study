@@ -1,0 +1,1 @@
+For a group $G$, left multiplication by $g$ is the permutation $L_g(x)=gx$ of $G$. The map $g\mapsto L_g$ is the **left regular representation**. This action is @[regular]cu:algebra:final-exam-prep:group-theory:s4-1:df:regular-action because $g x=y$ has the unique solution $g=yx^{-1}$.

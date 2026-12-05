@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "0d757bb3b0e44cf8b11ef14461217792",
+  "title": "Cayley–Hamilton theorem",
+  "rank": 20000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a3c4ceb2c98141f98358331a970b8ab5",
+      "label": "Main",
+      "subtag": null,
+      "main": true,
+      "file": "formulation.a3c4ceb2c98141f98358331a970b8ab5.md"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7a801581289a4ea29acad81f3b2d3119",
+      "label": "Proof",
+      "kind": "pf",
+      "subtag": null,
+      "main": true,
+      "file": "proof.7a801581289a4ea29acad81f3b2d3119.md"
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:42:44.893233+00:00",
+  "updated_at": "2026-12-05T06:42:44.893233+00:00",
+  "proof_review_enabled": true
+}

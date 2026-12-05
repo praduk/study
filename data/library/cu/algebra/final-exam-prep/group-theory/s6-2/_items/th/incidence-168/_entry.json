@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "bfb276fc34534ce797b52fe262e22ae4",
+  "title": "Point–line incidence from Klein four-subgroups",
+  "rank": 4120000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a84d41633c33425593ea6ca4e59891e0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a84d41633c33425593ea6ca4e59891e0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b30a41e8f1f340da890c2a9079582c2a",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.b30a41e8f1f340da890c2a9079582c2a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

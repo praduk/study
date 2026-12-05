@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f1668672931646668ca8310c5dccb18f",
+  "title": "Two points determine one line",
+  "rank": 4230000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "51298c5333af4dbf84d517ed46c21fe3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.51298c5333af4dbf84d517ed46c21fe3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3086f8ddd7f44d4cb0f841ec150ed4e6",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.3086f8ddd7f44d4cb0f841ec150ed4e6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-05T06:52:46.570886+00:00",
+  "updated_at": "2026-12-05T06:53:45.202665+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "316e59888ab44f5da9bcfd29159dd037",
+  "title": "A principal ideal domain which is not Euclidean",
+  "rank": 13000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "97271ae8c9ea4771a272aef13958afca",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.97271ae8c9ea4771a272aef13958afca.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "959c522680e2453cabc630d726e9af8c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.959c522680e2453cabc630d726e9af8c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}

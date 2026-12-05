@@ -1,3 +1,3 @@
-Actions of $G$ on $X$ correspond bijectively to homomorphisms $G\to\Sym(X)$. The orbits partition $X$, and $G/G_x\to Gx$, $gG_x\mapsto gx$, is an equivariant bijection of sets. In particular $|Gx|=[G:G_x]$. If $K$ is the action kernel, $G/K$ acts faithfully with the same orbits.
+Let $G$ act on $X$. For $x\in X$, write $G_x$ for its @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer. The map $gG_x\mapsto g\cdot x$ is a bijection from the left cosets $G/G_x$ to the @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit $Gx$. Thus $|Gx|=[G:G_x]$. For finite $G$ this is $|Gx|=|G|/|G_x|$.
 
 Dummit and Foote, §4.1, pp. 114–115, Props. 1–2.

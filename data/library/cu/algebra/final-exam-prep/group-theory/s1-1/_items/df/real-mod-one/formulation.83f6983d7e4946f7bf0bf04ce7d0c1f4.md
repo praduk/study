@@ -1,0 +1,1 @@
+In $\R/\Z$, real numbers differing by an integer represent the same element. Addition of representatives gives addition of classes, since changing representatives changes the sum by an integer. Each class has one representative in $[0,1)$; in those coordinates $a*b=a+b-\lfloor a+b\rfloor$.

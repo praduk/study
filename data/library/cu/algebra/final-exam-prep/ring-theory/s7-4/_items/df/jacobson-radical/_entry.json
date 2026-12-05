@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "952736b9c13a4c6fa8ff69b6b64bbe73",
+  "title": "Jacobson radical",
+  "rank": 17000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2f8dcc88d23542518537cf1e0d43280f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2f8dcc88d23542518537cf1e0d43280f.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

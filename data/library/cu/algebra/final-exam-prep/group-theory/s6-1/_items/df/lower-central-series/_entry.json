@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "56244550c3b6485a89919c16441c956f",
+  "title": "Lower central series",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eddbf137503643f3b25800e75f84d2f9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eddbf137503643f3b25800e75f84d2f9.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.797967+00:00",
+  "updated_at": "2026-12-05T06:44:06.797967+00:00"
+}

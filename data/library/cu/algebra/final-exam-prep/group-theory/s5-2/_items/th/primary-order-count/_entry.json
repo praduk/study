@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2babf222b43d40b19562493907ac0389",
+  "title": "Recovering cyclic primary factors by counting elements killed by a power",
+  "rank": 3300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d018fa374f674a4fa8b20562d7908c8d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d018fa374f674a4fa8b20562d7908c8d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7e3c11bc5d824073b2e2b4939e98d81c",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.7e3c11bc5d824073b2e2b4939e98d81c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.526243+00:00",
+  "updated_at": "2026-12-05T06:50:44.526243+00:00",
+  "proof_review_enabled": true
+}

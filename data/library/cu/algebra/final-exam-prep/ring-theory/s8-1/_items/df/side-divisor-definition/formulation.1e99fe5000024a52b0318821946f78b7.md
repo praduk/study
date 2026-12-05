@@ -1,0 +1,1 @@
+In a domain which is not a field, a universal side divisor is a nonzero nonunit $u$ such that every class in the @[quotient ring]cu:algebra:final-exam-prep:ring-theory:s7-3:df:quotient-ring $R/(u)$ has a representative that is zero or a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit.

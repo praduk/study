@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "9cc2dac2f2a84d5a83f31a9427e61495",
+  "title": "Polynomial evaluation preserves sums and products",
+  "rank": 16150000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dbb89590736243b89bb3941be3c7fd33",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dbb89590736243b89bb3941be3c7fd33.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "210918e59a184263a422440ef0375e0f",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.210918e59a184263a422440ef0375e0f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

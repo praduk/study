@@ -1,0 +1,1 @@
+The determinant is linear in each column when all other columns are fixed. It vanishes if two columns are equal, and its value on the standard ordered basis is one. These properties determine the function uniquely.

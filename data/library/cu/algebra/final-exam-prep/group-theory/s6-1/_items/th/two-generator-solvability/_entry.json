@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "7a012c4d433c4c65a3d3e1bb9d32a65b",
+  "title": "Thompson’s two-generator solvability criterion",
+  "rank": 17300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b5d609c9b9824885819050a104423291",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b5d609c9b9824885819050a104423291.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.800667+00:00",
+  "updated_at": "2026-12-05T06:44:06.800667+00:00",
+  "proof_review_enabled": true
+}

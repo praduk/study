@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "5e239f18023b4ed18fb3413aab98d63e",
+  "title": "Rank and nullity of a linear map",
+  "rank": 6300000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "437ffeea2a3e4bf5a7685379eda53b3d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.437ffeea2a3e4bf5a7685379eda53b3d.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

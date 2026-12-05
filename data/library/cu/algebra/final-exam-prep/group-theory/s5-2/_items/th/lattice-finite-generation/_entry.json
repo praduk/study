@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "e3593079a14a49f68b5faa2d86c242de",
+  "title": "Subgroups of a finite-rank integer lattice are finitely generated",
+  "rank": 3100000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "49434bc5ff7743629de50acaaa06a43c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.49434bc5ff7743629de50acaaa06a43c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b57ea103a7d642e18b85762dab094711",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.b57ea103a7d642e18b85762dab094711.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:50:44.525473+00:00",
+  "updated_at": "2026-12-05T06:50:44.525473+00:00",
+  "proof_review_enabled": true
+}

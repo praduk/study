@@ -1,0 +1,7 @@
+**Look inside a line stabilizer.** By @[the two Klein subgroup types]cu:algebra:final-exam-prep:group-theory:s6-2:th:klein-types-168, $N_G(L)\cong S_4$ with unique normal Klein subgroup $L$. Besides $L$, its Klein subgroups are exactly the three groups $\{1,(ab),(cd),(ab)(cd)\}$ indexed by partitions of four letters into two pairs. Indeed a Klein group consisting only of double transpositions is $L$. One containing a transposition $(ab)$ must commute with it and hence preserve the pair $\{a,b\}$, leaving only the displayed four possibilities.
+
+**Identify their types.** If $P$ is one of these other three, $P\cap L=\{1,(ab)(cd)\}$. The product $PL$ is a subgroup by normality of $L$ in $N_G(L)$, and has order eight by @[the subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size. It is Sylow in $G$. Its two Klein subgroups are precisely $P,L$ by @[the two Klein subgroup types]cu:algebra:final-exam-prep:group-theory:s6-2:th:klein-types-168, so $P$ is of point type.
+
+Both are normal in $PL$ by @[the index-two theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-two. Hence normalization is mutual. Interchanging the roles gives the converse implication.
+
+**Count.** The points incident with $L$ are exactly those three subgroups. Similarly a point stabilizer contains exactly three subgroups of line type. Each conjugacy class has seven members by @[the two Klein subgroup types]cu:algebra:final-exam-prep:group-theory:s6-2:th:klein-types-168.

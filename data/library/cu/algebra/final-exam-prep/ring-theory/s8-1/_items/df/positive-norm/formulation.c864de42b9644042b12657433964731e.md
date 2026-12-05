@@ -1,0 +1,1 @@
+Here a norm on an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings $R$ is a function $N:R\to\Z_{\ge0}$ satisfying $N(0)=0$. It is positive if $N(a)>0$ for every $a\ne0$. Multiplicativity is an additional condition.

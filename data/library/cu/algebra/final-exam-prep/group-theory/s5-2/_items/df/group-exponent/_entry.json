@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "9f26a517e92d4afda05c5bd56397bebe",
+  "title": "Exponent of a group",
+  "rank": 2200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d06b685ae08249d4b221a495c04841ea",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d06b685ae08249d4b221a495c04841ea.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.793389+00:00",
+  "updated_at": "2026-12-05T06:44:06.793389+00:00"
+}

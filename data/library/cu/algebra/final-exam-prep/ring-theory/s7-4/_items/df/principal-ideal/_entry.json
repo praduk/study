@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "567711e3fac041cdb6e49b390b3eda2f",
+  "title": "Principal ideal",
+  "rank": 3000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ac15027f09bd4b6088ccda1a26465f74",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ac15027f09bd4b6088ccda1a26465f74.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

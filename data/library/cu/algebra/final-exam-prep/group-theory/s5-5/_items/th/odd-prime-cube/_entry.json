@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "356d354cf1ba45308e97e3214bbfaea3",
+  "title": "Classification at the cube of an odd prime",
+  "rank": 16200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c9ad329e81074baea86531cc52c68dee",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c9ad329e81074baea86531cc52c68dee.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "81bff1dffeaa40b998b2d0dcd2992479",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.81bff1dffeaa40b998b2d0dcd2992479.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:44:06.796915+00:00",
+  "updated_at": "2026-12-05T06:44:06.796915+00:00",
+  "proof_review_enabled": true
+}

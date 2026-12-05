@@ -1,0 +1,1 @@
+If a finite square matrix $A$ over $F$ is similar over $F$ to a Jordan form with blocks $J_{k_i}(\lambda_i)$, then $\chi_A(t)=\prod_i(t-\lambda_i)^{k_i}$. In particular a positive-size matrix with no eigenvalue in $F$ has no Jordan form over $F$.

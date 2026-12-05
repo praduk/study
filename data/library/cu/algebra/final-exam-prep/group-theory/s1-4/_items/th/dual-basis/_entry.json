@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "99b75e973068452db60db1364ec34e13",
+  "title": "Coordinate functionals form the dual basis",
+  "rank": 9200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c1c79370524946a18cd0ac3e1ce69bcd",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c1c79370524946a18cd0ac3e1ce69bcd.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "89fc23da782743de815e105f39d609a6",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.89fc23da782743de815e105f39d609a6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00",
+  "proof_review_enabled": true
+}

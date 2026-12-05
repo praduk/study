@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "7949142d22d240f4859ec540c8dc8afd",
+  "title": "Unitriangular groups",
+  "rank": 7200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "162eed760fb34d8692f3d8924368a605",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.162eed760fb34d8692f3d8924368a605.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:59:16.377588+00:00",
+  "updated_at": "2026-12-05T07:00:12.603783+00:00"
+}

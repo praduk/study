@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "97ddf3886d8647ce9985a64a344a4c9e",
+  "title": "Algebraic element",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f93d8002b2f74c259c55f03298511f65",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f93d8002b2f74c259c55f03298511f65.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

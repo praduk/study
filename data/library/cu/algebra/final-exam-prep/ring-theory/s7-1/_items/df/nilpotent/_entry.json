@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b3b0bd97c378442fa6201f84b66707f0",
+  "title": "Nilpotent element",
+  "rank": 20000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0e3d2ee341b34ec58a48324fe7d7e023",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0e3d2ee341b34ec58a48324fe7d7e023.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00"
+}

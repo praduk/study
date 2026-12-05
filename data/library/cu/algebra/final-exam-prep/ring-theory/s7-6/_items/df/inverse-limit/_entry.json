@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "ea465ec7e04b4cd792a8186ede51e6b2",
+  "title": "Inverse limit",
+  "rank": 9000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4b1da07e95964aa5a861026ff608b6fa",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4b1da07e95964aa5a861026ff608b6fa.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

@@ -2,8 +2,7 @@ Dummit and Foote, third edition, §3.3, printed pp. 97–101.
 
 Look for a map whose image you recognize. Compute its kernel and test surjectivity onto the claimed target. For a subgroup above the kernel, the correspondence theorem translates containment in either direction.
 
-**Prior material** · @[Homomorphisms, isomorphisms and automorphisms]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms · @[Conjugacy, normality and the natural projection]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality · @[Counting and recognizing subgroup products]cu:algebra:final-exam-prep:group-theory:s3-2:th:subgroup-products.
-
+**Prior material** · @[Group homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms · @[Normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality · @[When a product of subgroups is a subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:subgroup-products.
 
 ## Reading order
 
@@ -13,4 +12,4 @@ Look for a map whose image you recognize. Compute its kernel and test surjectivi
 - @[Third isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:third-iso
 - @[Fourth or lattice isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso
 - @[January 2026 · 1 · Maximal normal subgroups and maximal dihedral subgroups]cu:algebra:final-exam-prep:group-theory:s3-3:pb:prelim-2026-01-1
-- @[Hall and Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s3-3:df:hall-sylow
+- @[Hall subgroup]cu:algebra:final-exam-prep:group-theory:s3-3:df:hall-sylow

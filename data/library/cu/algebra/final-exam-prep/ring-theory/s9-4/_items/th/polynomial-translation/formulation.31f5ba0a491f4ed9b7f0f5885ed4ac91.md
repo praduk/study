@@ -1,0 +1,1 @@
+For any commutative unital ring $R$ and $c\in R$, the substitution $f(x)\mapsto f(x+c)$ is a @[ring isomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-isomorphism $R[x]\to R[x]$. Over a domain it preserves irreducibility in both directions.

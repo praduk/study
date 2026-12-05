@@ -1,0 +1,1 @@
+A Dedekind–Hasse norm is a positive @[norm]cu:algebra:final-exam-prep:ring-theory:s8-1:df:positive-norm $N$ on a domain $R$ such that if $a,b\ne0$ and $b\nmid a$, there exist $s,t\in R$ with $0<N(sa+tb)<N(b)$. For a positive Euclidean norm, the nonzero remainder $a-qb$ has this property by @[Euclidean division]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.

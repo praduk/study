@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "1e322dfa7d634a639482b2b613c72bfb",
+  "title": "Ring operations on a direct limit",
+  "rank": 7200000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d794397265a44fc5962dff8f8a8388f9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d794397265a44fc5962dff8f8a8388f9.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a6c966ec723c412293f74a021bca3f26",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.a6c966ec723c412293f74a021bca3f26.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T06:56:42.813510+00:00",
+  "proof_review_enabled": true,
+  "updated_at": "2026-12-05T06:56:42.813510+00:00"
+}

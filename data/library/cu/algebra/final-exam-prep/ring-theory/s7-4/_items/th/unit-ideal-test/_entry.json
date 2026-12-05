@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "c14cbd87e20b4ec1b6cb424fc240de3a",
+  "title": "An ideal containing a unit is the whole ring",
+  "rank": 6000000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1da0492ca99c497aa8c9dba25473401f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1da0492ca99c497aa8c9dba25473401f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c12a9d5cf21e46e2b9e9700979704217",
+      "kind": "pf",
+      "label": "Proof",
+      "subtag": null,
+      "file": "proof.c12a9d5cf21e46e2b9e9700979704217.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "updated_at": "2026-12-05T07:00:00+00:00",
+  "proof_review_enabled": true
+}
