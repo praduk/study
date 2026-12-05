@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "919f3db968664ae58ab6ce91b6d67060",
+  "title": "Dedekind-Hasse Norm",
+  "rank": 8935141660703064064,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1b775823d7a5423a94a6a86df89f91dc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1b775823d7a5423a94a6a86df89f91dc.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": true,
+  "created_at": "2026-11-30T16:19:56.703723+00:00",
+  "updated_at": "2026-11-30T16:33:53.043146+00:00"
+}
