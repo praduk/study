@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "05268107e5454eb4be268f92962915f7",
+  "title": "Counting subsets and ordered selections",
   "rank": 107000,
   "header": "",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T06:38:08.262318+00:00",
-  "title": "Counting subsets and ordered selections",
-  "updated_at": "2026-12-05T06:50:46.221123+00:00"
+  "updated_at": "2026-12-05T07:49:28.247325+00:00"
 }

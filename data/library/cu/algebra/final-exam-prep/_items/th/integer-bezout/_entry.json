@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "7407a994548c4cff933b8cbd7c5711f6",
+  "title": "Bézout’s identity for integers",
   "rank": 206000,
   "header": "",
   "problem_family": "",
@@ -25,8 +26,7 @@
     }
   ],
   "assets": [],
-  "review_enabled": false,
+  "review_enabled": true,
   "created_at": "2026-12-05T06:38:08.262318+00:00",
-  "title": "Bézout’s identity for integers",
-  "updated_at": "2026-12-05T06:50:46.220751+00:00"
+  "updated_at": "2026-12-05T07:55:13.902761+00:00"
 }
