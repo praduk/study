@@ -8,7 +8,7 @@ $$
 a_0b_n+a_1b_{n-1}+\cdots+a_nb_0.
 $$
 
-It must be zero. At stage $n$ only $b_n$ is unknown, so set $b_n=-(a_1b_{n-1}+\cdots+a_nb_0)/a_0$. This determines a formal series with product $fg=1$, coefficient by coefficient. Thus the @[units]cu:algebra:final-exam-prep:ring-theory:s7-2:th:series-unit are exactly the series with nonzero constant term.
+It must be zero. At stage $n$ only $b_n$ is unknown, so set $b_n=-(a_1b_{n-1}+\cdots+a_nb_0)/a_0$. For instance the degree-one equation gives $b_1=-a_1b_0/a_0=-a_1/a_0^2$. Each later equation uses only finitely many previously determined coefficients. This determines a formal series with product $fg=1$, coefficient by coefficient. Thus the @[units]cu:algebra:final-exam-prep:ring-theory:s7-2:th:series-unit are exactly the series with nonzero constant term.
 
 ### (b) Isolate the smallest power of $x$ in the ideal
 

@@ -6,7 +6,7 @@ If $A$ were singular, its rational kernel would contain a nonzero vector $v$. Th
 
 Choose any nonzero $v\in\Q^2$. If $v$ and $Av$ were dependent, then $Av=cv$ for some rational $c$, again contradicting the absence of a rational eigenvector. Thus $(v,Av)$ consists of two independent rational vectors in a two-dimensional space and is a @[basis]cu:algebra:final-exam-prep:group-theory:s4-4:rk:finite-basis-tools.
 
-The image of the first basis vector is $Av$, which has coordinates $(0,1)^T$ in this basis. The image of the second is $A^2v=-v$, which has coordinates $(-1,0)^T$. Placing these as columns gives
+The image of the first basis vector is $Av$, which has coordinates $(0,1)^T$ in this basis. The image of the second is $A^2v=-v$, which has coordinates $(-1,0)^T$ since $-v=(-1)v+0(Av)$. Placing these as columns gives
 
 $$
 \begin{pmatrix}0&-1\\1&0\end{pmatrix}.

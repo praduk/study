@@ -11,4 +11,4 @@ $$
 
 Every element of $Z(G)$ commutes with $x$, so $Z(G)\le C_G(x)$. By the @[center theorem for finite groups of prime-power order]cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p, $|Z(G)|\ge p$. In addition, $x$ itself belongs to $C_G(x)$, since it commutes with itself, while $x\notin Z(G)$. Thus $C_G(x)$ strictly contains a subgroup of size at least $p$. It cannot have order $p$, a contradiction.
 
-In fact its order, as a divisor of $p^e$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, must be at least $p^2$. Every noncentral class thus has at most $p^{e-2}$ elements, and central elements have singleton classes. The proposed size is **impossible**.
+In fact its order, as a divisor of $p^e$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, must be at least $p^2$: the divisors of $p^e$ are $1,p,p^2,\ldots,p^e$. Dividing $|G|$ by this lower bound on the centralizer gives $|\operatorname{Cl}_G(x)|\le p^e/p^2=p^{e-2}$ for noncentral $x$, and central elements have singleton classes. The proposed size is **impossible**.

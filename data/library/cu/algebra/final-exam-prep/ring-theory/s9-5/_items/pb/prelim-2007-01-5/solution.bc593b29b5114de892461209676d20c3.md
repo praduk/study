@@ -6,7 +6,7 @@ The relation $p(\alpha)=0$ reads $\alpha^3-\alpha=1$. Factoring out $\alpha$ giv
 
 ### (ii) Find the other roots of $p$
 
-For $c\in\F_3$ we have $(\alpha+c)^3=\alpha^3+c^3$ by the @[power identity in characteristic three]cu:algebra:final-exam-prep:ring-theory:s7-2:th:frobenius-powers. Thus $p(\alpha+c)=p(\alpha)+c^3-c=0$. The three choices of $c$ give @[distinct roots]cu:algebra:final-exam-prep:ring-theory:s9-1:df:root-factorization since their differences are distinct @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field constants. By the @[degree bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound these exhaust the cubic. The two others are $\boxed{\alpha+1,\ \alpha-1}$.
+For $c\in\F_3$ we have $(\alpha+c)^3=\alpha^3+c^3$ by the @[power identity in characteristic three]cu:algebra:final-exam-prep:ring-theory:s7-2:th:frobenius-powers. Thus $p(\alpha+c)=p(\alpha)+c^3-c=0$. The three choices of $c$ give @[distinct roots]cu:algebra:final-exam-prep:ring-theory:s9-1:df:root-factorization since subtracting $\alpha$ from each translate recovers its chosen constant among the three @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field constants. By the @[degree bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound these exhaust the cubic. The two others are $\boxed{\alpha+1,\ \alpha-1}$.
 
 ### (iii) Determine the minimal polynomial of $\alpha^2$
 
@@ -27,4 +27,4 @@ $$
 (\alpha-1)^2=\alpha^2+\alpha+1.
 $$
 
-Here $2=-1$ in $\F_3$. These two expressions and $\alpha^2$ have different coefficients in their unique reduced forms. They therefore give three distinct roots, all that a cubic can have. The reduced forms also show why no lower-degree expressions give the same values.
+Here $2=-1$ in $\F_3$. These two expressions and $\alpha^2$ have different coefficients in their unique reduced forms. They therefore give three distinct roots, all that a cubic can have. Each displayed square has coefficient $1$ on $\alpha^2$. If it equaled $a+b\alpha$, subtracting would give a nonzero quadratic vanishing at $\alpha$, contradicting the cubic minimal polynomial in (i). Thus degree two really is necessary.

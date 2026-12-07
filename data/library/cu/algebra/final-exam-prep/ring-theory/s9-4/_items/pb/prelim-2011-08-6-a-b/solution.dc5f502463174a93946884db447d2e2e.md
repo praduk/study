@@ -20,6 +20,8 @@ f(x^2-2)
 \end{aligned}
 $$
 
+The coefficient of $x^4$ in the expansion is $-6+1=-5$. The coefficient of $x^2$ is $12-4-2=6$, and the constant is $-8+4+4-1=-1$.
+
 The result has only even powers. To produce it as a product, split $f(x)$ into its odd part $A=x^3-2x$ and even part $B=x^2-1$. Then $A^2=x^6-4x^4+4x^2$ and $B^2=x^4-2x^2+1$. Their difference is the polynomial just computed. Consequently
 
 $$

@@ -14,7 +14,7 @@ In particular $\alpha+1$ is a root. Distinct $b$ give distinct translates, since
 
 ### (iii) Rule out a rational-function root
 
-Suppose $a/b\in\F_p(t)$ were a root. Choose relatively prime $a,b\in\F_p[t]$ with $b\ne0$, as allowed by @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean. Clearing denominators yields
+Suppose $a/b\in\F_p(t)$ were a root. Choose relatively prime $a,b\in\F_p[t]$ with $b\ne0$, as allowed by @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean. Substitute $x=a/b$. Multiplying the three terms $(a/b)^p$, $-a/b$, and $t$ by $b^p$ gives, respectively, $a^p$, $-ab^{p-1}$, and $tb^p$. Thus
 
 $$
 a^p-ab^{p-1}+tb^p=0.

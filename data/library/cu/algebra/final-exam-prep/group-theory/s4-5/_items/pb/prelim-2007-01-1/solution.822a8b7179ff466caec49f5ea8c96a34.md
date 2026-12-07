@@ -29,7 +29,7 @@ An element normalizing $\langle x\rangle$ must send the generator $x$ to $x$ or 
 
 ### Counting subgroups and their normalizers
 
-Choose the four letters for the four-cycle, arrange them in a cycle, then choose two of the remaining three letters for the transposition. By the @[product rule]cu:algebra:final-exam-prep:th:counting-product the number of these permutations is
+Choose the four letters for the four-cycle, arrange them in a cycle, then choose two of the remaining three letters for the transposition. For a fixed choice of four letters, write the smallest one first in the cycle. Each ordering of the remaining three gives a different cycle, accounting for the factor $3!$. The two remaining letters chosen for the transposition determine it uniquely. Both a four-cycle and a transposition are odd, so each permutation being counted belongs to $A_7$. By the @[product rule]cu:algebra:final-exam-prep:th:counting-product the number of these permutations is
 
 $$
 \binom74\cdot 3!\cdot\binom32=630.

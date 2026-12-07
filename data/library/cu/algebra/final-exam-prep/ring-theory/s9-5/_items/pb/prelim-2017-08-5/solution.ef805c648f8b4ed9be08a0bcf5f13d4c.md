@@ -18,6 +18,6 @@ $$
 a+bu\longmapsto a+b(v+1).
 $$
 
-It is well defined because every multiple of $x^2+1$ vanishes at $v+1$. Its inverse sends $v$ to $u-1$: substituting $u-1$ into $(x+1)^2+1$ gives $u^2+1=0$. The two substitutions undo each other and fix every scalar.
+It is well defined because every multiple of $x^2+1$ vanishes at $v+1$. Its inverse sends $v$ to $u-1$: substituting $u-1$ into $(x+1)^2+1$ gives $u^2+1=0$. The composite on the first ring sends $u\mapsto v+1\mapsto (u-1)+1=u$. The other sends $v\mapsto u-1\mapsto (v+1)-1=v$. Each composite also fixes the scalars, hence fixes every element, since every element is linear in its generator.
 
 There are no further @[isomorphic]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-isomorphism pairs. In the middle ring the nonzero elements $(1,0)$ and $(0,1)$ have product zero. Neither field has such elements, and an isomorphism would preserve this product.

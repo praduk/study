@@ -12,7 +12,7 @@ On $A$ define $\sigma(z)=z^q$. Since $q$ is a power of the characteristic, the @
 
 After $e$ iterations, $\sigma^e(z)=z^{q^e}$. In $A^\times$, Lagrange gives $z^{q^d-1}=1$, so $\sigma^d$ fixes all elements, including zero. No smaller positive $e<d$ works: if it did, every one of the $q^d$ elements would be a root of $X^{q^e}-X$, whose degree $q^e$ is smaller than $q^d$, violating the @[root bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound. Thus the order of $\sigma$ is exactly $d$.
 
-Every element of $A$ is a @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions in $a$ with coefficients in $\F_q$. Since $\sigma^t$ already fixes these coefficients, it fixes $a$ exactly when it fixes all of $A$. By the @[order criterion for powers]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents, this happens precisely when $d\mid t$. This proves that the irreducible divisors are exactly the ones in the question.
+Every element of $A$ is a @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions in $a$ with coefficients in $\F_q$. Since $\sigma^t$ already fixes these coefficients, it fixes $a$ exactly when it fixes all of $A$. By the @[order criterion for powers]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents, this happens precisely when $d\mid t$. Explicitly, write $t=kd+r$ with $0\le r<d$. Since $\sigma^d$ is the identity, $\sigma^t=\sigma^r$. This can be the identity only for $r=0$, by the minimality of $d$ just proved. This proves that the irreducible divisors are exactly the ones in the question.
 
 ### Check that every such factor occurs only once
 

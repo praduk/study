@@ -14,4 +14,6 @@ The five letters $a,a+d,a+2d,a+3d,a+4d$ are distinct. To see this, equality betw
 
 Fix a starting letter in this list. If we already have the swap $(u\,v)$ from it to a later letter, and $w$ is the next letter, conjugating $(u\,v)$ by the available swap $(v\,w)$ gives $(u\,w)$. Starting with neighboring letters and repeating therefore supplies the swap of any two letters in the list. Consequently $G$ contains every transposition of $S_5$.
 
+For instance, in the ordering above the first two neighboring swaps $(a\ \ a+d)$ and $(a+d\ \ a+2d)$ give $(a\ \ a+2d)$ by this conjugation. Each further neighboring swap extends the distance by one.
+
 Every permutation is a @[product of transpositions]cu:algebra:final-exam-prep:group-theory:s3-5:th:transposition-factorization, so $S_5\le G$. The given action on the roots already identifies $G$ with a subgroup of $S_5$. Thus the subgroup is all of $S_5$, giving the required @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism.

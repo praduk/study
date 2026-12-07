@@ -10,7 +10,17 @@ For $n>m$ let the extra $n-m$ coordinates stay fixed, sending $a$ to the block @
 
 Use the field $\F_3[i]$ with $i^2=-1$. Each element has the form $u+vi$ for $u,v\in\F_3$, and every nonzero such element is invertible: multiply by $u-vi$ to obtain $u^2+v^2$, which is $1$ or $2$ modulo three if at least one coordinate is nonzero. Thus this model has nine elements.
 
-Set $\alpha=1+i$. Then $\alpha^2=2i$, $\alpha^4=-1$, and $\alpha^8=1$. Its order divides eight but does not divide four, so it is eight by @[cyclic exponent arithmetic]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents. Thus $\alpha$ generates all eight nonzero elements.
+Set $\alpha=1+i$. Successive squaring in characteristic three gives
+
+$$
+\begin{aligned}
+\alpha^2&=1+2i+i^2=2i,\\
+\alpha^4&=(2i)^2=4i^2=-4=-1,\\
+\alpha^8&=(-1)^2=1.
+\end{aligned}
+$$
+
+Its order divides eight but does not divide four, so it is eight by @[cyclic exponent arithmetic]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents. Thus $\alpha$ generates all eight nonzero elements.
 
 To obtain its matrix in the basis $(1,i)$, compute $\alpha\cdot1=1+i$ and $\alpha\cdot i=-1+i$. Their coordinates give the first and second columns. By (a), the matrix
 

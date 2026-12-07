@@ -69,7 +69,7 @@ Consequently:
 $$
 [G:H]=[G:K][K:H].
 $$
-If $[G:H]$ is prime, one factor must equal $1$, so $K=G$ or $K=H$.
+If $[G:H]$ is prime, one factor must equal $1$. When $[G:K]=1$ the only coset of $K$ is $G$ itself, so $K=G$. When $[K:H]=1$ the same argument gives $K=H$. These are the two endpoints, as required for maximality.
 
 Thus $\langle r\rangle$ and all the $H_i$ are maximal. The trivial subgroup is not maximal because it is properly contained in $\langle r\rangle$.
 

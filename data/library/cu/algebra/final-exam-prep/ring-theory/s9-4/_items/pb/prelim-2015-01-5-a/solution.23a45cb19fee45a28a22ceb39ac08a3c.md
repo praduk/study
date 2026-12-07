@@ -4,6 +4,8 @@ Treat $x$ as the polynomial variable and $t$ as an element of the @[coefficient 
 
 For $f(x)=x^p-t$, the @[leading coefficient]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree is $1$, which is outside $(t)$. Every coefficient below it belongs to $(t)$: the constant is $-t$, and all intermediate coefficients are zero. The constant term is outside $(t)^2=(t^2)$ because a polynomial of degree one in $t$ cannot be a multiple of $t^2$. Hence @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein proves $f$ irreducible in $A[x]$.
 
+To see the obstruction in this example, a monic factorization would reduce modulo $t$ to one of $x^p$ in $\F_p[x]$. Its two positive-degree monic factors would reduce to powers of $x$, so their original constant terms would both be multiples of $t$. Their product would then be a multiple of $t^2$, even though it is $-t$.
+
 ### Pass to rational-function coefficients
 
 The coefficients of a monic polynomial have no @[nonunit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit common divisor, since such a divisor would have to divide $1$. Therefore $f$ is primitive. For a @[primitive polynomial]cu:algebra:final-exam-prep:ring-theory:s9-3:df:primitive over a @[UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition, @[Gauss's lemma]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility transfers @[irreducibility]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element to the fraction field. We conclude that $x^p-t$ is irreducible in $\F_p(t)[x]$.

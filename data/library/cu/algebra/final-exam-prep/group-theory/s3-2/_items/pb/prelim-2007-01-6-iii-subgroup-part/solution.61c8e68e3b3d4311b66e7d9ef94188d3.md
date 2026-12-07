@@ -4,7 +4,7 @@ The @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group $S_3$ has $3!=
 
 ### List the generators and identify repetitions
 
-The @[disjoint cycles]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition on three letters give exactly three @[transpositions]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation and two $3$-cycles besides the identity. A transposition exchanges two letters, so applying it twice returns both. Each therefore generates a different two-element group.
+The @[disjoint cycles]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition on three letters give exactly three @[transpositions]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation and two $3$-cycles besides the identity. A transposition exchanges two letters, so applying it twice returns both. Each generates a group consisting of $1$ and that particular transposition. Distinct transpositions therefore give distinct two-element groups.
 
 $$
 \{1,(12)\},\qquad \{1,(13)\},\qquad \{1,(23)\}.

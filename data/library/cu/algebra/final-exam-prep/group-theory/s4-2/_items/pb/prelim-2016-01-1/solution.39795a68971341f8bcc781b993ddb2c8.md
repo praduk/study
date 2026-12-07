@@ -14,4 +14,4 @@ $$
 g\in H\iff\rho_H(g)(1)=1\iff\rho_H(g)\in P.
 $$
 
-Hence $H=\rho_H^{-1}(P)$. Every subgroup of index $n$ occurs as the @[inverse image]cu:algebra:final-exam-prep:df:maps-and-images of this *same* $P$ under some homomorphism from (b). Each homomorphism gives just one inverse image of $P$, so the number of possible $H$ is finite, even when $G$ itself is infinite.
+Hence $H=\rho_H^{-1}(P)$. Every subgroup of index $n$ occurs as the @[inverse image]cu:algebra:final-exam-prep:df:maps-and-images of this *same* $P$ under some homomorphism from (b). Different ways to label the cosets may give several homomorphisms for the same $H$. Nevertheless each homomorphism has just one inverse image of $P$. Thus the number of index-$n$ subgroups is at most the number of homomorphisms, which is at most $(n!)^d$ even for infinite $G$.

@@ -20,10 +20,29 @@ $$
 
 ### Solve the coefficient equations and check the candidate
 
-Comparing the coefficients of $x^6$ gives $a=2b-a^2$. Comparing those of $x^4$ gives $b=b^2+2-2a^2$. Substitute $b=(a^2+a)/2$ in the second relation and multiply by four. This gives
+On the left $f(x^2)=x^8+ax^6+bx^4+ax^2+1$. On the right, expand the two squares separately:
 
 $$
-0=a^4+2a^3-9a^2-2a+8=(a-1)(a+1)(a-2)(a+4).
+\begin{aligned}
+(x^4+bx^2+1)^2
+ &=x^8+2bx^6+(b^2+2)x^4+2bx^2+1,\\
+a^2(x^3+x)^2&=a^2x^6+2a^2x^4+a^2x^2.
+\end{aligned}
+$$
+
+Subtracting shows that the $x^6$ coefficients agree precisely when $a=2b-a^2$, and the $x^4$ coefficients agree precisely when $b=b^2+2-2a^2$. Substitute $b=(a^2+a)/2$ in the second relation and multiply by four. Before collecting powers of $a$, the equation is
+$$
+2(a^2+a)=(a^2+a)^2+8-8a^2.
+$$
+Moving the left side to the right and factoring gives
+
+$$
+\begin{aligned}
+0&=a^4+2a^3-9a^2-2a+8\\
+ &=a^2(a^2+2a-8)-(a^2+2a-8)\\
+ &=(a^2-1)(a^2+2a-8)\\
+ &=(a-1)(a+1)(a-2)(a+4).
+\end{aligned}
 $$
 
 For $a=-1$, we get $b=0$ and $f(1)=0$. For $a=2$, $b=3$ gives $(x^2+x+1)^2$. For $a=-4$, $b=6$ gives $(x-1)^4$. All three violate irreducibility. The remaining choice $a=b=1$ gives

@@ -6,7 +6,7 @@ $$
 |HK|=|KH|=\frac{|H||K|}{|H\cap K|}=4.
 $$
 
-For example, $HK$ contains $1,(12),(23),(12)(23)$, the four choices obtained by independently selecting one element from each factor. Since $|S_3|=6$ and four does not divide six, @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange rules out either product being a subgroup. This disproves the claim.
+Explicitly, composing right to left, $HK$ consists of $1,(12),(23),(123)$, while $KH$ consists of $1,(12),(23),(132)$. The last permutation in each list is the product of the two nonidentity choices in that order. Since $|S_3|=6$ and four does not divide six, @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange rules out either product being a subgroup. This disproves the claim.
 
 ### (b) Realize left multiplication by matrices
 

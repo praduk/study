@@ -18,6 +18,6 @@ $$
 J=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
 $$
 
-Thus any two @[involutions]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order are conjugate by an invertible @[change of basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:change-of-basis over $F$, as required by @[matrix similarity]cu:algebra:final-exam-prep:group-theory:s4-4:rk:matrix-conjugation-basis.
+If $P^{-1}AP=J$ and $Q^{-1}BQ=J$, substitute the first expression for $J$ in $B=QJQ^{-1}$ to obtain $B=(QP^{-1})A(QP^{-1})^{-1}$. The matrix $QP^{-1}$ is invertible over $F$. Thus any two @[involutions]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order are conjugate by an invertible @[change of basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:change-of-basis over $F$, as required by @[matrix similarity]cu:algebra:final-exam-prep:group-theory:s4-4:rk:matrix-conjugation-basis.
 
 $J$ and its transpose are distinct because their nonzero off-diagonal entries are in different positions. Each has determinant one, is nonidentity, and squares to $I$ because $1+1=0$. This works even over $\F_2$. Therefore the necessary and sufficient condition for a **unique** order-two element is $\boxed{\operatorname{char}F\ne2}$.

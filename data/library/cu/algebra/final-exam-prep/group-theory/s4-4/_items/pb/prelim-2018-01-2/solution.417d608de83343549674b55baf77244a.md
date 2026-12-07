@@ -1,6 +1,6 @@
 ### Every automorphism induces an automorphism of $G/Z(G)$
 
-Write $Z=Z(G)$. For $\alpha\in\Aut(G)$ and $z\in Z$, the equality $zx=xz$ gives $\alpha(z)\alpha(x)=\alpha(x)\alpha(z)$ for all $x$. As $\alpha$ is onto, $\alpha(z)$ commutes with every element of $G$, so $\alpha(Z)\subseteq Z$. Applying the same argument to $\alpha^{-1}$ gives the reverse inclusion. This proves the @[center]cu:algebra:final-exam-prep:group-theory:s2-2:df:center is @[characteristic]cu:algebra:final-exam-prep:group-theory:s4-4:df:characteristic-subgroup.
+Write $Z=Z(G)$. For $\alpha\in\Aut(G)$ and $z\in Z$, the equality $zx=xz$ gives $\alpha(z)\alpha(x)=\alpha(x)\alpha(z)$ for all $x$. As $\alpha$ is onto, $\alpha(z)$ commutes with every element of $G$, so $\alpha(Z)\subseteq Z$. Applying the same argument to $\alpha^{-1}$ gives $\alpha^{-1}(Z)\subseteq Z$. Applying $\alpha$ to this inclusion yields $Z\subseteq\alpha(Z)$. This proves the @[center]cu:algebra:final-exam-prep:group-theory:s2-2:df:center is @[characteristic]cu:algebra:final-exam-prep:group-theory:s4-4:df:characteristic-subgroup.
 
 Define $\bar\alpha(xZ)=\alpha(x)Z$. To check this is independent of the representative, suppose $x'=xz$ with $z\in Z$. Then $\alpha(x')=\alpha(x)\alpha(z)$ with $\alpha(z)\in Z$, giving the same coset. Multiplication of cosets is respected because $\alpha$ preserves products, and the map induced by $\alpha^{-1}$ is an inverse. Hence $\bar\alpha$ is indeed an automorphism of the quotient.
 

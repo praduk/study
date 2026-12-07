@@ -16,4 +16,4 @@ $$
 2\mid k.
 $$
 
-The last equivalence holds since $61$ is odd. The admissible exponents are $0,2,\ldots,64$, exactly $33$ choices. Distinct exponents in this range give distinct powers, so $x^{2013}-1$ has $\boxed{33}$ roots in $\F_{67}$.
+The last equivalence holds since $61$ is odd. The admissible exponents have the form $k=2j$ with $0\le j\le32$. Including both endpoints gives $32-0+1=33$ choices. Distinct exponents in this range give distinct powers, so $x^{2013}-1$ has $\boxed{33}$ roots in $\F_{67}$.

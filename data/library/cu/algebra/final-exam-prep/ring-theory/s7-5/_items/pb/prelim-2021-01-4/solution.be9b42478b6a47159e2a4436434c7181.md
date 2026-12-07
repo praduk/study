@@ -10,6 +10,12 @@ Consider the @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-t
 
 The map $L_t:X\mapsto BX-XB$ is linear on the $n^2$-dimensional space of matrices over $K(t)$. Its kernel contains the $n$ independent powers just found. By @[rank–nullity]cu:algebra:final-exam-prep:group-theory:s1-4:th:dimension-and-rank, its @[rank]cu:algebra:final-exam-prep:group-theory:s1-4:df:rank-nullity is at most $r=n^2-n$.
 
-Use the @[matrix units]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-unit as a basis for this map. Its matrix has polynomial entries in $t$ because the coefficients of $BE_{ij}-E_{ij}B$ are entries of $B$ or their differences. Rank at most $r$ means every $(r+1)$-rowed @[square minor]cu:algebra:final-exam-prep:group-theory:s1-4:df:cofactor-adjugate has determinant zero. Each determinant is a polynomial, and a polynomial that is zero as an element of $K(t)$ is identically zero. In particular its value at $t=0$ is zero. Hence the @[rank after specialization]cu:algebra:final-exam-prep:ring-theory:s7-5:rk:specializing-matrix-rank is still at most $r$.
+Use the @[matrix units]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-unit as a basis for this map. Its matrix has polynomial entries in $t$ because the coefficients of $BE_{ij}-E_{ij}B$ are entries of $B$ or their differences.
+
+For example, the entry in row $k$, column $\ell$ of $BE_{ij}$ is $B_{ki}$ when $\ell=j$ and zero otherwise. For $E_{ij}B$ it is $B_{j\ell}$ when $k=i$ and zero otherwise. These coefficient differences form the column of the matrix of $L_t$ corresponding to $E_{ij}$.
+
+Rank at most $r$ means every $(r+1)$-rowed @[square minor]cu:algebra:final-exam-prep:group-theory:s1-4:df:cofactor-adjugate has determinant zero. Each determinant is a polynomial, and a polynomial that is zero as an element of $K(t)$ is identically zero. In particular its value at $t=0$ is zero. Hence the @[rank after specialization]cu:algebra:final-exam-prep:ring-theory:s7-5:rk:specializing-matrix-rank is still at most $r$.
+
+Equivalently, if the specialized rank were bigger than $r$, some minor of size $r+1$ would have a nonzero value at $0$. Its determinant could never have been the zero polynomial. This is why a bound obtained over $K(t)$ gives a bound in the needed direction.
 
 At $t=0$, $B=A$, so the resulting map is precisely $\varphi$. Applying rank–nullity over $K$ gives $\dim_K\ker\varphi=n^2-\operatorname{rank}\varphi\ge n$. Using an indeterminate makes the argument valid even for a finite field $K$.

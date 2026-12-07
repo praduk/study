@@ -1,6 +1,6 @@
 ### Use a central element to generate a two-sided ideal
 
-Assume $1\ne0$, as in the definition of a @[simple ring]cu:algebra:final-exam-prep:ring-theory:s7-4:df:simple-ring. The @[center]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-terminology consists of elements commuting with every element of $R$. It contains $0,1$ and is closed under subtraction and products: for example if $x,y$ are central then $(xy)r=x(ry)=(rx)y=r(xy)$. Its elements commute with one another, so it is a @[commutative ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring with identity.
+Assume $1\ne0$, as in the definition of a @[simple ring]cu:algebra:final-exam-prep:ring-theory:s7-4:df:simple-ring. The @[center]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-terminology consists of elements commuting with every element of $R$. It contains $0,1$ and is closed under subtraction and products: for example if $x,y$ are central then $(xy)r=x(ry)=(rx)y=r(xy)$. For subtraction the identity is $(x-y)r=xr-yr=rx-ry=r(x-y)$. Its elements commute with one another, so it is a @[commutative ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring with identity.
 
 Fix $0\ne z\in Z(R)$ and consider $Rz=\{az:a\in R\}$. It contains $z=1z$ and is closed under differences. It is also a @[two-sided ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal. Left multiplication sends $az$ to $(ra)z$. On the right, centrality gives $(az)r=(ar)z$. Since $Rz$ is nonzero and there is no proper nonzero two-sided ideal, $Rz=R$.
 

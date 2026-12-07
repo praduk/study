@@ -16,10 +16,14 @@ $$
 
 Thus the class is contained in $gD$. To prove equality it suffices to show that the values $[g,h]$ fill $D$.
 
-Define $\psi(h)=[g,h]$. Expanding the definition gives
+Define $\psi(h)=[g,h]$. To compute its value on a product, expand the two factors on the right below. The middle $g$ and $g^{-1}$ cancel, as do $k$ and $k^{-1}$:
 
 $$
-[g,hk]=[g,k]\,k^{-1}[g,h]k=[g,k][g,h]=[g,h][g,k].
+\begin{aligned}
+[g,k]\,k^{-1}[g,h]k
+&=(g^{-1}k^{-1}gk)k^{-1}(g^{-1}h^{-1}gh)k\\
+&=g^{-1}k^{-1}h^{-1}ghk=[g,hk].
+\end{aligned}
 $$
 
-The second equality uses centrality of $D$, and the last uses that its elements commute. Thus $\psi:G\to D$ is a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms. Some $h$ fails to commute with $g$, so $\psi(h)\ne1$. Its image is a nontrivial subgroup of a @[prime-order group]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group and therefore equals $D$. Every element of $gD$ now occurs as a conjugate. Since $g\notin D$ was arbitrary, $G$ is Camina.
+Since $[g,h]\in D=Z(G)$, its conjugate $k^{-1}[g,h]k$ equals $[g,h]$. The two commutators in $D$ also commute, so $[g,hk]=[g,k][g,h]=[g,h][g,k]$. Thus $\psi:G\to D$ is a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms. Some $h$ fails to commute with $g$, so $\psi(h)\ne1$. Its image is a nontrivial subgroup of a @[prime-order group]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group and therefore equals $D$. Every element of $gD$ now occurs as a conjugate. Since $g\notin D$ was arbitrary, $G$ is Camina.

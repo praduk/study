@@ -2,11 +2,11 @@
 Let $G$ be a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group and let $\{N_i:i\in I\}$ be all @[subgroups]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup for which the quotient $G/N_i$ is abelian. Prove that $G$ is abelian if and only if $\bigcap_{i\in I}N_i=\{1\}$.
 
 # $\implies$
-Because $G$ is abelian, $G/\set{1}$ is abelian, and so $\set{1}=N_i$ for some $i\in I$.  Therefore $\cap_{i\in I} N_i = \set{1}$.
+Because $G$ is abelian, $G/\set{1}$ is abelian, and so $\set{1}=N_i$ for some $i\in I$.  Therefore $\bigcap_{i\in I}N_i=\{1\}$: every $N_i$ contains $1$, and the intersection is contained in the member $\{1\}$.
 
 
 # $\impliedby$
-Suppose $\cap_{i\in I} N_i=\set{1}$.  In particular $[G,G]\subseteq N_i$ for each $i\in I$ because the commutator subgroup is the smallest @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality that makes $G/[G,G]$ abelian.  Because the intersection is trivial, $[G,G]=\set{1}$.  But if $[G,G]=\set{1}$, then $G$ is abelian because $G\isoto G/[G,G]$.
+Suppose $\bigcap_{i\in I}N_i=\{1\}$.  In particular $[G,G]\subseteq N_i$ for each $i\in I$ because the commutator subgroup is the smallest @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality with abelian quotient. Indeed, the quotient map to $G/N_i$ sends $x^{-1}y^{-1}xy$ to the identity for every $x,y$, because the images of $x$ and $y$ commute. Its kernel $N_i$ therefore contains every commutator and the subgroup they generate.  Because the intersection is trivial, $[G,G]=\set{1}$.  But if $[G,G]=\set{1}$, then $G$ is abelian because $G\isoto G/[G,G]$.
 
 $$
 \blacksquare

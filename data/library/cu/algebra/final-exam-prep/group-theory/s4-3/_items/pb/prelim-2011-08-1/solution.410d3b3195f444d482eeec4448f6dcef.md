@@ -16,4 +16,4 @@ $$
 n=[G:Z(G)]=[G:C_G(x)]\,[C_G(x):Z(G)].
 $$
 
-It follows that $[G:C_G(x)]\le n/2$. Together with the central case, this proves the desired bound on every class. The indices in this calculation are finite because $[G:Z(G)]=n$, even if the group itself is infinite.
+Dividing by the positive integer $[C_G(x):Z(G)]$ gives $[G:C_G(x)]=n/[C_G(x):Z(G)]\le n/2$, since this denominator is at least two. Together with the central case, this proves the desired bound on every class. The indices in this calculation are finite because $[G:Z(G)]=n$, even if the group itself is infinite.

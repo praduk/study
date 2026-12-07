@@ -7,7 +7,7 @@ f(\alpha)=m^2-mn+n^2
 =\left(m-\frac n2\right)^2+\frac{3n^2}{4}.
 $$
 
-The first expression is an integer. The second is nonnegative and vanishes only when $m=n=0$. Also $f(\alpha\beta)=f(\alpha)f(\beta)$ because @[complex conjugation]cu:algebra:final-exam-prep:df:number-systems preserves products.
+In the multiplication, the mixed terms are $mn(\omega+\omega^2)=-mn$ and the last term is $n^2\omega^3=n^2$. The first expression is an integer. The second is nonnegative and vanishes only when $m=n=0$. Also $f(\alpha\beta)=f(\alpha)f(\beta)$ because @[complex conjugation]cu:algebra:final-exam-prep:df:number-systems preserves products.
 
 ### (b) Round the quotient in the two lattice coordinates
 
@@ -24,4 +24,4 @@ The remainder $r=\alpha-\beta q$ belongs to $R$. Since $r=\beta(\alpha/\beta-q)$
 
 A @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit has norm one: the norms of a unit and its inverse are positive integers whose product is $f(1)=1$. Conversely $f(\alpha)=1$ gives the inverse $\overline\alpha\in R$. Thus it remains to solve $m^2-mn+n^2=1$.
 
-The completed square in (a) gives $3n^2/4\le1$, leaving only $n=0,1,-1$. For $n=0$ we get $m=\pm1$. For $n=1$ the equation becomes $m(m-1)=0$, giving $m=0,1$. For $n=-1$ it becomes $m(m+1)=0$, giving $m=0,-1$. Using $1+\omega=-\omega^2$, the six resulting units are $\boxed{\pm1,\ \pm\omega,\ \pm\omega^2}$.
+The completed square in (a) gives $3n^2/4\le1$, leaving only $n=0,1,-1$. For $n=0$ we get $m=\pm1$. For $n=1$ the equation becomes $m(m-1)=0$, giving $m=0,1$. For $n=-1$ it becomes $m(m+1)=0$, giving $m=0,-1$. Thus the coordinate pairs $(m,n)$ give $1,-1,\omega,1+\omega,-\omega,-1-\omega$. Using $1+\omega=-\omega^2$, the six resulting units are $\boxed{\pm1,\ \pm\omega,\ \pm\omega^2}$.

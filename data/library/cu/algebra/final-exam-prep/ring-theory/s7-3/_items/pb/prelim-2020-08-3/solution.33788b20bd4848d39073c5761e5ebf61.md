@@ -13,4 +13,4 @@ A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad
 B=\begin{pmatrix}0&0\\1&0\end{pmatrix}.
 $$
 
-Both squares are zero. Their sum exchanges the two standard @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis vectors, so $(A+B)^2=I$. Its even powers are $I$ and its odd powers are $A+B$. None is zero. The nilpotent elements in this ring therefore fail closure under addition, which every ideal must satisfy.
+Both squares are zero. For instance $A$ sends the second basis vector to the first and sends the first to zero, so applying it twice kills both vectors. The roles of the vectors are reversed for $B$. Their sum exchanges the two standard @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis vectors, so $(A+B)^2=I$. Its even powers are $I$ and its odd powers are $A+B$. None is zero. The nilpotent elements in this ring therefore fail closure under addition, which every ideal must satisfy.

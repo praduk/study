@@ -2,7 +2,7 @@
 
 Write $105=3\cdot5\cdot7$. Let $P$ and $Q$ be @[Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language of orders five and seven, respectively. The @[Sylow counting conditions]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow say $n_5\mid21$ and $n_5\equiv1\pmod5$, so $n_5=1$ or $21$. Likewise $n_7\mid15$ and $n_7\equiv1\pmod7$, so $n_7=1$ or $15$.
 
-Each nonidentity element of a @[prime-order subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group generates it. Thus each element counted for these subgroups is counted only once. If both large counts occurred, there would be $21\cdot4+15\cdot6=174$ nonidentity elements, exceeding $105$. At least one count is one, making $P$ or $Q$ @[normal]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal.
+Each nonidentity element of a @[prime-order subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group generates it. Thus each element counted for these subgroups is counted only once. Subgroups of the two different prime orders cannot contribute the same nonidentity element either, since it would have to have both orders. If both large counts occurred, the subgroups of order five would contribute $21(5-1)=84$ elements and those of order seven would contribute $15(7-1)=90$. Their sum $174$ exceeds the $104$ available nonidentity elements. At least one count is one, making $P$ or $Q$ @[normal]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal.
 
 ### Why their generators commute
 

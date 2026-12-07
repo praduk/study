@@ -21,6 +21,6 @@ $$
 \boxed{d^{\,n^k/d}.}
 $$
 
-The exponent counts how many $d$-cycles occur, including @[fixed points]cu:algebra:final-exam-prep:group-theory:s4-1:df:fixed-set when $d=1$.
+If there are $c$ cycles, their disjoint union contains $cd=n^k$ tuples, so $c=n^k/d$. The exponent counts how many $d$-cycles occur, including @[fixed points]cu:algebra:final-exam-prep:group-theory:s4-1:df:fixed-set when $d=1$.
 
 For infinite $G$, the same return-time argument gives only $d$-cycles if $g$ has finite order $d$, and only infinite cycles, indexed by $\Z$, if $g$ has infinite order. To count them, fix a representative $(1,a_2,\ldots,a_k)$ from (a). Its $G$-orbit consists exactly of $(t,ta_2,\ldots,ta_k)$ for $t\in G$. Within this orbit the first coordinate determines the rest, and successive powers of $g$ send $t$ through the @[right coset]cu:algebra:final-exam-prep:group-theory:s3-1:df:fibers-cosets $\langle g\rangle t$. Thus there is one cycle per right coset, or $[G:\langle g\rangle]$ cycles by the @[definition of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index. Multiplying by the number of $G$-orbits gives $[G:\langle g\rangle]\,|G|^{k-1}$ cycles in all.

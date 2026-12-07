@@ -3,7 +3,11 @@
 Write $L=HK$, which is a @[subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:subgroup-products since $H$ and $K$ are normal in $G$. Fix $P\in\Syl_p(L)$. First let $N$ be any @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality of $L$. The product $PN$ is a subgroup of $L$, and the @[subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size gives
 
 $$
-[N:P\cap N]=[PN:P].
+\begin{aligned}
+[PN:P]&=\frac{|PN|}{|P|}
+=\frac{|P||N|}{|P\cap N|\,|P|}\\
+&=\frac{|N|}{|P\cap N|}=[N:P\cap N].
+\end{aligned}
 $$
 
 The right side divides $[L:P]$, since $[L:P]=[L:PN][PN:P]$ by @[multiplication of subgroup indices]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-tower. The index $[L:P]$ is coprime to $p$ because $P$ contains the full $p$-part of $|L|$. Thus $[N:P\cap N]$ is coprime to $p$ too. Since $P\cap N$ is a subgroup of the $p$-group $P$, its order is a power of $p$. The factorization $|N|=|P\cap N|\,[N:P\cap N]$ now shows it is a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language of $N$.

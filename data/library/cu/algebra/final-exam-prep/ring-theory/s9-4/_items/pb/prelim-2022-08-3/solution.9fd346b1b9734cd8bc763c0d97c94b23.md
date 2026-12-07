@@ -8,7 +8,12 @@ $$
 
 The parity condition says exactly that $(a-b)/2$ is an integer. Conversely $m+n\eta$ with $m,n\in\Z$ comes from $a=2m+n$, $b=n$, which satisfy that condition. Thus $R=\{m+n\eta:m,n\in\Z\}$. The expression is unique: equality of imaginary parts determines $n$, and then equality of real parts determines $m$.
 
-This set contains $1$ and is closed under subtraction. Squaring $\eta$ gives $\eta^2=\eta-1$, so multiplication stays inside the set as well:
+This set contains $1$ and is closed under subtraction. To check multiplication, first reduce the coefficient of $ns$ using
+$$
+\eta^2=\frac{1+2\sqrt{-3}-3}{4}
+=\frac{-1+\sqrt{-3}}{2}=\eta-1.
+$$
+The term $(n\eta)(s\eta)=ns(\eta-1)$ now contributes $-ns$ to the constant and $ns$ to the coefficient of $\eta$. Thus
 
 $$
 (m+n\eta)(r+s\eta)=(mr-ns)+(ms+nr+ns)\eta.

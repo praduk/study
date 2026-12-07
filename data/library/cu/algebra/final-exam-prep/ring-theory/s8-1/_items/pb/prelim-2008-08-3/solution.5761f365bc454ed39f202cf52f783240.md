@@ -10,4 +10,10 @@ For uniqueness suppose $p^eu=p^fv$ for units $u,v$. If $e<f$, cancellation gives
 
 ### (c) Verify Euclidean division
 
-Set $N(0)=0$ and $N(p^eu)=e$ for nonzero elements, which is well-defined by uniqueness. For a zero dividend and any nonzero divisor use quotient and remainder zero. Otherwise let the dividend be $p^e u$ and the divisor $p^f v$. When $e\ge f$, choose the quotient $p^{e-f}uv^{-1}\in A$ and remainder zero. When $e<f$, choose quotient zero, so the remainder is the dividend and its value $e$ is strictly smaller than $f$. This proves the required @[Euclidean division property]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data in all cases.
+Set $N(0)=0$ and $N(p^eu)=e$ for nonzero elements, which is well-defined by uniqueness. For a zero dividend and any nonzero divisor use quotient and remainder zero. Otherwise let the dividend be $p^e u$ and the divisor $p^f v$. When $e\ge f$, choose the quotient $p^{e-f}uv^{-1}\in A$ and remainder zero. When $e<f$, choose quotient zero, so the remainder is the dividend and its value $e$ is strictly smaller than $f$. In the first case multiplication checks the proposed quotient directly:
+
+$$
+(p^f v)(p^{e-f}uv^{-1})=p^{f+e-f}u=p^eu.
+$$
+
+This proves the required @[Euclidean division property]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data in all cases.

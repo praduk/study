@@ -6,7 +6,7 @@ In $\F_2$ the only possible roots are $0$ and $1$. We have $f(0)=1$ and $f(1)=1+
 
 Every quadratic over $\F_2$ has leading coefficient one. To avoid a root at zero it must be $h=x^2+ax+1$. Now $h(1)=a$, so avoiding a root at one forces $a=1$. By the @[quadratic root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small, $x^2+x+1$ is indeed irreducible.
 
-Modulo $h$ we have $x^2=x+1$ because $-1=1$ in $\F_2$. Multiplying successively by $x$ gives $x^3=x^2+x=1$ and $x^4=x$. Hence
+Modulo $h$ we have $x^2=x+1$ because $-1=1$ in $\F_2$. Multiplying successively by $x$ gives $x^3=x^2+x=1$ and $x^4=x$. To test whether $h$ divides $f$, replace each power in $x^4+x^3+1$ by its remainder. This gives
 
 $$
 f(x)\equiv x+1+1=x\pmod h.

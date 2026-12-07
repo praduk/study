@@ -6,6 +6,8 @@ $$
 b\mid ax\quad\Longleftrightarrow\quad b'\mid a'x.
 $$
 
+Indeed, $ax=by$ becomes $da'x=db'y$ for the same witness $y\in R$. Cancelling $d$ gives $a'x=b'y$, and multiplying back by $d$ gives the converse.
+
 For $x\ne0$, every irreducible occurring in $b'$ must appear in $a'x$ with at least its multiplicity in $b'$. None can come from $a'$, so all these factors, with their multiplicities, must come from $x$. Thus $b'\mid x$. Conversely, $b'\mid x$ immediately implies $b'\mid a'x$. The same equivalence holds for $x=0$, which every nonzero element divides. Hence $I_{a,b}$ is the @[principal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal $(b')$.
 
 ### Conversely, show that every irreducible is prime

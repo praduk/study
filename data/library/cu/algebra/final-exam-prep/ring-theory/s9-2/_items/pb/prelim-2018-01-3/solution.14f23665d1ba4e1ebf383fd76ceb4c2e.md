@@ -16,7 +16,7 @@ $$
 f=g\,(x^{i-j}Q)+x^i T.
 $$
 
-Both $x^{i-j}Q$ and $x^iT$ belong to $R$, even when the shifts are negative. If $T\ne0$, its lowest exponent is nonnegative, so the remainder satisfies
+The shift $i-j$ in the quotient comes from $x^i BQ=(x^jB)x^{i-j}Q$. The same multiplication sends $T$ to $x^iT$. Both $x^{i-j}Q$ and $x^iT$ belong to $R$, even when the shifts are negative. If $T\ne0$, its lowest exponent is nonnegative, so the remainder satisfies
 
 $$
 N(x^iT)=N(T)=\deg T-L(T)\le\deg T<\deg B=N(g).

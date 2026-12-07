@@ -12,6 +12,6 @@ Indeed, @[conjugating a cycle relabels its letters]cu:algebra:final-exam-prep:gr
 
 ### Carry one entire class onto another
 
-For any $g\in G$, the same formula gives $g(a\,b)g^{-1}=(g(a)\,g(b))$. Hence $a\sim b$ implies $g(a)\sim g(b)$, including when $a=b$. Applying this implication to $g^{-1}$ gives the converse. If $[a]$ denotes the equivalence class of $a$, then $g$ consequently restricts to a bijection $[a]\to[g(a)]$.
+For any $g\in G$, the same formula gives $g(a\,b)g^{-1}=(g(a)\,g(b))$. Hence $a\sim b$ implies $g(a)\sim g(b)$, including when $a=b$. Applying this implication to $g^{-1}$ gives the converse. If $[a]$ denotes the equivalence class of $a$, the forward implication gives $g([a])\subseteq[g(a)]$. For each $c\in[g(a)]$, applying $g^{-1}$ gives $g^{-1}(c)\in[a]$. Hence the restriction of $g$ maps $[a]$ bijectively onto $[g(a)]$.
 
 For any two classes, choose representatives $a,c$. Under the @[transitivity hypothesis]cu:algebra:final-exam-prep:group-theory:s1-7:df:transitive-action, some $g\in G$ satisfies $g(a)=c$. The bijection just proved now gives $|[a]|=|[c]|$, as required.

@@ -18,4 +18,11 @@ $$
 
 Both orders in the ratio are powers of $p$, and $A\cap M$ is proper in $A$. Thus the index is a positive power of $p$.
 
-If $A\le M$, form the strictly smaller group $G/A$, which is @[solvable as a quotient]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-subgroup-image. By @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso, any subgroup strictly between $M/A$ and $G/A$ would lift to one strictly between $M$ and $G$, so $M/A$ is maximal. The induction hypothesis makes $[G/A:M/A]$ a prime power. Its cosets correspond to those of $M$ in $G$, giving $[G:M]=[G/A:M/A]$. This proves (b) in both cases.
+If $A\le M$, form the strictly smaller group $G/A$, which is @[solvable as a quotient]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-subgroup-image. By @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso, any subgroup strictly between $M/A$ and $G/A$ would lift to one strictly between $M$ and $G$, so $M/A$ is maximal. The induction hypothesis makes $[G/A:M/A]$ a prime power. To see that the indices agree, use $|G/A|=|G|/|A|$ and $|M/A|=|M|/|A|$. Then
+
+$$
+[G/A:M/A]=\frac{|G|/|A|}{|M|/|A|}
+=\frac{|G|}{|M|}=[G:M].
+$$
+
+This proves (b) in both cases.

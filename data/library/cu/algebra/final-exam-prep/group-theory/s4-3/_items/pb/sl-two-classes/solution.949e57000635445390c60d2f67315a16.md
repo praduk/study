@@ -14,7 +14,7 @@ This nonscalar matrix has @[determinant]cu:algebra:final-exam-prep:group-theory:
 
 ### Which changes of basis can be made with determinant one?
 
-Fix $A=A_t$ and write $C=C_L(A)$ for its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal. Two matrices $gAg^{-1}$ and $hAh^{-1}$ in the $L$-class are conjugate by $k\in H$ precisely when $h^{-1}kg$ belongs to $C$. This would give a member of $C$ of determinant $\det(g)/\det(h)$. Conversely, if $c\in C$ has this determinant, then $k=hcg^{-1}$ has determinant one and performs the required conjugation.
+Fix $A=A_t$ and write $C=C_L(A)$ for its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal. Two matrices $gAg^{-1}$ and $hAh^{-1}$ in the $L$-class are conjugate by $k\in H$ precisely when $h^{-1}kg$ belongs to $C$. Indeed $k(gAg^{-1})k^{-1}=hAh^{-1}$ is equivalent to $(h^{-1}kg)A=A(h^{-1}kg)$. Taking $c=h^{-1}kg$ would give a member of $C$ of determinant $\det(g)/\det(h)$. Conversely, if $c\in C$ has this determinant, then $k=hcg^{-1}$ has determinant one and performs the required conjugation.
 
 Thus the $H$-class depends exactly on the coset of $\det(g)$ modulo $\det(C)$ in $F^\times$. Every nonzero determinant occurs for some $g$, for example $g=\operatorname{diag}(d,1)$. Consequently the number of $H$-classes in this $L$-class is $[F^\times:\det(C)]$.
 

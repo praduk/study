@@ -8,7 +8,16 @@ $$
 v_\lambda=\frac{v+\lambda^{-1}Av+\lambda^{-2}A^2v}{3}.
 $$
 
-Multiplying by $A$ shifts the terms forward. Since $A^3v=v$ and $\lambda^{-2}=\lambda$, this gives $Av_\lambda=\lambda v_\lambda$. Thus $v_\lambda$ lies in the @[eigenspace]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace $E_\lambda$, possibly as its zero vector.
+Multiplying by $A$ shifts the terms forward. Since $A^3v=v$ and $\lambda^{-2}=\lambda$, we obtain
+
+$$
+Av_\lambda
+=\frac{Av+\lambda^{-1}A^2v+\lambda v}{3}
+=\lambda\frac{v+\lambda^{-1}Av+\lambda^{-2}A^2v}{3}
+=\lambda v_\lambda.
+$$
+
+Thus $v_\lambda$ lies in the @[eigenspace]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace $E_\lambda$, possibly as its zero vector.
 
 Adding over $\lambda$ recovers $v$. Indeed, the three coefficients of $v$ sum to $1$, and each of the other two coefficient sums is $(1+\omega+\omega^2)/3=0$. To see that the sum is direct, apply the same formula for $v_\lambda$ to a vector $w\in E_\mu$. It gives
 

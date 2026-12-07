@@ -1,6 +1,12 @@
 ### Use the eigenspaces to see what a commuting matrix can do
 
-Let $v_1,\ldots,v_n$ be @[eigenvectors]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue for the $n$ distinct eigenvalues $\lambda_1,\ldots,\lambda_n$. Eigenvectors for distinct eigenvalues are independent. Indeed, in a shortest nontrivial relation among them, applying $B-\lambda_i I$ kills one term and rescales every other term by a nonzero scalar. This would give a shorter relation, and a one-term relation on a nonzero vector is impossible. Thus these $n$ vectors form an @[eigenbasis]cu:algebra:final-exam-prep:group-theory:s1-4:th:eigenbasis-diagonal. In that @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis the $\lambda_i$-eigenspace is exactly the line $Kv_i$, since the coefficient of $v_j$ in an eigenvector for $\lambda_i$ must satisfy $(\lambda_j-\lambda_i)c_j=0$.
+Let $v_1,\ldots,v_n$ be @[eigenvectors]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue for the $n$ distinct eigenvalues $\lambda_1,\ldots,\lambda_n$. Eigenvectors for distinct eigenvalues are independent. Indeed, in a shortest nontrivial relation among them, applying $B-\lambda_i I$ kills one term and rescales every other term by a nonzero scalar. This would give a shorter relation, and a one-term relation on a nonzero vector is impossible. Thus these $n$ vectors form an @[eigenbasis]cu:algebra:final-exam-prep:group-theory:s1-4:th:eigenbasis-diagonal. In that @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis the $\lambda_i$-eigenspace is exactly the line $Kv_i$, since the coefficient of $v_j$ in an eigenvector for $\lambda_i$ must satisfy $(\lambda_j-\lambda_i)c_j=0$. Indeed, writing $w=\sum_j c_jv_j$, the equation $Bw=\lambda_iw$ becomes
+
+$$
+\sum_j c_j\lambda_j v_j=\sum_j c_j\lambda_i v_j.
+$$
+
+Uniqueness of basis coefficients gives the coefficient condition above. For $j\ne i$ the scalar $\lambda_j-\lambda_i$ is invertible, so $c_j=0$.
 
 If $AB=BA$, then
 

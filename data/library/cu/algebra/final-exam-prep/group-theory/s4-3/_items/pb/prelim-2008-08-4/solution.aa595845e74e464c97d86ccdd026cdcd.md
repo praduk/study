@@ -12,7 +12,7 @@ Now $N^2=0$, so $(I+kN)(I+N)=I+(k+1)N$. Starting with $k=0$ gives $(I+N)^n=I+nN$
 
 ### (a) A single rational matrix represents every nonidentity solution
 
-Suppose $A^3=I$ and $A\ne I$. Any rational eigenvalue $\lambda$ satisfies $\lambda^3=1$ by applying $A^3$ to an eigenvector. The only possibility is $1$, which (b) excludes. Thus $A$ has no rational eigenvector, and in particular $A-I$ is invertible. We can cancel $A-I$ in
+Suppose $A^3=I$ and $A\ne I$. Any rational eigenvalue $\lambda$ satisfies $\lambda^3=1$ by applying $A^3$ to an eigenvector. Over $\Q$ the equation $\lambda^3=1$ gives $\lambda=1$, since the real cube function is strictly increasing. Part (b) with $n=3$ excludes this eigenvalue for $A\ne I$. Thus $A$ has no rational eigenvector, and in particular $A-I$ is invertible. We can cancel $A-I$ in
 
 $$
 (A-I)(A^2+A+I)=A^3-I=0

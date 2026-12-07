@@ -6,7 +6,7 @@ Its kernel is $U$, hence $U$ is normal. If $d=\pi(t)$, then $\pi(td^{-1})=1$, so
 
 ### (b) Separate the characteristic prime from the other primes
 
-Write $|F|=p^f$ by the @[finite field order theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:finite-field-order. In $U$ the $n(n-1)/2$ entries strictly above the diagonal can be chosen independently. In $D$ each of the $n$ diagonal entries must be nonzero. Thus
+Write $|F|=p^f$ by the @[finite field order theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:finite-field-order. Row $i$ has $n-i$ entries strictly above the diagonal. Adding over all rows gives $(n-1)+(n-2)+\cdots+0=n(n-1)/2$ independent entries in $U$. In $D$ each of the $n$ diagonal entries must be nonzero. Thus
 
 $$
 |U|=(p^f)^{n(n-1)/2},\qquad |D|=(p^f-1)^n,\qquad |T|=|U||D|.

@@ -3,7 +3,7 @@
 From $\alpha=\sqrt{4+3\sqrt2}$ we get $\alpha^2-4=3\sqrt2$. Squaring again eliminates the remaining square root:
 
 $$
-(\alpha^2-4)^2=18
+\alpha^4-8\alpha^2+16=(3\sqrt2)^2=18
 \quad\Longrightarrow\quad
 \alpha^4-8\alpha^2-2=0.
 $$

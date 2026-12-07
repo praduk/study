@@ -12,7 +12,7 @@ Since $E$ is a @[splitting field]cu:algebra:final-exam-prep:ring-theory:s9-1:df:
 
 For each $j=1,2,3,4$, the element $\gamma^j$ has fifth power one and is different from one. The latter follows because $5$ does not divide $j$. Substituting $t=\gamma^j$ in the identity and cancelling $t-1\ne0$ gives $f(1+\gamma^j)=0$. These four values are distinct, since equality of two of them would imply equality of two different powers of $\gamma$ with exponents from $1$ through $4$. By the @[root bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound they exhaust the @[quartic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree.
 
-The powers $j=2,3$ already give degree at most three. For $j=4$, the equation $f(1+\gamma)=0$ reads $\gamma^4+\gamma^3+\gamma^2+\gamma+1=0$, so $1+\gamma^4=\gamma+\gamma^2+\gamma^3$. The other three roots are therefore
+The choice $j=1$ gives $r$, the root named in the question. We therefore keep $j=2,3,4$ when listing the other roots. For $j=2,3$, the expressions $1+\gamma^j$ already have degree at most three. For $j=4$, the equation $f(1+\gamma)=0$ reads $\gamma^4+\gamma^3+\gamma^2+\gamma+1=0$, so $1+\gamma^4=\gamma+\gamma^2+\gamma^3$. The other three roots are therefore
 
 $$
 \boxed{1+\gamma^2,\quad 1+\gamma^3,\quad \gamma+\gamma^2+\gamma^3.}

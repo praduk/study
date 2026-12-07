@@ -12,7 +12,7 @@ $$
 S_s^{-1}S_t=(I-sE)(I+tE)=I+(t-s)E.
 $$
 
-Canceling the identity term and dividing by the nonzero scalar $t-s$ yields $AE_{ij}=E_{ij}A$. This holds for every $i\ne j$.
+Thus $(I+(t-s)E)A=A(I+(t-s)E)$. Expanding gives $A+(t-s)EA=A+(t-s)AE$. Subtracting $A$ and dividing by the nonzero scalar $t-s$ yields $AE_{ij}=E_{ij}A$. This holds for every $i\ne j$.
 
 ### Read the entries forced by these equalities
 

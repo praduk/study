@@ -18,4 +18,4 @@ $$
 r^is^j(x)=2^jx+i,\qquad 0\le i<5,\quad 0\le j<4.
 $$
 
-Evaluation at $0$ determines $i$. Evaluation at $1$ then determines $2^j$, whose four possible values $1,2,4,3$ are distinct. Thus the subgroup already contains twenty elements. By (i) it is the whole normalizer.
+If two of these maps agree, their values at $0$ give $i=i'$. Their values at $1$ then give $2^j+i=2^{j'}+i$, so $2^j=2^{j'}$ modulo five. The multipliers $1,2,4,3$ are distinct modulo five, so $j=j'$. All $5\cdot4=20$ choices of $(i,j)$ therefore give different elements of the subgroup. By (i) it is the whole normalizer.

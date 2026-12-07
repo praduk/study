@@ -14,6 +14,6 @@ Thus $N^2=0$, so $\im N\subseteq\ker N$. The image is nonzero and the kernel is 
 
 ### Count the maps for each line
 
-Fix $L$, choose $0\ne\ell\in L$, and choose $w$ outside $L$ to complete a basis. A @[linear map]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-map with this kernel and image must send $\ell$ to $0$ and $w$ to either $\ell$ or $-\ell$, the two nonzero vectors of $L$. Either choice works and determines a unique $N$. Conversely, $A=I+N$ then satisfies $A^3=I+N^3=I$ and $A\ne I$, so its order is exactly three.
+Fix $L$, choose $0\ne\ell\in L$, and choose $w$ outside $L$ to complete a basis. A @[linear map]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-map with this kernel and image must send $\ell$ to $0$ and $w$ to either $\ell$ or $-\ell$, the two nonzero vectors of $L$. For either choice, a vector $a\ell+bw$ maps to $bN(w)$, which is zero exactly for $b=0$. Thus the kernel and image are both $L$, and $N^2=0$ since $N$ kills $L$. The two choices give different maps because they differ at $w$. Conversely, $A=I+N$ then satisfies $A^3=I+N^3=I$ and $A\ne I$, so its order is exactly three.
 
 There are @[four lines]cu:algebra:final-exam-prep:group-theory:s1-4:th:line-count in $V$, since the eight nonzero vectors occur in pairs $\{\ell,-\ell\}$. Each $N$ determines its own line by its image, so there is no double counting. The number of order-three matrices is $\boxed{4\cdot2=8}$.

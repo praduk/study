@@ -1,6 +1,6 @@
 ### Find a candidate polynomial from one vector
 
-The @[one-invariant-factor criterion]cu:algebra:final-exam-prep:ring-theory:s7-2:rk:cyclic-matrix-basis gives a @[cyclic vector]cu:algebra:final-exam-prep:ring-theory:s7-2:df:cyclic-vector $v$. This means that $v,Av,\ldots,A^{n-1}v$ form a @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis for $K^n$. If we can predict $B$ on these vectors, then we know $B$ everywhere.
+The @[one-invariant-factor criterion]cu:algebra:final-exam-prep:ring-theory:s7-2:rk:cyclic-matrix-basis gives a @[cyclic vector]cu:algebra:final-exam-prep:ring-theory:s7-2:df:cyclic-vector $v$. This means that $v,Av,\ldots,A^{n-1}v$ form a @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis for $K^n$. To see where $v$ comes from, take the basis in which $A$ has one companion block. In that basis $A$ sends the first basis vector to the second, the second to the third, and so on through the last. Taking $v$ to be the first basis vector therefore produces the whole basis by successive powers of $A$. If we can predict $B$ on these vectors, then we know $B$ everywhere.
 
 First expand $Bv$ in this basis. There are unique coefficients $c_j\in K$ such that
 

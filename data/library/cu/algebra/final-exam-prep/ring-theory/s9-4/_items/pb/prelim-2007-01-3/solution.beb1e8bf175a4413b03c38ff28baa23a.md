@@ -6,6 +6,8 @@ $$
 p/q=h^e u,\qquad u=a/q.
 $$
 
+For instance, $h^2(x+1)/(x-1)$ has $e=2$. The factor $(x+1)/(x-1)$ and its reciprocal both belong to $S$, since neither $x+1$ nor $x-1$ is divisible by $h$. Thus only the two copies of $h$ affect invertibility.
+
 The element $u$ is invertible since $q/a$ also has an allowed denominator. The exponent $e$ is intrinsic. If $p/q=p'/q'$, cross-multiplication gives $pq'=p'q$. The denominators contain no $h$, so $p,p'$ contain exactly the same number of factors $h$.
 
 Exponents add on multiplication. Hence if $e>0$ no product with this fraction can be $1$, whose exponent is zero. **The @[units]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit are precisely the fractions with numerator and denominator both coprime to $h$.**

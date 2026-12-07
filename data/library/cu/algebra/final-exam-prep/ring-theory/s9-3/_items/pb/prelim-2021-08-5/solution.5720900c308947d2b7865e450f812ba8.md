@@ -20,6 +20,14 @@ $$
 =\sum_{d\ge1}dN_d(t^d+t^{2d}+t^{3d}+\cdots).
 $$
 
+For the left side, the geometric series gives $A(t)=(1-7t)^{-1}$, so $A'(t)=7(1-7t)^{-2}$ and $tA'(t)/A(t)=7t/(1-7t)$. For the factor $F_d=(1-t^d)^{-N_d}$ on the right,
+
+$$
+t\frac{F_d'}{F_d}=dN_d\frac{t^d}{1-t^d}.
+$$
+
+Expanding the last fraction produces one term in every positive degree divisible by $d$.
+
 The coefficient of $t^m$ on the left-hand geometric series is $7^m$. The term indexed by $d$ on the right contributes $dN_d$ exactly when $d$ divides $m$. This proves the count we need.
 
 ### Compute the four contributions

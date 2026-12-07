@@ -12,6 +12,16 @@ $$
 d w=\sum_i b_iv_i.
 $$
 
-Apply $\alpha$. The left side maps to zero, so $\beta(\sum_i b_ie_i)=0$. As before all $b_i=0$, giving $dw=0$. Since the coordinates of $w$ are integers and $d>0$, this forces $w=0$.
+Apply $\alpha$. From $w\in\ker\alpha$ and $\alpha(v_i)=\beta(e_i)$ we get
+
+$$
+\begin{aligned}
+0=d\alpha(w)&=\alpha(dw)=\sum_i b_i\alpha(v_i)\\
+&=\sum_i b_i\beta(e_i)
+=\beta\left(\sum_i b_ie_i\right).
+\end{aligned}
+$$
+
+As before all $b_i=0$, giving $dw=0$. Since the coordinates of $w$ are integers and $d>0$, this forces $w=0$.
 
 Thus $\alpha$ is both onto and injective by the @[kernel criterion]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, giving $G\cong\Z^n$. This type is realized by taking both maps to be the identity. If $n=0$, the source is trivial, so surjectivity directly gives the same conclusion.

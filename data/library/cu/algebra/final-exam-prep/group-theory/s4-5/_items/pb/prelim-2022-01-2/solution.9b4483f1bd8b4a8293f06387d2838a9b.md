@@ -1,6 +1,13 @@
 ### The matrices generate a quaternion Sylow subgroup
 
-Work modulo five. The @[determinants]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace of $A$ and $B$ are $6\equiv1$ and $-4\equiv1$, so both matrices are in $G$. Squaring gives $A^2=\operatorname{diag}(4,9)=-I$ and $B^2=4I=-I$. Thus $A$ has order four. Conjugating a @[diagonal matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes by $B$ exchanges its diagonal entries, giving $BAB^{-1}=\operatorname{diag}(3,2)=A^{-1}$ because $2\cdot3\equiv1$.
+Work modulo five. The @[determinants]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace of $A$ and $B$ are $6\equiv1$ and $-4\equiv1$, so both matrices are in $G$. Squaring gives $A^2=\operatorname{diag}(4,9)=-I$ and $B^2=4I=-I$. Thus $A$ has order four. Conjugating a @[diagonal matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes by $B$ exchanges its diagonal entries, as the products show.
+
+$$
+BA=\begin{pmatrix}0&12\\2&0\end{pmatrix}
+=\begin{pmatrix}3&0\\0&2\end{pmatrix}B.
+$$
+
+Since $2\cdot3\equiv1\pmod5$, the new diagonal matrix is $A^{-1}$. Multiplying on the right by $B^{-1}$ yields $BAB^{-1}=A^{-1}$.
 
 The @[quaternion presentation]cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-presentation now gives a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms from $Q_8$ onto $\langle A,B\rangle$. We must check the matrices have not collapsed some elements of $Q_8$. The four powers $A^i$, $0\le i<4$, are distinct and diagonal. The matrices $A^iB$ are also distinct (cancel $B$), and all have zero diagonal with nonzero off-diagonal entries. We have eight distinct images from a @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order eight, proving the homomorphism is an @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism. Because $120=8\cdot15$, this subgroup is @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language, and @[conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy gives the same type $Q_8$ for every Sylow $2$-subgroup of $G$.
 

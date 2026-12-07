@@ -12,4 +12,6 @@ $$
 b+ac+d=2b-a^2\le2.
 $$
 
+The three contributions to $x^2$ come from multiplying $x^2$ by $d$, $ax$ by $cx$, and $b$ by $x^2$. Substituting $b=d$ and $c=-a$ gives the middle expression. The bound uses $b\le1$ and $a^2\ge0$.
+
 In $g$ this coefficient is $3$. Hence neither choice of constant terms can work, and $g$ is irreducible over $\Q$.

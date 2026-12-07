@@ -12,7 +12,7 @@ Their largest @[element orders]cu:algebra:final-exam-prep:group-theory:s1-1:df:e
 
 Now suppose $G$ is nonabelian. By @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange its possible element orders are $1,2,4,8$. An element of order eight would generate $G$ and make it abelian. If every element had square one, then $xy=(xy)^{-1}=y^{-1}x^{-1}=yx$ for all $x,y$, again making $G$ abelian. Hence some $r$ has order four.
 
-Let $R=\langle r\rangle$ and choose $s\notin R$. Then $R$ has @[index two and is normal]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-two, and the eight elements are uniquely $r^i$ or $r^is$ for $0\le i<4$. Conjugation by $s$ is an @[automorphism of R]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut, so it sends the generator $r$ to one of the two generators $r,r^{-1}$. If it fixed $r$, the generators $r,s$ of $G$ would commute, and then so would all their products. Thus $srs^{-1}=r^{-1}$.
+Let $R=\langle r\rangle$ and choose $s\notin R$. Then $R$ has @[index two and is normal]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-two, so its two right cosets are $R$ and $Rs$. The latter contains the four different elements $s,rs,r^2s,r^3s$ (cancel $s$ on the right to check distinctness). It is disjoint from $R$ because $s\notin R$. Thus the eight elements are uniquely $r^i$ or $r^is$ for $0\le i<4$. Conjugation by $s$ is an @[automorphism of R]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut, so it sends the generator $r$ to one of the two generators $r,r^{-1}$. If it fixed $r$, the generators $r,s$ of $G$ would commute, and then so would all their products. Thus $srs^{-1}=r^{-1}$.
 
 ### The square of $s$ distinguishes the two nonabelian groups
 

@@ -2,7 +2,7 @@
 
 The given @[coordinate ring of the conic]cu:algebra:final-exam-prep:ring-theory:s9-1:df:multivariate is a quotient by $f=x^2+y^2-1$. Write $f$ as a polynomial in $x$ over $\C[y]$. If $f=uv$, then the @[leading coefficients]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree of $u$ and $v$ multiply to the leading coefficient $1$ of $f$. Both must therefore be @[units]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit of $\C[y]$. A factor of degree zero in $x$ would itself be such a unit. By @[degree additivity]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree the only possible nontrivial factorization has both factors of degree one in $x$.
 
-Multiplying the two factors by inverse constant units if necessary, we may write them as $x+a(y)$ and $x+b(y)$. Matching the $x$ coefficient gives $a+b=0$. Matching the @[constant term]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions now gives
+Multiplying the two factors by inverse constant units if necessary, we may write them as $x+a(y)$ and $x+b(y)$. Indeed, if their leading coefficients are $c$ and $c^{-1}$, multiplying the first by $c^{-1}$ and the second by $c$ preserves their product and makes both monic. Now $(x+a)(x+b)=x^2+(a+b)x+ab$. Matching the $x$ coefficient gives $a+b=0$. Matching the @[constant term]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions now gives
 
 $$
 -a(y)^2=y^2-1,\qquad a(y)^2=(1-y)(1+y).

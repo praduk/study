@@ -8,7 +8,7 @@ $$
 y'=gy=g(hx_0)=h(gx_0)=hx_0=y.
 $$
 
-So the $|X|$ pairs $(x_0,y)$ give exactly one representative each. There are **exactly $|X|$ @[orbits]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit** in the transitive case.
+There are $|X|$ pairs of the form $(x_0,y)$, one for each $y\in X$. Existence shows that their orbits cover $X\times X$, and uniqueness shows that two distinct such pairs are never in the same orbit. There are **exactly $|X|$ @[orbits]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit** in the transitive case.
 
 ### (b) Apply the count separately inside each orbit
 

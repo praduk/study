@@ -18,4 +18,13 @@ $$
 u^j\equiv 1+jkp\equiv 1+p\pmod{p^2}.
 $$
 
-Thus, in suitable generators, **every** nontrivial action is $bab^{-1}=a^{1+p}$. This determines the multiplication because every element is uniquely $a^i b^k$, and the displayed relation tells how to move $b$ past $a$. The action occurs by the construction above and is nontrivial since $a^p\ne1$. Its group is therefore @[nonabelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group. We get exactly two @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism types, the @[direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product and this one nonabelian semidirect product.
+Thus, in suitable generators, **every** nontrivial action is $bab^{-1}=a^{1+p}$. This determines the multiplication explicitly. Every element is uniquely $a^i b^m$ with exponents read modulo $p^2$. Since conjugating by $b^m$ multiplies the exponent of $a$ by $(1+p)^m$, the product is
+
+$$
+\begin{aligned}
+(a^i b^m)(a^j b^n)&=a^i(b^m a^j b^{-m})b^{m+n}\\
+&=a^{\,i+(1+p)^m j}b^{m+n}.
+\end{aligned}
+$$
+
+Consequently matching the two generators in any two products with this normalized action preserves multiplication and bijects the elements. The action occurs by the construction above and is nontrivial since $a^p\ne1$. Its group is therefore @[nonabelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group. We get exactly two @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism types, the @[direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product and this one nonabelian semidirect product.

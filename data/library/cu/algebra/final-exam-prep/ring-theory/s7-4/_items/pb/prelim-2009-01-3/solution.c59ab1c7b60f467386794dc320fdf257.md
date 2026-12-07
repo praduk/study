@@ -12,4 +12,8 @@ For (b), suppose $a^n\in I$. If $n>1$, apply primality to $a\cdot a^{n-1}$. Eith
 
 Suppose $ab\in I$. Enlarge $I$ in two ways, setting $J=I+(a)$ and $K=I+(b)$. The aim is to use (a): if $J\cap K=I$, then $J=I$ or $K=I$, and hence $a\in I$ or $b\in I$.
 
-Clearly $I\subseteq J\cap K$. To prove the reverse inclusion, observe that $JK\subseteq I$. In the @[product of the ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations, any term involving a member of $I$ belongs to $I$ by absorption. The remaining products come from $(a)(b)$ and are in $(ab)\subseteq I$ because $ab\in I$. For $z\in J\cap K$ we may take one copy of $z$ from $J$ and one from $K$, so $z^2\in JK\subseteq I$. Applying (b) with exponent two gives $z\in I$. This establishes the required intersection equality, and (a) now gives the prime ideal condition.
+Both $J$ and $K$ contain $I$, so $I\subseteq J\cap K$. To prove the reverse inclusion, observe that $JK\subseteq I$. In the @[product of the ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations, any term involving a member of $I$ belongs to $I$ by absorption. The remaining products come from $(a)(b)$ and are in $(ab)\subseteq I$ because $ab\in I$.
+
+Even without an identity this product containment holds. A member of $(a)$ is $ma+ra$ with $m\in\Z$, $r\in R$ (integer multiples are repeated addition and subtraction). Multiplying it by $nb+tb\in(b)$ gives $mn(ab)+mt(ab)+nr(ab)+rt(ab)$, all in $I$ by additive closure and absorption.
+
+For $z\in J\cap K$ we may take one copy of $z$ from $J$ and one from $K$, so $z^2\in JK\subseteq I$. Applying (b) with exponent two gives $z\in I$. This establishes the required intersection equality, and (a) now gives the prime ideal condition.

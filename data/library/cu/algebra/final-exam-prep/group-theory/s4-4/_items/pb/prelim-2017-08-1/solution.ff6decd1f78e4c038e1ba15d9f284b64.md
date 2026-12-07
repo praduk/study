@@ -6,7 +6,7 @@ $$
 C_G(N)=\{g\in G:gn=ng\text{ for every }n\in N\}.
 $$
 
-The image is finite because each automorphism of the finite set $N$ is a permutation of that set. By the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, the kernel has @[finite index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index in $G$.
+Writing $|N|=m$, each automorphism of $N$ is a permutation of its $m$ elements. Hence $|\operatorname{Aut}(N)|\le m!$, which bounds the image of the conjugation map as well. By the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, the kernel has @[finite index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index in $G$.
 
 If this kernel were finite as well, $G$ would be a finite union of cosets of a finite subgroup and would itself be finite. Thus $C_G(N)$ is infinite. No @[proper subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup of $G$ is infinite, so $C_G(N)=G$. This says every member of $N$ commutes with every member of $G$, proving $N\subseteq Z(G)$.
 

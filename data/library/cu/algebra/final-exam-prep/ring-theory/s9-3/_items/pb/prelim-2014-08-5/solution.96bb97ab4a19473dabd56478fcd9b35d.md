@@ -14,6 +14,16 @@ $$
 \frac{3t}{1-3t}=\frac{tA'}{A}=\sum_{d\ge1}dI_d\,\frac{t^d}{1-t^d}.
 $$
 
+To see the contribution of one degree $d$, put $F_d=(1-t^d)^{-I_d}$. The chain rule gives
+
+$$
+F_d'=dI_d t^{d-1}(1-t^d)^{-I_d-1},
+\qquad
+t\frac{F_d'}{F_d}=dI_d\frac{t^d}{1-t^d}.
+$$
+
+Thus the factor $d$ comes from differentiating $t^d$, and $I_d$ counts the different irreducibles of that degree.
+
 The last fraction expands as $t^d+t^{2d}+\cdots$. It contributes to $t^m$ exactly when $d\mid m$, so $3^m=\sum_{d\mid m}dI_d$.
 
 ### Subtract the contributions from degrees one, two and three

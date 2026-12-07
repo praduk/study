@@ -8,7 +8,7 @@ $$
 
 All transpositions are @[conjugate]cu:algebra:final-exam-prep:group-theory:s4-3:th:cycle-classes, since relabeling the two swapped letters carries one transposition to any other. Thus $f$ takes one common value on all of them. If that value were $1$, then $f$ would be trivial because @[transpositions generate the symmetric group]cu:algebra:final-exam-prep:group-theory:s3-5:th:transposition-factorization. It follows that $f$ agrees with sign on a @[generating set]cu:algebra:final-exam-prep:group-theory:s2-4:df:generation, hence everywhere.
 
-For an automorphism $\phi$, the map $\sgn\circ\phi$ is nontrivial since $\phi$ is onto and odd permutations exist. The uniqueness just proved gives $\sgn(\phi(g))=\sgn(g)$ for every $g$. Thus $g\in A_6$ exactly when $\phi(g)\in A_6$. Surjectivity now gives $\phi(A_6)=A_6$.
+For an automorphism $\phi$, the map $\sgn\circ\phi$ is nontrivial since $\phi$ is onto and odd permutations exist. The uniqueness just proved gives $\sgn(\phi(g))=\sgn(g)$ for every $g$. Thus $g\in A_6$ exactly when $\phi(g)\in A_6$. This gives $\phi(A_6)\subseteq A_6$. For the reverse inclusion, take $h\in A_6$ and choose $g$ with $\phi(g)=h$ by surjectivity. Since $\phi(g)$ is even, the equivalence says $g\in A_6$, so $h\in\phi(A_6)$.
 
 ### (b) Use both the order and the sign of the image
 

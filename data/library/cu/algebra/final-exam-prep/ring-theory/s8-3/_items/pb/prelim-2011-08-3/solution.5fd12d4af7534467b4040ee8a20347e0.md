@@ -1,6 +1,6 @@
 ### Use the norm to detect units
 
-Write $s=\sqrt{pq}$. Its square is the product of two distinct primes, so $s$ is irrational and each element of $\Z[s]$ has unique coordinates $x+ys$. Conjugation $x+ys\mapsto x-ys$ respects multiplication because both $s$ and $-s$ have square $pq$. The @[quadratic norm]cu:algebra:final-exam-prep:ring-theory:s7-1:th:quadratic-norm is their product,
+Write $s=\sqrt{pq}$. Its square is the product of two distinct primes, so $s$ is irrational and each element of $\Z[s]$ has unique coordinates $x+ys$. For the uniqueness, if $x+ys=x'+y's$ and $y\ne y'$, then $s=(x'-x)/(y-y')$ would be rational. But the prime exponent of $p$ in a rational square is even, whereas it is one in $pq$. Thus $y=y'$ and $x=x'$. Conjugation $x+ys\mapsto x-ys$ respects multiplication because both $s$ and $-s$ have square $pq$. The @[quadratic norm]cu:algebra:final-exam-prep:ring-theory:s7-1:th:quadratic-norm is their product,
 
 $$
 N(x+ys)=x^2-pqy^2.

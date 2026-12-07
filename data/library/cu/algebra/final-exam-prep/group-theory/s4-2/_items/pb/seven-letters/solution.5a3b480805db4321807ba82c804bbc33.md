@@ -8,7 +8,7 @@ Choose $(12),(34),(56)$. These disjoint swaps commute and each squares to the id
 
 ### (c) The eight symmetries of a square
 
-Number the square's vertices cyclically $1,2,3,4$. Take $r=(1234)$ and $s=(13)$, fixing letters $5,6,7$. Here $r$ rotates the square and $s$ reflects it across the diagonal through vertices $2,4$. We have $srs^{-1}=(3214)=r^{-1}$. Using $sr=r^{-1}s$, any word in $r,s$ reduces to $r^i$ or $r^is$ with $0\le i<4$. The four powers of $r$ are distinct. None of them fixes exactly two square vertices, so $s\notin\langle r\rangle$. The four elements $r^is$ therefore form a distinct coset, giving eight elements altogether. These are precisely the rotations and reflections in the @[dihedral normal form]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form for $D_8$.
+Number the square's vertices cyclically $1,2,3,4$. Take $r=(1234)$ and $s=(13)$, fixing letters $5,6,7$. Here $r$ rotates the square and $s$ reflects it across the diagonal through vertices $2,4$. We have $srs^{-1}=(3214)=r^{-1}$. Using $sr=r^{-1}s$, any word in $r,s$ reduces to $r^i$ or $r^is$ with $0\le i<4$. The four powers of $r$ are distinct. None of them fixes exactly two square vertices, so $s\notin\langle r\rangle$. The four elements $r^is$ are distinct by right cancellation of $s$. If $r^is=r^j$ for any $i,j$, then $s=r^{j-i}$, which we just ruled out. Thus they form a second coset disjoint from the rotations, giving eight elements altogether. These are precisely the rotations and reflections in the @[dihedral normal form]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form for $D_8$.
 
 ### Why the other two groups cannot embed
 

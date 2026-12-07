@@ -10,6 +10,6 @@ $$
 f'=(x-\alpha)^{m-1}\bigl(mh+(x-\alpha)h'\bigr).
 $$
 
-At $\alpha$, the factor in parentheses has value $m h(\alpha)$. This is nonzero: $m$ is a positive integer and the @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field has @[characteristic zero]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic. Hence exactly $m-1$ powers of $x-\alpha$ divide $f'$. This includes the case $m=1$, when $f'(\alpha)\ne0$.
+The two terms from the product rule are $m(x-\alpha)^{m-1}h$ and $(x-\alpha)^m h'$. Both contain the displayed factor $(x-\alpha)^{m-1}$. At $\alpha$, the factor in parentheses has value $m h(\alpha)$. This is nonzero: $m$ is a positive integer and the @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field has @[characteristic zero]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic. Hence exactly $m-1$ powers of $x-\alpha$ divide $f'$. This includes the case $m=1$, when $f'(\alpha)\ne0$.
 
 The exponent of $x-\alpha$ in a @[gcd]cu:algebra:final-exam-prep:ring-theory:s8-3:th:ufd-gcd is the smaller of its two exponents, since this is the largest power dividing both polynomials. Thus $g$ contains exactly $m-1$ copies, and $F=f/g$ contains exactly $m-(m-1)=1$ copy. Every zero of $f$ therefore survives in $F$ as a simple zero. Conversely, $f=gF$, so any zero of $F$ is already a zero of $f$. This proves both assertions.

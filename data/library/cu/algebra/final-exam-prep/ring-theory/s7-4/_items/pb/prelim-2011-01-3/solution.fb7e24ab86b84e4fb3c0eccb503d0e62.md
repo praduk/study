@@ -18,7 +18,7 @@ Neither larger ideal is the whole @[ring]cu:algebra:final-exam-prep:ring-theory:
 
 ### Combine the prime ideals from the two lists
 
-Since $J$ and $K$ are good, there are primes $P_i$ above $J$ and $Q_j$ above $K$ with $\prod_iP_i\subseteq J$ and $\prod_jQ_j\subseteq K$. Every prime on either list contains $I$. Moreover,
+Since $J$ and $K$ are good, there are primes $P_i$ above $J$ and $Q_j$ above $K$ with $\prod_iP_i\subseteq J$ and $\prod_jQ_j\subseteq K$. For any elements $u$ and $v$ of the first and second product ideals respectively, $u\in J$ and $v\in K$, hence $uv\in JK$. The same holds for finite sums of these products. Every prime on either list contains $I$. Moreover,
 
 $$
 \left(\prod_i P_i\right)\left(\prod_j Q_j\right)\subseteq JK\subseteq I.

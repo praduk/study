@@ -26,7 +26,7 @@ $$
 
 ### (d) Count the lifts to modulus $p^n$
 
-Each @[fiber]cu:algebra:final-exam-prep:group-theory:s3-1:df:group-kernel-image of the surjective reduction map is a @[coset of its kernel]cu:algebra:final-exam-prep:group-theory:s3-1:th:fiber-theorem. It has $p^{m^2}$ elements by (b), since a matrix $B$ has $m^2$ entries with $p$ choices each. Starting from modulus $p$, there are $n-1$ successive lifts before reaching modulus $p^n$. Consequently
+Each @[fiber]cu:algebra:final-exam-prep:group-theory:s3-1:df:group-kernel-image of the surjective reduction map is a @[coset of its kernel]cu:algebra:final-exam-prep:group-theory:s3-1:th:fiber-theorem. It has $p^{m^2}$ elements by (b), since a matrix $B$ has $m^2$ entries with $p$ choices each. Starting from modulus $p$, there are $n-1$ successive lifts before reaching modulus $p^n$. Writing $a_j=|\GL_m(\Z/p^j\Z)|$, we have $a_{j+1}=p^{m^2}a_j$ at each stage. Iterating gives $a_n=(p^{m^2})^{n-1}a_1$. Substituting the value of $a_1$ from (c) yields
 
 $$
 \boxed{|\GL_m(\Z/p^n\Z)|=p^{m^2(n-1)}\prod_{j=0}^{m-1}(p^m-p^j).}

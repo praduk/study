@@ -12,7 +12,7 @@ Every $c\in C$ commutes with all of $A$ because $A$ is cyclic, and likewise with
 
 ### Why the remaining factor is abelian
 
-By @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s3-2:th:sylow-existence, $G$ has a subgroup $P$ of order four. If $P$ contains an element of order four, it is cyclic. Otherwise all its nonidentity elements have @[order two]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order by Lagrange. Then for $u,v\in P$,
+By @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s3-2:th:sylow-existence, $G$ has a subgroup $P$ of order four. If $P$ contains an element of order four, it is cyclic. Otherwise all its nonidentity elements have @[order two]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order by Lagrange. Every member of $P$ is therefore equal to its own inverse, including the product $uv$. Thus for $u,v\in P$,
 
 $$
 uv=(uv)^{-1}=v^{-1}u^{-1}=vu.

@@ -8,6 +8,6 @@ $$
 
 ### Determine which idempotents an automorphism can exchange
 
-If $u^2=u$, then $\phi(u)^2=\phi(u^2)=\phi(u)$. The inverse map has the same property, so a @[ring automorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-automorphism permutes this four-element list. It fixes zero because it preserves addition. It also fixes $1_R=(1,1)$: for any $r=\phi(s)$, we have $\phi(1_R)r=\phi(s)=r$ and likewise $r\phi(1_R)=r$. @[Surjectivity]cu:algebra:final-exam-prep:df:surjective-map lets $r$ range over all of $R$, so $\phi(1_R)$ is its @[multiplicative identity]cu:algebra:final-exam-prep:ring-theory:s7-1:df:multiplicative-identity.
+If $u^2=u$, then $\phi(u)^2=\phi(u^2)=\phi(u)$. The inverse map has the same property, so a @[ring automorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-automorphism permutes this four-element list. It fixes zero because it preserves addition. In detail, $\phi(0)=\phi(0+0)=\phi(0)+\phi(0)$, and subtracting $\phi(0)$ gives $\phi(0)=0$. It also fixes $1_R=(1,1)$: for any $r=\phi(s)$, we have $\phi(1_R)r=\phi(s)=r$ and likewise $r\phi(1_R)=r$. @[Surjectivity]cu:algebra:final-exam-prep:df:surjective-map lets $r$ range over all of $R$, so $\phi(1_R)$ is its @[multiplicative identity]cu:algebra:final-exam-prep:ring-theory:s7-1:df:multiplicative-identity.
 
 Only $e$ and $f$ remain. @[Injectivity]cu:algebra:final-exam-prep:df:injective-map forces their images to be distinct, so either both are fixed or they are interchanged.

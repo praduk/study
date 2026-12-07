@@ -6,7 +6,7 @@ $$
 (a)\supseteq(a^2)\supseteq(a^3)\supseteq\cdots.
 $$
 
-If every inclusion were strict, this chain would violate the @[descending chain condition]cu:algebra:final-exam-prep:ring-theory:s7-4:df:descending-chain-condition. Choose $n\ge1$ with $(a^n)=(a^{n+1})$. Now $a^n\in(a^{n+1})$, so there is an $r\in R$ with $a^n=ra^{n+1}$. The element $a^n$ is nonzero because $a$ is nonzero and $R$ is a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings. We may therefore @[cancel]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite $a^n$ to get $1=ra$. This constructs an inverse for every nonzero $a$, proving that $R$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field.
+If every inclusion were strict, this chain would violate the @[descending chain condition]cu:algebra:final-exam-prep:ring-theory:s7-4:df:descending-chain-condition. Choose $n\ge1$ with $(a^n)=(a^{n+1})$. Now $a^n\in(a^{n+1})$, so there is an $r\in R$ with $a^n=ra^{n+1}$. The element $a^n$ is nonzero because $a$ is nonzero and $R$ is a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings. We may therefore @[cancel]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite $a^n$ to get $1=ra$. Explicitly, $a^n(1-ra)=0$, so the other factor must vanish in the domain. This constructs an inverse for every nonzero $a$, proving that $R$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field.
 
 ### (b) Pass the chain condition to a prime quotient
 

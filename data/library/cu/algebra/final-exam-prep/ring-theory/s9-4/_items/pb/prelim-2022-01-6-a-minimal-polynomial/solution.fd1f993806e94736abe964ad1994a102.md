@@ -3,7 +3,7 @@
 Set $\alpha=\sqrt{2+\sqrt2}$. Squaring once gives $\alpha^2=2+\sqrt2$. Isolate the remaining radical before squaring again. This gives
 
 $$
-(\alpha^2-2)^2=2
+\alpha^4-4\alpha^2+4=(\alpha^2-2)^2=2
 \quad\Longrightarrow\quad
 \alpha^4-4\alpha^2+2=0.
 $$

@@ -10,4 +10,4 @@ $$
 0=\deg(a)=\deg(f)+\deg(g).
 $$
 
-Both degrees are nonnegative, so $f$ is a nonzero constant, say $c\in R$. Now $x\in I$ as well, so $x=ch(x)$. Comparing the coefficients of $x$ gives $1=c h_1$, where $h_1$ is the coefficient of $x$ in $h$. Thus $c$ is a unit. Its ideal would contain $1$, contradicting properness. We have exhibited an ideal of $R[x]$ that is not principal, which rules out a @[PID]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh.
+Both degrees are nonnegative, so $f$ is a nonzero constant, say $c\in R$. Now $x\in I$ as well, so $x=ch(x)$. Writing $h=h_0+h_1x+\cdots$, the coefficient of $x$ on the right is $ch_1$ because $c$ is constant. Comparing the coefficients of $x$ gives $1=c h_1$, where $h_1$ is the coefficient of $x$ in $h$. Thus $c$ is a unit. Its ideal would contain $1$, contradicting properness. We have exhibited an ideal of $R[x]$ that is not principal, which rules out a @[PID]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh.

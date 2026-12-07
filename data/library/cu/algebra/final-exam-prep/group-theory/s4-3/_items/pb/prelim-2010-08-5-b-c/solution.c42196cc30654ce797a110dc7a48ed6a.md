@@ -18,4 +18,4 @@ $$
 A=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
 $$
 
-Its @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace is $-2\ne0$, so it belongs to the @[general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups. Squaring its entries gives the all-ones matrix. That matrix has identical columns and determinant zero, hence lies outside $\GL_2(\R)$. The proposed operation fails to land in its target, so **(c) is false**.
+Its @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace is $-2\ne0$, so it belongs to the @[general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups. Squaring its entries gives the all-ones matrix. That matrix has determinant $1\cdot1-1\cdot1=0$, hence lies outside $\GL_2(\R)$. The proposed operation fails to land in its target, so **(c) is false**.

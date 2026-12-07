@@ -11,8 +11,16 @@ Write $A=\Aut(H)$. There are $2^n$ vertices, and each vertex belongs to $n$ edge
 By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits for the two @[transitive actions]cu:algebra:final-exam-prep:group-theory:s1-7:df:transitive-action,
 
 $$
-|P|=\frac{|A|}{2^n},\qquad |Q|=\frac{|A|}{n2^{n-1}},\qquad
-\frac{|P|}{|Q|}=\frac n2.
+|P|=\frac{|A|}{2^n},\qquad |Q|=\frac{|A|}{n2^{n-1}}.
+$$
+
+Divide the first expression by the second. The factor $|A|$ cancels, even though we did not compute it:
+
+$$
+\frac{|P|}{|Q|}
+=\frac{|A|}{2^n}\cdot\frac{n2^{n-1}}{|A|}
+=\frac{n2^{n-1}}{2^n}
+=\frac n2.
 $$
 
 Thus **$Q$ is larger for $n=1$, they have equal order for $n=2$, and $P$ is larger for $n>2$**. Choosing an edge presupposes $n\ge1$.

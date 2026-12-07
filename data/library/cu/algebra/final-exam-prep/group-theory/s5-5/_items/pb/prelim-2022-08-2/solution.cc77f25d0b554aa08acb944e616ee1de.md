@@ -16,4 +16,4 @@ $$
 q^2=\pi(g)^2\,\pi(t)^{2\epsilon}=1.
 $$
 
-Thus the @[order of q]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order is one if $q$ is the identity and two otherwise. In either case it divides two.
+Thus the @[order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order of $q$ is one if $q$ is the identity and two otherwise. In either case it divides two.

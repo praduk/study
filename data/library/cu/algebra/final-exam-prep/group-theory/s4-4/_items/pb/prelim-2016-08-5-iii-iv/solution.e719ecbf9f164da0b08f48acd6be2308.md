@@ -27,4 +27,10 @@ $$
 
 In the product each denominator cancels the next numerator, and the last equality uses $\sigma^m=\id$. Since every element of $S$ has the form $d(\alpha)$, this proves $S\subseteq\ker N$.
 
-By the supplied surjectivity, the image of $N$ has $q-1$ elements. The same kernel count gives $|\ker N|=(q^m-1)/(q-1)=|S|$. A finite set cannot properly contain a subset of the same size, so $\boxed{S=\ker N}$. This includes $m=1$, when the common size is one.
+By the supplied surjectivity, the image of $N$ has $q-1$ elements. Writing the kernel count for $N$ gives $|H|=|\ker N|\,|\operatorname{im}N|$, hence
+
+$$
+q^m-1=|\ker N|(q-1),\qquad |\ker N|=\frac{q^m-1}{q-1}=|S|.
+$$
+
+A finite set cannot properly contain a subset of the same size, so $\boxed{S=\ker N}$. This includes $m=1$, when the common size is one.

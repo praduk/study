@@ -18,4 +18,4 @@ $$
 m=[G:HC][HC:C]=[G:HC]\,|\operatorname{Cl}_H(a)|.
 $$
 
-Applied instead to $H\le HC\le G$, it gives $p=[G:HC][HC:H]$, so $[G:HC]$ is $1$ or $p$. The $H$-class consequently has size $m$ or $m/p$, respectively, for finite $m$. For an infinite class the product identity still makes sense as cardinal multiplication. Its finite factor $[G:HC]$ is positive, so the $H$-class has the same infinite @[cardinality]cu:algebra:final-exam-prep:df:set-notation as the $G$-class.
+Applied instead to $H\le HC\le G$, it gives $p=[G:HC][HC:H]$, so $[G:HC]$ is $1$ or $p$. For finite $m$, divide the first equality by $[G:HC]$. If $HC=G$, that denominator is $1$ and the $H$-class has size $m$. If $[G:HC]=p$, its size is $m/p$ (and $p$ necessarily divides $m$). For an infinite class the product identity still makes sense as cardinal multiplication. Its finite factor $[G:HC]$ is positive, so the $H$-class has the same infinite @[cardinality]cu:algebra:final-exam-prep:df:set-notation as the $G$-class.

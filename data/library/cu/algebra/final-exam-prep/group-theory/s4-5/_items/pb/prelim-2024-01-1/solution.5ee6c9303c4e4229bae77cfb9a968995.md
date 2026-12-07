@@ -20,4 +20,12 @@ $$
 
 since $g^{-1}ug\in U$. Thus $g$ preserves $L$ and its first column must be $(a,0)$ with $a\ne0$.
 
-Conversely every invertible matrix of this form normalizes $U$. Indeed, writing $g=\left(\begin{smallmatrix}a&b\\0&d\end{smallmatrix}\right)$ with $a,d\ne0$, multiplication gives $gu_t=u_{at/d}g$. As $t$ varies, $at/d$ runs through all of $\F_5$. Thus the normalizer consists of exactly these matrices. The entries $a,b,d$ have $4,5,4$ choices, so its order is $80$. The @[normalizer-index formula]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow now gives $n_5=[G:N_G(U)]=480/80=6$.
+Conversely every invertible matrix of this form normalizes $U$. Indeed, writing $g=\left(\begin{smallmatrix}a&b\\0&d\end{smallmatrix}\right)$ with $a,d\ne0$, the two products have the forms
+
+$$
+g u_t=\begin{pmatrix}a&at+b\\0&d\end{pmatrix},
+\qquad
+u_x g=\begin{pmatrix}a&b+xd\\0&d\end{pmatrix}.
+$$
+
+To make the upper-right entries equal, solve $at+b=b+xd$ for $x$. Since $d\ne0$, the unique solution is $x=at/d$. Thus $gu_tg^{-1}=u_{at/d}$. As $t$ varies, $at/d$ runs through all of $\F_5$. Thus the normalizer consists of exactly these matrices. The entries $a,b,d$ have $4,5,4$ choices, so its order is $80$. The @[normalizer-index formula]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow now gives $n_5=[G:N_G(U)]=480/80=6$.

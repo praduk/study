@@ -12,4 +12,4 @@ $$
 |X|=|X^G|+\sum_i |\Orb_G(x_i)|.
 $$
 
-Every summand on the right after $|X^G|$ is divisible by $p$. Subtracting $|X^G|$ therefore proves $|X^G|\equiv |X|\pmod p$. For infinite $X$, the @[cardinality]cu:algebra:final-exam-prep:df:set-notation in the question need not be an integer, so the stated integer congruence requires the finiteness assumption.
+Here the index $i$ runs over the nonsingleton orbits, once per orbit. Every summand after $|X^G|$ is divisible by $p$. Subtracting $|X^G|$ therefore proves $|X^G|\equiv |X|\pmod p$. For infinite $X$, the @[cardinality]cu:algebra:final-exam-prep:df:set-notation in the question need not be an integer, so the stated integer congruence requires the finiteness assumption.

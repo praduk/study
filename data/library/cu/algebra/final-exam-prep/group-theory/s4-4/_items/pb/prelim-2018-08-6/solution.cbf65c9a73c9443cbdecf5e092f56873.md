@@ -2,7 +2,7 @@
 
 Any matrix with @[eigenvalue]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue zero has a nonzero vector in its kernel and hence fails to be invertible. The available eigenvalues are therefore the four elements $1,2,3,4$ of $\F_5^\times$.
 
-If $\lambda\ne\mu$ are the two eigenvalues, choose a nonzero eigenvector for each. They are independent because a nonzero multiple of a $\lambda$-eigenvector still has eigenvalue $\lambda$ and cannot have eigenvalue $\mu$. In this basis the matrix is $\operatorname{diag}(\lambda,\mu)$. Swapping the basis vectors exchanges $\lambda$ and $\mu$, so only their unordered pair matters. Different unordered pairs have different @[characteristic polynomials]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial, which @[similarity preserves]cu:algebra:final-exam-prep:group-theory:s1-4:th:characteristic-similarity. Thus there are $\binom42=6$ classes here.
+If $\lambda\ne\mu$ are the two eigenvalues, choose a nonzero eigenvector for each. They are independent because a nonzero multiple of a $\lambda$-eigenvector still has eigenvalue $\lambda$ and cannot have eigenvalue $\mu$. In this basis the matrix is $\operatorname{diag}(\lambda,\mu)$. Swapping the basis vectors exchanges $\lambda$ and $\mu$, so only their unordered pair matters. Different unordered pairs have different @[characteristic polynomials]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial, which @[similarity preserves]cu:algebra:final-exam-prep:group-theory:s1-4:th:characteristic-similarity. There are four choices of first eigenvalue and three of a different second eigenvalue. Each unordered pair is counted in both orders, so there are $4\cdot3/2=6$ classes here.
 
 ### A repeated eigenvalue
 

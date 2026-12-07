@@ -13,3 +13,5 @@ a(a^{n_r-1}-1)=0.
 $$
 
 The first factor is nonzero. Since $D$ has no @[zero divisors]cu:algebra:final-exam-prep:ring-theory:s7-1:df:zero-divisor, the second factor must vanish. Thus $a^{n_r-1}=1$. Now $a^{n_r-2}$ is an inverse of $a$ because its product with $a$ is $1$. This also handles $n_r=2$, when the proposed inverse is $a^0=1$. Every nonzero class has an inverse, so $D$ is a field. The quotient criterion gives the desired maximality of $P$.
+
+Indeed, a strictly larger ideal $J\supsetneq P$ has a nonzero class in $J/P$. Multiplying that class by its inverse puts $1+P$ in $J/P$. Thus $1\in J$ and $J=R$, as maximality requires.

@@ -8,4 +8,6 @@ For each nonzero $a\in I$, count the @[irreducible factors]cu:algebra:final-exam
 
 Let $b\in I$. The hypothesis gives $(a,b)=(d)$. We have $d\in I$ because every linear combination of $a$ and $b$ belongs to $I$. Also $d\ne0$, since its ideal contains $a\ne0$. The inclusion $a\in(d)$ means $a=dc$ for some nonzero $c$.
 
+The reason to use the ideal $(a,b)$ here is that its generator $d$ is simultaneously a divisor of $a$ and a linear combination of $a$ and $b$. The first fact controls its factor count. The second keeps it in $I$ where minimality applies.
+
 If $c$ were a nonunit, its factorization would include at least one irreducible. Combining factorizations of $d$ and $c$ would give $a$ strictly more factors than $d$. But $d$ is a nonzero element of $I$, contradicting the minimal choice of $a$. Therefore $c$ is a unit, so $a$ and $d$ generate the same @[principal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal. In particular $b\in(a,b)=(d)=(a)$. Since $b$ was arbitrary, $I\subseteq(a)$, while $a\in I$ gives $(a)\subseteq I$. This proves $I=(a)$.

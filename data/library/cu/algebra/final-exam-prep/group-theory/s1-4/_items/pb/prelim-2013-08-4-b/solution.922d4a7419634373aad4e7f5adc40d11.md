@@ -6,7 +6,14 @@ $$
 v_+=\frac{v+Mv}{2},\qquad v_-=\frac{v-Mv}{2}.
 $$
 
-Then $v=v_++v_-$. Substitution of $M^2v=v$ gives $Mv_+=v_+$ and $Mv_-=-v_-$. Thus every vector is a sum of vectors in the two @[eigenspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace $E_1$ and $E_{-1}$.
+Then $v=v_++v_-$. Indeed, applying $M$ to the two expressions gives
+
+$$
+Mv_+=\frac{Mv+v}{2}=v_+,\qquad
+Mv_-=\frac{Mv-v}{2}=-v_-.
+$$
+
+Thus every vector is a sum of vectors in the two @[eigenspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace $E_1$ and $E_{-1}$.
 
 A vector $w$ lying in both satisfies $w=Mw=-w$, so $2w=0$ and $w=0$. The two spaces therefore form a @[direct sum]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-intersection. Taking a basis of each and joining them gives a @[basis of the whole space]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-basis. In this basis $M$ is diagonal, with each @[diagonal entry]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes equal to $1$ or $-1$.
 

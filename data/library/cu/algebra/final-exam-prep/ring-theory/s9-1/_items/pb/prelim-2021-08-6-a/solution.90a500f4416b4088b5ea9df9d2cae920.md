@@ -12,11 +12,15 @@ Adding the three $s_i$ lists every pair product once, so $s_1+s_2+s_3=e_2$. For 
 
 In $s_1s_2s_3$ we choose one pair from each of three parentheses. Four choices use all three pairs containing one fixed index, giving $e_4r_i^2$ for $i=1,2,3,4$. The other four use the three pairs among a triple of indices, giving the square of that triple product. To add the latter terms, square $e_3$. Each cross product of two different triples is $e_4$ times the pair they share. The cross terms in the square therefore sum to $2e_4e_2$.
 
+For instance the two triples $r_1r_2r_3$ and $r_1r_2r_4$ contribute $(r_1r_2)e_4$ twice in the square. Each of the six shared pairs contributes twice in exactly this way. Subtracting those cross terms from $e_3^2$ leaves the four squared triple products.
+
 Using also $\sum_i r_i^2=e_1^2-2e_2$, we get
 
 $$
 s_1s_2s_3=e_4(e_1^2-2e_2)+(e_3^2-2e_4e_2).
 $$
+
+Combining the two occurrences of $-2e_2e_4$ gives $s_1s_2s_3=e_1^2e_4+e_3^2-4e_2e_4$. The constant term of $g$ is its negative, so it is $-(-A)^2D-(-C)^2+4BD$. The coefficient of $x$ is $(-A)(-C)-4D$.
 
 Substituting the values of the $e_i$ now gives
 

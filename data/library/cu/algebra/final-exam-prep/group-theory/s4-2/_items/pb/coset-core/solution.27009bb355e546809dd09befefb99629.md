@@ -8,7 +8,7 @@ $$
 gxH=xH\iff x^{-1}gx\in H\iff g\in xHx^{-1}.
 $$
 
-Requiring this for all $x$ gives $N=\ker\rho=\bigcap_{x\in G}xHx^{-1}$. Taking $x=1$ shows $N\subseteq H$. As a kernel it is normal, and the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso identifies $G/N$ with the subgroup $\rho(G)$ of $\Sym(X)$.
+Requiring this for all $x$ gives $N=\ker\rho=\bigcap_{x\in G}xHx^{-1}$. The intersection appears because a kernel element must fix every coset simultaneously. Taking $x=1$ shows $N\subseteq H$. As a kernel it is normal, and the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso identifies $G/N$ with the subgroup $\rho(G)$ of $\Sym(X)$.
 
 ### (b) Why the action on five cosets is faithful
 
