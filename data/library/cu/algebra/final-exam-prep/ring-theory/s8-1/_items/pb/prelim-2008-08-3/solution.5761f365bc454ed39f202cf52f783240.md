@@ -1,9 +1,13 @@
-**Strategy.** Factor out the full power of the chosen prime in each numerator; the residual fraction is a unit.
+### (a) Check the ring and domain properties
 
-**(a)** Denominators prime to $p$ include $1$ and are closed under products. The sums, negatives and products of the allowed fractions therefore remain in $A$, and $0,1$ belong. A subring of $\Q$ has no zero divisors. See @[the domain axioms]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings and @cu:algebra:final-exam-prep:ring-theory:s7-5:df:fraction-def.
+The fractions $0/1$ and $1/1$ belong to $A$. If $a/b,c/d\in A$, their difference is $(ad-bc)/(bd)$ and their product is $ac/(bd)$. The prime $p$ divides neither $b$ nor $d$, so it does not divide $bd$. Both results are allowed fractions. Closure under differences and products, together with $1\in A$, proves $A$ is a @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring of $\Q$. Two nonzero elements in it have nonzero product in $\Q$ and hence in $A$, proving the domain assertion.
 
-**(b)** For $\alpha=a/b\ne0$, remove the largest power of $p$ dividing $a$ to write $a=p^ea'$ with $p\nmid a'$. Then $u=a'/b$ is invertible because $b/a'\in A$. Conversely every unit has numerator prime to $p$: if $(a/b)(c/d)=1$ then $ac=bd$ and $p\nmid bd$. Thus the exponent in $up^e$ is forced by cross-multiplying two such expressions and counting factors of $p$; then cancellation forces $u$. See @[the unit definition]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit.
+### (b) Separate the power of $p$ from an invertible factor
 
-**(c)** Define $\nu(0)=0$ and $\nu(up^e)=e$ on nonzero inputs. For a dividend $up^e$ and divisor $vp^f$, if $e\ge f$ the quotient is $(u/v)p^{e-f}\in A$ with zero remainder. If $e<f$, use quotient zero and remainder $up^e$, whose value is smaller. A zero dividend also has zero remainder. This is the division condition of @cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.
+A fraction $a/b$ is a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit if $p\nmid a$, since $b/a\in A$. Conversely an inverse $c/d$ would give $ac=bd$, whose right side is prime to $p$, so $p\nmid a$. For $a\ne0$ write $a=p^e a'$ by taking out all powers of $p$ from the numerator. Then $e\ge0$, $p\nmid a'$, and $a/b=p^eu$ for the unit $u=a'/b$.
 
-**Definitions and results used** · @[Divisibility]cu:algebra:final-exam-prep:ring-theory:s8-1:df:divisibility
+For uniqueness suppose $p^eu=p^fv$ for units $u,v$. If $e<f$, cancellation gives $u=p^{f-e}v$. Writing $v$ as a fraction with numerator and denominator prime to $p$ shows the right side has numerator divisible by $p$ and denominator prime to $p$. It cannot be a unit. The case $f<e$ fails for the same reason with $u,v$ exchanged. Hence $e=f$ and cancelling $p^e$ gives $u=v$.
+
+### (c) Verify Euclidean division
+
+Set $N(0)=0$ and $N(p^eu)=e$ for nonzero elements, which is well-defined by uniqueness. For a zero dividend and any nonzero divisor use quotient and remainder zero. Otherwise let the dividend be $p^e u$ and the divisor $p^f v$. When $e\ge f$, choose the quotient $p^{e-f}uv^{-1}\in A$ and remainder zero. When $e<f$, choose quotient zero, so the remainder is the dividend and its value $e$ is strictly smaller than $f$. This proves the required @[Euclidean division property]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data in all cases.

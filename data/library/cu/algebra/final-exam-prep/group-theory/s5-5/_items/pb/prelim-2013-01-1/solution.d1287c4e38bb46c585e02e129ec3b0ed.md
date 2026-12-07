@@ -1,5 +1,17 @@
-**Strategy.** Write a conjugating element in the two factors. The abelian normal factor acts trivially on its own elements, leaving an orbit under the complement.
+### The complement already gives every conjugate of $a$
 
-1. **Simplify a conjugate.** Every $g$ can be written $bh$, $b\in A,h\in H$ by @[the internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split. Then $gag^{-1}=b(hah^{-1})b^{-1}=hah^{-1}$, since $hah^{-1}\in A$ by normality and $A$ is abelian. Hence the full conjugacy class equals the orbit under just $H$.
+Fix $a\in A$. The @[semidirect product decomposition]cu:algebra:final-exam-prep:group-theory:s5-5:th:split means every $g\in G$ has the form $g=bh$ with $b\in A$ and $h\in H$. Its conjugate of $a$ is
 
-2. **Compute the complement stabilizer.** Its stabilizer is exactly $C_H(a)$ by @[centralizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal and @[normalizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer. The orbit size formula (@[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits) gives the stated index.
+$$
+gag^{-1}=b(hah^{-1})b^{-1}.
+$$
+
+Since $A$ is normal, $hah^{-1}$ lies in $A$. Since $A$ is abelian, $b$ commutes with this element, so the right side reduces to $hah^{-1}$. Thus every $G$-conjugate is an $H$-conjugate. Conversely $H\le G$, so every $H$-conjugate occurs in the full class. Hence the @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy is exactly the orbit of $a$ under conjugation by $H$.
+
+### Count which elements of $H$ give the same conjugate
+
+The equation $h_1 a h_1^{-1}=h_2 a h_2^{-1}$ holds exactly when $h_2^{-1}h_1$ commutes with $a$. This says $h_2^{-1}h_1$ lies in the @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $C_H(a)$, or equivalently $h_1C_H(a)=h_2C_H(a)$. Thus the elements of the conjugacy class correspond one-to-one to the left cosets of $C_H(a)$ in $H$. By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits,
+
+$$
+|\operatorname{Cl}_G(a)|=[H:C_H(a)]=\frac{|H|}{|C_H(a)|}.
+$$

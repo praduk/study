@@ -1,17 +1,27 @@
-**Strategy.** Use unique monic factorization to count by degree and subtract contributions indexed by the proper divisors of six.
+### Count monic polynomials by their irreducible factors
 
-Count monic polynomials by unique factorization (@[unique factorization in polynomial rings]cu:algebra:final-exam-prep:ring-theory:s9-3:th:polynomial-ufd) using @cu:algebra:final-exam-prep:ring-theory:s9-3:rk:monic-count. Let $I_d$ count monic irreducibles of degree $d$. In the formal series ring $\Q[[t]]$ (@cu:algebra:final-exam-prep:ring-theory:s7-2:df:series-definitions), choosing the multiplicity of each irreducible gives
+Write $I_d$ for the number of monic irreducibles of degree $d$ in $\F_3[x]$. There are $3^m$ monic polynomials of degree $m$, because each of the $m$ coefficients below the leading one has three choices. We can count the same objects using @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean. An individual monic irreducible of degree $d$ can occur zero, one, two, or more times. Record these choices by $1+t^d+t^{2d}+\cdots$. Multiplying these series adds the degrees of the chosen factors. Hence the coefficient of $t^m$ counts every monic polynomial of degree $m$ exactly once.
 
-$$
-\frac1{1-3t}=\sum_{n\ge0}3^nt^n=\prod_{d\ge1}(1-t^d)^{-I_d}.
-$$
-
-Only factors with $d\le n$ affect degree $n$. Differentiate formally, multiply by $t$, and divide by the series itself (its constant term is $1$). The product rule applied up to each finite degree gives
+This gives the @[monic factorization identity]cu:algebra:final-exam-prep:ring-theory:s9-3:rk:monic-count
 
 $$
-\frac{3t}{1-3t}=\sum_{d\ge1}\frac{dI_dt^d}{1-t^d}.
+A(t)=\frac{1}{1-3t}=\prod_{d\ge1}(1-t^d)^{-I_d}.
 $$
 
-Thus $3^n=\sum_{d\mid n}dI_d$. For $n=1,2,3$ we obtain $I_1=3$, $2I_2=9-3=6$, and $3I_3=27-3=24$. Hence $6I_6=729-3-6-24=696$ and **$I_6=116$**. The proof uses only polynomial factorization and coefficient counting.
+The calculation is in @[formal power series]cu:algebra:final-exam-prep:ring-theory:s7-2:df:series-definitions over $\Q$, so the coefficients are ordinary counts. To compute through degree $m$ we need only the factors with $d\le m$. Differentiate the product and divide by $A$. In each product-rule term the undifferentiated factors cancel. Multiplying by $t$ gives
 
-**Definitions and results used** · @[Polynomial rings over a field are Euclidean]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean
+$$
+\frac{3t}{1-3t}=\frac{tA'}{A}=\sum_{d\ge1}dI_d\,\frac{t^d}{1-t^d}.
+$$
+
+The last fraction expands as $t^d+t^{2d}+\cdots$. It contributes to $t^m$ exactly when $d\mid m$, so $3^m=\sum_{d\mid m}dI_d$.
+
+### Subtract the contributions from degrees one, two and three
+
+For $m=1$, the relation gives $I_1=3$. For $m=2$ and $3$, it gives $2I_2=9-3=6$ and $3I_3=27-3=24$. The divisors of six are $1,2,3,6$, so
+
+$$
+6I_6=3^6-I_1-2I_2-3I_3=729-3-6-24=696.
+$$
+
+Dividing by six gives $\boxed{I_6=116}$.

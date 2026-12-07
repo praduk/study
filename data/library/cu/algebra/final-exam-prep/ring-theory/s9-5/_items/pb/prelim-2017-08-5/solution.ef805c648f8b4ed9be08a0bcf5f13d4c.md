@@ -1,7 +1,23 @@
-**Strategy.** Factor all three moduli over the ground field and compare the resulting quotient rings.
+### (a) Factor the three moduli over $\F_3$
 
-**(a)** In $\F_3$ the squares are $0,1$. Neither $x^2+1$ nor $(x+1)^2+1=x^2+2x+2$ has a root. They are irreducible quadratics by @[the degree-two-or-three root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small and give fields by @[the polynomial quotient theorem]cu:algebra:final-exam-prep:ring-theory:s9-5:th:poly-quotient. Each has nine elements, the unique remainders $a+bx$ by @[polynomial division over a field]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division. The middle polynomial is $(x-1)(x+1)$, so evaluation at $1,-1$ gives the ring $\F_3\times\F_3$ by @cu:algebra:final-exam-prep:ring-theory:s7-6:th:crt.
+Squaring $0,1,-1$ gives $0,1,1$. Thus no square equals $-1=2$. The first polynomial $x^2+1$ cannot vanish, and neither can the third, since $x^2+2x+2=(x+1)^2+1$. By the @[quadratic root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small both are irreducible. Their @[quotient rings are fields]cu:algebra:final-exam-prep:ring-theory:s9-5:th:poly-quotient, each of size nine: the @[unique remainders]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-normal-form are $a+bx$ with three choices for each coefficient. Each is a product consisting of just one field.
 
-**(b)** Write $u$ for the class of $x$ in the first field, $v$ for that in the third. Substitution $u\mapsto v+1$ defines a homomorphism fixing $\F_3$, since $(v+1)^2+1=0$. Its inverse is $v\mapsto u-1$. The middle ring has nonzero zero divisors $(1,0)$ and $(0,1)$ and cannot be isomorphic to a field (@[the domain axioms]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings).
+The middle polynomial is $x^2+2=x^2-1=(x-1)(x+1)$. The two factors are comaximal since their difference is the nonzero constant $2$, a unit in $\F_3$. The @[Chinese remainder theorem]cu:algebra:final-exam-prep:ring-theory:s7-6:th:crt identifies the quotient with $\F_3\times\F_3$ by
 
-**Definitions and results used** · @[Decomposition of a polynomial quotient]cu:algebra:final-exam-prep:ring-theory:s9-5:th:polynomial-primary-factors
+$$
+[h]\longmapsto \bigl(h(1),h(-1)\bigr).
+$$
+
+Indeed, the two coordinates record the remainders modulo the two linear factors.
+
+### (b) Write down the isomorphism between the first and third rings
+
+Let $u$ be the class of $x$ in the first ring and $v$ its class in the third. In the third ring, $(v+1)^2+1=v^2+2v+2=0$. Thus $v+1$ satisfies the relation defining $u$. Evaluation defines a homomorphism from the first ring to the third, explicitly
+
+$$
+a+bu\longmapsto a+b(v+1).
+$$
+
+It is well defined because every multiple of $x^2+1$ vanishes at $v+1$. Its inverse sends $v$ to $u-1$: substituting $u-1$ into $(x+1)^2+1$ gives $u^2+1=0$. The two substitutions undo each other and fix every scalar.
+
+There are no further isomorphic pairs. In the middle ring the nonzero elements $(1,0)$ and $(0,1)$ have product zero. Neither field has such elements, and an isomorphism would preserve this product.

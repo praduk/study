@@ -1,7 +1,7 @@
-**Use the prime $2$.** For $x^4-2$, the three hypotheses of @[Eisenstein’s criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein hold.
+### Apply Eisenstein at two
 
-1. The leading coefficient is $1$, so $2\nmid1$.
-2. Each lower coefficient in $0,0,0,-2$ is divisible by $2$.
-3. The constant term $-2$ is not divisible by $2^2$.
+The polynomial $f(x)=x^4-2$ is monic with integer coefficients. For @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein we need a prime dividing every coefficient below the leading one, with its square failing to divide the constant term. The prime $2$ works: it does not divide the leading $1$, it divides the three intermediate zeros and the constant $-2$, and $4$ does not divide $-2$. Therefore $x^4-2$ is irreducible over $\Q$.
 
-The polynomial is monic, so the criterion gives irreducibility over $\mathbb Q$.
+### Why the constant term rules out a factorization
+
+In this example we can see the criterion directly. By @[Gauss's lemma]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility, a factorization over $\Q$ would give two monic integer factors of positive degree. Reducing their coefficients modulo two preserves their degrees and turns their product into $x^4$. By @[unique factorization in the polynomial ring]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean $\F_2[x]$, each reduced factor must be a positive power of $x$. Both original factors would therefore have even constant term. The constant term of their product would be divisible by four, contradicting $f(0)=-2$.

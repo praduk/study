@@ -1,7 +1,13 @@
-**Strategy.** Compute the stabilizer of one ordered pair and test whether its orbit has the size of the entire product.
+### How many pairs can be reached from $(y,z)$?
 
-1. **Compute the pair stabilizer.** The @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer of $(y,z)$ is exactly $G_y\cap G_z$, since fixing the ordered pair means fixing both coordinates. Its orbit has size $[G:G_y\cap G_z]$ by @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits.
+The product action is given by $g(y,z)=(gy,gz)$, so the same element must move both coordinates. Hence $g$ fixes $(y,z)$ precisely when $gy=y$ and $gz=z$. By the @[definition of a stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer, the pair stabilizer is $G_y\cap G_z$. The @[orbit–stabilizer theorem]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits now gives the number of reachable pairs as
 
-2. **Compare with the factor orbits.** Applying that same theorem to the two given transitive actions gives $|Y|=[G:G_y]$ and $|Z|=[G:G_z]$.
+$$
+|G(y,z)|=[G:G_y\cap G_z].
+$$
 
-3. **Test transitivity.** The product action is transitive exactly when the orbit of our one pair is all of $Y\times Z$. Since the sets are finite, that is equivalent to equality with $|Y||Z|$, as claimed.
+### Compare with the number of all pairs
+
+Each given action is transitive, so $Gy=Y$ and $Gz=Z$. Applying the same theorem separately gives $|Y|=[G:G_y]$ and $|Z|=[G:G_z]$. Consequently there are $[G:G_y][G:G_z]$ possible ordered pairs altogether.
+
+If the product action is transitive, every pair is reachable from $(y,z)$, so these counts agree. Conversely, if they agree, the orbit $G(y,z)$ is a subset of $Y\times Z$ of the same finite size. It must be the whole product, which is exactly transitivity. Finiteness here follows from the transitive actions of the finite group $G$ on both factors.

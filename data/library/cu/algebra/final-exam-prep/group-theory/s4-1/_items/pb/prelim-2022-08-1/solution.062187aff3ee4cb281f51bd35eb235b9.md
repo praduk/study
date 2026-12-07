@@ -1,7 +1,15 @@
-**Strategy.** Partition the set into orbits and reduce the sum of their sizes modulo the prime. Determine exactly which orbits survive.
+### Which orbits contribute modulo $p$?
 
-1. **Bound each orbit size.** The numerical congruence uses a finite $X$ (implicit in the paper) and a finite group of prime-power order. By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits and @[the orbit partition]cu:algebra:final-exam-prep:group-theory:s4-1:th:orbit-partition, each orbit size divides $|G|$ by @[Lagrange]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. Its size is therefore $1$ or a positive multiple of $p$.
+Interpret the numerical congruence for a finite set $X$, so that both sides are integers. Write $|G|=p^a$. For $x\in X$, @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits gives $|Gx|=[G:G_x]$. Hence $|Gx|$ divides $p^a$. Consequently each orbit size is a power of $p$ and so is either $1$ or a multiple of $p$.
 
-2. **Identify the singleton orbits.** The orbits of size $1$ are exactly the @[fixed points]cu:algebra:final-exam-prep:group-theory:s4-1:df:fixed-set in $X^G$.
+An orbit has size $1$ exactly when $Gx=\{x\}$, which means $gx=x$ for every $g\in G$. Thus each singleton orbit contributes exactly one point to the @[fixed-point set]cu:algebra:final-exam-prep:group-theory:s4-1:df:fixed-set $X^G$.
 
-3. **Reduce the count modulo the prime.** Sum all orbit sizes modulo $p$; only the singleton orbits contribute, each once. For an infinite set the stated integer congruence has no usual meaning.
+### Sum over the orbit partition
+
+Choose one representative $x_i$ of each orbit with more than one element. Since @[orbits partition the set]cu:algebra:final-exam-prep:group-theory:s4-1:th:orbit-partition, counting all elements gives
+
+$$
+|X|=|X^G|+\sum_i |Gx_i|.
+$$
+
+Every summand on the right after $|X^G|$ is divisible by $p$. Subtracting $|X^G|$ therefore proves $|X^G|\equiv |X|\pmod p$. For infinite $X$, the cardinality in the question need not be an integer, so the stated integer congruence requires the finiteness assumption.

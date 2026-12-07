@@ -1,9 +1,17 @@
-**Strategy.** Identify each quotient by substitution; for the quadratic relation use a unique remainder to detect the kernel.
+### Why each variable is prime and irreducible
 
-**Test the variable ideals.** Quotienting by $(x)$ leaves $k[y,z]$ by evaluation at $x=0$ (@[the ring isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso), and this is a domain by @[Degree of a product over a domain]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree. Thus $(x)$ is prime by @[the prime quotient criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:quotient-tests, so the nonzero nonunit $x$ is prime and hence irreducible by @[prime elements are irreducible]cu:algebra:final-exam-prep:ring-theory:s8-3:th:prime-irreducible. Permuting variables gives $y,z$.
+Set $x=0$. This sends $k[x,y,z]$ onto $k[y,z]$, since every polynomial in $y,z$ already lies in the source. The kernel consists of the polynomials whose terms all contain $x$, namely $(x)$. The @[first isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso identifies the quotient by $(x)$ with $k[y,z]$, an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree. By the @[prime ideal criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:quotient-tests, $(x)$ is prime. Thus if $x$ divides a product, it divides one of the factors. Also $x$ is nonzero and is a nonunit because $(x)$ is proper. This proves $x$ is a prime element, hence @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-3:th:prime-irreducible. Relabeling the variables gives the same conclusions for $y$ and $z$.
 
-**Compute the quadratic kernel.** For the second assertion substitute $x=s^2,\ y=t^2,\ z=st$ into $k[s,t]$. The polynomial $z^2-xy$ vanishes under this map. Divide any polynomial by this monic polynomial in $z$ over $k[x,y]$ (@[polynomial division over a field]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division). Its unique remainder has form $A(x,y)+zB(x,y)$. Under substitution the two parts have respectively even-even and odd-odd exponent pairs in $s,t$. Within each part different @[monomials]cu:algebra:final-exam-prep:ring-theory:s9-1:df:monomial give different exponent pairs, so their coefficients can be compared in the @[multivariable polynomial ring]cu:algebra:final-exam-prep:ring-theory:s9-1:df:multivariate.
+### Embed the quadratic quotient in a polynomial ring
 
-Therefore the remainder maps to zero only if $A=B=0$. The kernel is exactly $(z^2-xy)$; the requested quotient embeds in $k[s,t]$ by @[the ring isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso and is a domain. This works in characteristic two as well.
+We want to realize the relation $xy=z^2$ inside a domain. Define $\phi:k[x,y,z]\to k[s,t]$ by $x\mapsto s^2$, $y\mapsto t^2$, $z\mapsto st$. Then $xy-z^2$ maps to zero. We must check that this relation accounts for the *whole* kernel.
 
-**Definitions and results used** · @[Normal forms modulo a monic polynomial]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-normal-form
+Regard a polynomial $P$ as a polynomial in $z$ with coefficients in $k[x,y]$. The divisor $z^2-xy$ is monic in $z$, so @[division with monic divisor]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division gives
+
+$$
+P=(z^2-xy)Q+A(x,y)+zB(x,y).
+$$
+
+Under $\phi$, a monomial $x^iy^j$ in $A$ becomes $s^{2i}t^{2j}$. A monomial $zx^iy^j$ in $zB$ becomes $s^{2i+1}t^{2j+1}$. The exponent pairs within each list are distinct, and an even-even pair cannot equal an odd-odd pair. Equality of @[polynomials]cu:algebra:final-exam-prep:ring-theory:s9-1:df:multivariate means equality coefficient by coefficient. Therefore $\phi(P)=0$ forces every coefficient of $A$ and $B$ to vanish.
+
+It follows that $\ker\phi=(z^2-xy)=(xy-z^2)$. The first isomorphism theorem identifies the desired quotient with the image of $\phi$ in $k[s,t]$. Products of nonzero elements there stay nonzero, so the quotient is an integral domain.

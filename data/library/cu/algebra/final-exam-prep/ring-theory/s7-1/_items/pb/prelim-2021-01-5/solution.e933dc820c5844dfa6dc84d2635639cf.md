@@ -1,3 +1,21 @@
-**Strategy.** Count nonzero squares as the image of the squaring homomorphism, then count zero separately.
+### Count how many elements give the same nonzero square
 
-**Compute the kernel.** Write $q=|F|$. Squaring on the @[multiplicative group]cu:algebra:final-exam-prep:ring-theory:s7-1:th:unit-group $F^\times$ is a homomorphism because multiplication commutes. Its kernel consists of the two elements $1,-1$: they are distinct in odd @[characteristic]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic, and $(x-1)(x+1)=0$ has no other solution in a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings. By the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, the image contains $(q-1)/2$ elements. Add the square $0^2$ once. The answer is $(q+1)/2$.
+Write $q=|F|$. Start with the $q-1$ nonzero elements. If $x$ and $y$ give the same square, then
+
+$$
+x^2=y^2
+\quad\Longleftrightarrow\quad
+(x-y)(x+y)=0
+\quad\Longleftrightarrow\quad
+y=x\ \text{or}\ y=-x.
+$$
+
+The final equivalence uses the fact that a @[field has no zero divisors]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings. Both possibilities really do give the same square. Moreover, $x$ and $-x$ are distinct for $x\ne0$, since $x=-x$ would give $2x=0$ and $2\ne0$ in @[odd characteristic]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic.
+
+### Include the square of zero
+
+The nonzero elements therefore fall into pairs $\{x,-x\}$, one pair for each nonzero square. That gives $(q-1)/2$ different nonzero squares. Only zero squares to zero, so including it gives
+
+$$
+\boxed{1+\frac{q-1}{2}=\frac{q+1}{2}}.
+$$

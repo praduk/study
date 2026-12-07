@@ -1,7 +1,21 @@
-**Strategy.** Test subgroup products on two different reflections in the smallest nonabelian symmetric group. For the matrix action, let each element permute a basis indexed by the group.
+### (a) Two subgroup products that both fail
 
-1. **Test subgroup products.** (a) False. In $S_3$ take $H=\langle(12)\rangle$ and $K=\langle(23)\rangle$. Their intersection is trivial, so each product set has $2\cdot2=4$ elements by @[the subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size. Neither can be a subgroup since $4\nmid6$ (@[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange).
+Take $G=S_3$, $H=\{1,(12)\}$ and $K=\{1,(23)\}$. These are subgroups since each transposition squares to the identity. Their only common element is the identity. By the @[product-size formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size,
 
-2. **Define a matrix for each element.** (b) True. Index a basis of $\C^{|G|}$ by the elements of $G$. Put $T_g e_h=e_{gh}$ and extend linearly. This permutes the basis and has inverse $T_{g^{-1}}$, so $T_g\in\mathrm{GL}_{|G|}(\C)$ (@[the general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups).
+$$
+|HK|=|KH|=\frac{|H||K|}{|H\cap K|}=4.
+$$
 
-3. **Check the action is faithful.** On each basis vector $T_gT_k=T_{gk}$. If $T_g$ is the identity, evaluate at $e_1$ to get $g=1$. This is the left regular action from @[Cayley’s embedding theorem]cu:algebra:final-exam-prep:group-theory:s4-2:th:cayley expressed by permutation matrices.
+For example, $HK$ contains $1,(12),(23),(12)(23)$, the four choices obtained by independently selecting one element from each factor. Since $|S_3|=6$ and four does not divide six, @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange rules out either product being a subgroup. This disproves the claim.
+
+### (b) Realize left multiplication by matrices
+
+Let $n=|G|$, and label the standard basis of $\C^n$ by $e_h$ for $h\in G$. For $g\in G$ define a linear map by $T_g(e_h)=e_{gh}$. Specifying the images of a basis determines the map on all vectors by linearity. Left multiplication by $g$ permutes the indices with inverse left multiplication by $g^{-1}$. Hence $T_g$ is invertible and gives a matrix in the @[general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups.
+
+On every basis vector we have
+
+$$
+T_gT_k(e_h)=T_g(e_{kh})=e_{gkh}=T_{gk}(e_h).
+$$
+
+Thus $g\mapsto T_g$ preserves multiplication. To check injectivity, suppose $T_g=T_k$. Evaluation at $e_1$ gives $e_g=e_k$, so $g=k$. We have constructed the required embedding in $\GL_{|G|}(\C)$, the matrix version of @[Cayley’s embedding]cu:algebra:final-exam-prep:group-theory:s4-2:th:cayley.

@@ -1,11 +1,31 @@
-**Strategy.** Apply the degree-counting identity for monic irreducibles at the divisors of six.
+### Count the irreducibles that can contribute at degree six
 
-**Count the lower degrees.** Let $N_d$ count monic irreducibles of degree $d$ over $\F_7$. The @[monic factorization count]cu:algebra:final-exam-prep:ring-theory:s9-3:rk:monic-count gives $7^m=\sum_{d\mid m}dN_d$. At $m=1,2,3$ this yields $N_1=7$, $2N_2=7^2-7$, and $3N_3=7^3-7$.
-
-**Isolate degree six.** At $m=6$ the divisors are $1,2,3,6$, so
+Let $N_d$ count monic irreducibles of degree $d$ over $\F_7$. The @[monic factorization count]cu:algebra:final-exam-prep:ring-theory:s9-3:rk:monic-count says
 
 $$
-6N_6=7^6-7-(7^2-7)-(7^3-7)=117264.
+7^m=\sum_{d\mid m}dN_d.
 $$
 
-There are $19544$ such polynomials. The use of monic factors removes all ambiguity from nonzero constant multiples.
+Here is how the divisors enter. There are $7^m$ monic polynomials of degree $m$. By @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean, we can specify each one by choosing the multiplicity of each monic irreducible. An irreducible of degree $d$ contributes the series $1+t^d+t^{2d}+\cdots$ recording its possible total degrees. Thus
+
+$$
+A(t)=\sum_{m\ge0}7^m t^m=\prod_{d\ge1}(1-t^d)^{-N_d}.
+$$
+
+This is an equality coefficient by coefficient, since larger degrees cannot contribute to a smaller one. Apply the product rule and divide by $A(t)$ so that the undifferentiated factors cancel. From the two expressions for $A$ we obtain
+
+$$
+\frac{tA'(t)}{A(t)}
+=\frac{7t}{1-7t}
+=\sum_{d\ge1}dN_d(t^d+t^{2d}+t^{3d}+\cdots).
+$$
+
+The coefficient of $t^m$ on the left-hand geometric series is $7^m$. The term indexed by $d$ on the right contributes $dN_d$ exactly when $d$ divides $m$. This proves the count we need.
+
+### Compute the four contributions
+
+For $m=1$, $N_1=7$. The only proper divisor of either $2$ or $3$ is $1$, so $2N_2=7^2-7=42$ and $3N_3=7^3-7=336$. At $m=6$ we must subtract precisely these three lower-degree contributions. Thus
+
+$$
+6N_6=7^6-7-42-336=117264,\qquad \boxed{N_6=19544}.
+$$

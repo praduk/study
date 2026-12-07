@@ -1,9 +1,9 @@
-**Strategy.** Turn multiplication by a nonzero element into a linear map and solve for the preimage of one.
+### Finite dimension turns cancellation into inverses
 
-**Use finite dimension.** For each $0\ne a\in A$, the map $T(b)=ab$ is $F$-linear and injective by cancellation in a domain (@[cancellation]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite). In finite dimension an injective endomorphism is onto: the image of a basis is an independent set of the full dimension, hence a basis (@[extension of an independent family to a basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:basis-extension).
+To prove $A$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field, fix $0\ne a\in A$ and seek $b\in A$ with $ab=1$. Consider multiplication by $a$ as a map $T_a:A\to A$. Distributivity gives additivity, and $a(cb)=c(ab)$ for $c\in F$, so it is an $F$-linear map. Its kernel is zero: $ab=0$ forces $b=0$ because $A$ is a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite.
 
-In particular $1=T(b)$ for some $b$, so $a$ is invertible. Thus $A$ is a field.
+Now use finite dimension. By @[rank–nullity]cu:algebra:final-exam-prep:group-theory:s1-4:th:dimension-and-rank, the image has dimension $\dim_F A-0=\dim_F A$. A subspace of a finite-dimensional space having the full dimension is the entire space. In particular $1$ belongs to the image, so $T_a(b)=ab=1$ for some $b\in A$. This supplies the required inverse for every nonzero $a$.
 
-**Give an infinite-dimensional counterexample.** In contrast $F[x]$ is a domain with infinite basis $1,x,x^2,\ldots$. Its element $x$ has no inverse since degrees of nonzero products add by @cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree.
+### An infinite-dimensional counterexample
 
-**Definitions and results used** · @[Field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field · @[Units of a polynomial ring over a domain]cu:algebra:final-exam-prep:ring-theory:s7-2:th:polynomial-units
+Take $A=F[x]$. It contains the constants $F$, and the monomials $1,x,x^2,\ldots$ form an infinite basis because polynomial coefficients are unique. It is an integral domain by @[degree additivity]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree. Multiplication by $x$ is injective, but every polynomial in its image has constant term zero. In particular $1$ has no preimage, so $x$ has no inverse and $F[x]$ is not a field.

@@ -1,7 +1,26 @@
-**Strategy.** Translate the first coordinate to the identity. Identify each resulting orbit with a copy of the regular action to read off the cycles.
+### (a) Number of orbits
 
-1. **Count orbit representatives.** (a) Left multiplication by $h_1^{-1}$ gives each orbit a unique representative $(1,h_1^{-1}h_2,\ldots,h_1^{-1}h_k)$. Thus there are $|G|^{k-1}$ orbits including one when $k=1$ (@cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit).
+Multiplying all coordinates by the inverse of the first gives
 
-2. **Identify the cycles on one orbit.** (b) Within each orbit, project to the first coordinate, a bijection to $G$ intertwining the action with left translation. Cycles of $g$ there are the right cosets $\langle g\rangle h$, and each has size $|\langle g\rangle|$ (@cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic, @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits).
+$$
+h_1^{-1}\cdot(h_1,\ldots,h_k)
+=(1,h_1^{-1}h_2,\ldots,h_1^{-1}h_k).
+$$
 
-3. **Count all cycles.** For finite $G$, if $d=|g|$, there are precisely $|G|^k/d$ cycles of length $d$ (@[disjoint cycle decomposition]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition). If $G$ is infinite the same description gives $|G|^{k-1}[G:\langle g\rangle]$ cycles; for $g$ of infinite order each cycle is indexed by $\Z$.
+Thus every @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit contains a tuple with first coordinate $1$. To check uniqueness, suppose $g\cdot(1,a_2,\ldots,a_k)=(1,b_2,\ldots,b_k)$. Comparison of first coordinates gives $g=1$, so the tuples agree in every coordinate.
+
+The remaining $k-1$ coordinates are arbitrary. Hence there are $\boxed{|G|^{k-1}}$ orbits. For $k=1$, the single representative is $(1)$.
+
+### (b) Cycle type of $g$
+
+Fix a tuple $h=(h_1,\ldots,h_k)$. Its cycle under $g$ follows the successive translates of $h$ by powers of $g$. If $g^r\cdot h=h$ for $r>0$, comparing first coordinates gives $g^r h_1=h_1$, hence $g^r=1$ by right cancellation. Conversely, $g^r=1$ fixes every coordinate. Thus the first positive return time equals the @[order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order of $g$, independently of the tuple.
+
+If $|G|=n$ is finite and $d=\operatorname{ord}(g)$, all $n^k$ tuples belong to @[disjoint cycles]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition of length $d$. The cycle type is therefore
+
+$$
+\boxed{d^{\,n^k/d}.}
+$$
+
+The exponent counts how many $d$-cycles occur, including fixed points when $d=1$.
+
+For infinite $G$, the same return-time argument gives only $d$-cycles if $g$ has finite order $d$, and only infinite cycles, indexed by $\Z$, if $g$ has infinite order. To count them, fix a representative $(1,a_2,\ldots,a_k)$ from (a). Its $G$-orbit consists exactly of $(t,ta_2,\ldots,ta_k)$ for $t\in G$. Within this orbit the first coordinate determines the rest, and successive powers of $g$ send $t$ through the right coset $\langle g\rangle t$. Thus there is one cycle per right coset, or $[G:\langle g\rangle]$ cycles by the @[definition of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index. Multiplying by the number of $G$-orbits gives $[G:\langle g\rangle]\,|G|^{k-1}$ cycles in all.

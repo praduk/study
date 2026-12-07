@@ -1,9 +1,18 @@
-**Strategy.** Split off the normal Sylow subgroup of odd order. Vary its type and the action of an involution, then use commuting elements or the center to distinguish the examples.
+### (i) A normal Sylow subgroup and a complement
 
-1. **Prove every group splits.** (i) By @[Sylow counting]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow, $n_p\mid2$ and $n_p\equiv1\bmod p$, so $P\in\Syl_p(G)$ is normal. A Sylow $2$-subgroup $H$ has order two, and $P\cap H=1$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. Then $|PH|=|G|$ by @[the subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size; apply @[the internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split.
+The @[Sylow counting conditions]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow give $n_p\mid2$ and $n_p\equiv1\pmod p$. Since $p$ is odd, $2$ cannot satisfy the congruence. Thus there is a @[unique normal Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal $P$ of order $p^2$. Choose a Sylow $2$-subgroup $H=\langle t\rangle$ of order two. The order of $P\cap H$ divides both $p^2$ and $2$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, so the intersection is trivial. The @[product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size gives $|PH|=2p^2=|G|$. Therefore $G=P\rtimes H$ by the @[internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split.
 
-2. **Construct four examples.** (ii) By @[groups of prime-square order]cu:algebra:final-exam-prep:group-theory:s4-3:th:order-prime-square choose $P=C_{p^2}$ or $C_p\times C_p$. With the trivial action of $C_2$ these yield two abelian groups, distinguished by their unique Sylow $p$-subgroup. With $C_2$ acting by inversion on all of $P$, the same two choices yield two nonabelian groups: inversion moves every nonidentity element since $p$ is odd.
+### (ii) Construct five groups by choosing $P$ and the action of $t$
 
-3. **Build a fifth action.** For a fifth example, take $P=C_p\times C_p$ and let the involution act by $(u,v)\mapsto(-u,v)$ in additive coordinates. It is nonabelian and has the same Sylow type as only one of the preceding nonabelian examples.
+Use the two @[groups of order p²]cu:algebra:final-exam-prep:group-theory:s4-3:th:order-prime-square, $P=C_{p^2}$ and $P=C_p\times C_p$, written additively. In each case the identity and inversion $w\mapsto-w$ are automorphisms whose square is the identity, so either can be the action of $t$. This gives four groups:
 
-4. **Distinguish all five.** To distinguish them, in a semidirect product the square of $w t$ for $w\in P$ and the acting involution $t$ is $w+t(w)$ in additive notation (@[semidirect products]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect). For total inversion this is always zero, giving $p^2$ involutions, and for the last action it is $(0,2v)$, giving exactly $p$. The subgroup $P$ contributes no involutions. These invariants prove five distinct types.
+- $C_{p^2}\times C_2$ and $(C_p\times C_p)\times C_2$ with trivial action.
+- $C_{p^2}\rtimes C_2$ and $(C_p\times C_p)\rtimes C_2$ with $t$ inverting all of $P$.
+
+For a fifth, take $P=C_p\times C_p$ and let $t$ act by $(u,v)\mapsto(-u,v)$. This also squares to the identity, so it defines a @[semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect of the required order.
+
+### Distinguish the five examples
+
+The two direct products are abelian. Each of the other three is nonabelian because conjugation by $t$ moves some element of $P$ (for odd $p$, a nonzero coordinate differs from its negative). Also the unique Sylow $p$-subgroup is preserved under isomorphism. Its two possible types differ because only $C_{p^2}$ has an element of order $p^2$. This distinguishes all but the last two nonabelian groups with $P=C_p\times C_p$.
+
+To distinguish that pair, count involutions. None lies in $P$ since $P$ has odd order. Every remaining element has the form $wt$, whose square is $w+t(w)$ in additive notation, as $t^2=1$. Under total inversion this is zero for all $p^2$ values of $w$. Under the fifth action it is $(u,v)+(-u,v)=(0,2v)$, zero exactly when $v=0$ because $p$ is odd. That gives only $p$ involutions. Thus the five groups are pairwise nonisomorphic as required.

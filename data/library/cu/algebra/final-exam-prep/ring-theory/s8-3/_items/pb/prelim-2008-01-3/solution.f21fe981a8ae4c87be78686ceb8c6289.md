@@ -1,9 +1,11 @@
-**Strategy.** Minimize the number of irreducible factors in a nonzero ideal and test the chosen element against every other element.
+### Choose an element of minimal factorization length
 
-**Minimize the factor count.** In a nonzero ideal $I$, choose a nonzero element $a$ minimizing its number of irreducible factors counted with multiplicity. This count is well-defined by @[the definition of a UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition; units have count zero.
+To prove that $R$ is a @[PID]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh, we need one generator for each ideal, including ideals we do not know to be finitely generated. The zero ideal is already $(0)$, so fix a nonzero ideal $I$.
 
-**Test the chosen generator.** For any $b\in I$, write $(a,b)=(d)$ by hypothesis. Then $d\in I$ and $d\mid a$. A proper divisor would have fewer irreducible factors, so $d$ is associate to $a$.
+For each nonzero $a\in I$, count the irreducible factors in its @[UFD factorization]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition, with repetitions. Units have count zero. Uniqueness makes this count independent of how we write the factorization. Choose $a\in I$ with the smallest count; a least value exists in any nonempty set of nonnegative integers.
 
-Consequently $b\in(d)=(a)$, and $I=(a)$. The zero ideal is $(0)$. This is exactly the definition @cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh. See also @cu:algebra:final-exam-prep:ring-theory:s8-1:th:gcd-ideals.
+### Use the two-generator hypothesis on an arbitrary second element
 
-**Definitions and results used** · @[Bézout domain]cu:algebra:final-exam-prep:ring-theory:s8-2:df:bezout-domain
+Let $b\in I$. The hypothesis gives $(a,b)=(d)$. We have $d\in I$ because every linear combination of $a$ and $b$ belongs to $I$. Also $d\ne0$, since its ideal contains $a\ne0$. The inclusion $a\in(d)$ means $a=dc$ for some nonzero $c$.
+
+If $c$ were a nonunit, its factorization would include at least one irreducible. Combining factorizations of $d$ and $c$ would give $a$ strictly more factors than $d$. But $d$ is a nonzero element of $I$, contradicting the minimal choice of $a$. Therefore $c$ is a unit, so $a$ and $d$ generate the same @[principal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal. In particular $b\in(a,b)=(d)=(a)$. Since $b$ was arbitrary, $I\subseteq(a)$, while $a\in I$ gives $(a)\subseteq I$. This proves $I=(a)$.

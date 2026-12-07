@@ -1,10 +1,16 @@
-**1. Translate to expose divisibility.** By the @[prime-index cyclotomic formula]cu:algebra:final-exam-prep:ring-theory:s9-4:th:cyclotomic-factorization, $\Phi_{19}(x)=(x^{19}-1)/(x-1)$. By the @[binomial theorem]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial,
+### Translate the polynomial to expose a common prime
+
+Since $19$ is prime, its @[cyclotomic polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:th:cyclotomic-factorization is $\Phi_{19}(x)=1+x+\cdots+x^{18}=(x^{19}-1)/(x-1)$. Substitute $x+1$ for $x$. The denominator becomes $x$ and the constant terms in the numerator cancel, giving by the @[binomial theorem]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial
 
 $$
-\Phi_{19}(x+1)=\frac{(x+1)^{19}-1}{x}
+h(x)=\Phi_{19}(x+1)=\frac{(x+1)^{19}-1}{x}
 =\sum_{j=1}^{19}\binom{19}{j}x^{j-1}.
 $$
 
-**2. Check the prime in the correct coefficient ring.** The ring $\mathbb Z[i]$ is Euclidean by @[Gaussian division]cu:algebra:final-exam-prep:ring-theory:s8-1:th:gaussian-division, and $19$ is prime there by the @[Gaussian prime criterion]cu:algebra:final-exam-prep:ring-theory:s8-3:th:gaussian-primes since $19\equiv3\pmod4$. For $1\le j<19$, $j\binom{19}{j}=19\binom{18}{j-1}$ and $19\nmid j$, so @[Euclid’s lemma]cu:algebra:final-exam-prep:th:euclid-prime-divisor shows that $19\mid\binom{19}{j}$ in $\mathbb Z$. These coefficients are therefore divisible by $19$ in $\mathbb Z[i]$ as well.
+The coefficient at $j=19$ is $1$ and the constant term at $j=1$ is $19$. For $1\le j<19$, use $j\binom{19}{j}=19\binom{18}{j-1}$. The integer prime $19$ divides the right side and does not divide $j$, so @[Euclid's lemma]cu:algebra:final-exam-prep:th:euclid-prime-divisor gives $19\mid\binom{19}{j}$.
 
-**3. Apply Eisenstein and undo the translation.** The leading coefficient is one and the constant coefficient is exactly 19. The latter is not a multiple of $19^2$ in $\mathbb Z[i]$, since $1/19\notin\mathbb Z[i]$. @[Eisenstein’s criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein and the @[primitive polynomial criterion]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility give irreducibility over $\operatorname{Frac}(\mathbb Z[i])=\mathbb Q(i)$. The @[translation of the variable]cu:algebra:final-exam-prep:ring-theory:s9-4:th:polynomial-translation preserves irreducibility, proving the claim for $\Phi_{19}(x)$.
+### Apply Eisenstein over the Gaussian integers
+
+Our desired field is $\Q(i)$, the fraction field of $\Z[i]$. Real and imaginary rational parts can always be written over a common integer denominator, which shows why this is the correct fraction field. The @[Gaussian integers are Euclidean]cu:algebra:final-exam-prep:ring-theory:s8-1:th:gaussian-division, hence a UFD. Moreover $19\equiv3\bmod4$, so the @[Gaussian prime criterion]cu:algebra:final-exam-prep:ring-theory:s8-3:th:gaussian-primes says $19$ remains prime in $\Z[i]$.
+
+All the integer divisibilities just proved still hold in $\Z[i]$. The leading $1$ is not divisible by $19$, and the constant $19$ is not divisible by $19^2$ there: the quotient would be $1/19$, which is not a Gaussian integer. Thus @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein proves the monic $h$ irreducible in $\Z[i][x]$. Since $h$ is primitive, @[Gauss's lemma]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility gives irreducibility in $\Q(i)[x]$. A factorization of $\Phi_{19}$ over that field would survive @[translation]cu:algebra:final-exam-prep:ring-theory:s9-4:th:polynomial-translation and factor $h$. Therefore $\Phi_{19}$ is irreducible over $\Q(i)$.

@@ -1,11 +1,17 @@
-**Strategy.** Build embeddings from disjoint cycles. For the two obstructions compare the required cycle lengths or point stabilizers with seven available letters.
+### (a) A cyclic factor of order four and one of order two
 
-1. **Embed the product of cyclic groups.** **(a)** Use $(1234)$ and $(56)$. Their orders are four and two, they commute by @[disjoint supports]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition, and no nonidentity power of one is a power of the other. Products of powers therefore give the indicated direct product.
+Take $r=(1234)$ and $s=(56)$ in $S_7$. They commute because they move disjoint sets of letters. Thus $(i,j)\mapsto r^i s^j$ respects addition from $\Z/4\Z\times\Z/2\Z$ onto the generated subgroup. If $r^i s^j=1$, restricting to the first four letters forces $4\mid i$, and restricting to letters $5,6$ forces $2\mid j$. The kernel is trivial, so the subgroup is the required direct product.
 
-2. **Embed the elementary abelian group.** **(b)** Likewise $(12),(34),(56)$ commute and their eight products give the three independently chosen swaps.
+### (b) Three independent factors of order two
 
-3. **Embed the square symmetries.** **(c)** The generators $(1234),(13)$ are a rotation and reflection of the square: the second inverts the first and lies outside its cyclic subgroup, giving exactly the eight square symmetries by @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form. See @cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations and @[disjoint cycle decomposition]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition.
+Choose $(12),(34),(56)$. These disjoint swaps commute and each squares to the identity. In a product with exponents $0$ or $1$, the effect on each pair of letters determines the corresponding exponent. Hence the $2^3$ choices give distinct permutations, and multiplying adds the exponents modulo two. This gives $(\Z/2\Z)^3$.
 
-4. **Exclude the cyclic group.** A permutation of order eight would require a cycle length divisible by eight by @[the cycle lcm formula]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order, impossible on seven letters.
+### (c) The eight symmetries of a square
 
-5. **Exclude the quaternion group.** For $Q_8$, suppose it acts on seven letters. Each orbit has size dividing eight by @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits, hence size at most four. Its point stabilizer is therefore nontrivial. Every nontrivial subgroup of $Q_8$ contains $-1$: by @cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-model this is the only involution, and every order-four element squares to it. Thus $-1$ fixes every point, so the action cannot be faithful by @cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation. An embedding would give precisely such a faithful action.
+Number the square's vertices cyclically $1,2,3,4$. Take $r=(1234)$ and $s=(13)$, fixing letters $5,6,7$. Here $r$ rotates the square and $s$ reflects it across the diagonal through vertices $2,4$. We have $srs^{-1}=(3214)=r^{-1}$. Using $sr=r^{-1}s$, any word in $r,s$ reduces to $r^i$ or $r^is$ with $0\le i<4$. The four powers of $r$ are distinct. None of them fixes exactly two square vertices, so $s\notin\langle r\rangle$. The four elements $r^is$ therefore form a distinct coset, giving eight elements altogether. These are precisely the rotations and reflections in the @[dihedral normal form]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form for $D_8$.
+
+### Why the other two groups cannot embed
+
+An embedded $\Z/8\Z$ would contain a permutation of order eight. The @[order of a permutation]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order is the least common multiple of its cycle lengths. To have a factor $2^3$ in that least common multiple, at least one cycle length must be divisible by eight. Seven letters cannot contain such a cycle.
+
+For $Q_8$, every nontrivial subgroup contains $-1$, since each of $\pm i,\pm j,\pm k$ squares to $-1$ by the @[quaternion multiplication rules]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions. In an action on seven letters each point has orbit size dividing eight by @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits. It cannot have size eight, so its stabilizer has order greater than one. Thus *each* point stabilizer contains $-1$. This nonidentity element fixes all seven letters, making the action unfaithful. An embedding would give a faithful action, so none exists.

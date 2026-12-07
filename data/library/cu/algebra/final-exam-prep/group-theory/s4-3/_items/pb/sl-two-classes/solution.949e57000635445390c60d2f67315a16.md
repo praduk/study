@@ -1,13 +1,45 @@
-**Strategy.** Classify by trace up to general linear conjugacy. Then compute which determinants occur in the centralizer to see how each class splits in the special linear group.
+### First classify the matrices under arbitrary invertible changes of basis
 
-1. **Check the claimed count.** The printed count is false. The number is **$p+4$**. The discrepancy comes from conjugating a nonscalar matrix of trace $2$ or $-2$ by determinant-one matrices. For $p=3$, the seven classes already contradict the printed count of five.
+Put $F=\F_p$, $L=\GL_2(F)$ and $H=\mathrm{SL}_2(F)$. The scalar matrices in $H$ are $I$ and $-I$, since $\det(aI)=a^2$ and $p$ is odd. They commute with every matrix, so they give two singleton classes.
 
-2. **Separate the scalars.** For the matrix criteria see @cu:algebra:final-exam-prep:group-theory:s1-4:th:cayley-hamilton. Write $F=\F_p$, $L=\GL_2(F)$ and $H=\mathrm{SL}_2(F)$ (@[the general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups and @cu:algebra:final-exam-prep:group-theory:s2-1:df:example-subgroups). The scalar matrices in $H$ are $I,-I$, two singleton classes.
+Now take a nonscalar $A\in H$ and let $t=\operatorname{tr}(A)$. There is a vector $v$ for which $v,Av$ form a basis. Otherwise every nonzero vector would be an eigenvector. Applying that observation to a basis $e_1,e_2$ and to $e_1+e_2$ forces the eigenvalues of $e_1,e_2$ to be equal, making $A$ scalar.
 
-3. **Classify nonscalars by trace.** For a nonscalar $A\in H$ of trace $t$, pick $v$ with $v,Av$ independent. Such $v$ exists: if every vector is an eigenvector, two basis vectors and their sum force both eigenvalues equal and $A$ scalar. In the basis $(v,Av)$ its matrix is $\begin{pmatrix}0&-1\\1&t\end{pmatrix}$, using the directly verifiable identity $A^2-tA+I=0$. Thus there is exactly one nonscalar $L$-class for every $t$.
+The characteristic polynomial is $X^2-tX+1$. By @[Cayley–Hamilton]cu:algebra:final-exam-prep:group-theory:s1-4:th:cayley-hamilton, $A^2v=-v+tAv$. Thus on the basis $(v,Av)$ the columns of $A$ give
 
-4. **Detect splitting by determinants.** Within such an $L$-class the number of $H$-classes is $[F^\times:\det C_L(A)]$. Indeed $gAg^{-1}$ and $hAh^{-1}$ are $H$-conjugate exactly when $h^{-1}kg$ centralizes $A$ for some $k\in H$, equivalently when $\det g/\det h$ belongs to $\det C_L(A)$; every determinant is attained by a diagonal matrix. See @[conjugacy]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy and @[centralizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal.
+$$
+A_t=\begin{pmatrix}0&-1\\1&t\end{pmatrix}.
+$$
 
-5. **Treat repeated eigenvalues.** A linear map commuting with $A$ is determined by the image $xv+yAv$ of $v$, hence has form $xI+yA$; it is invertible exactly when its determinant $x^2+txy+y^2$ is nonzero. For $t=\pm2$ this is $(x\pm y)^2$, so the determinant image is the nonzero squares, an index-two subgroup because squaring on $F^\times$ has kernel $\{1,-1\}$ (@[the first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso). Each of these two traces contributes two nonscalar classes.
+This nonscalar matrix has determinant $1$ for every $t\in F$. The @[characteristic polynomial is invariant under similarity]cu:algebra:final-exam-prep:group-theory:s1-4:th:characteristic-similarity, so its coefficient $-t$ distinguishes different traces. We have exactly one nonscalar $L$-class for every trace. We next determine when this class splits into several $H$-classes.
 
-6. **Count the remaining trace classes.** For $t\ne\pm2$ complete the square to get $u^2+c y^2$, with $u=x+ty/2$, $c=1-t^2/4\ne0$. For any $d\ne0$, the sets of values $u^2$ and $d-c y^2$ each contain $(p+1)/2$ field elements, so intersect. Thus every nonzero determinant occurs, giving one class for each of the $p-2$ remaining traces. Total: $2+4+(p-2)=p+4$.
+### Which changes of basis can be made with determinant one?
+
+Fix $A=A_t$ and write $C=C_L(A)$ for its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal. Two matrices $gAg^{-1}$ and $hAh^{-1}$ in the $L$-class are conjugate by $k\in H$ precisely when $h^{-1}kg$ belongs to $C$. This would give a member of $C$ of determinant $\det(g)/\det(h)$. Conversely, if $c\in C$ has this determinant, then $k=hcg^{-1}$ has determinant one and performs the required conjugation.
+
+Thus the $H$-class depends exactly on the coset of $\det(g)$ modulo $\det(C)$ in $F^\times$. Every nonzero determinant occurs for some $g$, for example $g=\operatorname{diag}(d,1)$. Consequently the number of $H$-classes in this $L$-class is $[F^\times:\det(C)]$.
+
+### Compute the determinants in the centralizer
+
+A linear map $B$ commuting with $A$ is determined by $Bv=xv+yAv$ because the image of the other basis vector must be $B(Av)=A(Bv)$. The map $xI+yA$ has these very images and commutes with $A$, so these are all the possibilities. Using $A_t$ above gives
+
+$$
+\det(xI+yA_t)=
+\det\begin{pmatrix}x&-y\\y&x+ty\end{pmatrix}
+=x^2+txy+y^2.
+$$
+
+Whenever this is nonzero, the map is invertible and belongs to $C$.
+
+If $t=2$ or $-2$, the expression is $(x+y)^2$ or $(x-y)^2$. Its nonzero values are exactly the nonzero squares. Each square has two square roots, $a$ and $-a$, since $p$ is odd and $u^2=a^2$ implies $(u-a)(u+a)=0$. Thus the squares form a subgroup of size $(p-1)/2$ in $F^\times$. Its index is two. Each of these two exceptional traces contributes two nonscalar $H$-classes.
+
+For any other trace, put $u=x+ty/2$ and $c=1-t^2/4\ne0$. The determinant becomes $u^2+c y^2$. Fix any desired $d\in F^\times$. Including zero, the squares $\{u^2:u\in F\}$ have $(p+1)/2$ values. The values $\{d-cy^2:y\in F\}$ also number $(p+1)/2$, since multiplication by $-c$ and addition of $d$ are bijective. The two sizes sum to $p+1$, greater than the size $p$ of $F$, so the sets meet. At a common value we have $u^2=d-cy^2$. Taking $x=u-ty/2$ recovers a matrix $xI+yA_t$ with determinant $d$. Thus all nonzero determinants occur, and each such trace gives just one $H$-class.
+
+### Count the classes
+
+There are two scalar classes, four nonscalar classes at traces $\pm2$, and one class at each of the other $p-2$ traces. Hence the count is
+
+$$
+\boxed{2+4+(p-2)=p+4}.
+$$
+
+The printed $p+2$ misses the splitting at the two exceptional traces. For example, $p=3$ already gives seven classes.

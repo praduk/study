@@ -1,7 +1,17 @@
-**Strategy.** Normalize the first coordinate. Commutativity makes its stabilizer fix the whole transitive orbit, so second coordinates distinguish pairs.
+### (a) Fix the first coordinate in a transitive action
 
-1. **Normalize one coordinate.** For a nonempty transitive $X$, fix $x\in X$. Every orbit in $X\times X$ meets $\{x\}\times X$ by transitivity on the first coordinate.
+Choose $x_0\in X$. Given $(x,y)$, @[transitivity]cu:algebra:final-exam-prep:group-theory:s1-7:df:transitive-action supplies some $g$ with $gx=x_0$. Then $g(x,y)=(x_0,gy)$. Thus every diagonal orbit contains at least one pair whose first coordinate is $x_0$.
 
-2. **Identify the orbit representatives.** If $gx=x$, then $g(hx)=h(gx)=hx$ for all $h\in G$ by commutativity. Thus $g$ fixes **every** second coordinate. The $|X|$ pairs $(x,y)$ represent distinct orbits, exactly one per orbit. This proves (a) without finiteness of $G$. See @[group actions]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions and @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits.
+To show uniqueness, suppose $g(x_0,y)=(x_0,y')$. This requires $gx_0=x_0$. Write $y=h x_0$, possible again by transitivity. Since $G$ is abelian,
 
-3. **Sum over the original orbits.** For (b), partition $X$ into its orbits $O_i$. Each $O_i\times O_i$ is invariant and contributes exactly $|O_i|$ orbits by (a). Orbits in these disjoint squares already number $\sum_i|O_i|=|X|$; off-diagonal rectangles can add more. For $X=\varnothing$ the conclusion holds directly.
+$$
+y'=gy=g(hx_0)=h(gx_0)=hx_0=y.
+$$
+
+So the $|X|$ pairs $(x_0,y)$ give exactly one representative each. There are **exactly $|X|$ orbits** in the transitive case.
+
+### (b) Apply the count separately inside each orbit
+
+For an arbitrary action, write $X$ as the disjoint union of its @[orbits]cu:algebra:final-exam-prep:group-theory:s4-1:th:orbit-partition $O_i$. Each action on $O_i$ is transitive. Moreover $O_i\times O_i$ is invariant under $G$, because both coordinates stay in $O_i$. By (a) this square contains exactly $|O_i|$ diagonal orbits. Squares belonging to different $i$ are disjoint, so their orbits are distinct.
+
+These squares alone contribute $\sum_i |O_i|=|X|$ orbits. Pairs whose two coordinates lie in different $O_i$ can only increase the total. If $X$ is empty, both $X\times X$ and its set of orbits are empty, so the bound holds there as well.

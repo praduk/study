@@ -1,5 +1,11 @@
-**Strategy.** Apply the left-inverse hypothesis a second time, now to the first inverse.
+### Turn a left inverse into a two-sided inverse
 
-**Construct a second inverse.** Given $a\ne0$, take $b$ with $ba=1$. Since $b\ne0$ it too has a left inverse $c$ with $cb=1$. Associativity gives $c=c(ba)=(cb)a=a$, and hence $ab=cb=1$. Every nonzero element has a two-sided multiplicative inverse, as required by @[the division ring definition]cu:algebra:final-exam-prep:ring-theory:s7-1:df:division-ring.
+Fix $a\ne0$. The hypothesis supplies a @[left inverse]cu:algebra:final-exam-prep:ring-theory:s7-1:df:one-sided-inverse $b$, so $ba=1$. To prove $a$ is invertible we still need $ab=1$. Multiplication need not commute in $R$, so we need a reason we can reverse the product.
 
-**Definitions and results used** · @[Left and right inverses]cu:algebra:final-exam-prep:ring-theory:s7-1:df:one-sided-inverse
+We can apply the hypothesis to $b$ itself. Indeed, $b=0$ would give $ba=0$, whereas $ba=1\ne0$. Choose $c$ with $cb=1$. Associate the three factors in $cba$ in the two possible ways:
+
+$$
+c=c(ba)=(cb)a=a.
+$$
+
+Thus $a$ is the left inverse of $b$ that we just found. Substituting $a$ for $c$ in $cb=1$ gives $ab=1$. Together with $ba=1$ this proves that every nonzero $a$ has a two-sided inverse, exactly the defining property of a @[division ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:division-ring.

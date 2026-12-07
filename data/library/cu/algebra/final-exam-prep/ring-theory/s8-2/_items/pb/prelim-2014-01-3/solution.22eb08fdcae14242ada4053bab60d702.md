@@ -1,11 +1,13 @@
-**Strategy.** Choose a nonzero nonunit among the coefficients and inspect the ideal it generates together with the variable.
+### Construct a proper ideal from a nonunit and the variable
 
-True. By @[the field definition]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field choose a nonzero nonunit $a\in R$.
+The assertion is true. Choose a nonzero nonunit $a\in R$, which exists because $R$ is a domain but is not a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field. Consider the ideal $I=(a,x)$ in $R[x]$. By the @[definition of a generated ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:generated-prime-max, its elements have the form $au(x)+xv(x)$. If $1$ belonged to $I$, setting $x=0$ in such an expression for $1$ would give $1=au(0)$ in $R$. This would give $a$ an inverse. Hence $I$ is proper.
 
-**Prove properness.** Consider $I=(a,x)$ (@[the generated ideal definition]cu:algebra:final-exam-prep:ring-theory:s7-4:df:generated-prime-max). Its constant coefficients lie in $(a)$, so $1\notin I$.
+### Show that no polynomial can generate this ideal
 
-**Exclude a single generator.** If $I=(f)$, then $f$ divides the nonzero constant $a$. Degree additivity in a domain (@cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree) forces $f$ to be constant. But $f$ divides $x$, whose coefficient of $x$ is $1$. Comparing coefficients gives an inverse for $f$. This would make $I=R[x]$.
+Suppose $I=(f)$. Because $a\in I$, there is a polynomial $g$ with $a=fg$. Both factors are nonzero. By @[degree additivity in a domain]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree,
 
-The contradiction exhibits an ideal violating @cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh.
+$$
+0=\deg(a)=\deg(f)+\deg(g).
+$$
 
-**Definitions and results used** · @[Principal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal · @[Units of a polynomial ring over a domain]cu:algebra:final-exam-prep:ring-theory:s7-2:th:polynomial-units
+Both degrees are nonnegative, so $f$ is a nonzero constant, say $c\in R$. Now $x\in I$ as well, so $x=ch(x)$. Comparing the coefficients of $x$ gives $1=c h_1$, where $h_1$ is the coefficient of $x$ in $h$. Thus $c$ is a unit. Its ideal would contain $1$, contradicting properness. We have exhibited an ideal of $R[x]$ that is not principal, which rules out a @[PID]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh.

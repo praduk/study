@@ -1,7 +1,21 @@
-**Strategy.** Test whether each proposed entrywise operation lands in the claimed group. One counterexample to closure settles each assertion.
+### (b) A field automorphism can move the subgroup
 
-1. **Identify the closure issue.** **(b) False.** Any entrywise field automorphism preserves sums and products, hence matrix multiplication on the entire $\GL_n(K)$, and carries an inverse to an inverse. But the codomain in the question is the **same subgroup**.
+Applying a field automorphism $\sigma$ entrywise preserves matrix products because each entry of $AB$ is a sum of products, and $\sigma$ preserves both operations. It also preserves invertibility, since applying it to $AA^{-1}=I$ gives an inverse for $\sigma(A)$. But a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms from $G$ to itself must send every member back into the specified $G$.
 
-2. **Test a one-dimensional subgroup.** Take $n=1$, $G=\langle1+i\rangle\le\C^\times$, and $\sigma(z)=\bar z$. If $1-i=(1+i)^m$ for some integer $m$, absolute values would force $\sqrt2=(\sqrt2)^m$ and so $m=1$, which fails. Thus $\sigma(G)$ need not be contained in $G$. See @cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic, @cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms and @[the general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups.
+Take $n=1$, $K=\C$, $F=\R$ and $\sigma(z)=\overline z$. In $\GL_1(\C)=\C^\times$, choose the @[cyclic subgroup]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic $G=\langle1+i\rangle$. Its members are exactly $(1+i)^k$ for $k\in\Z$. The conjugate of the generator is $1-i$. Were this in $G$, taking absolute values would give
 
-3. **Square the entries of an invertible matrix.** **(c) False.** In the supplied example the norm of a real number is its square. Take $G=\GL_2(\R)$ and $A=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$. Its determinant is $-2$, so $A\in G$. Squaring entries produces the all-ones matrix, with determinant zero, which does not even belong to the proposed target (@cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-product). Multiplicativity on scalar products alone does not suffice for matrix products, whose entries also involve sums.
+$$
+\sqrt2=|1-i|=|1+i|^k=(\sqrt2)^k.
+$$
+
+Since $\sqrt2>1$, this forces $k=1$, yet $1-i\ne1+i$. Thus even the generator leaves $G$, and **(b) is false**.
+
+### (c) Taking entrywise norms can destroy invertibility
+
+Again use $\C/\R$. For any real number $r$, its norm is $r\overline r=r^2$. Take $G=\GL_2(\R)$ and
+
+$$
+A=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+$$
+
+Its determinant is $-2\ne0$, so it belongs to the @[general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups. Squaring its entries gives the all-ones matrix. That matrix has identical columns and determinant zero, hence lies outside $\GL_2(\R)$. The proposed operation fails to land in its target, so **(c) is false**.

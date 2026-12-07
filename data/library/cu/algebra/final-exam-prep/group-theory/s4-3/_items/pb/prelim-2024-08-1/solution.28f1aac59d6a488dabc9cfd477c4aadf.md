@@ -1,7 +1,17 @@
-**Strategy.** Use the class equation for a lower bound on the center. Test the larger candidate using the quotient by the center.
+### (a) Separate the singleton classes in the class equation
 
-1. **Bound the center from below.** **(a)** In the @[class equation]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-eqn the singleton conjugacy classes are precisely the central elements; each other class has size a power of $p$ greater than one. Thus $|Z(G)|\equiv |G|\equiv0\pmod p$. It contains the identity, so its size is at least $p$.
+Write $|G|=p^a$ with $a\ge1$. A conjugacy class is a singleton exactly when every $g\in G$ fixes its member $x$ under conjugation, that is, when $gx=xg$ for all $g$. Thus the singleton classes together account for precisely the elements of $Z(G)$.
 
-2. **List the remaining orders.** **(b)** By @[Lagrange]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, the only competing sizes are $p^2$ and $p^3$. The latter makes $G$ abelian.
+For any other class, the @[class-size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-size gives its size as $[G:C_G(x)]$. This index divides $p^a$, and it is greater than $1$ because $x$ is noncentral. Hence it is a positive multiple of $p$. The @[class equation]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-eqn sums these class sizes together with $|Z(G)|$ to give $|G|$. Reducing this equality modulo $p$ shows that $p\mid |Z(G)|$. Since the identity belongs to the center, its size is positive, hence at least $p$.
 
-3. **Exclude a cyclic central quotient.** If $|Z(G)|=p^2$, then $G/Z(G)$ has prime order and is @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-subgroups because any nonidentity element generates it by Lagrange. If $aZ(G)$ is a generator, every element is $a^i z$ with $z$ central, and all such elements commute. This contradicts noncommutativity and leaves $|Z(G)|=p$. This is the @[cyclic central-quotient criterion]cu:algebra:final-exam-prep:group-theory:s4-3:th:cyclic-central-quotient.
+### (b) Exclude the two larger center sizes
+
+Now $|G|=p^3$ and $G$ is nonabelian. By (a) and @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, the only possible center sizes are $p,p^2,p^3$. Size $p^3$ would give $Z(G)=G$, making $G$ abelian.
+
+Suppose $|Z(G)|=p^2$. Then $G/Z(G)$ has order $p$, so it is @[cyclic]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group. Choose a generating coset $aZ(G)$. For every $g\in G$, its coset is $(aZ(G))^i=a^iZ(G)$ for some $i$, so $g=a^iz$ for a central element $z$. For any two such elements,
+
+$$
+(a^i z)(a^j w)=a^{i+j}zw=a^{j+i}wz=(a^j w)(a^i z).
+$$
+
+Thus a @[cyclic central quotient]cu:algebra:final-exam-prep:group-theory:s4-3:th:cyclic-central-quotient would again make $G$ abelian. Both larger possibilities are excluded, leaving $\boxed{|Z(G)|=p}$.

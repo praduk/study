@@ -1,9 +1,25 @@
-**Strategy.** Test the Camina condition on a central element. For the converse, identify conjugates with the values of a commutator homomorphism into a prime-order group.
+### (a) Test the Camina condition on a central element
 
-1. **Test a central element.** Put $D=[G,G]$ (@cu:algebra:final-exam-prep:group-theory:s5-4:df:commutators). If a central $z$ lies outside $D$, its class is $\{z\}$ by @[conjugacy]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy and @[centralizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal; the Camina condition then gives $zD=\{z\}$, so $D=1$ and $G$ is abelian. Thus $Z(G)\le D$ for every **nonabelian** Camina group.
+Write $D=[G,G]$ for the @[commutator subgroup]cu:algebra:final-exam-prep:group-theory:s5-4:df:commutators. Suppose $z\in Z(G)$ lies outside $D$. Its @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy is the singleton $\{z\}$ because every conjugation fixes $z$. The Camina condition gives $zD=\{z\}$. Multiplying by $z^{-1}$ yields $D=\{1\}$. Thus all commutators are trivial and $G$ is abelian. We conclude that **every nonabelian Camina group satisfies $Z(G)\subseteq D$**.
 
-2. **Check both inclusion directions.** Abelian groups are Camina with $D=1\le Z(G)$; any nontrivial abelian group rules out $Z(G)\le D$ as a universal direction. Conversely $S_3$ has $D=A_3$: sign gives $D\le A_3$, and two noncommuting transpositions have a nonidentity 3-cycle as commutator. The transpositions are one class, exactly the other coset, whereas $Z(S_3)=1$ by @cu:algebra:final-exam-prep:group-theory:s4-3:th:cycle-classes. Thus $D\le Z(G)$ is not universal either.
+The definition in this problem also allows abelian groups. In any such group $D=\{1\}$, each coset of $D$ is a singleton and each conjugacy class is a singleton. So $C_2$, for example, is Camina but has $Z(G)=G\not\subseteq D$.
 
-3. **Compare the conjugacy class with a coset.** For (b) take $g\notin D=Z(G)$. Every conjugate lies in $gD$ by @cu:algebra:final-exam-prep:group-theory:s3-1:th:abelianization. More precisely $h^{-1}gh=g[g,h]$.
+The reverse inclusion is not universal either. In $S_3$, @[sign]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map kills all commutators, so $D\le A_3$. The elements $(1\,2)$ and $(2\,3)$ do not commute, so their commutator is a nonidentity member of $A_3$ and generates it since $|A_3|=3$. Thus $D=A_3$. Its only other coset consists of the three transpositions, one @[conjugacy class by cycle type]cu:algebra:final-exam-prep:group-theory:s4-3:th:cycle-classes. Hence $S_3$ is Camina. Its center is trivial because every nonidentity conjugacy class, for transpositions and for three-cycles, has more than one element. This gives $D\not\subseteq Z(G)$. Under the stated definition neither direction holds for all Camina groups.
 
-4. **Use the commutator map.** Since $D$ is central, $h\mapsto [g,h]=g^{-1}h^{-1}gh$ is a homomorphism into $D$: expand $[g,hk]=[g,k]\,k^{-1}[g,h]k=[g,k][g,h]$. The map is nontrivial since $g$ is @[noncentral]cu:algebra:final-exam-prep:group-theory:s2-2:df:center. Its image is therefore all of $D$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, since $|D|$ is prime. This proves the class equals the coset.
+### (b) Which elements can occur as conjugates?
+
+Now suppose $D=Z(G)$ has prime order. Fix $g\notin D$, so $g$ is not central. As $h$ ranges over $G$, the conjugates of $g$ are
+
+$$
+h^{-1}gh=g[g,h],\qquad [g,h]=g^{-1}h^{-1}gh\in D.
+$$
+
+Thus the class is contained in $gD$. To prove equality it suffices to show that the values $[g,h]$ fill $D$.
+
+Define $\psi(h)=[g,h]$. Expanding the definition gives
+
+$$
+[g,hk]=[g,k]\,k^{-1}[g,h]k=[g,k][g,h]=[g,h][g,k].
+$$
+
+The second equality uses centrality of $D$, and the last uses that its elements commute. Thus $\psi:G\to D$ is a homomorphism. Some $h$ fails to commute with $g$, so $\psi(h)\ne1$. Its image is a nontrivial subgroup of a @[prime-order group]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group and therefore equals $D$. Every element of $gD$ now occurs as a conjugate. Since $g\notin D$ was arbitrary, $G$ is Camina.

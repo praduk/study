@@ -1,20 +1,30 @@
-**Strategy.** View the ratio as a group homomorphism and count its image from its kernel. Telescope its norm and compare subgroup orders.
+### (iii) Count the ratios by finding the kernel of a map
 
-1. **Identify the image and kernel.** **(iii)** On the multiplicative group $H=\F_{q^m}^{\times}$ define $d(\alpha)=\alpha/\sigma(\alpha)$. Since $H$ is abelian and $\sigma$ is an @[automorphism]cu:algebra:final-exam-prep:group-theory:s4-4:df:automorphisms, $d(\alpha\beta)=d(\alpha)d(\beta)$. Its image is $S$. Its kernel consists exactly of the fixed elements $\sigma(\alpha)=\alpha$, which are the $q-1$ nonzero scalars by the supplied identification.
+On $H=\F_{q^m}^{\times}$ define $d(\alpha)=\alpha/\sigma(\alpha)$. All denominators are nonzero because $\sigma$ is a field automorphism. Since multiplication is commutative and $\sigma$ preserves products,
 
-2. **Count the image.** The @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso gives
+$$
+d(\alpha\beta)=\frac{\alpha\beta}{\sigma(\alpha)\sigma(\beta)}
+=d(\alpha)d(\beta).
+$$
 
-   $$
-   |S|=\frac{q^m-1}{q-1}=1+q+\cdots+q^{m-1}.
-   $$
+So $d$ is a homomorphism, and the set $S$ in the question is exactly its image. Its kernel consists of those $\alpha$ satisfying $\alpha/\sigma(\alpha)=1$, or $\alpha=\sigma(\alpha)$. By the supplied fixed-field fact these are precisely the nonzero elements of $\F_q$, of which there are $q-1$.
 
-3. **Telescope the norm.** **(iv)** For each $\alpha\in H$ the factors in the norm of $d(\alpha)$ cancel successively:
+The fibers over image elements are cosets of the kernel by the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso. Thus the $q^m-1$ elements of the domain occur in fibers of size $q-1$, giving
 
-   $$
-   N(d(\alpha))=\prod_{j=0}^{m-1}\frac{\sigma^j(\alpha)}{\sigma^{j+1}(\alpha)}
-   =\frac{\alpha}{\sigma^m(\alpha)}=1.
-   $$
+$$
+\boxed{|S|=\frac{q^m-1}{q-1}=1+q+\cdots+q^{m-1}.}
+$$
 
-   Hence $S\subseteq\ker N$.
+### (iv) Every ratio has norm one, and these exhaust the kernel
 
-4. **Compare the orders.** Since the norm is onto a group of size $q-1$, the @[same counting theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso gives $|\ker N|=(q^m-1)/(q-1)=|S|$. The containment is an equality of finite subgroups. For $m=1$ both groups in the equality are trivial.
+Take any $\alpha\in H$. Using the given formula for the norm and the fact that $\sigma$ preserves division,
+
+$$
+N(d(\alpha))=\prod_{j=0}^{m-1}
+  \frac{\sigma^j(\alpha)}{\sigma^{j+1}(\alpha)}
+=\frac{\alpha}{\sigma^m(\alpha)}=1.
+$$
+
+In the product each denominator cancels the next numerator, and the last equality uses $\sigma^m=\id$. Since every element of $S$ has the form $d(\alpha)$, this proves $S\subseteq\ker N$.
+
+By the supplied surjectivity, the image of $N$ has $q-1$ elements. The same kernel count gives $|\ker N|=(q^m-1)/(q-1)=|S|$. A finite set cannot properly contain a subset of the same size, so $\boxed{S=\ker N}$. This includes $m=1$, when the common size is one.

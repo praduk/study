@@ -1,9 +1,9 @@
-**Strategy.** Compare the polynomial with its translate at their common root and iterate the resulting identity.
+### A common root forces an identity of polynomials
 
-**Prove translation invariance.** The polynomials $f(x)$ and $f(x+1)$ both vanish at $\alpha$. They cannot be relatively prime: a Bézout identity would evaluate to $0=1$ (@[polynomial division over a field]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division and @cu:algebra:final-exam-prep:ring-theory:s8-1:th:euclidean-gcd). Hence irreducibility forces $f\mid f(x+1)$; equality of degrees and leading coefficients gives $f(x+1)=f(x)$.
+The two polynomials $f(x)$ and $f(x+1)$ both vanish at $\alpha$, the second because $f(\alpha+1)=0$. Since $f$ is irreducible over $k$, its monic scalar multiple is the @[minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test of $\alpha$. It divides every polynomial in $k[x]$ vanishing at $\alpha$. In particular, $f(x)\mid f(x+1)$. Substituting $x+1$ preserves degree and leading coefficient, so the quotient is the constant $1$. We have the identity $f(x+1)=f(x)$.
 
-**Exclude characteristic zero.** Iterating gives roots $\alpha+n$ for all $n\ge0$. In characteristic zero these are infinitely many distinct roots of a nonzero polynomial, contrary to @[the root bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound.
+### Iterate the identity and determine the characteristic
 
-So the characteristic is positive, and it must be prime since a field has no zero divisors: if its least positive vanishing integer were $ab$ with $1<a,b<ab$, the two nonzero multiples $a1,b1$ would have zero product. See @cu:algebra:final-exam-prep:group-theory:s1-4:th:finite-field-order for the prime-characteristic argument.
+Starting at $\alpha$ and using this identity successively gives roots $\alpha,\alpha+1,\alpha+2,\ldots$. If $k$ had characteristic zero, any two of these with indices $m>n$ would differ by the nonzero element $(m-n)1_k$. That would give infinitely many distinct roots of $f$, violating the @[degree bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound for a nonzero polynomial.
 
-**Definitions and results used** · @[Bézout gcds in a PID]cu:algebra:final-exam-prep:ring-theory:s8-2:th:pid-bezout · @[Translation preserves polynomial irreducibility]cu:algebra:final-exam-prep:ring-theory:s9-4:th:polynomial-translation
+Thus the @[characteristic]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic is a positive integer $p$, the least positive integer with $p1_k=0$. It cannot be one since a field has $1\ne0$. If it were composite, say $p=ab$ with $1<a,b<p$, then $a1_k$ and $b1_k$ would both be nonzero by minimality, yet their product would be $p1_k=0$. A field has no zero divisors. Hence $p$ is prime.

@@ -1,15 +1,15 @@
-**Strategy.** Translate primary and radical conditions into powers and products, then use factorization in a PID to classify its primary ideals.
+### (a) A prime ideal is primary
 
-**(a)** For a prime ideal take $m=1$ in @[Primary ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:primary-ideal.
+Suppose $ab\in P$ and $a\notin P$ for a prime ideal $P$. By @[primality]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal, $b\in P$. This is precisely the conclusion required by the @[primary ideal definition]cu:algebra:final-exam-prep:ring-theory:s7-4:df:primary-ideal, with exponent $m=1$.
 
-**(b)** Certainly $I\subseteq I'$, and $1\notin I'$ since $I$ is proper. If $x^r,y^s\in I$, each term in the binomial expansion of $(x-y)^{r+s-1}$ contains $x^r$ or $y^s$, so $x-y\in I'$. Since $(cx)^r=c^r x^r\in I$, absorption holds as well. Thus $I'$ is an ideal by @[the ideal definition]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal.
+### (b) Prove that the radical is an ideal before proving it prime
 
-If $xy\in I'$ and $x\notin I'$, then $x^ny^n\in I$ for some $n$ while $x^n\notin I$. Primaryness gives $(y^n)^m\in I$ and hence $y\in I'$. This proves primality by @[the prime ideal definition]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal.
+Write $I'=\sqrt I$. It contains $I$ because exponent one is allowed, and omits $1$ because every power of $1$ is $1\notin I$. For $x,y\in I'$ choose $r,s\ge1$ with $x^r,y^s\in I$. In the @[binomial expansion]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial of $(x-y)^{r+s-1}$, a term with fewer than $r$ copies of $x$ has at least $s$ copies of $y$. Thus each term is a multiple of $x^r$ or $y^s$ and belongs to $I$. The sum is in $I$, proving $x-y\in I'$. Also $(cx)^r=c^rx^r\in I$ for every $c\in R$, so $cx\in I'$. Together with $0\in I$ these are the @[ideal conditions]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal.
 
-**(c)** In a PID, $(0)$ is prime and is its own first power. Otherwise write $I=(d)$ with $d$ a nonzero nonunit by @cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh and @[An ideal containing a unit is the whole ring]cu:algebra:final-exam-prep:ring-theory:s7-4:th:unit-ideal-test. Factor $d=p^e b$ with $p$ irreducible, $e\ge1$, and $p\nmid b$, using @cu:algebra:final-exam-prep:ring-theory:s8-3:th:pid-ufd.
+Now suppose $xy\in I'$ and $x\notin I'$. For some $n\ge1$ we have $x^ny^n=(xy)^n\in I$, whereas $x^n\notin I$ since no positive power of $x$ belongs to $I$. Apply primaryness of $I$ to $x^n$ and $y^n$. It gives $(y^n)^m\in I$ for some $m\ge1$. Thus $y^{nm}\in I$, so $y\in I'$. This proves $I'$ is prime.
 
-If $b$ were a nonunit then $p^e\notin(d)$ but $p^e b\in(d)$, so $b^m\in(d)$ for some $m$. This would force $p\mid b$ by @[irreducibles are prime in a PID]cu:algebra:final-exam-prep:ring-theory:s8-3:th:pid-irreducible-prime. Thus $b$ is a unit, and $I=(p^e)=(p)^e$ is a power of a prime ideal by @[ideal sums and products]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations.
+### (c) Rule out a second prime factor of a generator
 
-The expansion used here follows from the @[binomial theorem for commuting elements]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial.
+In a PID the zero ideal is prime because the ring is a domain, so it is the first power of a prime ideal. Any other proper primary ideal has the form $I=(d)$ with $d$ a nonzero nonunit. Since @[every PID is a UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:th:pid-ufd, choose one irreducible factor $p$ of $d$ and remove all its copies, writing $d=p^e b$ with $e\ge1$ and $p\nmid b$.
 
-**Definitions and results used** · @[Radical of an ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:radical-terms
+Suppose $b$ is a nonunit. Then $p^e\notin (d)$: an equality $p^e=dp'=p^ebp'$ would cancel to $1=bp'$. But $p^eb=d\in I$. Primaryness would give $b^m\in I$ for some $m$, hence $p\mid b^m$ because $p\mid d$. In a PID an @[irreducible is prime]cu:algebra:final-exam-prep:ring-theory:s8-3:th:pid-irreducible-prime. Applying primality to the $m$ factors of $b^m$ forces $p\mid b$, a contradiction. Thus $b$ is a unit. We conclude $I=(p^e)=(p)^e$. The equality follows because a product of $e$ multiples of $p$ is divisible by $p^e$, and $p^e$ itself belongs to the product ideal. Primality of the element $p$ makes $(p)$ a prime ideal, as required.

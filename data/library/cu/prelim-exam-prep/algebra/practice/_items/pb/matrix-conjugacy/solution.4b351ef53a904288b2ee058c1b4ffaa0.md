@@ -1,11 +1,41 @@
-Changing a @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:maps-and-coordinates by an invertible matrix $S$ sends the matrix $A$ of an operator to $S^{-1}AS$. Thus two matrices are @[conjugate]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy exactly when suitable bases give them the same matrix.
+### 1. Involutions of determinant one in characteristic different from two
 
-**1. Involutions of determinant one.** Let $A^2=I$ and $A\ne I$. If $\operatorname{char}F\ne2$, each vector $v$ is the sum of $(v+Av)/2$ and $(v-Av)/2$, in the @[eigenspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:operator-polynomials for $1$ and $-1$ respectively. These eigenspaces meet only in zero. A single negative eigenvalue would give determinant $-1$, which the @[special linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups excludes. Hence $A=-I$, the unique involution.
+An involution has $A^2=I$ and $A\ne I$. When $2$ is invertible, every vector $v$ admits the decomposition
 
-If $\operatorname{char}F=2$, put $N=A-I$. Then $N\ne0$ and $N^2=0$. Choose $v$ with $Nv\ne0$. Applying $N$ to a linear relation between $Nv$ and $v$ proves they are independent. In the basis $(Nv,v)$ the matrix of $A$ is $\begin{pmatrix}1&1\\0&1\end{pmatrix}$. This matrix and its transpose are distinct involutions of determinant one. Thus there is one conjugacy class in either characteristic, and precisely one **element** if and only if $\operatorname{char}F\ne2$.
+$$
+v=\frac{v+Av}{2}+\frac{v-Av}{2}.
+$$
 
-**2. Split eigenvalues in dimension two.** The eigenvalues are nonzero because the matrix is invertible. Two distinct eigenvalues give independent eigenvectors and determine a single diagonal class for their unordered pair. There are $\binom42=6$ pairs. For a repeated eigenvalue $\lambda$, start a basis with an eigenvector. The second diagonal entry in this upper triangular matrix must also be $\lambda$ by its @[characteristic polynomial]cu:algebra:final-exam-prep:group-theory:s1-4:df:operator-polynomials. Hence $N=A-\lambda I$ squares to zero. If $N=0$, the matrix is scalar. Otherwise the basis $(Nv,v)$ from part 1 gives $\begin{pmatrix}\lambda&1\\0&\lambda\end{pmatrix}$. These two cases are distinct, since conjugation fixes scalar matrices. Each of the four choices of $\lambda$ contributes two classes. The total is $6+2\cdot4=14$.
+Applying $A$ to the first summand fixes it, while applying $A$ to the second negates it, because $A^2v=v$. These two eigenspaces meet only in zero: if $Aw=w=-Aw$ then $2w=0$. Choosing bases of the two eigenspaces therefore diagonalizes $A$, with diagonal entries $1$ or $-1$.
 
-**3. Rational matrices of odd prime order.** Put $V=\mathbb Q^p$ and $\Phi=1+x+\cdots+x^{p-1}$. This polynomial is @[irreducible over the rationals]cu:algebra:final-exam-prep:group-theory:s4-3:th:prime-cyclotomic-irreducibility by @[Eisenstein after translation]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein. Since $\Phi(1)=p$, $x-1$ and $\Phi$ are coprime. For $A$ of order $p$, $(A-I)\Phi(A)=0$. A @[Bézout identity]cu:algebra:final-exam-prep:ring-theory:s8-1:th:euclidean-gcd evaluated at $A$ writes every $v$ as a sum of a vector in $U=\ker(A-I)$ and one in $W=\ker\Phi(A)$. The same identity forces $U\cap W=0$, giving the @[coprime primary decomposition]cu:prelim-exam-prep:algebra:linear-algebra:th:coprime-primary. Since $A\ne I$, $W\ne0$.
+The identity has been excluded, so at least one entry is $-1$. Since $A$ lies in the @[special linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups, the product of its two entries must be $1$. Thus both are $-1$. A scalar matrix stays the same in every basis, so $A=-I$ is the only such element.
 
-For $0\ne w\in W$, the vectors $w,Aw,\ldots,A^{p-2}w$ are independent. A nonzero relation would give $h(A)w=0$ for $\deg h<p-1$. Since $h$ and $\Phi$ are coprime, another Bézout identity would give $w=0$. Their span $W_0$ is invariant because $\Phi(A)w=0$ expresses $A^{p-1}w$ as the negative sum of these vectors. If $W/W_0\ne0$, the same independence argument on that quotient gives at least $p-1$ further dimensions. But $2(p-1)>p$ for odd $p$. Thus $W=W_0$ and $\dim U=1$. Take a nonzero vector of $U$ followed by $w,Aw,\ldots,A^{p-2}w$ as a basis. In every case $A$ fixes the first vector, shifts the chain, and sends its last vector to the negative sum of the chain. Its matrix in this basis depends only on $p$.
+### 1. The characteristic-two case
+
+Now $N=A-I$ is nonzero and $N^2=A^2-2A+I=0$. Choose $v$ with $Nv\ne0$. The vectors $Nv,v$ are independent: applying $N$ to $aNv+bv=0$ gives $bNv=0$, so $b=0$, then $a=0$. They form a basis in dimension two. In that basis $A(Nv)=Nv$ and $Av=v+Nv$, so the columns of $A$ give
+
+$$
+J=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+$$
+
+Thus all involutions are @[conjugate]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy to $J$, since choosing a new basis conjugates a matrix. The determinant-one matrices $J$ and its transpose are distinct and both square to $I$ in characteristic two. Hence in every characteristic there is one conjugacy class, but there is precisely one **element** of order two exactly in characteristic different from two.
+
+### 2. Count the classes with split eigenvalues over $\F_5$
+
+An invertible matrix cannot have eigenvalue zero, so each eigenvalue is one of $1,2,3,4$. For two distinct eigenvalues, nonzero eigenvectors for them are independent: a common eigenvector on the same line would force the eigenvalues equal. Such eigenvectors give a diagonal matrix. Swapping them interchanges the diagonal entries by a change of basis. Distinct unordered pairs give different characteristic polynomials, which are @[invariant under conjugacy]cu:algebra:final-exam-prep:group-theory:s1-4:th:invariants-and-annihilators. This gives $\binom42=6$ classes.
+
+If the only eigenvalue is $\lambda$ with multiplicity two, the characteristic polynomial is $(t-\lambda)^2$. By @[Cayley–Hamilton]cu:algebra:final-exam-prep:group-theory:s1-4:th:cayley-hamilton, $N=A-\lambda I$ satisfies $N^2=0$. When $N=0$ we have the scalar matrix $\lambda I$. Otherwise, the same independent basis $Nv,v$ as in part 1 gives the matrix with columns $(\lambda,0)$ and $(1,\lambda)$. It is not conjugate to the scalar matrix because every conjugate of a scalar matrix is itself. Both types actually occur for each nonzero $\lambda$, since their determinant is $\lambda^2\ne0$. These give another $4\cdot2=8$ classes, for a total of $\boxed{14}$.
+
+### 3. Rational matrices of odd prime order
+
+Let $A$ have order $p$ on $\Q^p$. The equation $A^p=I$ says that $t^p-1$ annihilates $A$. Its minimal polynomial divides every annihilating polynomial by polynomial division: the remainder would otherwise be a smaller-degree annihilator. We have
+
+$$
+t^p-1=(t-1)\Phi_p(t),\qquad \Phi_p(t)=1+t+\cdots+t^{p-1}.
+$$
+
+The two factors are distinct irreducibles over $\Q$ by @[prime cyclotomic irreducibility]cu:algebra:final-exam-prep:group-theory:s4-3:th:prime-cyclotomic-irreducibility and $\Phi_p(1)=p\ne0$.
+
+Use the @[rational canonical form theorem]cu:prelim-exam-prep:algebra:linear-algebra:th:smith-rational. The invariant factors are monic and form a divisibility chain. The last is the minimal polynomial, and their product is the degree-$p$ characteristic polynomial. Hence every invariant factor divides $t^p-1$. Some factor must contain $\Phi_p$, since otherwise the last would divide $t-1$ and $A=I$, contrary to order $p$. Across their product $\Phi_p$ can occur only once: two copies would contribute degree $2(p-1)>p$ for odd $p$. The one remaining degree has to come from $t-1$. Therefore the characteristic polynomial is precisely $(t-1)\Phi_p$, with each irreducible occurring just once.
+
+There can now be only one invariant factor. If there were two or more, an irreducible dividing the first would also divide the second by the chain condition and would recur in their product. Hence every such matrix has the same rational canonical form $C(t^p-1)$. Any two are similar over $\Q$, which is exactly conjugacy in $\GL_p(\Q)$.

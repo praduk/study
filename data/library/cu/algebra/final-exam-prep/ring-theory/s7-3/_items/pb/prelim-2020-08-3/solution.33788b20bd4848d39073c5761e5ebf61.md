@@ -1,7 +1,16 @@
-**Strategy.** Use distributivity for the commutative case and two matrix units for the counterexample.
+### (a) Check the ideal conditions
 
-**(a)** Certainly $0\in N$, and if $a^m=b^n=0$ then every term of the binomial expansion of $(a-b)^{m+n-1}$ contains $a^m$ or $b^n$. Commutativity permits this expansion, so the difference is nilpotent. For $r\in R$, $(ra)^m=r^ma^m=0$. This is the ideal criterion in @[the ideal definition]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal.
+An element is @[nilpotent]cu:algebra:final-exam-prep:ring-theory:s7-1:df:nilpotent if some positive power is zero. In particular $0\in N$. To prove $N$ is an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal, it suffices to prove closure under subtraction and multiplication by arbitrary ring elements.
 
-**(b)** In $M_2(\Q)$ take $A=E_{12}$ and $B=E_{21}$. Each has square zero, but $(A+B)^2=I$ by the matrix unit multiplication rule in @[Matrix unit]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-unit. Thus $A+B$ is invertible and no positive power can vanish. Closure under addition fails.
+Take $a,b\in N$ and choose $m,n\ge1$ with $a^m=b^n=0$. Commutativity lets us use the @[binomial theorem]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial on $(a-b)^{m+n-1}$. Every term contains a factor $a^i b^{m+n-1-i}$. If $i\ge m$ then $a^i=0$. If $i\le m-1$, the exponent of $b$ is at least $n$, so that term vanishes too. Thus $(a-b)^{m+n-1}=0$, proving $a-b\in N$. Finally, for any $r\in R$, commutativity gives $(ra)^m=r^m a^m=0$. This verifies absorption and proves the claim.
 
-**Definitions and results used** · @[Nilpotent element]cu:algebra:final-exam-prep:ring-theory:s7-1:df:nilpotent · @[Binomial theorem for commuting elements]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial
+### (b) Two nilpotent matrices whose sum is invertible
+
+In $M_2(\Q)$ take the @[matrix units]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-unit
+
+$$
+A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad
+B=\begin{pmatrix}0&0\\1&0\end{pmatrix}.
+$$
+
+Both squares are zero. Their sum exchanges the two standard basis vectors, so $(A+B)^2=I$. Its even powers are $I$ and its odd powers are $A+B$. None is zero. The nilpotent elements in this ring therefore fail closure under addition, which every ideal must satisfy.

@@ -1,11 +1,27 @@
-**Strategy.** Expand the three symmetric sums in the proposed roots and express them in the original four roots.
+### Express the coefficients in terms of the four original roots
 
-**Compute the first two symmetric sums.** Let $e_i$ denote the @[elementary symmetric sums]cu:algebra:final-exam-prep:ring-theory:s9-1:rk:symmetric-expansion in the four roots. Summing the $s_i$ lists the six pair products once, hence $\sum s_i=e_2$. For $\sum_{i<j}s_is_j$ the twelve terms have shape $r_a^2r_b r_c$ with distinct $a,b,c$. The product $e_1e_3$ contains these twelve terms and four copies of $e_4$, so the sum is $e_1e_3-4e_4$.
-
-**Compute the product.** For $s_1s_2s_3$ the eight terms are of two kinds: four squared triple products and four terms $e_4r_i^2$. Squaring $e_3$ gives the four squared triples plus $2e_4e_2$, while $\sum r_i^2=e_1^2-2e_2$. Consequently the product is $e_3^2+e_4e_1^2-4e_4e_2$. Now substitute $(e_1,e_2,e_3,e_4)=(-A,B,-C,D)$. The cubic is
+By @[Vieta's formulas]cu:algebra:final-exam-prep:ring-theory:s9-1:rk:symmetric-expansion, the elementary symmetric sums $e_1,e_2,e_3,e_4$ in $r_1,\ldots,r_4$ are $-A,B,-C,D$. For example, $e_2$ is the sum of all six pair products and $e_4=r_1r_2r_3r_4$. We can prove rationality by expressing the coefficients of $g$ in these four known numbers. Expanding the three factors gives
 
 $$
-g(x)=x^3-Bx^2+(AC-4D)x+(4BD-A^2D-C^2),
+g(x)=x^3-(s_1+s_2+s_3)x^2+(s_1s_2+s_1s_3+s_2s_3)x-s_1s_2s_3.
 $$
 
-whose coefficients belong to $\Q$.
+Adding the three $s_i$ lists every pair product once, so $s_1+s_2+s_3=e_2$. For the next coefficient, consider a term such as $(r_1r_2)(r_1r_3)=r_1^2r_2r_3$ in $s_1s_2$. Each term in the pairwise sum has one repeated index and two other indices. All twelve possibilities occur once, because two pairs sharing an index always come from different $s_i$. These same twelve terms occur in $e_1e_3$. The extra terms in $e_1e_3$ arise when the index from $e_1$ is absent from the triple. There are four such terms, each equal to $e_4$. Hence the pairwise sum is $e_1e_3-4e_4$.
+
+### Compute the constant coefficient
+
+In $s_1s_2s_3$ we choose one pair from each of three parentheses. Four choices use all three pairs containing one fixed index, giving $e_4r_i^2$ for $i=1,2,3,4$. The other four use the three pairs among a triple of indices, giving the square of that triple product. To add the latter terms, square $e_3$. Each cross product of two different triples is $e_4$ times the pair they share. The cross terms in the square therefore sum to $2e_4e_2$.
+
+Using also $\sum_i r_i^2=e_1^2-2e_2$, we get
+
+$$
+s_1s_2s_3=e_4(e_1^2-2e_2)+(e_3^2-2e_4e_2).
+$$
+
+Substituting the values of the $e_i$ now gives
+
+$$
+\boxed{g(x)=x^3-Bx^2+(AC-4D)x+4BD-A^2D-C^2.}
+$$
+
+Each coefficient is rational. The expansion counts indexed terms, so it also applies when some root values coincide.

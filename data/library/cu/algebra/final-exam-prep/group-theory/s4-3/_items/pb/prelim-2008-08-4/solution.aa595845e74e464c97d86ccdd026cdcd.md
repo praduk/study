@@ -1,9 +1,29 @@
-**Strategy.** Settle the eigenvalue obstruction first. Once a rational eigenline has been ruled out, a vector and its image form a basis in which the cubic relation determines the matrix.
+### (b) An odd-order matrix with a fixed vector
 
-1. **Determine the determinant.** **(b)** Prove this obstruction first. Since $(\det A)^n=1$ in $\Q$ with $n$ odd, $\det A=1$.
+We prove (b) first, since it rules out the only possible rational eigenvalue in (a). If $A^n=I$, @[multiplicativity of the determinant]cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-product gives $(\det A)^n=1$. Since $n$ is odd, the only rational number with $n$th power $1$ is $1$. Thus $\det A=1$.
 
-2. **Examine a rational eigenline.** If $1$ is an eigenvalue, extend a corresponding @[rational eigenvector]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue to a basis. In that basis $A=\begin{pmatrix}1&c\\0&1\end{pmatrix}$ because the determinant fixes its other diagonal entry. Its $n$th power has upper right entry $nc$, forcing $c=0$ in characteristic zero. Thus $A=I$. See @[the general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups and @cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-product.
+If $1$ is an eigenvalue, choose a nonzero rational eigenvector $v$ and complete it to a basis $(v,w)$. Such a rational $v$ exists because solving $(A-I)v=0$ uses only rational coefficients. In this basis the first column is $(1,0)^T$. The second diagonal entry must be $1$ too, since the determinant of this triangular matrix is $1$. Thus for some $c\in\Q$ the matrix is $I+N$ with
 
-3. **Exclude rational eigenvalues.** **(a)** With $A^3=I$ and $A\ne I$, part (b) rules out eigenvalue $1$. No other rational eigenvalue can occur since any rational $\lambda$ with $\lambda^3=1$ equals $1$. Consequently $A-I$ is invertible, and $(A-I)(A^2+A+I)=0$ implies $A^2+A+I=0$.
+$$
+N=\begin{pmatrix}0&c\\0&0\end{pmatrix}.
+$$
 
-4. **Read the matrix in a cyclic basis.** For any nonzero $v\in\Q^2$, $v,Av$ are independent since there is no rational eigenvalue. In this basis $A$ has the fixed matrix $\begin{pmatrix}0&-1\\1&-1\end{pmatrix}$, using $A^2v=-v-Av$. All such matrices are therefore conjugate over $\Q$ by change of basis (@[conjugacy]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy and @[centralizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal).
+Now $N^2=0$, so $(I+N)^n=I+nN$ by the binomial expansion. Since $A^n=I$, we obtain $nc=0$. Over $\Q$ this forces $c=0$, so $A=I$, as claimed.
+
+### (a) A single rational matrix represents every nonidentity solution
+
+Suppose $A^3=I$ and $A\ne I$. Any rational eigenvalue $\lambda$ satisfies $\lambda^3=1$ by applying $A^3$ to an eigenvector. The only possibility is $1$, which (b) excludes. Thus $A$ has no rational eigenvector, and in particular $A-I$ is invertible. We can cancel $A-I$ in
+
+$$
+(A-I)(A^2+A+I)=A^3-I=0
+$$
+
+to get $A^2=-A-I$.
+
+Take any nonzero $v\in\Q^2$. If $v,Av$ were dependent, $Av$ would be a rational multiple of $v$, giving a rational eigenvector. Thus they form a basis. In this basis $A$ sends $v$ to $Av$ and sends $Av$ to $-v-Av$. Using these coordinates as the two columns gives
+
+$$
+\begin{pmatrix}0&-1\\1&-1\end{pmatrix}.
+$$
+
+Every $A$ in question has this same matrix in a rational basis, so all are similar over $\Q$ by @[change of basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:change-of-basis.

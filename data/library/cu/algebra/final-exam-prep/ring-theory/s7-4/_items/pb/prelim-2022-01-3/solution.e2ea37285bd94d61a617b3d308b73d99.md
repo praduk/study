@@ -1,7 +1,15 @@
-**Strategy.** Generate a two-sided ideal with a nonzero central element and show its inverse is central.
+### Use a central element to generate a two-sided ideal
 
-**Check the identity convention.** The conclusion requires the usual simple-ring convention $1\ne0$. If the zero ring is admitted, it satisfies the literal ideal condition and its center is not a field.
+Assume $1\ne0$, as in the definition of a @[simple ring]cu:algebra:final-exam-prep:ring-theory:s7-4:df:simple-ring. The @[center]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-terminology consists of elements commuting with every element of $R$. It contains $0,1$ and is closed under subtraction and products: for example if $x,y$ are central then $(xy)r=x(ry)=(rx)y=r(xy)$. Its elements commute with one another, so it is a commutative ring with identity.
 
-The @[center]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-terminology contains $0,1$ and is closed under sums, additive inverses and products, as each of these operations preserves commutation with every element. Its multiplication is commutative. For $0\ne z\in Z(R)$, centrality gives $Rz=zR$, a nonzero @[two-sided ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal. By hypothesis $Rz=R$, so $uz=1$ for some $u\in R$; centrality gives $zu=1$ also. For every $r\in R$, $ru=u(zr)u=u(rz)u=ur$, so $u\in Z(R)$. Every nonzero element of the center has a @[multiplicative inverse]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit there.
+Fix $0\ne z\in Z(R)$ and consider $Rz=\{az:a\in R\}$. It contains $z=1z$ and is closed under differences. It is also a @[two-sided ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal. Left multiplication sends $az$ to $(ra)z$. On the right, centrality gives $(az)r=(ar)z$. Since $Rz$ is nonzero and there is no proper nonzero two-sided ideal, $Rz=R$.
 
-**Definitions and results used** · @[Simple ring]cu:algebra:final-exam-prep:ring-theory:s7-4:df:simple-ring · @[Field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field
+### Show the inverse belongs to the center
+
+As $1\in Rz$, there is $u$ with $uz=1$. Also $zu=uz=1$ since $z$ is central. To see that $u$ itself is central, start with $zr=rz$ for any $r$. Multiply this equality on the left and the right by $u$:
+
+$$
+(uz)ru=ur(zu),\qquad\text{hence}\qquad ru=ur.
+$$
+
+Thus $u\in Z(R)$. Every nonzero element of the center has its inverse in the center, which proves it is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field. If the zero ring is allowed by the wording, its center is the zero ring and fails the field axiom $1\ne0$.

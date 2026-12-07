@@ -1,16 +1,35 @@
-**Strategy.** Count invertible matrices modulo $p$ by their columns. To pass from one power of $p$ to the next, count the fibers of the reduction map using its kernel.
+### (a) Lift an invertible matrix one power of $p$ at a time
 
-1. **(a) Lift an invertible matrix.** Choose any lifts of its entries modulo $p^{n+1}$. Determinants commute with reduction because @[the determinant formula]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace expresses the determinant as a polynomial in the entries. The original determinant is a unit modulo $p^n$, so its reduction modulo $p$ is nonzero. The lifted determinant has the same nonzero residue. By @[the residue-ring invertibility test]cu:algebra:final-exam-prep:group-theory:s1-4:rk:early-matrix-lifts it is a unit and the lifted matrix is invertible. This proves surjectivity.
-2. **(b) Compute the kernel as a group.** By @[kernel, image and fiber of a group homomorphism]cu:algebra:final-exam-prep:group-theory:s3-1:df:group-kernel-image the kernel consists exactly of $I+p^nB$ with $B$ an arbitrary matrix modulo $p$. Two such expressions agree modulo $p^{n+1}$ precisely when their $B$'s agree modulo $p$; each is invertible by step 1. Multiplication gives
+Take $A\in\GL_m(\Z/p^n\Z)$. To find a preimage, lift each entry to any residue modulo $p^{n+1}$ and call the resulting matrix $B$. Reduction sends $B$ to $A$ by construction. We must check that $B$ itself is invertible.
 
-   $$
-   (I+p^nB)(I+p^nC)=I+p^n(B+C)\pmod{p^{n+1}},
-   $$
+The @[determinant formula]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace involves only sums and products, so $\det B$ reduces to $\det A$. An invertible matrix over $\Z/p^n\Z$ has unit determinant, meaning here that $p$ does not divide that determinant. Therefore $\det B$ also has nonzero reduction modulo $p$. It is a unit modulo $p^{n+1}$, which by the @[matrix invertibility criterion]cu:algebra:final-exam-prep:group-theory:s1-4:rk:early-matrix-lifts makes $B$ invertible. This supplies a lift for every $A$ and proves surjectivity.
 
-   since $2n\ge n+1$. Thus $B\mapsto I+p^nB$ is a bijective homomorphism from the additive matrix group to the kernel, hence an @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism.
-3. **(c) Count the base case.** Over $\F_p$, the invertible matrices are the ordered bases of $\F_p^m$. After $j$ independent choices, the span contains $p^j$ columns. By @[the ordered-basis count]cu:algebra:final-exam-prep:group-theory:s1-4:th:ordered-bases there are $\prod_{j=0}^{m-1}(p^m-p^j)$ invertible matrices.
-4. **(d) Iterate.** By step 2 each kernel has $p^{m^2}$ elements because its $m^2$ entries are independent residues. Each reduction is onto, so @[the fiber formula]cu:algebra:final-exam-prep:group-theory:s3-1:th:fiber-theorem or @[the first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso gives the same multiplicative factor $p^{m^2}$ in its domain size. Starting at $p$ and lifting $n-1$ times gives
+### (b) Identify the kernel and its multiplication
 
-   $$
-   |\GL_m(\Z/p^n\Z)|=p^{m^2(n-1)}\prod_{j=0}^{m-1}(p^m-p^j).
-   $$
+A matrix maps to $I$ precisely when it has the form $I+p^nB$ modulo $p^{n+1}$. This expression depends only on each entry of $B$ modulo $p$, and two such expressions are equal exactly when the entries of $B$ agree modulo $p$. All of them are invertible by part (a)'s determinant argument.
+
+Multiplication makes the group law in these coordinates explicit.
+
+$$
+(I+p^nB)(I+p^nC)=I+p^n(B+C)+p^{2n}BC.
+$$
+
+Since $n\ge1$, $2n\ge n+1$ and the last term vanishes modulo $p^{n+1}$. Thus $B\mapsto I+p^nB$ is a bijection that carries addition to multiplication. It is the required @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism from $M_m(\F_p)$ onto $\ker q$.
+
+### (c) Count the invertible matrices modulo $p$
+
+Over the field $\F_p$, the columns must form an @[ordered basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:ordered-bases of $\F_p^m$. After choosing $j$ independent columns, their span has exactly $p^j$ elements, one for each choice of $j$ coefficients. Of the $p^m$ possible column vectors, exactly those outside the span preserve independence. This leaves $p^m-p^j$ choices. Multiplying as $j$ runs from $0$ to $m-1$ gives
+
+$$
+|\GL_m(\F_p)|=\prod_{j=0}^{m-1}(p^m-p^j).
+$$
+
+### (d) Count the lifts to modulus $p^n$
+
+Each fiber of the surjective reduction map is a @[coset of its kernel]cu:algebra:final-exam-prep:group-theory:s3-1:th:fiber-theorem. It has $p^{m^2}$ elements by (b), since a matrix $B$ has $m^2$ entries with $p$ choices each. Starting from modulus $p$, there are $n-1$ successive lifts before reaching modulus $p^n$. Consequently
+
+$$
+\boxed{|\GL_m(\Z/p^n\Z)|=p^{m^2(n-1)}\prod_{j=0}^{m-1}(p^m-p^j).}
+$$
+
+For $n=1$ the exponent on the first factor is zero, recovering (c).

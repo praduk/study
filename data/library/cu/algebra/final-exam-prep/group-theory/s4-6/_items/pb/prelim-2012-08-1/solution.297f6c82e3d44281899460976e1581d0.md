@@ -1,7 +1,11 @@
-**Strategy.** Use the Sylow five-subgroups to force an embedding into the alternating group on six letters. The resulting subgroup index supplies a second, impossible action.
+### What a simple group of order $120$ would do on six points
 
-1. **Count the Sylow five-subgroups.** Suppose $G$ were simple of that order. Its number of Sylow $5$-subgroups is $1$ mod five and divides $24$; the only possibilities are $1,6$. The first is excluded by normality, the second gives a nontrivial transitive conjugation action on six objects by @[Sylow counting]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow and @[the Sylow uniqueness criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal.
+Suppose such a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series $G$ exists. Since $120=5\cdot24$, @[Sylow counting]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow gives $n_5\mid24$ and $n_5\equiv1\pmod5$, leaving $1$ or $6$. A unique Sylow $5$-subgroup would be @[normal]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal of order five, contradicting simplicity. Thus there are six.
 
-2. **Embed the group using sign.** Simplicity forces a faithful homomorphism to $S_6$. Its composite with sign is trivial, since no nontrivial homomorphism $G\to C_2$ can be injective. Thus $G$ embeds in $A_6$ by @[the sign homomorphism]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map.
+Conjugation permutes those six subgroups, and @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy says any one can be moved to any other. Therefore the homomorphism $\varphi:G\to S_6$ is nontrivial. Its kernel is proper and normal, so simplicity forces it to be trivial. Furthermore $\operatorname{sgn}\circ\varphi:G\to\{1,-1\}$ must be trivial. Otherwise the same kernel argument would give an injection of a $120$-element group into a two-element group. By the @[sign criterion]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map, the image $H=\varphi(G)$ lies in $A_6$.
 
-3. **Exclude the resulting index.** Its image would have index $360/120=3$. But a subgroup of index three in $A_6$ gives a nontrivial coset action $A_6\to S_3$ by @cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action. This would have to be injective by the simplicity of $A_6$ (@cu:algebra:final-exam-prep:group-theory:s4-6:th:alternating), impossible since $360>6$. This contradiction eliminates $G$.
+### Why the resulting index is impossible
+
+Since $\varphi$ is injective, $|H|=120$. Its index in $A_6$ would be $(6!/2)/120=3$. Let $A_6$ act by left multiplication on these three cosets. The resulting @[coset action]cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action $A_6\to S_3$ is nontrivial, since an element $a\notin H$ moves $H$ to the different coset $aH$.
+
+But @[the alternating group A₆ is simple]cu:algebra:final-exam-prep:group-theory:s4-6:th:alternating. Its nontrivial homomorphism into $S_3$ would have trivial kernel, requiring $360$ distinct images in a group of order six. This contradiction rules out $H$ and hence the proposed simple group.

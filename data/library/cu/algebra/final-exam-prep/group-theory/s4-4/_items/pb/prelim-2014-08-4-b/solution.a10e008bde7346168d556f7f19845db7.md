@@ -1,7 +1,15 @@
-**Strategy.** Use the missing rational eigenvectors to prove invertibility and construct a cyclic basis. Read the columns from the cubic relation.
+### Reduce the cubic equation to a quadratic one
 
-1. **Simplify the cubic relation.** If $A$ were singular, a nonzero rational vector in its kernel would be a $0$-eigenvector. Thus $A$ is invertible, and $A^3=-A$ implies $A^2=-I$.
+If $A$ were singular, its rational kernel would contain a nonzero vector $v$. The relation $Av=0$ would then make $v$ a rational eigenvector with eigenvalue zero, contrary to the hypothesis. Hence $A$ is invertible. Multiplying $A^3=-A$ by $A^{-1}$ gives $A^2=-I$.
 
-2. **Construct a rational basis.** Choose $0\ne v\in\Q^2$. The vectors $v,Av$ are independent, since dependence would give $Av=cv$ for some rational $c$. They are therefore a basis (@cu:algebra:final-exam-prep:group-theory:s4-4:rk:finite-basis-tools).
+### Choose a basis in which the action is explicit
 
-3. **Identify the conjugacy class.** In that order $A$ sends the first basis vector to the second and the second to $-v$, so its matrix is exactly the one displayed. A rational change of basis is conjugation in $\mathrm{GL}_2(\Q)$ by @cu:algebra:final-exam-prep:group-theory:s4-4:rk:matrix-conjugation-basis.
+Choose any nonzero $v\in\Q^2$. If $v$ and $Av$ were dependent, then $Av=cv$ for some rational $c$, again contradicting the absence of a rational eigenvector. Thus $(v,Av)$ consists of two independent rational vectors in a two-dimensional space and is a @[basis]cu:algebra:final-exam-prep:group-theory:s4-4:rk:finite-basis-tools.
+
+The image of the first basis vector is $Av$, which has coordinates $(0,1)^T$ in this basis. The image of the second is $A^2v=-v$, which has coordinates $(-1,0)^T$. Placing these as columns gives
+
+$$
+\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+$$
+
+Explicitly, if $S$ has columns $v,Av$ in the original coordinates, then $S$ is rational and invertible, and this matrix equals $S^{-1}AS$ by @[change of basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:change-of-basis. This proves similarity over $\Q$.

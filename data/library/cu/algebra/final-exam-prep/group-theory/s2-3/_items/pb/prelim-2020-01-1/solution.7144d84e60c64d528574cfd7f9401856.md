@@ -1,4 +1,21 @@
-**Strategy.** Arrange the allowed roots in a chain of finite cyclic groups. An element of exact order $p^m$ forces its subgroup to contain the entire $m$th group in that chain.
+### Arrange the roots in a nested sequence
 
-1. **Construct a chain of subgroups.** Let $U_m=\set{x\in \C : x^{p^m}=1}=\genby{\exp(2\pi i /p^m)}$ for $m\ge0$, including $U_0=\{1\}$ by @[complex roots of unity]cu:algebra:final-exam-prep:group-theory:s1-1:df:roots-of-unity. The implication $$z^{p^m}=1\implies (z^{p^m})^p=1 \implies z^{p^{m+1}}=1$$ gives $U_m\subseteq U_{m+1}$, and $G_p=\bigcup_{m\in \Z} U_m$.
-2. **Prove the Result.** Suppose $H\subg G$ is infinite.  Choose $n\in \N$.  Choose $h\in H - \set{U_0, U_1, \ldots U_n}$.  Then $h$ has order $p^m$ for $m>n$.  But then $\genby{h}\subseteq U_n$ because $h$ is in one of the subgroups $U_m$.  So $U_n$ is contained in $H$.  The choice of $n$ was arbitrary so $G_p = \cup_{n\in \N} U_n \subseteq H$.  Therefore $G_p=H$.  So every proper subgroup must be finite.
+For $m\ge0$, let $U_m=\{z\in\C:z^{p^m}=1\}$. The @[description of complex roots of unity]cu:algebra:final-exam-prep:group-theory:s1-1:df:roots-of-unity gives
+
+$$
+U_m=\langle e^{2\pi i/p^m}\rangle,\qquad |U_m|=p^m.
+$$
+
+If $z^{p^m}=1$, raising both sides to the $p$th power gives $z^{p^{m+1}}=1$. Thus $U_0=\{1\}\subseteq U_1\subseteq U_2\subseteq\cdots$, and by definition $G_p$ is their union.
+
+### An infinite subgroup contains every level
+
+Let $H\le G_p$ be infinite, and fix any $n\ge0$. Since $U_n$ is finite, we can choose $h\in H$ outside $U_n$. Let $m$ be the least integer with $h\in U_m$. The nesting gives $m>n$. The @[criterion for powers equal to the identity]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents shows that the order of $h$ divides $p^m$ since $h^{p^m}=1$. Every proper divisor of $p^m$ divides $p^{m-1}$, whereas $h^{p^{m-1}}\ne1$ by minimality. Hence $h$ has order exactly $p^m$.
+
+Now $\langle h\rangle$ is a subgroup of $U_m$ with as many elements as $U_m$, so they are equal. Because $h\in H$, all its powers belong to $H$. We have proved
+
+$$
+U_n\subseteq U_m=\langle h\rangle\subseteq H.
+$$
+
+This works for every $n$. Taking the union gives $G_p\subseteq H$, so $H=G_p$. Consequently **every proper subgroup of $G_p$ is finite**.

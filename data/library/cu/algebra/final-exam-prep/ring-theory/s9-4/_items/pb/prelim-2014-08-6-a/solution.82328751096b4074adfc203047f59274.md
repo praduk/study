@@ -1,7 +1,17 @@
-**1. Eliminate the radicals.** From $\alpha^2-4=3\sqrt2$ obtain $(\alpha^2-4)^2=18$. Thus $f(\alpha)=0$ for
+### Find a polynomial that vanishes at the radical
+
+From $\alpha=\sqrt{4+3\sqrt2}$ we get $\alpha^2-4=3\sqrt2$. Squaring again eliminates the remaining square root:
 
 $$
-f(x)=(x^2-4)^2-18=x^4-8x^2-2.
+(\alpha^2-4)^2=18
+\quad\Longrightarrow\quad
+\alpha^4-8\alpha^2-2=0.
 $$
 
-**2. Certify the degree.** In $f$ the leading coefficient is odd, every lower coefficient is even, and $4\nmid-2$. By @[Eisenstein’s criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein at $2$, $f$ is irreducible over $\mathbb Q$. Since it is monic and vanishes at $\alpha$, the @[minimal polynomial test]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test identifies $f$ as the minimal polynomial.
+Thus $f(x)=x^4-8x^2-2$ is a monic rational polynomial with $f(\alpha)=0$. Squaring can introduce extra roots, so this computation alone does not determine the least possible degree.
+
+### Prove the candidate has least degree
+
+Use @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein with the prime $2$. The leading coefficient is $1$. Every other coefficient, including the two zero coefficients of the odd powers, is divisible by two. The constant term $-2$ is not divisible by four. Hence $f$ is irreducible over $\Q$.
+
+The @[minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test of $\alpha$ is monic and divides every rational polynomial that vanishes at $\alpha$. Here it divides the irreducible $f$, so it must equal $f$ itself. The answer is $\boxed{x^4-8x^2-2}$.

@@ -1,9 +1,18 @@
-**Strategy.** Find explicit automorphisms taking a vertex or edge to a fixed representative, then compare the two orbit sizes.
+### (a) Move any vertex or edge to a fixed example
 
-1. **Move vertices.** **(a)** Add a fixed binary vector coordinatewise modulo two. This preserves the set of differing coordinates and translates any chosen vertex to zero. Any permutation of coordinates preserves adjacency as well.
+View a binary sequence as a vector with entries in $\F_2$. For a fixed vector $a$, the map $x\mapsto x+a$ flips the same bits in every sequence. It preserves which coordinates of two sequences differ, hence preserves adjacency. It is its own inverse, so it is a graph automorphism. Choosing $a=x$ sends $x$ to the all-zero vector. Thus all vertices lie in one @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit.
 
-2. **Move edges.** An edge can first be translated to $\{0,e_i\}$, where $e_i$ is the vector with its sole $1$ in position $i$. A coordinate permutation then carries it to $\{0,e_1\}$. Each set thus forms one @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit.
+For an edge $\{x,y\}$, let $i$ be the unique coordinate where its endpoints differ. Translation by $x$ takes the edge to $\{0,e_i\}$, where $e_i$ is $1$ only at position $i$. Permuting coordinates also preserves adjacency and is invertible. A coordinate permutation carrying $i$ to $1$ therefore sends this edge to $\{0,e_1\}$. All edges lie in one orbit as well.
 
-3. **Count the two orbits.** **(b)** The existence of the given edge implies $n\ge1$. There are $2^n$ vertices, each incident to $n$ edges; counting the two endpoints of every edge gives $n2^{n-1}$ edges.
+### (b) Compare the orders of the stabilizers
 
-4. **Compare stabilizers.** By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits, $|P|=|\Aut(H)|/2^n$ and $|Q|=|\Aut(H)|/(n2^{n-1})$. Hence $|P|/|Q|=n/2$: $Q$ is larger at $n=1$, their orders agree at $n=2$, and $P$ is larger for $n>2$.
+Write $A=\Aut(H)$. There are $2^n$ vertices, and each vertex belongs to $n$ edges because any one bit may be flipped. Counting pairs consisting of an edge and one endpoint gives $n2^n$ pairs. Each unordered edge is counted twice, so there are $n2^{n-1}$ edges.
+
+By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits for the two transitive actions,
+
+$$
+|P|=\frac{|A|}{2^n},\qquad |Q|=\frac{|A|}{n2^{n-1}},\qquad
+\frac{|P|}{|Q|}=\frac n2.
+$$
+
+Thus **$Q$ is larger for $n=1$, they have equal order for $n=2$, and $P$ is larger for $n>2$**. Choosing an edge presupposes $n\ge1$.

@@ -1,9 +1,17 @@
-**Strategy.** Use coprimality to kill inner automorphisms. If an abelian primary component is noncyclic, build an automorphism whose prime order divides both orders.
+### (a) Why every inner automorphism is trivial
 
-1. **Kill the inner automorphisms.** (a) The @[inner automorphism group]cu:algebra:final-exam-prep:group-theory:s4-4:df:inner-automorphism is both a subgroup of $\Aut(G)$ and a quotient $G/Z(G)$ by @[the conjugation homomorphism]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action. Its order divides both given orders by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, hence is one. Thus $G=Z(G)$.
+Conjugation by $g$ sends $x$ to $gxg^{-1}$. It is the identity automorphism exactly when $g\in Z(G)$. Consequently the @[conjugation homomorphism]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action identifies $G/Z(G)$ with $\operatorname{Inn}(G)$, the subgroup of @[inner automorphisms]cu:algebra:final-exam-prep:group-theory:s4-4:df:inner-automorphism in $\Aut(G)$. Its order divides $|G|$ because it is the order of a quotient of $G$. Its order divides $|\Aut(G)|$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange because it is the order of a subgroup. Coprimality forces $|\operatorname{Inn}(G)|=1$. Then every $g$ is central, so $G$ is abelian.
 
-2. **Locate two factors for the same prime.** (b) By @[the finitely generated abelian group theorem]cu:algebra:final-exam-prep:group-theory:s5-2:th:abelian-structure a noncyclic finite abelian group must have two cyclic direct factors of orders $p^a,p^b$ for one prime $p$, with $1\le a\le b$: otherwise its prime-power factors all have coprime orders and their product is cyclic (@cu:algebra:final-exam-prep:group-theory:s5-2:th:coprime-cyclic). On these two factors define $T(x,y)=(x+p^{a-1}y,y)$, with the first coordinate taken modulo $p^a$.
+### (b) A noncyclic abelian group supplies a common prime divisor
 
-3. **Verify the shear.** Replacing $y$ by $y+p^b$ changes the first coordinate by a multiple of $p^a$, so the map is well-defined. It is additive with inverse given by subtraction; fix all other factors.
+By the @[finite abelian group theorem]cu:algebra:final-exam-prep:group-theory:s5-2:th:abelian-structure, $G$ is a product of cyclic prime-power groups. If each prime occurred in at most one factor, their orders would be pairwise coprime and the product would be @[cyclic]cu:algebra:final-exam-prep:group-theory:s5-2:th:coprime-cyclic. Thus if $G$ were noncyclic, two of its factors would be $C_{p^a},C_{p^b}$ for the same prime, where $1\le a\le b$. In particular $p\mid |G|$.
 
-4. **Compute its order.** Its $j$th power adds $jp^{a-1}y$, so $T$ has order exactly $p$ (test $y=1$). Then $p$ divides both orders, contradiction. The trivial group is cyclic as well.
+Write those factors additively and define an automorphism, fixing all other coordinates, by
+
+$$
+T(x,y)=(x+p^{a-1}y,\ y).
+$$
+
+The first coordinate is read modulo $p^a$. Changing the representative of $y$ by $p^b$ changes the first coordinate by a multiple of $p^a$, so the formula is well-defined. It is additive, with inverse obtained by subtraction.
+
+Each application leaves $y$ fixed and adds another $p^{a-1}y$ to $x$. Thus $T^p$ is the identity, since $p^ay=0$ in the first factor. For $1\le j<p$, $T^j(0,1)=(jp^{a-1},1)\ne(0,1)$ modulo $p^a$. The automorphism has order exactly $p$, so $p\mid|\Aut(G)|$ by Lagrange’s theorem. This contradicts the stated coprimality. Hence $G$ is cyclic, including the trivial case.

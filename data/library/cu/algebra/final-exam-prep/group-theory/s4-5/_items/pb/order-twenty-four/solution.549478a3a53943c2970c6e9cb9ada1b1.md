@@ -1,5 +1,11 @@
-**1. Separate the two Sylow counts.** Write $24=2^3\cdot3$. The @[Sylow counts]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow give $n_2\in\{1,3\}$. If $n_2=1$, the @[Sylow normality criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal gives a normal subgroup of order eight.
+### When there is one Sylow $2$-subgroup
 
-**2. If $n_2=3$, act on those three subgroups.** By @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy, the image of the conjugation @[action homomorphism]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation $\varphi:G\to S_3$ acts transitively. Thus $3\mid|\operatorname{im}\varphi|$ by @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits. Also $|\operatorname{im}\varphi|\mid 6$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.
+A Sylow $2$-subgroup has order $8$ because $24=2^3\cdot3$. By @[Sylow counting]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow, the number $n_2$ of such subgroups divides $3$ and is odd. Thus $n_2=1$ or $3$. If there is just one, conjugation by any element of $G$ sends it to another subgroup of order eight, hence to itself. This is the @[normality criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal, and gives the required subgroup in this case.
 
-**3. Take the kernel.** The image has order three or six. The @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso therefore gives a normal kernel of order $24/3=8$ or $24/6=4$.
+### When there are three Sylow $2$-subgroups
+
+Call the three subgroups $P_1,P_2,P_3$. Each $g\in G$ permutes them by $P_i\mapsto gP_i g^{-1}$. Recording this permutation gives an @[action homomorphism]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation $\varphi:G\to S_3$. By @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy, each of the three can be sent to either of the others. Thus the orbit of $P_1$ under the image $I=\varphi(G)$ has size three.
+
+By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits, $|I|=3|\operatorname{Stab}_I(P_1)|$, so $3$ divides $|I|$. Also $I\le S_3$, so $|I|$ divides six by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. The only possibilities are three and six.
+
+The kernel consists of the elements preserving all three subgroups under conjugation. A kernel is normal, and the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso gives $|\ker\varphi|=24/|I|$. This is eight when the image has order three and four when the image has order six. Either size proves the claim.

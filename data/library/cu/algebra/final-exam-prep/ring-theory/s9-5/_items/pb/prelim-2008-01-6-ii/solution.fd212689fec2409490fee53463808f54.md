@@ -1,5 +1,11 @@
-**Strategy.** Build a polynomial taking the same nonzero value on every element of the finite field.
+### Construct a polynomial that misses every possible root
 
-**Construct the polynomial.** True. By @[Algebraic closure]cu:algebra:final-exam-prep:ring-theory:s9-5:df:algebraic-closure, every nonconstant polynomial over an algebraically closed field has a root in it. For a putative finite algebraically closed field $F$, form $f(T)=1+\prod_{a\in F}(T-a)$. This monic polynomial has positive degree, yet $f(b)=1\ne0$ for each $b\in F$.
+**True.** Suppose a field $F$ were finite and algebraically closed. The definition of @[algebraic closure]cu:algebra:final-exam-prep:ring-theory:s9-5:df:algebraic-closure requires every nonconstant polynomial over $F$ to have a root in $F$. Because we are assuming $F$ finite, the following product has finitely many factors and is an actual polynomial in $F[T]$:
 
-**Conclude.** This contradicts the definition. The argument only uses polynomial evaluation (@[Evaluation homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:evaluation-homomorphism) and that a field has $1\ne0$ (@[the field definition]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field).
+$$
+h(T)=\prod_{a\in F}(T-a).
+$$
+
+It is monic of degree $|F|>0$. At any $b\in F$ the factor indexed by $a=b$ becomes $b-b=0$, so $h(b)=0$.
+
+Now add one. The polynomial $h(T)+1$ still has degree $|F|$ because its leading term is unchanged. But its value at **every** $b\in F$ is $1$, which is nonzero in a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field. This provides a nonconstant polynomial over $F$ having no root in $F$, contradicting algebraic closedness. Thus every algebraically closed field is infinite.

@@ -1,7 +1,17 @@
-**1. Eliminate both square roots.** Set $\alpha=\sqrt{2+\sqrt2}$. Then $\alpha^2-2=\sqrt2$, so
+### Find an annihilating polynomial
+
+Set $\alpha=\sqrt{2+\sqrt2}$. Squaring once gives $\alpha^2=2+\sqrt2$. Isolate the remaining radical before squaring again. This gives
 
 $$
-0=(\alpha^2-2)^2-2=\alpha^4-4\alpha^2+2.
+(\alpha^2-2)^2=2
+\quad\Longrightarrow\quad
+\alpha^4-4\alpha^2+2=0.
 $$
 
-**2. Certify minimality.** The monic polynomial $f=x^4-4x^2+2$ is Eisenstein at two: its lower coefficients are all even, while its constant term is not divisible by four. By @[Eisenstein’s criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein it is irreducible over $\mathbb Q$. It is therefore the minimal polynomial of $\alpha$ by the @[minimal polynomial test]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test.
+Thus $f(x)=x^4-4x^2+2$ vanishes at $\alpha$. Squaring establishes this identity but leaves open whether a smaller-degree polynomial could also vanish there.
+
+### Verify minimality over $\Q$
+
+The leading coefficient of $f$ is $1$. All four lower coefficients, $0,-4,0,2$, are divisible by two, and the constant term $2$ is not divisible by four. These are exactly the hypotheses of @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein at the prime $2$, so $f$ is irreducible over $\Q$.
+
+The @[minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test of $\alpha$ divides every polynomial in $\Q[x]$ vanishing at $\alpha$. Since it has positive degree and divides the irreducible $f$, it equals $f$ up to a constant. Both polynomials are monic, so the answer is $\boxed{x^4-4x^2+2}$.

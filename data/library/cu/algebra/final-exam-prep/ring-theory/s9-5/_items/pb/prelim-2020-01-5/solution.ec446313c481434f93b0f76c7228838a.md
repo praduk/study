@@ -1,17 +1,17 @@
-**Strategy.** Follow one root under the finite-field power map and compute its permutation sign on the product of root differences.
+### Find the map that fixes precisely the base field
 
-**Identify the fixed elements.** Write $q=|K|$, $d=\deg f$, and compute inside $A=K[x]/(f)$, a field with $q^d$ elements by @[the polynomial quotient theorem]cu:algebra:final-exam-prep:ring-theory:s9-5:th:poly-quotient and @[polynomial division over a field]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division. Let $u$ be the residue of $x$. The map $T(z)=z^q$ preserves sums and products: if the characteristic is $p$, the field $K$ is a finite vector space over its prime subfield, so $q=p^e$; apply the binomial identity $(a+b)^p=a^p+b^p$ repeatedly. It is injective and hence bijective.
+Let $q=|K|$, $d=\deg f$, and let $a$ denote the leading coefficient of $f$. Work in the @[quotient field by an irreducible polynomial]cu:algebra:final-exam-prep:ring-theory:s9-5:th:poly-quotient $L=K[x]/(f)$, and write $u$ for the class of $x$. This field has $q^d$ elements, one for each polynomial remainder of degree below $d$ by @[division]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division. The base field $K$ embeds as the constant classes: no nonzero constant is divisible by $f$.
 
-Its fixed elements are exactly $K$: every nonzero element of $K$ satisfies $a^{q-1}=1$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, and $x^q-x$ has at most $q$ roots by @[the root bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound.
+Let $\sigma(z)=z^q$ on $L$. The @[size of a finite field]cu:algebra:final-exam-prep:group-theory:s1-4:th:finite-field-order is a power of its characteristic, so the @[Frobenius identity]cu:algebra:final-exam-prep:ring-theory:s7-2:th:frobenius-powers gives additivity. This map also preserves multiplication and has zero kernel, hence is injective and bijective by finiteness. Its fixed elements are exactly $K$. Indeed, every nonzero $c\in K$ satisfies $c^{q-1}=1$ by @[Lagrange's theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, and zero is fixed as well. The equation $z^q=z$ has @[at most its degree in distinct roots]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound. Its degree is $q$, so these exhaust them.
 
-**Find the cycle on the roots.** Since $T$ fixes coefficients, it permutes the roots of $f$ in $A$. The orbit of $u$ consists of $m\le d$ distinct roots. The monic product $\prod_{j=0}^{m-1}(x-T^j(u))$ is unchanged by $T$ on coefficients, so lies in $K[x]$. It vanishes at $u$; the evaluation kernel is exactly $(f)$ by definition of the quotient.
+### Show that the roots form a single cycle of even length
 
-Hence $d\le m$. Thus $m=d$ and $T$ cycles all roots.
+Start with $u$ and repeatedly apply $\sigma$. Since $\sigma$ is a permutation of a finite field, this gives a cycle of distinct elements $u,\sigma(u),\ldots,\sigma^{m-1}(u)$ before returning to $u$. All are roots of $f$: applying $\sigma$ to $f(u)=0$ sends $u$ to $\sigma(u)$ and fixes each coefficient. Hence $m\le d$.
 
-**Test the discriminant.** With the roots in orbit order, let $V$ be their product of pairwise differences (@cu:algebra:final-exam-prep:ring-theory:s9-5:rk:discriminant-sign). A $d$-cycle has sign $(-1)^{d-1}=-1$ by @cu:algebra:final-exam-prep:group-theory:s3-5:th:cycle-sign, so $T(V)=-V$. As the roots are distinct and the characteristic is odd, $-V\ne V$, hence $V\notin K$. If $\Delta$ were a square in $K$, dividing away the square of the leading-coefficient factor would give $V^2=c^2$ with $c\in K$, implying $V=\pm c$ in the domain $A$.
+The monic product of $x-r$ over these $m$ roots is unchanged when $\sigma$ acts on the coefficients, since it simply cycles the factors. Its coefficients therefore lie in $K$. The product vanishes at $u$, so it belongs to the kernel of evaluation $K[x]\to L$, namely $(f)$ by the definition of $u$. It is a nonzero multiple of $f$, forcing $m\ge d$. Thus $m=d$. We have found all $d$ roots, they are distinct, and $\sigma$ permutes them as one $d$-cycle.
 
-This contradiction completes the proof using arithmetic in one polynomial quotient.
+### Determine whether the discriminant has a square root in $K$
 
-The expansion used here follows from the @[binomial theorem for commuting elements]cu:algebra:final-exam-prep:ring-theory:s7-2:th:commuting-binomial.
+List the roots in cycle order as $r_1,\ldots,r_d$ and put $V=\prod_{i<j}(r_i-r_j)$. Distinctness makes $V\ne0$. Swapping two roots changes the sign of this @[product of differences]cu:algebra:final-exam-prep:ring-theory:s9-5:rk:discriminant-sign. A $d$-cycle has @[sign]cu:algebra:final-exam-prep:group-theory:s3-5:th:cycle-sign $(-1)^{d-1}=-1$ since $d$ is even. It follows that $\sigma(V)=-V$. Because the characteristic is odd, $-V\ne V$. Thus $V$ is outside the fixed field $K$.
 
-**Definitions and results used** · @[Frobenius power identity]cu:algebra:final-exam-prep:ring-theory:s7-2:th:frobenius-powers
+The discriminant is $\Delta=a^{2d-2}V^2$. If $\Delta=b^2$ for some $b\in K$, then $(b/a^{d-1})^2=V^2$. Factoring this difference of squares in the field $L$ gives $V=b/a^{d-1}$ or $V=-b/a^{d-1}$. Either choice puts $V$ in $K$, a contradiction. Thus $\Delta$ is not a square in $K$.

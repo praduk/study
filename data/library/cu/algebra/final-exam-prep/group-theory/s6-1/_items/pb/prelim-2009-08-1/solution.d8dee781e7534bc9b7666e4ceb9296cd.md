@@ -1,7 +1,13 @@
-**Strategy.** Use polygon symmetry groups for the existence claims and push a central series through a quotient for the obstruction.
+### (a) A nonabelian group of order $48$
 
-1. **Build the nonabelian example.** **(a)** The symmetry group $D_{48}$ of the regular $24$-gon has order $48$. Its reflection inverts the rotation of order $24$, so they do not commute (@[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form).
+Take the symmetries of a regular $24$-gon. Its rotation $r$ by one vertex has order twenty-four. A reflection $s$ gives another twenty-four elements $r^is$ besides the twenty-four rotations, by the @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form. Thus the group has order forty-eight. Reflecting reverses the direction of rotation, so $srs^{-1}=r^{-1}$. Since $r$ has order greater than two, $r^{-1}\ne r$ and the two elements do not commute.
 
-2. **Pass a central series to a quotient.** **(b)** Impossible. A central series $1=G_0\le\cdots\le G_r=G$ has $[G,G_i]\le G_{i-1}$ (@[Nilpotent group and its class]cu:algebra:final-exam-prep:group-theory:s6-1:df:nilpotent-class). Under the surjection $G\to G/N$, the images still form a series from $1$ to $G/N$, and commutators of images are images of commutators. It is therefore a central series for the quotient, proving nilpotence.
+### (b) A quotient of a finite nilpotent group is nilpotent
 
-3. **Count reflection subgroups.** **(c)** Use $G=D_{10}$ and $p=2$. Each of the five reflections is an involution and generates its own order-two subgroup. All four nonidentity rotations have order five, so these are exactly the Sylow $2$-subgroups by @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form and @[Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language.
+There is no such example. If $G$ is @[finite nilpotent]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-finite, it is the direct product of its Sylow subgroups $P_p$. Let $\pi:G\to G/N$ be the quotient map and fix a prime $p$ dividing $|G/N|$. Each $\pi(P_\ell)$ is normal in $G/N$ since $P_\ell$ is normal and $\pi$ is onto. Its order is a power of $\ell$ by the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso.
+
+The images of the Sylow factors generate $G/N$ and commute elementwise for different primes, since the original factors do. Their orders are pairwise coprime, so their product has order equal to the product of their orders. Indeed, when adjoining each factor its order is coprime to the product of the preceding orders, giving trivial intersection in the @[subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size. Therefore $\pi(P_p)$ has the full $p$-part of $|G/N|$. Every prime divisor of the quotient thus has a normal Sylow subgroup; the finite nilpotence criterion proves $G/N$ is nilpotent. It also covers the trivial quotient.
+
+### (c) A group with exactly five Sylow subgroups for one prime
+
+Use the symmetries of a regular pentagon, of order ten, and take $p=2$. The @[Sylow order]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language is two, so it suffices to count elements of order two: each generates a different two-element subgroup. Each of the five reflections squares to the identity. The four nonidentity rotations all have order five since they are nonidentity powers of a generator of prime order. Thus the five reflection subgroups are precisely the Sylow $2$-subgroups.

@@ -1,7 +1,13 @@
-**Strategy.** Separate units from nonunits by divisibility of the numerator; then determine the primes and the residue field.
+### (a) Determine which fractions have inverses
 
-**(a)** In this @[ring of fractions]cu:algebra:final-exam-prep:ring-theory:s7-5:df:fraction-def, $a/b$ is a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit exactly when $p\nmid a$. In that case $b/a$ belongs to $A$. Conversely, an inverse $c/d$ gives $ac=bd$ with $p$ dividing neither denominator, so $p\nmid a$.
+Take $a/b\in A$ with $p\nmid b$. If $p\nmid a$, the reciprocal $b/a$ also has denominator prime to $p$ and hence belongs to $A$. Conversely, an inverse $c/d\in A$ would give $ac=bd$. The right side is not divisible by $p$, so $p$ cannot divide $a$. This proves the @[unit criterion]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit here: exactly the fractions whose numerator is prime to $p$ are units.
 
-**(b)** The zero ideal is prime because $A$ is a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings. The set $pA$ consists of the fractions whose numerators are multiples of $p$; reduction $a/b\mapsto\bar a/\bar b$ onto $\F_p$ has this kernel, since equality of fractions gives the same cross products after reduction. By the @[first isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso and @[the maximal quotient criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-quotient-field, $pA$ is maximal and hence prime by @[the maximal-ideal theorem]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-implies-prime.
+### (b) Verify the proposed prime ideals
 
-Let $P$ be any nonzero @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal. Pick $a/b\ne0$ in it. By (a), $a/b=p^k u$ with $u$ a unit and $k\ge1$; $k=0$ would make $P=A$. Hence $p^k\in P$, so primality repeatedly gives $p\in P$. Thus $pA\subseteq P$, and maximality forces equality. The only prime ideals are $(0)$ and $pA$.
+First $(0)$ is prime because $A$ is a subring of the field $\Q$, so a product can be zero only if a factor is zero. Next, the ideal $(p)$ consists exactly of the fractions with numerator divisible by $p$. Indeed, $a/b=p((a/p)/b)$ if $p\mid a$, and multiplying any allowed fraction by $p$ gives such a numerator. This property is independent of the representation, since cross-multiplication only introduces denominators prime to $p$.
+
+By (a), $(p)$ consists of all nonunits, so $1\notin(p)$. If $(a/b)(c/d)\in(p)$, its numerator $ac$ is divisible by $p$. Primality of the integer $p$ gives $p\mid a$ or $p\mid c$. Thus at least one factor belongs to $(p)$, proving that it is a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal.
+
+### (b) Exclude any other prime ideal
+
+Take a nonzero prime ideal $P$ and a nonzero element $a/b\in P$. A proper ideal contains no unit, since multiplying a unit by its inverse would put $1$ in the ideal. By (a), write $a=p^k a'$ with $k\ge1$ and $p\nmid a'$. Then $a/b=p^k u$ with $u=a'/b$ a unit. Multiplying by $u^{-1}$ gives $p^k\in P$. Repeatedly applying primality to $p\cdot p^{k-1}$ gives $p\in P$. Hence $(p)\subseteq P$. Every member of $P$ is a nonunit and we identified all nonunits with $(p)$, so $P\subseteq(p)$ as well. The complete list is $\boxed{(0),\ (p)}$.

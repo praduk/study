@@ -1,9 +1,11 @@
-**Strategy.** Check the zero-map convention first, then examine the quotient by a nonzero prime kernel.
+### Check whether the zero homomorphism is allowed
 
-**Check the map convention.** The printed assertion depends on the convention for homomorphisms. Under the book's @[ring homomorphism convention]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals the zero map $\Z\to\Z$ is a counterexample: $\Z$ is a PID, and a subfield would have the same identity (the only nonzero idempotent of a domain is $1$) and contain an inverse of $2$.
+Under the book's @[homomorphism convention]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals, a ring map need not send $1$ to $1$. Taken literally with that convention, the assertion is false: the zero map $\Z\to\Z$ is not injective. Its domain is a PID, and its codomain contains no subfield. Indeed, a subfield in $\Z$ would have a nonzero identity $e$ satisfying $e^2=e$. The equality $e(e-1)=0$ in $\Z$ forces $e=1$. That subfield would then contain $2=1+1$ and an integer inverse for $2$, which is impossible.
 
-**Use the prime kernel.** For a **nonzero** homomorphism, in particular for a unital one, the assertion holds. Its kernel is proper and prime since its image lies in a domain (@[the ring isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso, @[the prime quotient criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:quotient-tests). If the kernel were nonzero, it would be maximal in the PID by @cu:algebra:final-exam-prep:ring-theory:s8-2:th:pid-maximal, so $\varphi(R)\cong R/\ker\varphi$ would be a subfield of $S$, a contradiction.
+### Prove the assertion for every nonzero homomorphism
 
-Hence the kernel is zero. In fact $\varphi(1)$ is a nonzero idempotent, hence equals $1_S$.
+Suppose $\varphi$ is nonzero, as is automatic for a unital map to a domain. Put $P=\ker\varphi$. This ideal is proper because $\varphi$ does not kill every element. If $ab\in P$, then $\varphi(a)\varphi(b)=0$ in the domain $S$. One factor must be zero, so $a\in P$ or $b\in P$. Thus $P$ is @[prime]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal.
 
-**Definitions and results used** · @[Maximal ideals and field quotients]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-quotient-field
+If $P$ were nonzero, it would be @[maximal in the PID]cu:algebra:final-exam-prep:ring-theory:s8-2:th:pid-maximal. Its quotient $R/P$ would be a @[field]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-quotient-field. The @[first isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso identifies that quotient with the subring $\varphi(R)$ of $S$. Its identity $\varphi(1)$ is nonzero, since $\varphi(1)=0$ would force $\varphi(r)=\varphi(1)\varphi(r)=0$ for every $r$. As a nonzero idempotent in a domain, $\varphi(1)$ equals $1_S$. Thus $\varphi(R)$ would be a subfield of $S$, contradicting the hypothesis.
+
+Hence $P=(0)$. If $\varphi(a)=\varphi(b)$ then $a-b\in P$, so $a=b$. This proves injectivity for the nonzero case.

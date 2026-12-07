@@ -1,15 +1,15 @@
-Suppose $G$ acts transitively on sets $X$ and $Y$ where $1<|X|<|Y|=p$ and $p$ is prime. Show that $G$ is not simple.
+### What simplicity would imply for the smaller action
 
-Let $G$ act on $X$ and induce homomorphisms
+Suppose for contradiction that $G$ is @[simple]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series, and write $m=|X|$. The action on $X$ defines a @[permutation homomorphism]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation $\rho:G\to S_X$. Since $X$ has at least two points, transitivity supplies an element taking one to the other. Its image under $\rho$ moves a point, so the image of $\rho$ is nontrivial. Thus $\ker\rho$ is a proper normal subgroup of $G$. Simplicity forces $\ker\rho=\{1\}$.
+
+It follows that $\rho$ identifies $G$ with a subgroup of $S_X$. In particular $G$ is finite, even though the question did not assume this. Since $|S_X|=m!$, @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange gives $|G|\mid m!$.
+
+### What the larger action forces to divide $|G|$
+
+Choose $y\in Y$. Transitivity gives $Gy=Y$, so @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits yields
+
 $$
-\phi:G\to S_X 
+|G|=|Gy|\,|G_y|=p\,|G_y|.
 $$
 
-Because the action is transitive, they are not trivial and there is only one orbit. If $G$ is simple, it forces $\phi$ to be injective becauer the kernel has to be trivial or all of $G$, so by first isomorphism theorem $|G| \mid |X|!$.
-
-By Orbit-Stabilizer for some $y\in Y$.
-$$
-|G| = |Y||\Stab_G(y)| \implies p = |Y| = [G:\Stab_G(y)] \text { and } p \mid |G|
-$$
-
-We $p \mid |G|$ but $|G| \mid |X|!$ so $p \mid |X|!$.  Contradiction because $p$ cannot divide $|X|!$.
+Now $p$ divides $|G|$ and $|G|$ divides $m!$, so $p$ divides $m!$. But every factor of $m!=1\cdot2\cdots m$ is smaller than $p$, and a prime dividing a product must divide a factor. This contradiction proves that $G$ is not simple.

@@ -1,9 +1,25 @@
-**Strategy.** Conjugate by elementary shear matrices with infinitely many parameters. Finiteness forces commutation relations that determine the entries of the original matrix.
+### Nonzero scalar matrices give singleton classes
 
-1. **Account for scalar matrices.** Each nonzero scalar matrix is central and gives a singleton class (@[conjugacy]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy and @[centralizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal, @[the general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups). For $n=1$ these are all elements. Otherwise suppose $A$ has finite class.
+If $A=\lambda I_n$ with $\lambda\ne0$, then $A$ is invertible and commutes with every invertible matrix. Thus its @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy is exactly $\{\lambda I_n\}$. For $n=1$ this already accounts for every invertible matrix. Suppose henceforth that $n\ge2$ and $A$ has a finite conjugacy class.
 
-2. **Conjugate by elementary shears.** For $i\ne j$, write $E=E_{ij}$ for the elementary matrix with a single $1$ at $(i,j)$, so $E^2=0$. For each $t\in\C$, $I+tE$ is invertible with inverse $I-tE$.
+### Use infinitely many changes of basis to force commutation
 
-3. **Force commutation with each matrix unit.** Two distinct parameters $t,s$ must give the same conjugate of $A$. Thus $(I+sE)^{-1}(I+tE)=I+(t-s)E$ commutes with $A$. As $t-s\ne0$, so does $E$. This holds for every $i\ne j$.
+Fix indices $i\ne j$ and let $E=E_{ij}$ denote the matrix with just one nonzero entry, a $1$ in position $(i,j)$. It sends $e_j$ to $e_i$ and kills every other standard basis vector. Hence $E^2=0$, so $S_t=I+tE$ is invertible with inverse $I-tE$ for every $t\in\C$.
 
-4. **Compare entries.** Writing $A=(a_{kl})$, equality of $AE_{ij}$ and $E_{ij}A$ in position $(k,j)$ for $k\ne i$ forces $a_{ki}=0$, and position $(i,j)$ forces $a_{ii}=a_{jj}$. Thus $A$ is scalar. The complete list is $\{\lambda I_n\}$ for each $\lambda\in\C^\times$.
+The matrices $S_t A S_t^{-1}$ lie in a finite set, while $t$ ranges over infinitely many values. Thus two distinct $s,t$ give the same conjugate. Multiplying this equality on the left by $S_s^{-1}$ and on the right by $S_t$ shows that $S_s^{-1}S_t$ commutes with $A$. But
+
+$$
+S_s^{-1}S_t=(I-sE)(I+tE)=I+(t-s)E.
+$$
+
+Canceling the identity term and dividing by the nonzero scalar $t-s$ yields $AE_{ij}=E_{ij}A$. This holds for every $i\ne j$.
+
+### Read the entries forced by these equalities
+
+Write $A=(a_{kl})$. Apply $AE_{ij}=E_{ij}A$ to $e_j$. The left side is $Ae_i$, the $i$th column of $A$. On the right $E_{ij}$ takes the $j$th coordinate of $Ae_j$ and places it in position $i$, so we get
+
+$$
+Ae_i=a_{jj}e_i.
+$$
+
+For each $i$, choose any $j\ne i$. This equality forces every off-diagonal entry of column $i$ to vanish and its diagonal entry to equal $a_{jj}$. Because all distinct $i,j$ are allowed, all diagonal entries agree. Thus $A=\lambda I_n$, with $\lambda\ne0$ by invertibility. The singleton classes listed above are all the finite ones.

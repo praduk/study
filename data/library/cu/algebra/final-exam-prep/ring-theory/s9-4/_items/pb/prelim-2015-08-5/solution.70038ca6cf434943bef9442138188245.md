@@ -1,19 +1,35 @@
-**1. Show that squaring preserves the root set.** The monic $f$ is irreducible over $\mathbb Q$ by the @[primitive polynomial criterion]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility. Since $f(\alpha^2)=0$, the @[minimal polynomial test]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test gives $f(x)\mid f(x^2)$. Consequently $f(z)=0$ implies $f(z^2)=0$ for every complex root $z$.
+### Why the roots come in reciprocal pairs
 
-**2. Obtain a reciprocal quartic.** The iterated squares of $\alpha$ lie in the root set of $f$, which has at most four elements by successive applications of the @[factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem. Thus $\alpha^{2^i}=\alpha^{2^j}$ for some $i<j$. Since $f$ is an irreducible quartic, $f(0)\ne0$ (otherwise $x$ divides $f$), so $\alpha\ne0$. Hence it is a @[root of unity]cu:algebra:final-exam-prep:group-theory:s1-1:df:roots-of-unity. In particular $1/\alpha=\bar\alpha$ is also a root, since $f$ has real coefficients.
+By @[Gauss's lemma]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility the monic $f$ is irreducible over $\Q$, so it is the @[minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test of $\alpha$. The polynomial $f(x^2)$ also vanishes at $\alpha$ because $f(\alpha^2)=0$. Therefore $f(x)\mid f(x^2)$. In particular, *every* root $z$ of $f$ has $z^2$ as a root: evaluate the divisibility identity at $z$.
 
-Let $d=f(0)\ne0$. The reverse polynomial $x^4f(1/x)$ vanishes at $\alpha$. It is a scalar multiple of the minimal polynomial $f$, and its leading coefficient gives that scalar as $d$. Comparing constant terms in $x^4f(1/x)=d f(x)$ gives $1=d^2$. If $d=-1$, evaluating at one would give $f(1)=0$, impossible for an irreducible quartic. Thus $d=1$. Therefore
+The sequence $\alpha,\alpha^2,\alpha^4,\ldots$ takes at most four values, since $f$ has at most four roots by the @[factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem. Two terms agree, say $\alpha^{2^j}=\alpha^{2^i}$ with $j>i$. Also $\alpha\ne0$, since a zero root would make $x$ divide the irreducible quartic. Division now gives $\alpha^{2^j-2^i}=1$. Thus $|\alpha|=1$ and $\alpha^{-1}=\bar\alpha$. Since conjugation fixes the coefficients of $f$, we get $f(\alpha^{-1})=\overline{f(\alpha)}=0$.
+
+### Determine the shape of the quartic
+
+Put $d=f(0)\ne0$. The polynomial $x^4 f(1/x)$ vanishes at $\alpha$ by the preceding paragraph. It has degree four and leading coefficient $d$, so divisibility by the monic minimal polynomial forces $x^4f(1/x)=d f(x)$. Its constant coefficient is $1$, giving $1=d^2$. If $d=-1$, substitution of $x=1$ gives $f(1)=-f(1)$ and hence $f(1)=0$, impossible. Thus $d=1$, and comparing the coefficients of $x^3$ and $x$ gives
 
 $$
-f(x)=x^4+ax^3+bx^2+ax+1,\qquad a,b\in\mathbb Z.
+f(x)=x^4+ax^3+bx^2+ax+1\qquad(a,b\in\Z).
 $$
 
-**3. Determine a polynomial identity.** If $a=0$, then $\alpha^2$ is a root of $y^2+by+1$, contradicting its minimal polynomial $f$ of degree four. Hence $f(x)$ and $f(-x)$ are distinct monic irreducibles (substitution $x\mapsto -x$ is its own inverse). We already know $f(x)\mid f(x^2)$. Substituting $-x$ gives $f(-x)\mid f((-x)^2)=f(x^2)$ as well. By @[polynomial factorization]cu:algebra:final-exam-prep:ring-theory:s9-3:th:polynomial-ufd and equality of the leading coefficients and degrees,
+If $a=0$, the equation $f(\alpha)=0$ says that $\alpha^2$ satisfies $y^2+by+1=0$. But $\alpha^2$ is itself a root of the irreducible quartic $f$, so its minimal degree is four. This proves $a\ne0$ and hence $f(x)\ne f(-x)$. Both polynomials are monic irreducibles: a factorization after substituting $-x$ would give one before substitution as well. Since $f(x)\mid f(x^2)$, replacing $x$ by $-x$ also gives $f(-x)\mid f(x^2)$. By @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean the product of these two distinct irreducibles divides $f(x^2)$. Both sides are monic of degree eight, so
 
 $$
 f(x^2)=f(x)f(-x)=(x^4+bx^2+1)^2-a^2(x^3+x)^2.
 $$
 
-**4. Solve for the coefficients.** Comparing $x^6$ and $x^4$ yields $2b=a^2+a$ and $b=b^2+2-2a^2$. Substituting the first in the second gives $(a-1)(a+1)(a-2)(a+4)=0$. For $a=-1$, $b=0$ and $f(1)=0$. For $a=2$ the polynomial is $(x^2+x+1)^2$, and for $a=-4$ it is $(x-1)^4$. All three contradict irreducibility. The remaining value $a=1$ gives $b=1$.
+### Solve the coefficient equations and check the candidate
 
-**5. Verify existence.** The result is $f=x^4+x^3+x^2+x+1$. Its translate $f(x+1)=x^4+5x^3+10x^2+10x+5$ is irreducible by @[Eisenstein’s criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein at five. The @[translation of the variable]cu:algebra:final-exam-prep:ring-theory:s9-4:th:polynomial-translation transfers irreducibility back to $f$. A primitive fifth root and its square are both nonidentity fifth roots, hence zeros of $(x^5-1)/(x-1)=f(x)$.
+Comparing the coefficients of $x^6$ gives $a=2b-a^2$. Comparing those of $x^4$ gives $b=b^2+2-2a^2$. Substitute $b=(a^2+a)/2$ in the second relation and multiply by four. This gives
+
+$$
+0=a^4+2a^3-9a^2-2a+8=(a-1)(a+1)(a-2)(a+4).
+$$
+
+For $a=-1$, we get $b=0$ and $f(1)=0$. For $a=2$, $b=3$ gives $(x^2+x+1)^2$. For $a=-4$, $b=6$ gives $(x-1)^4$. All three violate irreducibility. The remaining choice $a=b=1$ gives
+
+$$
+\boxed{f(x)=x^4+x^3+x^2+x+1.}
+$$
+
+For existence, $(x-1)f(x)=x^5-1$, so both $e^{2\pi i/5}$ and its square are roots. Finally, $f(x+1)=x^4+5x^3+10x^2+10x+5$ is @[Eisenstein]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein at $5$, as every lower coefficient is divisible by $5$ and the constant is not divisible by $25$. Undoing the @[translation]cu:algebra:final-exam-prep:ring-theory:s9-4:th:polynomial-translation proves $f$ irreducible.

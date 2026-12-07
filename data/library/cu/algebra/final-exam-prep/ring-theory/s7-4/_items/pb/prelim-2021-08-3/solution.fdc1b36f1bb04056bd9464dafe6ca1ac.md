@@ -1,11 +1,13 @@
-**Strategy.** Intersect nested prime ideals, then use reverse inclusion to turn a minimal-prime problem into a maximal-element problem.
+### (a) The intersection of a nonempty chain of primes
 
-Use the standard unital convention in (b), and take the chain in (a) to be nonempty. The empty intersection of ideals is $R$, which is not prime. Without an identity, (b) can fail: the additive group $\Z/2$ with zero multiplication has only the proper ideal $(0)$, which is not prime.
+Let $J=\bigcap_{P\in\mathcal C}P$, with $\mathcal C$ nonempty. It is an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal because subtraction and multiplication by ring elements preserve membership in every $P$. It is proper because it is contained in any chosen member of the chain, and that member is proper. Nonemptiness matters: the empty intersection is the whole ring.
 
-**(a)** The intersection $J$ is an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal by closure in every member, and is proper since it lies in any member. Suppose $a,b\notin J$. Choose $P,Q\in\mathcal C$ with $a\notin P$ and $b\notin Q$. The smaller of $P,Q$ is contained in both and so contains neither $a$ nor $b$. Its @[primality]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal gives $ab$ outside it, hence outside $J$.
+To check @[primality]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal, suppose $a,b\notin J$. There is some $P$ with $a\notin P$ and some $Q$ with $b\notin Q$. These witnesses might be different. Since the ideals form a chain, one contains the other. The smaller ideal $T$ is contained in **both**, so it contains neither $a$ nor $b$. As $T$ is prime, $ab\notin T$, hence $ab\notin J$. This is exactly the contrapositive of primality for $J$.
 
-**(b)** The set of primes above $I$ is nonempty: there is a @[maximal ideal containing the given ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-exists, which is prime by the @[maximality implies primality]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-implies-prime. Order these primes by reverse inclusion. Each nonempty chain has as an upper bound its intersection by (a). That intersection still contains $I$.
+### (b) Produce a minimal prime above a proper ideal
 
-For the empty chain use any prime in the set. @[Zorn's lemma]cu:algebra:final-exam-prep:th:zorn now yields a maximal element in this order, exactly a minimal prime above $I$.
+Assume $R$ has an identity. Consider all prime ideals containing $I$. At least one exists: a @[maximal ideal containing a proper ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-exists exists and @[every maximal ideal is prime]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-implies-prime in a commutative unital ring.
 
-**Definitions and results used** · @[Prime minimal over an ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:minimal-prime
+Order these primes by **reverse inclusion**, so moving up means moving to a smaller ideal. Every nonempty chain has an upper bound in this order. Its intersection still contains $I$, is prime by (a), and is contained in every member. The empty chain has any prime above $I$ as an upper bound. Thus all the hypotheses of @[Zorn's lemma]cu:algebra:final-exam-prep:th:zorn hold. It gives a maximal element of the reverse order, hence a prime above $I$ that contains no smaller prime above $I$. This is a @[minimal prime above an ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:minimal-prime.
+
+If the word “ring” allows rings without identity, (b) can fail. Give the additive group $\Z/2\Z$ the multiplication $xy=0$ for all $x,y$. Its only proper ideal is $(0)$, and the product of two nonzero elements belongs to $(0)$, so this ideal is not prime.

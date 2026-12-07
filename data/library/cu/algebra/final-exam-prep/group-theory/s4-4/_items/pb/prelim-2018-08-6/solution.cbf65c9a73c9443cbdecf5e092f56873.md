@@ -1,5 +1,15 @@
-**Strategy.** Group the split characteristic polynomials by their unordered roots. For a repeated root distinguish scalar matrices from the single nonscalar type.
+### Two distinct eigenvalues
 
-1. **Count the distinct-root cases.** Conjugation is change of basis (@cu:algebra:final-exam-prep:group-theory:s4-4:rk:matrix-conjugation-basis). The eigenvalues are nonzero by invertibility (@[the general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups). If the two eigenvalues are distinct, an eigenbasis gives one diagonal class for each unordered pair from $\F_5^\times$, hence $\binom42=6$ classes. Different pairs have different @[characteristic polynomials]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial.
+Any matrix with eigenvalue zero has a nonzero vector in its kernel and hence fails to be invertible. The available eigenvalues are therefore the four elements $1,2,3,4$ of $\F_5^\times$.
 
-2. **Count the repeated-root cases.** For each repeated eigenvalue $\lambda\in\F_5^\times$, the scalar matrix $\lambda I$ gives one class. Every nonscalar matrix with characteristic polynomial $(x-\lambda)^2$ is conjugate to $\left(\begin{smallmatrix}\lambda&1\\0&\lambda\end{smallmatrix}\right)$ by @cu:algebra:final-exam-prep:group-theory:s4-4:rk:matrix-conjugation-basis. These classes differ since a scalar remains scalar in every basis. There are four choices of $\lambda$, giving **$6+2\cdot4=14$** classes.
+If $\lambda\ne\mu$ are the two eigenvalues, choose a nonzero eigenvector for each. They are independent because a nonzero multiple of a $\lambda$-eigenvector still has eigenvalue $\lambda$ and cannot have eigenvalue $\mu$. In this basis the matrix is $\operatorname{diag}(\lambda,\mu)$. Swapping the basis vectors exchanges $\lambda$ and $\mu$, so only their unordered pair matters. Different unordered pairs have different @[characteristic polynomials]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial, which @[similarity preserves]cu:algebra:final-exam-prep:group-theory:s1-4:th:characteristic-similarity. Thus there are $\binom42=6$ classes here.
+
+### A repeated eigenvalue
+
+Fix a nonzero $\lambda$. One possibility is the scalar matrix $\lambda I$, which is unchanged by every conjugation. If $A$ is nonscalar with characteristic polynomial $(t-\lambda)^2$, then $N=A-\lambda I$ is nonzero and $N^2=0$ by @[Cayley–Hamilton]cu:algebra:final-exam-prep:group-theory:s1-4:th:cayley-hamilton. Choose $v$ with $Nv\ne0$. Since $N(Nv)=0$ while $Nv\ne0$, $v$ and $Nv$ cannot be proportional. In the basis $(Nv,v)$ we have $A(Nv)=\lambda Nv$ and $Av=Nv+\lambda v$. Thus the representative is
+
+$$
+\begin{pmatrix}\lambda&1\\0&\lambda\end{pmatrix}.
+$$
+
+All nonscalars for this $\lambda$ give this same matrix after @[change of basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:change-of-basis. It is distinct from the scalar class and is invertible since $\lambda\ne0$. Each of the four repeated eigenvalues therefore contributes exactly two classes. The total is $\boxed{6+4\cdot2=14}$.

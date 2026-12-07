@@ -1,5 +1,17 @@
-**Strategy.** Use conjugation of transpositions twice, first to prove transitivity of the relation and then to transport an entire equivalence class.
+### Verify the three properties of an equivalence relation
 
-1. **Check the equivalence relation.** Equality gives reflexivity and $(a\,b)=(b\,a)$ gives symmetry. For transitivity only three distinct letters need attention. If $(a\,b),(b\,c)\in G$, conjugating $(b\,c)$ by $(a\,b)$ gives $(a\,c)\in G$ by @cu:algebra:final-exam-prep:group-theory:s4-3:th:cycle-classes.
+Every $a$ satisfies $a\sim a$ by the equality clause. Symmetry follows because $(a\,b)$ and $(b\,a)$ are the same permutation. For transitivity suppose $a\sim b$ and $b\sim c$. If $a=b$ or $b=c$, one of the hypotheses already gives $a\sim c$. The case $a=c$ follows from reflexivity. It remains to consider three distinct letters.
 
-2. **Transport an equivalence class.** For $g\in G$, conjugation carries $(a\,b)$ to $(g(a)\,g(b))$, so $g$ maps the class of $a$ bijectively onto the class of $g(a)$ (use $g^{-1}$ for surjectivity). Given any two classes, transitivity supplies such a $g$ between representatives (@cu:algebra:final-exam-prep:group-theory:s1-7:df:transitive-action). The three properties being tested are the @[definition of an equivalence relation]cu:algebra:final-exam-prep:df:equivalence.
+Then $(a\,b),(b\,c)\in G$. A subgroup is closed under products and inverses, so it contains
+
+$$
+(a\,b)(b\,c)(a\,b)^{-1}=(a\,c).
+$$
+
+Indeed, @[conjugating a cycle relabels its letters]cu:algebra:final-exam-prep:group-theory:s4-3:th:cycle-classes, so here $b$ becomes $a$ and $c$ stays $c$. Thus $a\sim c$. These are precisely the three requirements of an @[equivalence relation]cu:algebra:final-exam-prep:df:equivalence.
+
+### Carry one entire class onto another
+
+For any $g\in G$, the same formula gives $g(a\,b)g^{-1}=(g(a)\,g(b))$. Hence $a\sim b$ implies $g(a)\sim g(b)$, including when $a=b$. Applying this implication to $g^{-1}$ gives the converse. If $[a]$ denotes the equivalence class of $a$, then $g$ consequently restricts to a bijection $[a]\to[g(a)]$.
+
+For any two classes, choose representatives $a,c$. Under the @[transitivity hypothesis]cu:algebra:final-exam-prep:group-theory:s1-7:df:transitive-action, some $g\in G$ satisfies $g(a)=c$. The bijection just proved now gives $|[a]|=|[c]|$, as required.

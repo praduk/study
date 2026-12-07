@@ -1,7 +1,13 @@
-**Strategy.** Move one point to another to compare stabilizers. Then use faithfulness, and test cyclicity on the double transpositions on four letters.
+### (a) Carry a stabilizer from one point to another
 
-1. **Transport a point stabilizer.** **(a)** For $x,y$ choose $g$ with $gx=y$ @[by transitivity]cu:algebra:final-exam-prep:group-theory:s1-7:df:transitive-action. Then $h$ fixes $x$ if and only if $ghg^{-1}$ fixes $y$. Thus $G_y=gG_xg^{-1}$ by the @[stabilizer definition]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer.
+Fix $x,y$ and choose $g\in G$ with $gx=y$, using @[transitivity]cu:algebra:final-exam-prep:group-theory:s1-7:df:transitive-action. If $h\in G_x$, then $(ghg^{-1})y=ghx=gx=y$. This proves $gG_xg^{-1}\subseteq G_y$. Conversely, if $k\in G_y$, then $(g^{-1}kg)x=g^{-1}ky=g^{-1}y=x$. Thus $g^{-1}kg\in G_x$ and $k\in gG_xg^{-1}$. Both inclusions prove $G_y=gG_xg^{-1}$.
 
-2. **Determine the common stabilizer.** **(b)** Abelianity makes conjugate subgroups equal, so all point stabilizers coincide. An element of this common stabilizer fixes every point, and is the identity since it is literally a permutation in $S_n$. By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits, $|G|=|Gx|\,|G_x|=n$.
+### (b) Why an abelian transitive permutation group has order $n$
 
-3. **Test the cyclicity assertion.** **(c)** Take $n=4$ and the subgroup consisting of the identity and $(12)(34),(13)(24),(14)(23)$. The product of two distinct displayed involutions, in either order, is the third, so this is an abelian subgroup. The orbit of $1$ contains all four points. Each nonidentity element has order two by @[disjoint cycle orders]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order, so none generates the group of four.
+If $G$ is abelian, conjugation changes no element, so (a) gives $G_y=G_x$ for all $y$. Now any element of $G_x$ belongs to every point stabilizer, hence fixes all $n$ points. Since $G$ is literally a subgroup of $S_n$, its only such permutation is the identity. Therefore $G_x=\{1\}$. Its orbit has all $n$ points by transitivity, so @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits gives $|G|=n\cdot1=n$.
+
+### (c) A noncyclic example on four points
+
+Label four letters by the vectors of $\F_2^2$. For each $a\in\F_2^2$ take the translation $T_a(x)=x+a$. These form an abelian subgroup of $S_4$, since $T_aT_b=T_{a+b}=T_bT_a$, the identity is $T_0$, and each translation is its own inverse. There are four different translations, distinguished by their values at $0$.
+
+The action is transitive because $T_{y-x}$ sends $x$ to $y$. For every nonzero $a$ we have $T_a^2=T_{2a}=T_0$, so all three nonidentity elements have order two. None can generate a group of order four. Thus this transitive abelian group is not cyclic.

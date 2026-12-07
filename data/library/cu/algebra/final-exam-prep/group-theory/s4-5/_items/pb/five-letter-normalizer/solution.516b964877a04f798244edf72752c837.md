@@ -1,7 +1,21 @@
-**(i) Count the subgroups first.** Since $|S_5|=5!=120$, a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language for $p=5$ has order five. By @[element orders in a cycle decomposition]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order, the elements of order five are exactly the five-cycles. Start each cycle at $1$ and order the remaining four letters. This gives $4!=24$ cycles.
+### (i) The order of the normalizer
 
-Every subgroup of order five has four generators by @[groups of prime order]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group. Each generator determines its subgroup. Hence $n_5=24/4=6$. The normalizer index in the @[Sylow counts]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow gives $|N_{S_5}(P)|=120/6=20$.
+Since $5!=120=5\cdot24$, a @[Sylow 5-subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language of $S_5$ has order five. To count these subgroups, first count their generators. A permutation of five letters has order five exactly when it is a $5$-cycle, by the @[cycle-order formula]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order. Write each such cycle starting at $1$. The other four letters can occur in any order, so there are $4!=24$ choices, with no repetitions.
 
-**(ii) Build two normalizing permutations.** Label $1,2,3,4,5$ by residues $0,1,2,3,4$ modulo five in that order. Then $r=(12345)$ acts by $x\mapsto x+1$. Let $s$ act by $x\mapsto 2x$, so $s=(2\,3\,5\,4)$ in the original labels. Since $srs^{-1}=r^2$ and $r^2$ generates $P$, both $r$ and $s$ lie in the @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer.
+Every nonidentity element of a @[group of prime order]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group generates it. Thus each subgroup contributes four generators, and no generator can count for two different subgroups. There are $24/4=6$ Sylow $5$-subgroups. They are all conjugate, and the stabilizer of $P$ under conjugation is its @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer. The @[Sylow normalizer-index formula]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow therefore gives
 
-**Check the size.** The twenty maps $r^is^j:x\mapsto 2^jx+i$, with $0\le i<5$ and $0\le j<4$, are distinct. The value at zero gives $i$, and the value at one then gives $2^j$. Thus $\langle r,s\rangle$ already has all twenty elements of the normalizer.
+$$
+[S_5:N_{S_5}(P)]=6,\qquad |N_{S_5}(P)|=120/6=20.
+$$
+
+### (ii) Two generators when $r=(1\,2\,3\,4\,5)$ lies in $P$
+
+Here $P=\langle r\rangle$. Label the five letters by $0,1,2,3,4$ in that order, with arithmetic modulo five. Now $r$ adds one. Let $s$ double a residue. Doubling takes $1\to2\to4\to3\to1$ and fixes $0$, so in the **original** letters $s=(2\,3\,5\,4)$. The identity $s(r(x))=2(x+1)=r^2(s(x))$ gives $srs^{-1}=r^2$. As $r^2$ also generates $P$, conjugation by $s$ preserves $P$.
+
+We have found a subgroup $\langle r,s\rangle$ of the normalizer. It contains all maps
+
+$$
+r^is^j(x)=2^jx+i,\qquad 0\le i<5,\quad 0\le j<4.
+$$
+
+Evaluation at $0$ determines $i$. Evaluation at $1$ then determines $2^j$, whose four possible values $1,2,4,3$ are distinct. Thus the subgroup already contains twenty elements. By (i) it is the whole normalizer.

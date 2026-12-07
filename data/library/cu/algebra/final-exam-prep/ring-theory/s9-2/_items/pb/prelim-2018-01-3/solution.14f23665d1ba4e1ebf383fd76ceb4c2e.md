@@ -1,11 +1,25 @@
-**Strategy.** Remove the lowest power of the variable, divide the ordinary polynomial parts, and compare widths.
+### Shift the lowest power to zero
 
-**Normalize the exponents.** Every nonzero element is uniquely $x^\ell A$ with $A\in k[x]$, $A(0)\ne0$, and $\ell=L(p)$. Thus its width $N(p)$ is $\deg A$ and it is unchanged by multiplying by any integral power of $x$.
-
-**Divide the ordinary polynomial parts.** For $f=x^i A$, $g=x^j B\ne0$, divide in $k[x]$ by @[polynomial division over a field]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division to write $A=BQ+T$ with $T=0$ or $\deg T<\deg B$. Then
+Elements of $R$ are finite sums of integer powers of $x$ with coefficients in $k$. Indeed, these sums form a ring containing $k[x]$ and $x^{-1}$, and each summand can be built from those generators. For a nonzero element $f$, let $i=L(f)$ be its lowest exponent. Then $f=x^i A(x)$, where $A$ is an ordinary polynomial with nonzero constant term. Its highest exponent is $H(f)-i$, so
 
 $$
-f=g(x^{i-j}Q)+x^iT.
+N(f)=\deg A.
 $$
 
-The remainder is zero or has width $N(T)=\deg T-L(T)\le\deg T<\deg B=N(g)$. The dividend $0$ has exact division. Also widths add under nonzero products because the highest and lowest coefficients multiply without vanishing (@[degree additivity]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree and @[additivity of the lowest exponent]cu:algebra:final-exam-prep:ring-theory:s7-2:df:formal-laurent-series). The subring of $k(x)$ is a domain, so these facts verify @cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.
+For instance, $x^{-2}+x=x^{-2}(1+x^3)$ has width three. Shifting every exponent by the same integer leaves the width unchanged.
+
+### Reduce Laurent division to polynomial division
+
+Take a nonzero divisor $g=x^jB(x)$ in the same form. First suppose $f\ne0$. Since $k$ is a field, @[polynomial division]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division in $k[x]$ gives $A=BQ+T$ with $T=0$ or $\deg T<\deg B$. Multiply by $x^i$ and use $g=x^jB$ to obtain
+
+$$
+f=g\,(x^{i-j}Q)+x^i T.
+$$
+
+Both $x^{i-j}Q$ and $x^iT$ belong to $R$, even when the shifts are negative. If $T\ne0$, its lowest exponent is nonnegative, so the remainder satisfies
+
+$$
+N(x^iT)=N(T)=\deg T-L(T)\le\deg T<\deg B=N(g).
+$$
+
+If $T=0$, division is exact. For $f=0$ take both quotient and remainder zero. Finally $R$ is a subring of the field $k(x)$, so it has no zero divisors. These are exactly the required @[Euclidean domain conditions]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.

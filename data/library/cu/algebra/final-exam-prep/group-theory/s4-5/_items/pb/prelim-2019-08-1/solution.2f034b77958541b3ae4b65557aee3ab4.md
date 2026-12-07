@@ -1,5 +1,17 @@
-**1. Count using the largest prime.** Relabel so $p<q<r$ and assume $G$ is a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series. Each Sylow subgroup is proper and nontrivial, so the @[Sylow normality criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal rules out a count of one. By the @[Sylow counts]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow, $n_r\mid pq$ and $n_r\equiv1\pmod r$. Neither $p$ nor $q$ can satisfy that congruence because both lie strictly between $1$ and $r$. Hence $n_r=pq$.
+### The largest prime leaves only $pq$ places
 
-**2. Bound the space remaining.** By @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, two different subgroups of order $r$ intersect only at the identity. They use $pq(r-1)$ elements of order $r$, leaving exactly $pq$ elements, including the identity.
+Reorder the three distinct primes so $p<q<r$. Assume for contradiction that $G$ is @[simple]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series. For each prime the Sylow subgroup has that prime's order, so it is nontrivial and proper. Its @[Sylow count cannot be one]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal.
 
-**3. Count using the middle prime.** Similarly $n_q\mid pr$, $n_q>1$, and $n_q\equiv1\pmod q$. Since $p<q$, the only possibilities left are $r$ and $pr$. There are at least $r(q-1)$ elements of order $q$. But $q-1\ge p$ and $r>q$ give $r(q-1)\ge rp>pq$. They cannot fit in the remaining $pq$ places.
+Consider $n_r$ first. By @[Sylow counting]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow it divides $pq$, so its possible values are $1,p,q,pq$. Both $p$ and $q$ lie strictly between $1$ and $r$ and therefore cannot be congruent to one modulo $r$. The value $1$ is already excluded. Thus $n_r=pq$.
+
+Each of those subgroups contributes $r-1$ distinct elements of order $r$. No two contributions overlap because each nonidentity member @[generates its prime-order subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group. The number of elements that do **not** have order $r$, including the identity, is consequently
+
+$$
+pqr-pq(r-1)=pq.
+$$
+
+### The middle prime needs more than $pq$ places
+
+Now $n_q$ divides $pr$, so its candidates are $1,p,r,pr$. Simplicity excludes $1$, and $1<p<q$ excludes $p$ by the congruence $n_q\equiv1\pmod q$. Hence there are at least $r$ subgroups of order $q$.
+
+By the same generator count, they contribute at least $r(q-1)$ distinct elements of order $q$, all of which must fit in the $pq$ places above. But $q-1\ge p$ because $q>p$, and $r>q$, giving $r(q-1)\ge rp>qp$. This contradiction rules out simplicity.

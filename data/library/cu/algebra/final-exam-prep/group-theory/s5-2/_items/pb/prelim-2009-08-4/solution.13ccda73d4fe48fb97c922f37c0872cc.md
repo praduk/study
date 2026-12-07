@@ -1,13 +1,21 @@
-**Strategy.** Represent each nonzero scalar by multiplication on a vector space over the smaller field. In the concrete example compute the columns using an explicit basis.
+### (a) Represent multiplication as a linear map
 
-1. **Identify the smaller field.** **(a)** Use the usual compatible copy $\F_q\subseteq\F_{q^m}$ implicit in the question. For an explicit description, take the solutions to $u^q=u$ in $\F_{q^m}$. There are $q$ of them: the nonzero ones form the subgroup of order $q-1$ in the cyclic group of order $q^m-1$, since $q-1$ divides $q^m-1$ (@cu:algebra:final-exam-prep:group-theory:s5-2:th:early-finite-unit-cycle and @[subgroups of cyclic groups]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-subgroups). They form a field since taking the $q$th power preserves sums and products in the prime characteristic and commutes with inversion.
+View $E=\F_{q^m}$ as a vector space over its subfield $\F_q$. To see the subfield inside $E$, the nonzero solutions of $u^q=u$ satisfy $u^{q-1}=1$. The @[finite multiplicative group]cu:algebra:final-exam-prep:group-theory:s5-2:th:early-finite-unit-cycle $E^\times$ is cyclic of order $q^m-1$, divisible by $q-1$. Hence these solutions form its @[subgroup of order q − 1]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-subgroups. Including $0$ gives $q$ solutions. They form a field: in characteristic $p$, the intermediate binomial coefficients in $(x+y)^p$ vanish, giving $x^p+y^p$. As $q$ is a power of $p$, iteration shows the $q$th-power map preserves sums and differences. It also preserves products, inverses of nonzero elements, and $0,1$, so its fixed elements form a subfield. This is the usual copy of $\F_q$. If $E$ has dimension $d$ over it, then a basis gives $q^d$ possible coordinate tuples. Thus $q^d=|E|=q^m$ forces $d=m$.
 
-2. **Determine the dimension.** Over this copy of $\F_q$, a basis of length $d$ gives $q^d$ distinct coefficient tuples, forcing $d=m$ (@cu:algebra:final-exam-prep:group-theory:s1-4:th:finite-field-order).
+For $a\in E^\times$, define $L_a(v)=av$. Distributivity gives additivity, and $a(cv)=c(av)$ for $c\in\F_q$, so $L_a$ is linear over $\F_q$. Its inverse is $L_{a^{-1}}$. Fix a basis of $E$ and let $M_a$ be the corresponding invertible $m\times m$ matrix. The rule $a\mapsto M_a$ is a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms because $L_a(L_b(v))=abv=L_{ab}(v)$. It is injective because $L_a(1)=a$, so different $a$ give different maps.
 
-3. **Embed using multiplication.** For $a\ne0$ the map $L_a(v)=av$ is $\F_q$-linear, invertible with inverse $L_{a^{-1}}$, and $L_aL_b=L_{ab}$. It is faithful since $L_a(1)=a$. Fix a basis and extend each matrix by an identity block of size $n-m$. This is the desired injective homomorphism by @[the general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups and @cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms.
+For $n>m$ let the extra $n-m$ coordinates stay fixed, sending $a$ to the block diagonal matrix $\operatorname{diag}(M_a,I_{n-m})$. Multiplication acts on each block separately, and the first block still determines $a$. This gives the required injection into the @[general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups for every $m\le n$.
 
-4. **Construct the concrete field.** **(b)** In $\F_9$ take $i^2=-1$, or construct the field from $\F_3[i]=\{u+vi:u,v\in\F_3\}$. Each nonzero $u+vi$ has inverse $(u-vi)/(u^2+v^2)$, since the only nonzero square in $\F_3$ is $1$.
+### (b) A generator over $\F_3$
 
-5. **Choose a generator.** Let $\alpha=1+i$. Then $\alpha^2=2i$, $\alpha^4=-1$, and $\alpha^8=1$, so $\alpha$ has order eight and generates all the units by @[cyclic exponent arithmetic]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents.
+Use the field $\F_3[i]$ with $i^2=-1$. Each element has the form $u+vi$ for $u,v\in\F_3$, and every nonzero such element is invertible: multiply by $u-vi$ to obtain $u^2+v^2$, which is $1$ or $2$ modulo three if at least one coordinate is nonzero. Thus this model has nine elements.
 
-6. **Read off its matrix.** In the basis $(1,i)$ the columns of multiplication by $\alpha$ are $(1,1)^t$ and $(-1,1)^t$. The required generator is therefore $\begin{pmatrix}1&-1\\1&1\end{pmatrix}$ modulo three.
+Set $\alpha=1+i$. Then $\alpha^2=2i$, $\alpha^4=-1$, and $\alpha^8=1$. Its order divides eight but does not divide four, so it is eight by @[cyclic exponent arithmetic]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-exponents. Thus $\alpha$ generates all eight nonzero elements.
+
+To obtain its matrix in the basis $(1,i)$, compute $\alpha\cdot1=1+i$ and $\alpha\cdot i=-1+i$. Their coordinates give the first and second columns. By (a), the matrix
+
+$$
+\boxed{\begin{pmatrix}1&-1\\1&1\end{pmatrix}\ \text{over }\F_3}
+$$
+
+has order eight and generates the embedded copy of $\F_9^\times$.

@@ -1,7 +1,17 @@
-**Strategy.** Pass the homomorphism to a quotient of its image. Show that quotient is both perfect and solvable and compare its derived series.
+### Construct a quotient measuring the difference between the two images
 
-1. **Form the image quotient.** Set $K=\theta(G)$ and $L=\theta(N)$. Then $L$ is normal in $K$: conjugation by $\theta(g)$ carries $\theta(n)$ to $\theta(gng^{-1})$.
+Put $K=\theta(G)$ and $L=\theta(N)$. Conjugating $\theta(n)\in L$ by $\theta(g)\in K$ gives $\theta(gng^{-1})$, which lies in $L$ because $N$ is normal. Applying this also to $g^{-1}$ proves $L\trianglelefteq K$. It suffices to show $K/L=1$, since that is equivalent to $K=L$.
 
-2. **Show the quotient is perfect.** The map $gN\mapsto\theta(g)L$ is a well-defined surjection $G/N\to K/L$ by @[the first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso or directly by coset equality. It carries a commutator to the commutator of its images, so its image of the commutator subgroup is the full commutator subgroup of $K/L$. Thus $K/L$ is perfect, meaning that it equals its commutator subgroup (@[Perfect group]cu:algebra:final-exam-prep:group-theory:s5-4:df:perfect-group).
+Define a map
 
-3. **Apply solvability.** But $K$ is a subgroup of the solvable group $H$, so $K$ and its quotient $K/L$ are solvable by @[subgroup and quotient closure]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-subgroup-image. The derived series of a perfect group stays equal to the group at every step, whereas solvability requires it to reach $1$. Hence $K/L=1$, giving $K=L$.
+$$
+f:G/N\longrightarrow K/L,\qquad gN\longmapsto \theta(g)L.
+$$
+
+If $g'=gn$ with $n\in N$, then $\theta(g')=\theta(g)\theta(n)$ belongs to the same coset, so the choice of representative is immaterial. The map preserves products since $\theta$ does, and it is onto since every member of $K$ is some $\theta(g)$.
+
+### Why the quotient is both perfect and solvable
+
+The statement $[G/N,G/N]=G/N$ means the source is @[perfect]cu:algebra:final-exam-prep:group-theory:s5-4:df:perfect-group. A homomorphism carries each @[commutator]cu:algebra:final-exam-prep:group-theory:s5-4:df:commutators to the commutator of the images. Thus every element of the image, being the image of a product of commutators and their inverses, belongs to the commutator subgroup of $K/L$. By surjectivity this accounts for every element of $K/L$, so that group is also perfect.
+
+On the other hand $K\le H$ with $H$ solvable. By @[closure of solvability under subgroups and quotients]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-subgroup-image, both $K$ and $K/L$ are solvable. The @[derived-series criterion]cu:algebra:final-exam-prep:group-theory:s6-1:th:solvable-series says the successive commutator subgroups of a solvable group eventually reach $1$. For a perfect group every step gives the original group again. Both properties can hold only if $K/L=1$. Consequently $\theta(G)=\theta(N)$.

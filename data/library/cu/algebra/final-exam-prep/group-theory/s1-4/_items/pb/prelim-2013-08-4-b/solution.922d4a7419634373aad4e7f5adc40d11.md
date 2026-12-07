@@ -1,11 +1,21 @@
-**Strategy.** The identity $M^2=I$ pairs each vector $v$ with $Mv$. Their sum and difference are natural eigenvector candidates by @[the eigenvector definition]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue. Whether $2$ is invertible controls the decomposition.
+### An eigenbasis when the characteristic is different from two
 
-1. **Build both eigenspaces.** If $\operatorname{char}k\ne2$, write
+We need a basis of vectors that $M$ sends to scalar multiples of themselves. Applying $M$ twice returns every vector to its starting point. In particular, $M$ interchanges $v$ and $Mv$, so it fixes their sum and negates their difference. Since $2$ is invertible in this characteristic, set
 
-   $$
-   v=\frac{v+Mv}{2}+\frac{v-Mv}{2}.
-   $$
+$$
+v_+=\frac{v+Mv}{2},\qquad v_-=\frac{v-Mv}{2}.
+$$
 
-   Applying $M$ to the first summand fixes it, and applying $M$ to the second negates it. Thus the eigenspaces for $1$ and $-1$ span, allowing one to be zero.
-2. **Check independence.** A vector in both spaces satisfies $w=-w$, hence $2w=0$ and $w=0$. By @[the zero-intersection test]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-intersection the sum is direct. By @[the direct sum basis theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-basis, combining bases gives an eigenbasis. This proves @[diagonalizability]cu:algebra:final-exam-prep:group-theory:s1-4:df:diagonalizable over $k$. By @[the definition of characteristic]cu:algebra:final-exam-prep:group-theory:s1-4:df:field-characteristic, $2$ is a nonzero scalar and hence invertible in this case.
-3. **Test characteristic two.** Over such a field take $M=\begin{pmatrix}1&1\\0&1\end{pmatrix}$. Multiplication gives $M^2=I$ because $1+1=0$. Its characteristic polynomial is $(t-1)^2$ by @[characteristic polynomial]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial and @[the triangular determinant formula]cu:algebra:final-exam-prep:group-theory:s1-4:th:triangular-determinant. A diagonal matrix with that characteristic polynomial must be $I$. If $M$ were diagonalizable, @[the eigenbasis criterion]cu:algebra:final-exam-prep:group-theory:s1-4:th:eigenbasis-diagonal would give $M=SIS^{-1}=I$, contradicting its upper-right entry.
+Then $v=v_++v_-$. Substitution of $M^2v=v$ gives $Mv_+=v_+$ and $Mv_-=-v_-$. Thus every vector is a sum of vectors in the two @[eigenspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace $E_1$ and $E_{-1}$.
+
+A vector $w$ lying in both satisfies $w=Mw=-w$, so $2w=0$ and $w=0$. The two spaces therefore form a @[direct sum]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-intersection. Taking a basis of each and joining them gives a @[basis of the whole space]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-basis. In this basis $M$ is diagonal, with each diagonal entry equal to $1$ or $-1$.
+
+### A counterexample in characteristic two
+
+Over an algebraically closed field of characteristic two, take
+
+$$
+M=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+$$
+
+Squaring it gives diagonal entries $1$ and upper-right entry $1+1=0$, so $M^2=I$. If $Mv=\lambda v$ for $v\ne0$, then $v=M^2v=\lambda^2v$, so $\lambda^2=1$. In characteristic two this means $(\lambda-1)^2=0$, hence $\lambda=1$. A diagonal form could therefore only be $I$. But the identity in one basis is the identity in every basis, and $M\ne I$. Hence $M$ is not @[diagonalizable]cu:algebra:final-exam-prep:group-theory:s1-4:df:diagonalizable.

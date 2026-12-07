@@ -1,7 +1,19 @@
-**Strategy.** Act on a finite normal subgroup by conjugation. The image is finite, so the kernel is an infinite normal subgroup in a group with very few such subgroups.
+### Why a proper normal subgroup is central
 
-1. **Act on a proper normal subgroup.** A proper normal subgroup $N$ is finite. Conjugation gives $G\to\Aut(N)$ with kernel $C_G(N)$ by @[the conjugation homomorphism]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action. The image is finite since the permutations of the finite set $N$ form a finite group.
+Let $N\trianglelefteq G$ be proper. It is finite by hypothesis. Because it is normal, each $g\in G$ acts on $N$ by $n\mapsto gng^{-1}$. These maps are automorphisms with inverses obtained from $g^{-1}$. They define a @[conjugation homomorphism]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action $G\to\Aut(N)$, whose kernel is
 
-2. **Show its centralizer is all of the group.** Thus the kernel has finite index (@[the first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso). A finite-index subgroup of an infinite group must be infinite: finitely many finite cosets could not cover $G$ (@cu:algebra:final-exam-prep:group-theory:s3-1:df:fibers-cosets). Hence $C_G(N)=G$, proving $N\le Z(G)$.
+$$
+C_G(N)=\{g\in G:gn=ng\text{ for every }n\in N\}.
+$$
 
-3. **Pass to the central quotient.** Since $G$ is nonabelian, $Z(G)$ is proper and finite. Its quotient must be infinite by the same count. Under @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso a proper normal subgroup of $G/Z(G)$ lifts to a proper normal subgroup of $G$ containing $Z(G)$; the first part forces the lift to equal $Z(G)$. The quotient is therefore simple (@[simplicity]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series). Any proper subgroup of the quotient lifts to a proper, hence finite, subgroup of $G$ and is its finite image.
+The image is finite because each automorphism of the finite set $N$ is a permutation of that set. By the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, the kernel has finite index in $G$.
+
+If this kernel were finite as well, $G$ would be a finite union of cosets of a finite subgroup and would itself be finite. Thus $C_G(N)$ is infinite. No proper subgroup of $G$ is infinite, so $C_G(N)=G$. This says every member of $N$ commutes with every member of $G$, proving $N\subseteq Z(G)$.
+
+### Why the central quotient is infinite and simple
+
+Let $Z=Z(G)$. It is proper because $G$ is nonabelian, so it is finite. If $G/Z$ were finite, $G$ would again be a finite union of finite cosets. Hence $G/Z$ is infinite.
+
+Under the quotient map $\pi:G\to G/Z$, any proper normal subgroup $M$ of $G/Z$ has a proper normal inverse image $\pi^{-1}(M)$ containing $Z$, by @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso. The first part forces this inverse image to lie inside $Z$, so it equals $Z$. Its image $M$ is therefore trivial. The quotient is nontrivial and has no nontrivial proper normal subgroup, which proves @[simplicity]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series.
+
+Finally, let $B$ be any proper subgroup of $G/Z$, even if it is not normal. Its inverse image is a proper subgroup of $G$, because $\pi$ is onto. The inverse image is therefore finite, and its image $B$ is finite too.

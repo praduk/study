@@ -1,9 +1,23 @@
-**Strategy.** Use a multiplicative integer norm to constrain factors, then show an irreducible divides a square without dividing its base.
+### Use the norm to detect units
 
-**Compute norms and recognize units.** Conjugation sends $x+y\sqrt{pq}$ to $x-y\sqrt{pq}$ and respects products, so the integer norm is multiplicative. It vanishes only at zero since $pq$ is not an integer square. A ring element is a unit exactly when its norm is $\pm1$: one direction uses multiplicativity, and in the other its conjugate divided by its norm is an inverse. See @[the quadratic norm]cu:algebra:final-exam-prep:ring-theory:s7-1:th:quadratic-norm and @[the definition of a UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition.
+Write $s=\sqrt{pq}$. Its square is the product of two distinct primes, so $s$ is irrational and each element of $\Z[s]$ has unique coordinates $x+ys$. Conjugation $x+ys\mapsto x-ys$ respects multiplication because both $s$ and $-s$ have square $pq$. The @[quadratic norm]cu:algebra:final-exam-prep:ring-theory:s7-1:th:quadratic-norm is their product,
 
-**Test irreducibility and primality.** The integer $p$ has norm $p^2$. A factorization of $p$ into nonunits would give two absolute norms both equal to $p$, the only way to factor $p^2$ with both factors greater than one. But $x^2-pqy^2=\pm p$ would imply $x^2\equiv\pm p\pmod q$, excluded by hypothesis.
+$$
+N(x+ys)=x^2-pqy^2.
+$$
 
-Hence $p$ is irreducible. It is not prime: it divides $(\sqrt{pq})^2=pq$ but does not divide $\sqrt{pq}$, whose $\sqrt{pq}$-coefficient is one. The coefficients here are unique because $\sqrt{pq}$ is irrational. In a UFD irreducibles are prime by @[irreducibles are prime in a UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:th:ufd-irreducible-prime, giving the contradiction.
+It is an integer, is nonzero for a nonzero element, and satisfies $N(\alpha\beta)=N(\alpha)N(\beta)$. A unit has norm $\pm1$ since the integer norms of the element and its inverse multiply to $1$. Conversely $N(\alpha)=\pm1$ gives the inverse $\overline\alpha/N(\alpha)$ in the ring.
 
-**Definitions and results used** · @[Irreducible element]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element · @[Associates]cu:algebra:final-exam-prep:ring-theory:s8-1:df:associates
+### Prove that $p$ is irreducible
+
+The integer $p$ has norm $p^2$ and hence is a nonunit. Suppose $p=\alpha\beta$ with both factors nonunits. Then $|N(\alpha)|$ and $|N(\beta)|$ are integers greater than one and their product is $p^2$. Since $p$ is a prime integer, the only possibility is that both equal $p$. But an element of norm $\pm p$ would give
+
+$$
+x^2-pqy^2=\pm p,\qquad x^2\equiv\pm p\pmod q.
+$$
+
+Both congruences are ruled out. Thus no such factorization exists, so $p$ is @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element.
+
+### Find a product witnessing that $p$ is not prime
+
+We have $p\mid s^2$ because $s^2=pq$. But $p\nmid s$: otherwise $s=p(x+ys)$ for integers $x,y$, and comparing the unique $s$-coefficients gives $1=py$, impossible. Thus $p$ divides $s\cdot s$ and divides neither factor. In a @[UFD every irreducible is prime]cu:algebra:final-exam-prep:ring-theory:s8-3:th:ufd-irreducible-prime. Our $p$ violates that implication, so $\Z[\sqrt{pq}]$ is not a UFD.

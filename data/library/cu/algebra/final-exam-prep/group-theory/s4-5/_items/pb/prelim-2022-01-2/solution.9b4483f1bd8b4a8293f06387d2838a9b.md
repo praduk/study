@@ -1,5 +1,19 @@
-**1. Realize the quaternion group in $\mathrm{SL}_2(\mathbb F_5)$.** Compute modulo five. Both determinants equal one, $A^2=B^2=-I$, and $BAB^{-1}=A^{-1}$. By the given @[quaternion presentation]cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-presentation, these relations give a surjection $Q_8\to\langle A,B\rangle$. The four $A^i$ are distinct diagonal matrices. The four $A^iB$ are distinct off-diagonal matrices. Hence the image has at least eight elements and the surjection is an isomorphism.
+### The matrices generate a quaternion Sylow subgroup
 
-**2. Identify the Sylow subgroups on both sides.** Since $120=8\cdot15$, $\langle A,B\rangle$ is a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language and all such subgroups are isomorphic to $Q_8$ by @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy. In $A_5$ take $1,(12)(34),(13)(24),(14)(23)$. The three involutions square to one, and the product of any two different ones is the third. This is $C_2\times C_2$. It is Sylow since the @[sign homomorphism]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map gives $|A_5|=5!/2=60$.
+Work modulo five. The determinants of $A$ and $B$ are $6\equiv1$ and $-4\equiv1$, so both matrices are in $G$. Squaring gives $A^2=\operatorname{diag}(4,9)=-I$ and $B^2=4I=-I$. Thus $A$ has order four. Conjugating a diagonal matrix by $B$ exchanges its diagonal entries, giving $BAB^{-1}=\operatorname{diag}(3,2)=A^{-1}$ because $2\cdot3\equiv1$.
 
-**3. Compare involutions.** If $A_5$ embedded in $G$, its subgroup $C_2\times C_2$ would lie in a Sylow $2$-subgroup of $G$ by @[Sylow containment]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-containment. Its three distinct involutions would then lie in $Q_8$, which has only one by the @[quaternion element orders]cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-orders. This contradiction excludes the embedding.
+The @[quaternion presentation]cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-presentation now gives a homomorphism from $Q_8$ onto $\langle A,B\rangle$. We must check the matrices have not collapsed some elements of $Q_8$. The four powers $A^i$, $0\le i<4$, are distinct and diagonal. The matrices $A^iB$ are also distinct (cancel $B$), and all have zero diagonal with nonzero off-diagonal entries. We have eight distinct images from a group of order eight, proving the homomorphism is an isomorphism. Because $120=8\cdot15$, this subgroup is @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language, and @[conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy gives the same type $Q_8$ for every Sylow $2$-subgroup of $G$.
+
+### The Sylow subgroups of $A_5$
+
+The @[sign homomorphism]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map has kernel $A_5$ of index two, so $|A_5|=60=4\cdot15$. Consider the four even permutations
+
+$$
+1,\quad u=(1\,2)(3\,4),\quad v=(1\,3)(2\,4),\quad w=(1\,4)(2\,3).
+$$
+
+The permutations $u,v$ have order two, and direct composition gives $uv=w=vu$. Thus $\langle u,v\rangle=\{1,u,v,w\}$ is isomorphic to $C_2\times C_2$. Its order is the full $2$-part of $60$, giving the Sylow type in $A_5$.
+
+### Why $G$ cannot contain a copy of $A_5$
+
+An embedding would send $\langle u,v\rangle$ to a four-element $2$-subgroup of $G$ with three distinct involutions. By @[Sylow containment]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-containment, this subgroup would lie in a copy of $Q_8$. But $Q_8$ has @[only one involution]cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-orders, namely $-1$. Thus such an embedding is impossible.

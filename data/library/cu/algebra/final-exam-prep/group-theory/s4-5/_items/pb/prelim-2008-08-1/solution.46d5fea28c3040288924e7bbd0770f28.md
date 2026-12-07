@@ -1,3 +1,11 @@
-**1. Compute the alternatives.** The @[Sylow counts]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow require $n_{13}\mid40$ and $n_{13}\equiv1\pmod{13}$, giving $1$ or $40$. Likewise $n_5\mid104$ and $n_5\equiv1\pmod5$ give $1$ or $26$. A value of one supplies a proper nontrivial normal subgroup by the @[Sylow normality criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal.
+### Which Sylow counts would simplicity require?
 
-**2. Rule out both larger values together.** Each subgroup of prime order $p$ contains $p-1$ elements of order $p$. Distinct such subgroups meet only at $1$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, and elements of different orders are distinct. The larger counts require $40(13-1)+26(5-1)=584$ elements in a group of order $520$. Hence one Sylow subgroup is normal, ruling out a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series.
+A @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series has no proper nontrivial normal subgroup. Here both a Sylow $13$-subgroup and a Sylow $5$-subgroup have prime order and are proper. If either is unique, it is @[normal]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal and we are done.
+
+Suppose neither is unique. The @[Sylow counting conditions]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow require $n_{13}\mid40$ and $n_{13}\equiv1\pmod{13}$. The only divisors satisfying the congruence are $1$ and $40$, forcing $40$. For $n_5$ the divisors of $104$ are $1,2,4,8,13,26,52,104$. Only $1,26$ are one modulo five, forcing $26$.
+
+### Counting the elements those subgroups would contain
+
+Every nonidentity element of a @[subgroup of prime order]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group generates that subgroup. Thus the forty subgroups of order thirteen supply $40\cdot12=480$ distinct elements of order thirteen. The twenty-six subgroups of order five likewise supply $26\cdot4=104$ distinct elements of order five. The two sets are disjoint because an element has only one order.
+
+Together they would require $480+104=584$ distinct elements in a group of order $520$. This contradiction forces at least one of the two Sylow subgroups to be normal, so $G$ cannot be simple.

@@ -1,15 +1,25 @@
-**Strategy.** Project onto the three possible eigenspaces using polynomials in the matrix. Their dimensions classify the conjugacy classes.
+### Decompose the space into three eigenspaces
 
-1. **Construct three projections.** Let $\omega=e^{2\pi i/3}$ and $\Lambda=\{1,\omega,\omega^2\}$. Since $A^3=I$, $A$ belongs to the @[general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups, and similarity there is @[conjugacy]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy. For $\lambda\in\Lambda$ define
+Let $\omega=e^{2\pi i/3}$. If $Av=\lambda v$ for $v\ne0$, then $A^3v=\lambda^3v=v$, so the only possible eigenvalues are $1,\omega,\omega^2$. We must also show there are enough eigenvectors to form a basis.
 
-   $$
-   P_\lambda=\tfrac13(I+\lambda^{-1}A+\lambda^{-2}A^2).
-   $$
+For each $\lambda\in\Lambda=\{1,\omega,\omega^2\}$ and any vector $v$, form
 
-2. **Identify their images.** Using $A^3=I$ and $\lambda^3=1$ gives $AP_\lambda=\lambda P_\lambda$. Summing over $\lambda$ gives $\sum P_\lambda=I$ since $1+\omega+\omega^2=0$.
+$$
+v_\lambda=\frac{v+\lambda^{-1}Av+\lambda^{-2}A^2v}{3}.
+$$
 
-3. **Prove directness.** On a vector with $Av=\mu v$, the finite geometric sum gives $P_\lambda v=v$ if $\mu=\lambda$ and $0$ otherwise. Thus each vector splits uniquely into a sum of vectors in @[the three eigenspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace. Existence follows by summing $P_\lambda v$, and applying each $P_\lambda$ to a proposed sum proves uniqueness.
+Multiplying by $A$ shifts the terms forward. Since $A^3v=v$ and $\lambda^{-2}=\lambda$, this gives $Av_\lambda=\lambda v_\lambda$. Thus $v_\lambda$ lies in the @[eigenspace]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace $E_\lambda$, possibly as its zero vector.
 
-4. **Write diagonal representatives.** Choose a basis in each eigenspace. By the @[direct-sum basis theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-basis, their union is a basis. In this basis $A$ is diagonal with $a$ entries $1$, $b$ entries $\omega$, and $c$ entries $\omega^2$, where $a,b,c\ge0$ and $a+b+c=3$. All such matrices cube to $I$.
+Adding over $\lambda$ recovers $v$. Indeed, the three coefficients of $v$ sum to $1$, and each of the other two coefficient sums is $(1+\omega+\omega^2)/3=0$. To see that the sum is direct, apply the same formula for $v_\lambda$ to a vector $w\in E_\mu$. It gives
 
-5. **Count multiplicity triples.** Distinct multiplicity triples cannot be conjugate since @[a change of basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:change-of-basis carries each $\lambda$-eigenspace isomorphically onto its counterpart. Conversely the same triple gives the same representative upon ordering the basis. There are $4+3+2+1=10$ classes, including $I$.
+$$
+\frac{1+(\mu/\lambda)+(\mu/\lambda)^2}{3}w.
+$$
+
+This equals $w$ if $\mu=\lambda$ and zero otherwise, since either nonidentity cube root satisfies $1+t+t^2=0$. The formula therefore recovers the $\lambda$-component of any proposed decomposition, proving uniqueness.
+
+### Classify the matrices by multiplicities
+
+Choose a basis of each eigenspace. The @[direct-sum basis theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-basis gives a basis of $\C^3$ by joining them. In that basis the matrix is diagonal with $a$ entries $1$, $b$ entries $\omega$, and $c$ entries $\omega^2$, where $a,b,c\ge0$ and $a+b+c=3$. Every such diagonal matrix cubes to $I$, so all these triples occur.
+
+Matrices with the same triple have the same diagonal representative by ordering their bases this way. Conversely, if $B=SAS^{-1}$, then $S$ maps $E_\lambda(A)$ bijectively onto $E_\lambda(B)$ since $B(Sv)=S(Av)$. Thus different triples give different similarity classes. For $a=0,1,2,3$ there are respectively $4,3,2,1$ choices for $b$ (and $c$ is determined), giving $\boxed{10}$ classes.

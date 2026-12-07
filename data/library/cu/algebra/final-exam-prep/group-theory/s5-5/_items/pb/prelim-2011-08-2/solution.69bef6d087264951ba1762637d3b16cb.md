@@ -1,9 +1,23 @@
-**Strategy.** Use the diagonal map to split the triangular group. Locate each prime-power subgroup in the unipotent or the diagonal factor and bound its normalizer index.
+### (a) Split a triangular matrix into its two factors
 
-1. **Split the diagonal map.** **(a)** Write $T,D,U$ for these groups (@cu:algebra:final-exam-prep:group-theory:s2-1:df:example-subgroups). Taking the diagonal gives a surjective homomorphism $T\to D$ because diagonal entries of triangular matrices multiply coordinatewise. Its kernel $U$ is normal, $D\cap U=1$, and every $t\in T$ equals $(t d^{-1})d$ for its diagonal $d$. Therefore $T=U\rtimes D$ by @[the internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split.
+Write $T,D,U$ for the groups in the question. For $t\in T$ let $\pi(t)$ be the diagonal matrix with the same diagonal entries as $t$. The $i$th diagonal entry of a product of upper triangular matrices is $t_{ii}s_{ii}$. In the sum $\sum_jt_{ij}s_{ji}$ all terms with $j<i$ or $j>i$ vanish by triangularity. Thus $\pi:T\to D$ is a homomorphism. Its restriction to $D$ is the identity, so it is onto.
 
-2. **Count the characteristic-prime part.** **(b)** Write $|F|=p^f$ (@cu:algebra:final-exam-prep:group-theory:s1-4:th:finite-field-order). Then $|U|=|F|^{n(n-1)/2}$ and $|D|=(|F|-1)^n$, by choosing the free entries. If $p$ divides $|T|$, $U$ is its normal Sylow $p$-subgroup, giving $1=p^0$.
+Its kernel is $U$, hence $U$ is normal. If $d=\pi(t)$, then $\pi(td^{-1})=1$, so $t=(td^{-1})d$ is a product of a member of $U$ and a member of $D$. Also $U\cap D=\{I\}$ because a diagonal matrix with every diagonal entry one is $I$. These are the hypotheses of the @[internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split, giving $T=U\rtimes D$ with $D$ acting by conjugation.
 
-3. **Locate a Sylow subgroup at a different prime.** For $q\ne p$ take a Sylow $q$-subgroup $Q$ in $D$. Since $[T:D]=|U|$ is prime to $q$, $Q$ is also Sylow in $T$.
+### (b) Separate the characteristic prime from the other primes
 
-4. **Bound its normalizer index.** The abelian $D$ centralizes $Q$, so $D\le N_T(Q)$. The Sylow number $[T:N_T(Q)]$ therefore divides $[T:D]$, a power of $p$. See @[Sylow counting]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow, @[centralizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal and @[normalizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer and @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.
+Write $|F|=p^f$ by the @[finite field order theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:finite-field-order. In $U$ the $n(n-1)/2$ entries strictly above the diagonal can be chosen independently. In $D$ each of the $n$ diagonal entries must be nonzero. Thus
+
+$$
+|U|=(p^f)^{n(n-1)/2},\qquad |D|=(p^f-1)^n,\qquad |T|=|U||D|.
+$$
+
+The first order is a power of $p$ and the second is coprime to $p$. If $p$ divides $|T|$, then $U$ has the full Sylow $p$-order. It is normal by (a), giving exactly one Sylow $p$-subgroup, with $1=p^0$.
+
+Let $q\ne p$ divide $|T|$. All the factors of $q$ occur in $|D|$, so a Sylow $q$-subgroup $Q$ of $D$ is also Sylow in $T$. All diagonal matrices commute, hence every element of $D$ fixes every element of $Q$ by conjugation. In particular $D\le N_T(Q)$. By the @[Sylow index formula]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow the desired number is $[T:N_T(Q)]$. The @[index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange gives
+
+$$
+[T:D]=[T:N_T(Q)]\,[N_T(Q):D].
+$$
+
+The left side equals $|U|$, a power of $p$, so its positive divisor $[T:N_T(Q)]$ is also a power of $p$.

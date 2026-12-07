@@ -1,9 +1,19 @@
-**Strategy.** Recognize the units from their constant terms, then choose a series of least order in the ideal.
+### (a) Build the inverse a coefficient at a time
 
-**(a)** By @cu:algebra:final-exam-prep:ring-theory:s7-2:df:series-definitions the constant term of a product is the product of the constant terms, so a unit must have nonzero constant term. For $a_0\ne0$, define $b_0=a_0^{-1}$ and $b_n=-a_0^{-1}\sum_{i=1}^n a_i b_{n-i}$ recursively. The product with $\sum b_ix^i$ then has constant term $1$ and all higher coefficients zero.
+Write $f=\sum_{i\ge0} a_i x^i$. If $fg=1$ with $g=\sum_{j\ge0}b_jx^j$, then the constant coefficients satisfy $a_0b_0=1$, so $a_0\ne0$.
 
-**(b)** Choose a nonzero series of smallest order $k$ in the ideal $I$. Its quotient by $x^k$ has nonzero constant coefficient, so is a unit by (a). Multiplication by the inverse gives $x^k\in I$ by @[the ideal definition]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal. Every other member has order at least $k$ or is zero, so is divisible by $x^k$.
+Conversely, suppose $a_0\ne0$. Set $b_0=1/a_0$. By the @[multiplication rule for formal series]cu:algebra:final-exam-prep:ring-theory:s7-2:df:series-definitions, the coefficient of $x^n$ in $fg$ for $n\ge1$ is
 
-Hence $I=(x^k)$, and $k=0$ would give $I=K[[x]]$, contrary to properness.
+$$
+a_0b_n+a_1b_{n-1}+\cdots+a_nb_0.
+$$
 
-**Definitions and results used** · @[Units of a formal power series ring]cu:algebra:final-exam-prep:ring-theory:s7-2:th:series-unit
+It must be zero. At stage $n$ only $b_n$ is unknown, so set $b_n=-(a_1b_{n-1}+\cdots+a_nb_0)/a_0$. This determines a formal series with product $fg=1$, coefficient by coefficient. Thus the @[units]cu:algebra:final-exam-prep:ring-theory:s7-2:th:series-unit are exactly the series with nonzero constant term.
+
+### (b) Isolate the smallest power of $x$ in the ideal
+
+Every nonzero series has a first nonzero coefficient. If this occurs in degree $j$, factoring out $x^j$ leaves a series whose constant term is nonzero, hence a unit by (a).
+
+Let $I$ be a nonzero proper ideal. Among its nonzero series choose one whose first nonzero degree $k$ is as small as possible. Write it as $x^k u$ with $u$ a unit. By @[ideal absorption]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal, multiplying this element by $u^{-1}$ gives $x^k\in I$. Hence $(x^k)\subseteq I$.
+
+In the other direction, every series in $I$ has zero coefficients below degree $k$, so we can factor $x^k$ out of each of them. This gives $I\subseteq(x^k)$. Thus $I=(x^k)$, and $k\ge1$ since $k=0$ would put $1$ in the proper ideal $I$.

@@ -1,7 +1,11 @@
-**Strategy.** Apply the normal-complement hypothesis twice, starting with a Sylow subgroup. Compare its order with the second complement.
+### Why it helps to complement a Sylow subgroup twice
 
-1. **Take the first complement.** Fix a prime $p\mid |G|$ and a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $P$. Take a normal @[complement]cu:algebra:final-exam-prep:group-theory:s5-5:df:complement $N$ to $P$. By the @[subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size, $|N|=|G|/|P|$.
+For a finite group, the @[nilpotence criterion]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-finite says it suffices to show every Sylow subgroup is normal. Fix a prime $p$ dividing $|G|$, and let $P$ be a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language with $|P|=p^a$ and $|G|=p^am$, $p\nmid m$.
 
-2. **Complement the complement.** Now use the hypothesis a second time, this time on $N$. Its normal complement $M$ has order $|G|/|N|=|P|$, so $M$ is a normal Sylow $p$-subgroup.
+By hypothesis, $P$ has a normal @[complement]cu:algebra:final-exam-prep:group-theory:s5-5:df:complement $N$. Thus $PN=G$ and $P\cap N=\{1\}$. The @[subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size reduces to $|G|=|P||N|$, giving $|N|=m$. At this stage the normal subgroup we have been given is $N$; we still need normality of $P$.
 
-3. **Apply finite nilpotence.** @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy gives $M=P$. This works for every $p$, so the @[finite nilpotence criterion]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-finite gives the result; the trivial group also satisfies it.
+### Obtain a normal subgroup with the full Sylow order
+
+Apply the same hypothesis to the subgroup $N$. Its normal complement $M$ satisfies $NM=G$ and $N\cap M=\{1\}$, so $|M|=|G|/|N|=p^a$. Therefore $M$ is a **normal** Sylow $p$-subgroup. By @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy, $P=gMg^{-1}$ for some $g\in G$. Normality of $M$ gives $gMg^{-1}=M$, hence $P=M$ is normal.
+
+The argument works for every prime dividing $|G|$. Thus the criterion gives nilpotence. If $G$ is trivial it is nilpotent by definition.

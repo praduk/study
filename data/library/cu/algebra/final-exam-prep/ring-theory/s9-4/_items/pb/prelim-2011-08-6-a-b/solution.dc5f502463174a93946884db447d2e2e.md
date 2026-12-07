@@ -1,9 +1,29 @@
-**(a) Test the possible rational roots.** Since the polynomial is monic and has constant term $-1$, the @[rational-root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:rational-root leaves only $1,-1$. Directly $f(1)=-1$ and $f(-1)=1$. The cubic is irreducible by the @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small.
+### (a) Check irreducibility of the cubic
 
-**(b) Expose a factor by grouping the odd and even powers.** Write $A=x^3-2x$ and $B=x^2-1$, so that $f(x)=A+B$. Substitution and expansion give
+A reducible cubic over a field has a factor of degree one and hence a root in that field by the @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small. The @[rational-root theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:rational-root says that a rational root of this monic integer polynomial must be an integer dividing its constant term $-1$. The candidates are therefore $1$ and $-1$. Evaluating gives
 
 $$
-f(x^2-2)=x^6-5x^4+6x^2-1=A^2-B^2.
+f(1)=1+1-2-1=-1,\qquad f(-1)=-1+1+2-1=1.
 $$
 
-Since $A^2-B^2=(A+B)(A-B)$ in $\mathbb Q[x]$, the quotient is $A-B=x^3-x^2-2x+1$.
+Neither candidate is a root, so $f$ is irreducible in $\Q[x]$.
+
+### (b) Exhibit the quotient
+
+Substitution gives
+
+$$
+\begin{aligned}
+f(x^2-2)
+&=(x^2-2)^3+(x^2-2)^2-2(x^2-2)-1\\
+&=x^6-5x^4+6x^2-1.
+\end{aligned}
+$$
+
+The result has only even powers. To produce it as a product, split $f(x)$ into its odd part $A=x^3-2x$ and even part $B=x^2-1$. Then $A^2=x^6-4x^4+4x^2$ and $B^2=x^4-2x^2+1$. Their difference is the polynomial just computed. Consequently
+
+$$
+f(x^2-2)=(A+B)(A-B)=f(x)(x^3-x^2-2x+1).
+$$
+
+The second factor is the desired quotient in $\Q[x]$.

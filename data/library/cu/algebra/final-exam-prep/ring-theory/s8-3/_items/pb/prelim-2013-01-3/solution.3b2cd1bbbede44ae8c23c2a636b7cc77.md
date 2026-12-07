@@ -1,9 +1,15 @@
-**Strategy.** Find an element divisible by arbitrarily high powers of a fixed nonunit and compare that with finite factorization.
+### Find a nonzero element divisible by arbitrarily large powers of two
 
-**Find unbounded divisibility.** Let $R=\Z+x\Q[x]$. The constant $2$ is a nonunit since $1/2\notin R$. But $2^n$ divides $x$ in $R$ for **every** $n\ge1$, since $x/2^n$ still has integer constant term zero.
+Let $R$ be the specified subring. The constant $2$ is not a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit in $R$: its only possible inverse in $\Q[x]$ is $1/2$, whose constant term is not an integer. On the other hand, for each $n\ge1$ the polynomial $x/2^n$ has constant term zero and therefore belongs to $R$. Thus
 
-**Contradict unique factorization.** If $R$ were a UFD, the nonunit $2$ would have an irreducible divisor $\pi$. Then $\pi^n\mid x$ for every $n$, contradicting the finite exponent of $\pi$ in a factorization of $x$.
+$$
+x=2^n(x/2^n)
+$$
 
-Here $R$ is a domain because it is a subring of $\Q[x]$ (@[the domain axioms]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings and @cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree); existence and uniqueness of finite irreducible factorizations is exactly @[the definition of a UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition.
+exhibits divisibility by $2^n$ **inside** $R$ for every $n$. Also $x$ is a nonzero nonunit, since multiplying it by any polynomial gives constant term zero.
 
-**Definitions and results used** · @[Unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit
+### Compare with what unique factorization would require
+
+Suppose $R$ were a @[UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition. Then $2$, a nonzero nonunit, would have an irreducible factor $\pi$. Write $2=\pi b$. The displayed equation would give $x=\pi^n b^n(x/2^n)$ for every $n$, so $\pi^n$ would divide $x$ for every $n$.
+
+In a factorization of $x$ there are only finitely many factors. Let $m$ count the ones associated to $\pi$, with $m=0$ if none occur. Taking $n=m+1$ in the last equation and factoring the nonzero cofactor gives another factorization of $x$ containing **at least** $m+1$ copies of $\pi$. This contradicts uniqueness up to order and associates. Hence the subring is not a UFD.

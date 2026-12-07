@@ -1,5 +1,11 @@
-**1. Check that the Sylow action is nontrivial.** If $G$ were a $p$-group, the @[center of a finite p-group]cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p would be nontrivial. Its center is normal, so simplicity would force $Z(G)=G$, contradicting noncommutativity. A Sylow $p$-subgroup is therefore proper and nontrivial. It cannot be normal in a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series. The @[Sylow normality criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal gives $n>1$.
+### Conjugation moves the Sylow subgroups
 
-**2. Prove the action is faithful.** Conjugation gives an @[action homomorphism]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation $G\to S_n$. Its action is transitive by @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy, and $n>1$, so the homomorphism is nontrivial. Its kernel is proper and normal. Simplicity forces that kernel to be trivial.
+Let $P$ be a Sylow $p$-subgroup. It contains a nonidentity element because $p\mid |G|$. It is also proper. Indeed, if $G=P$, the @[center theorem for finite p-groups]cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p gives $Z(G)\ne1$. The center is normal, so simplicity forces $Z(G)=G$, which would make $G$ abelian.
 
-**3. Read off the divisibility.** By the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, $G$ is isomorphic to a subgroup of $S_n$. Use @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange and the @[order of the symmetric group]cu:algebra:final-exam-prep:group-theory:s1-3:th:symmetric-order to conclude $|G|\mid n!$.
+A @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series has no proper nontrivial normal subgroup. Thus $P$ is not normal, and its conjugates include another Sylow subgroup. In particular $n>1$.
+
+### The permutation action embeds $G$ in $S_n$
+
+Number the Sylow subgroups $P_1,\ldots,P_n$. Conjugating them gives an @[action homomorphism]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation $\varphi:G\to S_n$, where $\varphi(g)(i)=j$ when $gP_i g^{-1}=P_j$. By @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy, some element takes $P_1$ to $P_2$. Hence the kernel is proper. As a normal subgroup of the simple group $G$, it must be trivial.
+
+By the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, $\varphi$ identifies $G$ with its image in $S_n$. Applying @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange to that subgroup gives $|G|=|\varphi(G)|\mid |S_n|=n!$.

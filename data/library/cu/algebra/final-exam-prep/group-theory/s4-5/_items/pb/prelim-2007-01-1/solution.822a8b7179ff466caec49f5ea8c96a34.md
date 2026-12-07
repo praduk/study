@@ -1,18 +1,38 @@
-**1. Build a Sylow subgroup of $S_4$.** Number the vertices of a square in cyclic order. Put $r=(1234)$ and $s=(13)$. By the @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form, the elements of $P=\langle r,s\rangle$ are
+### Explicit Sylow subgroups of $S_4$ and $A_7$
+
+Think of $1,2,3,4$ as the vertices of a square in cyclic order. Let $r=(1\,2\,3\,4)$ rotate it and let $s=(1\,3)$ reflect it. The four rotations $r^i$ and four reflections $r^is$ give the following @[dihedral normal forms]cu:algebra:final-exam-prep:group-theory:s1-2:th:dihedral-form in $S_4$:
 
 $$
-\begin{aligned}
-&1,\ (1234),\ (13)(24),\ (1432),\\
-&(13),\ (12)(34),\ (24),\ (14)(23).
-\end{aligned}
+\begin{gathered}
+1,\quad (1\,2\,3\,4),\quad (1\,3)(2\,4),\quad (1\,4\,3\,2),\\
+(1\,3),\quad(1\,4)(2\,3),\quad(2\,4),\quad(1\,2)(3\,4).
+\end{gathered}
 $$
 
-There are eight elements, the full power of two dividing $4!$.
+These are all distinct, and eight is the largest power of two dividing $4!=24$. Thus $P=\langle r,s\rangle$ is a @[Sylow 2-subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language.
 
-**2. Transfer the list to $A_7$.** For each even permutation in the list, take the same permutation fixing $5,6,7$. For each odd one, multiply it by $(56)$. This rule is a homomorphism by the @[sign homomorphism]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map. It agrees with $\sigma$ on the adjacent transpositions, hence everywhere by @[agreement on generators]cu:algebra:final-exam-prep:group-theory:s1-6:th:homomorphism-generators. Injectivity gives $|\sigma(P)|=8$, the full power of two in $7!/2$. Thus $\sigma(P)$ is a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language of $A_7$.
+The stated map $\sigma$ leaves each even permutation alone and multiplies each odd one by $(5\,6)$. Indeed, this rule is a homomorphism by @[multiplicativity of sign]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map and disjointness of the supports, and it @[agrees with σ on the generators]cu:algebra:final-exam-prep:group-theory:s1-6:th:homomorphism-generators. Thus an explicit Sylow subgroup of $A_7$ is
 
-**3. Prove that every element of type $(4,2,1)$ occurs just once.** Fix such an element $x$. Its order is four by @[element orders in a cycle decomposition]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order, so @[Sylow containment]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-containment gives a Sylow subgroup $T$ containing it. Inside $T$, $\langle x\rangle$ has index two and is normal by the theorem on @[index-two subgroups]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-two. Consequently $T\le N_{A_7}(\langle x\rangle)$.
+$$
+T=\sigma(P)=\langle(1\,2\,3\,4)(5\,6),\ (1\,3)(5\,6)\rangle.
+$$
 
-For $g$ commuting with $x$, the identity $g(x^j a)=x^j g(a)$ sends the orbit of each letter $a$ bijectively to the orbit of $g(a)$. The cycle lengths $4,2,1$ differ, so $g$ preserves each support. On each nontrivial cycle its value at one letter determines a power of that cycle. Hence $|C_{S_7}(x)|=4\cdot2=8$. The two-cycle is odd and lies in this centralizer, so its sign kernel $C_{A_7}(x)$ has size four. The @[conjugation action]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action of the normalizer on $\langle x\rangle$ has this @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal as kernel, and can send $x$ only to $x$ or $x^{-1}$. The @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso bounds the normalizer's order by $4\cdot2=8$. Thus $T=N_{A_7}(\langle x\rangle)$, the only possible $T$.
+Injectivity gives it order eight, and $|A_7|=7!/2=8\cdot315$. Exactly the rotation $r$ and its inverse acquire cycle type $(4,2,1)$ under $\sigma$.
 
-**4. Count incidences.** Pick the four letters, their four-cycle, then two of the three remaining letters. The @[subset count]cu:algebra:final-exam-prep:th:binomial-coefficients and @[product rule]cu:algebra:final-exam-prep:th:counting-product give $\binom74\,3!\binom32=630$ elements of this type. In $\sigma(P)$ exactly the two four-cycles acquire $(56)$, so it contains two such elements. By @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy, every Sylow subgroup contains two. Step 3 shows the count has no overlap. Thus $n_2=630/2=315$, and the @[Sylow counts]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow give $|N_{A_7}(T)|=(7!/2)/315=8=|T|$. Therefore each $T$ is self-normalizing.
+### Each element of type $(4,2,1)$ belongs to exactly one Sylow $2$-subgroup
+
+Fix such an $x$. It has @[order four]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order, so @[Sylow containment]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-containment gives a Sylow subgroup $S$ containing $\langle x\rangle$. This cyclic group has @[index two in S and is therefore normal]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-two. Every possible $S$ must consequently lie in $N_{A_7}(\langle x\rangle)$. We will show that this normalizer has room for only eight elements.
+
+First count permutations commuting with $x$. If $y$ commutes with $x$, then $y(x^j a)=x^jy(a)$ for each letter $a$. Thus $y$ sends each cycle of $x$ onto a cycle of the same length. There is just one cycle of each length $4,2,1$, so $y$ preserves all three supports. Its value on a single letter of each cycle determines it there. This gives $4\cdot2\cdot1=8$ possibilities, each realized by independent powers of the disjoint cycles. Exactly four are even because multiplication by the two-cycle of $x$ pairs each even one with an odd one.
+
+An element normalizing $\langle x\rangle$ must send the generator $x$ to $x$ or $x^{-1}$. The kernel of this @[conjugation action]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action is the @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal just counted in $A_7$. The @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso therefore bounds the normalizer's order by $4\cdot2=8$. It contains $S$ of order eight, so equals $S$. This proves uniqueness.
+
+### Counting subgroups and their normalizers
+
+Choose the four letters for the four-cycle, arrange them in a cycle, then choose two of the remaining three letters for the transposition. By the @[product rule]cu:algebra:final-exam-prep:th:counting-product the number of these permutations is
+
+$$
+\binom74\cdot 3!\cdot\binom32=630.
+$$
+
+Every Sylow subgroup is @[conjugate to T]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy, so each contains exactly two of these permutations. Each permutation belongs to just one such subgroup. Dividing gives $n_2=630/2=315$. Finally the @[Sylow normalizer-index formula]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow gives $|N_{A_7}(T)|=2520/315=8$. Since $T$ is contained in its normalizer and already has this size, $N_{A_7}(T)=T$, and the same holds for each conjugate.

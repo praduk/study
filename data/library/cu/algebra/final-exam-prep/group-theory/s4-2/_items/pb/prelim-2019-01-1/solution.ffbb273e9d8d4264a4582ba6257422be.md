@@ -1,7 +1,13 @@
-**Strategy.** Exploit the unique involution of the quaternion group. A faithful action must have an orbit whose point stabilizer avoids that involution.
+### Every nontrivial subgroup contains the same involution
 
-1. **Locate the involution.** In $Q_8$, the central element $-1$ is the unique involution, and every element other than $\pm1$ squares to $-1$ (@cu:algebra:final-exam-prep:group-theory:s1-5:th:quaternion-model). Thus every nontrivial subgroup contains $-1$.
+In the @[quaternion group]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions $Q_8=\{\pm1,\pm i,\pm j,\pm k\}$, the element $-1$ has order two, and each of $\pm i,\pm j,\pm k$ squares to $-1$. So if a subgroup contains any element other than $1$, it contains $-1$, either as that element or as its square.
 
-2. **Check which orbits it fixes.** In a permutation action, the stabilizers of points in an orbit are conjugate (@[conjugacy of stabilizers]cu:algebra:final-exam-prep:group-theory:s4-1:th:stabilizer-conjugacy). If the stabilizer is nontrivial then $-1$ fixes every point of that orbit since it is central. If all orbits had nontrivial stabilizers, $-1$ would act trivially everywhere and the action could not be faithful (@cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation).
+### A faithful action needs at least eight points
 
-3. **Determine the minimum degree.** Any faithful action must therefore have an orbit with trivial stabilizer, of size $8$ by orbit-stabilizer. Hence $n\ge8$. Left multiplication on $Q_8$ gives an embedding in $S_8$ by @[Cayley’s embedding theorem]cu:algebra:final-exam-prep:group-theory:s4-2:th:cayley, attaining the bound.
+An embedding $Q_8\hookrightarrow S_n$ gives a @[faithful action]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation on $n$ letters. In particular, the permutation representing $-1$ cannot fix all $n$ letters, since only the identity does that. Choose a letter $x$ moved by $-1$. Its stabilizer cannot contain $-1$, so the observation above forces the stabilizer to be trivial.
+
+Now @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits gives $|Q_8x|=8/1=8$. This orbit lies inside the $n$ letters, proving $n\ge8$.
+
+### An embedding that attains the bound
+
+Let $Q_8$ act on its own eight elements by left multiplication. The permutation for $g$ sends the identity to $g$, so different group elements induce different permutations. Their compositions respect group multiplication. This is @[Cayley’s embedding]cu:algebra:final-exam-prep:group-theory:s4-2:th:cayley in $S_8$, and proves that the minimum is $\boxed{8}$.

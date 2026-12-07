@@ -1,9 +1,9 @@
-**Strategy.** Compare two irreducible factorizations of a product divisible by the generator.
+### Translate primality into a divisibility claim
 
-**Check properness.** Let $r$ be irreducible in the UFD $R$. Its ideal $(r)$ is proper since $r$ is a nonunit (@[the definition of a UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition, @[the principal ideal definition]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal).
+Let $p$ be irreducible in the UFD $R$. Membership in the @[principal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal $(p)$ means exactly divisibility by $p$. The ideal is proper: if it contained $1$, then $1=pr$ would make $p$ a unit, whereas an irreducible is a nonunit. To show $(p)$ is a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal, take $ab\in(p)$ and show that $p\mid a$ or $p\mid b$.
 
-**Verify primality.** If $ab\in(r)$ and $a,b\ne0$, then $ab=rc$ with $c\ne0$. Factor nonunits on both sides into irreducibles (treat units as empty products). By uniqueness up to associates and reordering, a factor associated to $r$ appears in the factorization of $a$ or of $b$.
+### Locate the factor $p$ in a factorization of $ab$
 
-Thus $a\in(r)$ or $b\in(r)$. If either is zero the same implication holds immediately. This is the prime ideal criterion and proves the UFD implication of @[irreducibles are prime in a UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:th:ufd-irreducible-prime.
+If $a=0$ or $b=0$, that factor belongs to $(p)$ since $0=p\cdot0$. Otherwise $ab\ne0$ in the domain. Write $ab=pc$ with $c\ne0$. Factor $a,b,c$ into irreducibles, writing a unit as just its unit factor with no irreducibles. The expression $pc$ supplies a factorization of $ab$ that includes $p$. Multiplying the factorizations of $a$ and $b$ gives another factorization of the same element.
 
-**Definitions and results used** · @[Prime element]cu:algebra:final-exam-prep:ring-theory:s8-1:df:prime-element · @[Prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal
+By @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition, some factor in this second list is associated to $p$. That factor comes from $a$ or from $b$. Since an associate has the form $up$ with $u$ a unit, the corresponding element is divisible by $p$. Thus $a\in(p)$ or $b\in(p)$, exactly as required.

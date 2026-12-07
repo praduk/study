@@ -1,7 +1,21 @@
-**Strategy.** Absorb an inner action into the first coordinate by a change of variables. For a contrasting example use a nontrivial coordinate swap on a Klein four-group.
+### (a) An explicit isomorphism for the conjugation action
 
-1. **Find an explicit isomorphism.** **(a)** In the @[semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect, $(a,b)(c,d)=(abcb^{-1},bd)$. Define $T(a,b)=(ab,b)$ into the @[direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product. The image of that product is $(abcd,bd)$, which equals $(ab,b)(cd,d)$ in the direct product. The inverse function is $(x,y)\mapsto(xy^{-1},y)$, proving an isomorphism.
+In the @[semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect where the second factor acts by conjugation, multiplication is
 
-2. **Choose a nontrivial action.** **(b)** Use $G=C_2\times C_2$, written additively. Let the first generator of the acting copy interchange the two coordinates of the normal copy, and its second generator act trivially. This is an @[action by automorphisms]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect, since the interchange has order two and commutes with the identity.
+$$
+(a,b)(c,d)=(abcb^{-1},bd).
+$$
 
-3. **Distinguish the two products.** An element $(1,0)$ of the normal copy is carried to $(0,1)$ by conjugation with the first acting generator, so these elements do not commute in $G\rtimes G$. The direct product of two abelian groups is abelian, so the groups cannot be isomorphic.
+Notice what happens if we multiply the two coordinates of this answer: $(abcb^{-1})(bd)=abcd=(ab)(cd)$. This suggests the map
+
+$$
+T:G\rtimes G\longrightarrow G\times G,\qquad T(a,b)=(ab,b).
+$$
+
+Indeed, $T((a,b)(c,d))=(abcd,bd)$. In the @[direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product, $T(a,b)T(c,d)=(ab,b)(cd,d)=(abcd,bd)$ as well. Thus $T$ preserves multiplication. Given $(x,y)$ in the target, the second coordinate forces $b=y$ and the first then forces $a=xy^{-1}$. This provides the inverse map and proves the isomorphism for every group $G$.
+
+### (b) A different action can produce a nonabelian group
+
+Let $G=C_2\times C_2$, written as pairs of residues modulo two. Write $\tau(u,v)=(v,u)$ for the coordinate swap on the first copy. Let $(i,j)$ in the second copy act by $\tau^i$. This is a well-defined homomorphism to $\Aut(G)$: $\tau^2$ is the identity and addition of first coordinates corresponds to composition of the swaps. It therefore specifies a semidirect product.
+
+Conjugation by the acting element $(1,0)$ sends the normal-factor element $(1,0)$ to $(0,1)$, a different element. Hence these two elements of the semidirect product do not commute. On the other hand the direct product $G\times G$ is abelian because each coordinate group is abelian. Since an isomorphism preserves commutativity, the two products cannot be isomorphic.

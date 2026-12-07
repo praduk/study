@@ -1,9 +1,11 @@
-**Strategy.** Use finite dimension to turn multiplication by a nonzero element of the intermediate ring into a surjective linear map.
+### Finite degree gives inverses inside $D$
 
-**Construct inverses in finite dimension.** Here $[E:F]$ means the dimension of $E$ as a vector space over $F$. Since $D$ is a ring containing $F$, it is an $F$-vector subspace: it is closed under addition and scalar multiplication. Its dimension is finite because $E$'s is finite. For any $0\ne d\in D$ the map $x\mapsto dx$ on $D$ is $F$-linear and injective, since the surrounding field is a domain.
+The degree $[E:F]$ is the dimension of $E$ over $F$. Since $D$ contains $F$ and is a ring, multiplying any $x\in D$ by any scalar $c\in F$ gives another element of $D$. Together with addition and subtraction, this makes $D$ a vector subspace of $E$. It has finite dimension because any linearly independent set in $D$ is also linearly independent in $E$.
 
-On a finite-dimensional vector space an injective endomorphism is surjective (the images of a basis form an independent set of full size). Its image therefore contains $1$, giving an inverse for $d$ in $D$. This is precisely @[the field definition]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field.
+Fix $0\ne d\in D$. Multiplication by $d$ gives an $F$-linear map $L_d:D\to D$, since $d(cx+y)=c(dx)+dy$. If $dx=dy$, then $d(x-y)=0$ in the field $E$. Since $d\ne0$, @[cancellation]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite gives $x=y$. Hence $L_d$ is injective. The images of a basis under an injective linear map are linearly independent and have the same size as the basis. In a finite-dimensional space that many independent vectors form a basis. Thus these images span $D$, so $L_d$ is onto.
 
-**Give a counterexample.** For infinite dimension take $F=\Q$, $D=\Q[t]$, and $E=\Q(t)$ with $t$ an indeterminate. The powers $1,t,t^2,\ldots$ are linearly independent over $\Q$, while the nonzero nonunit $t$ has no inverse in the polynomial ring by @[the polynomial unit criterion]cu:algebra:final-exam-prep:ring-theory:s7-2:th:polynomial-units. See @[Field of fractions]cu:algebra:final-exam-prep:ring-theory:s7-5:df:fraction-field.
+In particular $1\in F\subseteq D$ lies in its image. There is a $y\in D$ with $dy=1$, giving the required inverse inside $D$ itself. As this works for every nonzero $d$, $D$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field.
 
-**Definitions and results used** · @[Subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring · @[Cancellation in a ring]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite
+### A counterexample of infinite degree
+
+Let $t$ be an indeterminate, take $F=\Q$, $D=\Q[t]$, and $E=\Q(t)$, the @[fraction field]cu:algebra:final-exam-prep:ring-theory:s7-5:df:fraction-field. The powers $1,t,t^2,\ldots$ are linearly independent over $\Q$, since a finite linear relation among them would be a zero polynomial with a nonzero coefficient. Thus $[E:F]$ is infinite. The nonzero polynomial $t$ has no inverse in $D$: for any nonzero polynomial $h$, the @[degree of its product]cu:algebra:final-exam-prep:ring-theory:s7-2:th:poly-degree with $t$ is $1+\deg h\ge1$, whereas $1$ has degree zero. Thus this intermediate ring fails to be a field.

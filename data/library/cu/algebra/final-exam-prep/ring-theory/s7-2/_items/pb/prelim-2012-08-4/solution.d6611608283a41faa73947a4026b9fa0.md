@@ -1,9 +1,17 @@
-**Strategy.** Pass to an eigenbasis and compare the entries of the two matrix products.
+### Use the eigenspaces to see what a commuting matrix can do
 
-**Choose an eigenbasis.** Write the $n$ distinct eigenvalues as $\lambda_1,\ldots,\lambda_n$ and choose corresponding nonzero eigenvectors $v_i$. They are independent: in a shortest nonzero dependence among different eigenvectors, apply $B-\lambda_j I$ for one of the terms. It kills that term and scales each other by a nonzero scalar, contradicting minimality.
+Let $v_1,\ldots,v_n$ be eigenvectors for the $n$ distinct eigenvalues $\lambda_1,\ldots,\lambda_n$. Eigenvectors for distinct eigenvalues are independent. Indeed, in a shortest nontrivial relation among them, applying $B-\lambda_i I$ kills one term and rescales every other term by a nonzero scalar. This would give a shorter relation, and a one-term relation on a nonzero vector is impossible. Thus these $n$ vectors form an @[eigenbasis]cu:algebra:final-exam-prep:group-theory:s1-4:th:eigenbasis-diagonal. In that basis the $\lambda_i$-eigenspace is exactly the line $Kv_i$, since the coefficient of $v_j$ in an eigenvector for $\lambda_i$ must satisfy $(\lambda_j-\lambda_i)c_j=0$.
 
-There are $n$ independent vectors in dimension $n$, so by @[the basis extension theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:basis-extension the $v_i$ form a basis and $B$ becomes $\operatorname{diag}(\lambda_1,\ldots,\lambda_n)$ (@[diagonalization in an eigenbasis]cu:algebra:final-exam-prep:group-theory:s1-4:th:eigenbasis-diagonal).
+If $AB=BA$, then
 
-**Identify the commuting matrices.** In these coordinates $AB=BA$ means $a_{ij}\lambda_j=\lambda_i a_{ij}$ for every $i,j$. Off the diagonal $\lambda_j-\lambda_i\ne0$, forcing $a_{ij}=0$; on the diagonal the equality is automatic. The entire centralizer is therefore the diagonal matrix ring in this basis (@[Matrix ring]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-ring). It is closed under sums and scalar multiples and has basis the $n$ matrices $E_{ii}$ with a single diagonal one. Conjugating back preserves sums and scalar multiples, proving the dimension statement in the original coordinates.
+$$
+B(Av_i)=A(Bv_i)=A(\lambda_i v_i)=\lambda_i Av_i.
+$$
 
-**Definitions and results used** · @[Matrix unit]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-unit · @[Centralizer in a ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-centralizer
+Consequently $Av_i$ lies in $Kv_i$, including the possibility $Av_i=0$. Thus $A$ must send $v_i$ to $c_i v_i$ for some $c_i\in K$.
+
+### Count the free coefficients
+
+Conversely, choose any $c_1,\ldots,c_n$. Prescribing $Av_i=c_i v_i$ on a basis defines a unique linear map. Both $AB$ and $BA$ send each $v_i$ to $\lambda_i c_i v_i$, so they agree everywhere. We have now described exactly the @[centralizer of a matrix]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-centralizer.
+
+In the chosen basis these are precisely the diagonal matrices. They contain the zero matrix and are closed under sums and scalar multiples. The $n$ @[matrix units]cu:algebra:final-exam-prep:ring-theory:s7-2:df:matrix-unit $E_{11},\ldots,E_{nn}$ form a basis: the coefficient of $E_{ii}$ is exactly $c_i$. Hence the required vector space has dimension $\boxed{n}$.

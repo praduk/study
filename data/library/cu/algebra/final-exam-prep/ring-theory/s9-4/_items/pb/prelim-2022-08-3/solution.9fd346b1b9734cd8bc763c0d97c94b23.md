@@ -1,7 +1,31 @@
-**(a) Choose an integral basis for the calculations.** Set $\eta=(1+\sqrt{-3})/2$. Then $(a+b\sqrt{-3})/2=(a-b)/2+b\eta$. The parity condition makes $(a-b)/2$ integral. Conversely, $m+n\eta$ corresponds to $a=2m+n$, $b=n$, so $R=\mathbb Z+\mathbb Z\eta$. The expression is unique by comparing imaginary and then real parts.
+### (a) Rewrite the parity condition in integer coordinates
 
-**Check closure.** We have $\eta^2=\eta-1$, so products of such expressions again have the same form with integer coefficients. The set contains one and is closed under subtraction. This proves it is a @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring of $\mathbb C$.
+Put $\eta=(1+\sqrt{-3})/2$. The advantage of $\eta$ is that
 
-**(b) Compute the quotient.** Uniqueness of the two coefficients gives four residue classes modulo $2R$, represented by $0,1,\eta,1+\eta$. Evaluation at $\bar\eta$ gives a surjective @[evaluation homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:evaluation-homomorphism from $\mathbb F_2[t]$. The relation $\bar\eta^2+\bar\eta+1=0$ makes it descend to a surjection from $\mathbb F_2[t]/(t^2+t+1)$. The source has four elements, the four remainders of degree less than two by @[polynomial division]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division. The @[finite bijection criterion]cu:algebra:final-exam-prep:th:finite-bijection gives an isomorphism.
+$$
+\frac{a+b\sqrt{-3}}2=\frac{a-b}{2}+b\eta.
+$$
 
-**Prove maximality.** The polynomial $t^2+t+1$ has value one at both elements of $\mathbb F_2$, so it is irreducible by the @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small. Each nonzero residue has a representative coprime to it, and a @[Bézout identity in a PID]cu:algebra:final-exam-prep:ring-theory:s8-2:th:pid-bezout gives the multiplicative inverse modulo this polynomial. Thus $R/(2)$ is a field. The @[maximal quotient criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-quotient-field proves $(2)$ maximal.
+The parity condition says exactly that $(a-b)/2$ is an integer. Conversely $m+n\eta$ with $m,n\in\Z$ comes from $a=2m+n$, $b=n$, which satisfy that condition. Thus $R=\{m+n\eta:m,n\in\Z\}$. The expression is unique: equality of imaginary parts determines $n$, and then equality of real parts determines $m$.
+
+This set contains $1$ and is closed under subtraction. Squaring $\eta$ gives $\eta^2=\eta-1$, so multiplication stays inside the set as well:
+
+$$
+(m+n\eta)(r+s\eta)=(mr-ns)+(ms+nr+ns)\eta.
+$$
+
+Both new coefficients are integers. These checks prove $R$ is a @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring of $\C$.
+
+### (b) Identify the quotient by $2R$
+
+An element of $2R$ has both integer coordinates even, and any element with both coordinates even is twice an element of $R$. Thus the classes modulo $2R$ are represented uniquely by $0,1,\eta,1+\eta$. Write $\bar\eta$ for the class of $\eta$. The relation $\eta^2-\eta+1=0$ becomes $\bar\eta^2+\bar\eta+1=0$ in characteristic two.
+
+@[Evaluation]cu:algebra:final-exam-prep:ring-theory:s7-3:df:evaluation-homomorphism at $\bar\eta$ therefore gives a homomorphism
+
+$$
+\F_2[t]/(t^2+t+1)\longrightarrow R/(2).
+$$
+
+It is well defined since adding a multiple of $t^2+t+1$ does not change the value. It is onto since $0,1,t,1+t$ reach the four classes above. The source itself has four elements by @[division with remainder]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division, since its representatives are precisely the polynomials of degree below two. Hence this map is bijective.
+
+The polynomial $t^2+t+1$ takes value one at both $0$ and $1$. It is therefore @[irreducible]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small. Each nonzero representative in the quotient is coprime to this quadratic, so a @[Bézout identity]cu:algebra:final-exam-prep:ring-theory:s8-2:th:pid-bezout gives it a multiplicative inverse modulo the quadratic. Thus $R/(2)$ is a field, and the @[maximal ideal criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-quotient-field proves $(2)$ maximal.

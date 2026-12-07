@@ -1,13 +1,15 @@
-**Strategy.** Compare root multiplicities in the polynomial, its derivative, and their monic gcd.
+### Why the gcd still works over the algebraic closure
 
-**Extend the Bézout identity.** Choose the monic gcd. First check that computing it in $K[x]$ does the required job over $\overline K$. The divisibilities $g\mid f,f'$ persist there, and @[Bézout]cu:algebra:final-exam-prep:ring-theory:s8-1:th:euclidean-gcd from @[polynomial division]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-division gives $g=uf+vf'$ with $u,v\in K[x]$. Every common divisor over $\overline K$ therefore still divides $g$.
+Take $g$ to be the monic greatest common divisor of $f$ and $f'$ in $K[x]$. When we factor into linear terms in $\overline K[x]$, the same polynomial is still a gcd. Indeed, $g$ divides $f$ and $f'$ there because it already divides them in $K[x]$. Conversely, @[Bézout's identity]cu:algebra:final-exam-prep:ring-theory:s8-1:th:euclidean-gcd gives $g=uf+vf'$ for $u,v\in K[x]$. Every common divisor in the larger ring divides the right-hand side and therefore divides $g$. This lets us read the powers of individual linear factors from $g$.
 
-**Compare root multiplicities.** For a root $\alpha$ of @[multiplicity]cu:algebra:final-exam-prep:ring-theory:s9-5:df:multiplicity $m\ge1$ write $f=(x-\alpha)^m h$ with $h(\alpha)\ne0$. The @[formal derivative]cu:algebra:final-exam-prep:ring-theory:s9-4:df:polynomial-derivative satisfies the product rule (check products of monomials, then distribute over sums). Thus
+### Trace the multiplicity of a single root
+
+Let $\alpha\in\overline K$ be a root of $f$ of @[multiplicity]cu:algebra:final-exam-prep:ring-theory:s9-5:df:multiplicity $m\ge1$. Write $f=(x-\alpha)^m h$ with $h(\alpha)\ne0$. The @[product rule]cu:algebra:final-exam-prep:ring-theory:s9-4:df:polynomial-derivative gives
 
 $$
 f'=(x-\alpha)^{m-1}\bigl(mh+(x-\alpha)h'\bigr).
 $$
 
-The bracket at $\alpha$ is $mh(\alpha)\ne0$ because the characteristic is zero. The exponent of $x-\alpha$ in the gcd is therefore exactly $\min(m,m-1)=m-1$ by @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean. In $F=f/g$ it is exactly one. Conversely $F$ divides $f$, so every zero of $F$ was a zero of $f$.
+At $\alpha$, the factor in parentheses has value $m h(\alpha)$. This is nonzero: $m$ is a positive integer and the field has characteristic zero. Hence exactly $m-1$ powers of $x-\alpha$ divide $f'$. This includes the case $m=1$, when $f'(\alpha)\ne0$.
 
-**Definitions and results used** · @[Computing gcds from prime exponents]cu:algebra:final-exam-prep:ring-theory:s8-3:th:ufd-gcd
+The exponent of $x-\alpha$ in a @[gcd]cu:algebra:final-exam-prep:ring-theory:s8-3:th:ufd-gcd is the smaller of its two exponents, since this is the largest power dividing both polynomials. Thus $g$ contains exactly $m-1$ copies, and $F=f/g$ contains exactly $m-(m-1)=1$ copy. Every zero of $f$ therefore survives in $F$ as a simple zero. Conversely, $f=gF$, so any zero of $F$ is already a zero of $f$. This proves both assertions.

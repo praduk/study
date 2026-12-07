@@ -1,12 +1,26 @@
-**1. Remove the polynomials with a linear factor.** In $\mathbb F_2[x]$ a quartic is monic. For irreducibility, $f(0)$ and $f(1)$ must both be one by the @[factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem. Thus the constant term is one and the total number of nonzero coefficients is odd. These restrictions leave
+### List the quartics with no linear factors
+
+The only nonzero coefficient in $\F_2$ is $1$, so every quartic over this field is monic. Write it as $P=x^4+ax^3+bx^2+cx+d$. By the @[factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem, avoiding a factor $x$ forces $P(0)=d=1$. Avoiding a factor $x+1$ forces $P(1)=a+b+c=1$, since the leading and constant ones cancel. Thus either exactly one of $a,b,c$ is $1$, or all three are $1$. The four candidates are
 
 $$
 \begin{gathered}
-x^4+x+1,\quad x^4+x^2+1,\quad x^4+x^3+1,\\
+x^4+x^3+1,\qquad x^4+x^2+1,\qquad x^4+x+1,\\
 x^4+x^3+x^2+x+1.
 \end{gathered}
 $$
 
-**2. Test the only remaining factor pattern.** With no linear factor, a reducible quartic must be a product of two irreducible quadratics. The @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small gives exactly one monic irreducible quadratic over $\mathbb F_2$: testing zero forces its constant term to be one and testing one forces its linear coefficient to be one. Its square is $(x^2+x+1)^2=x^4+x^2+1$.
+### Determine which candidate has a quadratic factor
 
-**3. Read off the list.** Only the second candidate is that square. The three irreducibles are $x^4+x+1$, $x^4+x^3+1$ and $x^4+x^3+x^2+x+1$.
+If a quartic with no linear divisor is reducible, both factors must have degree two. Each must itself be irreducible, or it would give a linear factor. An irreducible quadratic over $\F_2$ must have constant term $1$, so write it $x^2+ux+1$. Its value at $1$ is $u$, so avoiding this last possible root forces $u=1$. Conversely $x^2+x+1$ has neither root and is @[irreducible by the quadratic test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small.
+
+The only possible reducible candidate is therefore
+
+$$
+(x^2+x+1)^2=x^4+x^2+1,
+$$
+
+where the cross terms vanish in characteristic two. Removing it leaves precisely the three irreducibles
+
+$$
+\boxed{x^4+x+1,\qquad x^4+x^3+1,\qquad x^4+x^3+x^2+x+1.}
+$$

@@ -1,9 +1,21 @@
-**Strategy.** Translate a cyclic action into exponent arithmetic modulo $p^2$. A change of generator of the acting factor identifies the equivalent nontrivial actions.
+### Determine the possible conjugation actions
 
-1. **Encode the action by a unit.** Let $a,b$ generate the normal and acting copies. The action is fixed by $bab^{-1}=a^u$, where $u$ is a unit mod $p^2$ and $u^{p^2}=1\bmod p^2$ (@[semidirect products]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect, @cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut).
+Choose generators $a$ of the normal copy of $C_{p^2}$ and $b$ of the acting copy. By the @[definition of a semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect, we must choose a homomorphism from $\langle b\rangle$ to $\Aut(\langle a\rangle)$. By @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut, the image of $b$ has the form $a\mapsto a^u$ for a unit $u$ modulo $p^2$. Conjugating $j$ times sends $a$ to $a^{u^j}$. Consequently the relation $b^{p^2}=1$ holds for this action exactly when
 
-2. **Determine the allowable exponents.** Reducing mod $p$ shows the order of the residue divides both $p^2$ and $p-1$ (@[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange), so $u=1+kp\bmod p^2$. Conversely $(1+kp)^p=1\bmod p^2$, so every such action occurs.
+$$
+u^{p^2}\equiv1\pmod{p^2}.
+$$
 
-3. **Change the acting generator.** For $k=0$ the result is $C_{p^2}\times C_{p^2}$. For $k\ne0\bmod p$, choose $j$ with $jk=1\bmod p$. Since $p\nmid j$, $b^j$ generates the acting factor by @[orders of powers]cu:algebra:final-exam-prep:group-theory:s2-3:th:power-orders, and its action is $a\mapsto a^{(1+kp)^j}=a^{1+p}$ modulo $p^2$ in the exponent.
+Reduce modulo $p$. The residue of $u$ in $\F_p^\times$ now has order dividing $p^2$ and dividing $|\F_p^\times|=p-1$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. These integers are coprime, so $u\equiv1\pmod p$. Write $u=1+kp$ modulo $p^2$, where $0\le k<p$. Conversely the binomial expansion gives $(1+kp)^j\equiv1+jkp\pmod{p^2}$ for $j\ge1$, because all higher terms contain at least $p^2$. In particular $j=p$ gives one, so every listed $u$ defines a valid action.
 
-4. **Distinguish the remaining groups.** By @[the internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split the action determines the semidirect product, so all nontrivial cases are isomorphic. The representative with $bab^{-1}=a^{1+p}$ is nonabelian, distinguishing the two types.
+### Compare the resulting products
+
+If $k=0$, the acting generator fixes $a$. Thus the action is trivial and the group is $C_{p^2}\times C_{p^2}$.
+
+If $k\ne0$, choose $1\le j<p$ such that $jk\equiv1\pmod p$. Since $j$ is coprime to $p^2$, $b^j$ is another @[generator of the acting group]cu:algebra:final-exam-prep:group-theory:s2-3:th:power-orders. Its exponent multiplier is
+
+$$
+u^j\equiv 1+jkp\equiv 1+p\pmod{p^2}.
+$$
+
+Thus, in suitable generators, **every** nontrivial action is $bab^{-1}=a^{1+p}$. This determines the multiplication because every element is uniquely $a^i b^k$, and the displayed relation tells how to move $b$ past $a$. The action occurs by the construction above and is nontrivial since $a^p\ne1$. Its group is therefore nonabelian. We get exactly two isomorphism types, the direct product and this one nonabelian semidirect product.

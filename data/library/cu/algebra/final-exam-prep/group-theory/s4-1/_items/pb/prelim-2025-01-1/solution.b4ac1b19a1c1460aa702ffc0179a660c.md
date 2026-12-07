@@ -1,11 +1,19 @@
-**Strategy.** Count bases for the group order and use the determinant for the index. To count elements of order three, describe a matrix near the identity by its image line and kernel.
+### (a) Choose the two columns
 
-1. **Count invertible matrices.** **(a)** In the @[general linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups, the columns must form an ordered basis by @[the ordered-basis count]cu:algebra:final-exam-prep:group-theory:s1-4:th:ordered-bases. The first column can be any of $9-1=8$ nonzero vectors; the second can be any of the $9-3=6$ vectors outside the first one's span. Thus $|G|=48$.
+Write $V=\F_3^2$. The columns of an invertible matrix form an @[ordered basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:ordered-bases of $V$. The first column can be any of the eight nonzero vectors. Its span contains three vectors, so there are $9-3=6$ choices for the second column outside that span. Hence $|G|=8\cdot6=48$.
 
-2. **Find the determinant kernel.** **(b)** The @[determinant product law]cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-product makes $\det:G\to\F_3^\times$ a homomorphism. Both signs occur via $\operatorname{diag}(\pm1,1)$. Its kernel is $H$, giving index two by the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso.
+### (b) Use the determinant to distinguish two cosets
 
-3. **Study the nilpotent part.** **(c)** If $A$ has order three, write $N=A-I$. In characteristic three, $N^3=A^3-I=0$, and $N\ne0$. In dimension two this forces $N^2=0$: otherwise $v,Nv,N^2v$ with $N^2v\ne0$ would be independent, as one sees by applying $N^2$ and then $N$ to any relation. Thus the image of $N$ lies in its kernel. Both are the same line $L$ because $N\ne0$ and the space has dimension two.
+The @[product rule]cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-product makes $\det:G\to\F_3^\times$ a homomorphism. The target has two elements, $1$ and $-1$, and both occur, for example on $I$ and $\operatorname{diag}(-1,1)$. The matrices of determinant one form its kernel $H$. The @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso now gives $G/H\cong\F_3^\times$, so $H$ is a subgroup of index two.
 
-4. **Reverse the construction.** Conversely, fix a line $L$, choose a nonzero vector $\ell\in L$ once, and @[extend it to a basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:basis-extension $\ell,w$. A map $N$ with this image and kernel is determined by $N\ell=0$ and $Nw\in\{\ell,-\ell\}$; either choice works. Then $I+N$ has cube $I$ and is not the identity, so has order three.
+### (c) Associate a line to each matrix of order three
 
-5. **Count the matrices.** @[The eight nonzero vectors fall into four lines]cu:algebra:final-exam-prep:group-theory:s1-4:th:line-count with two nonzero vectors each. This gives $4\cdot2=8$ elements.
+Suppose $A$ has order three, and put $N=A-I$. Expanding in characteristic three gives $N^3=A^3-I=0$, whereas $N\ne0$ since $A\ne I$. We claim $N^2=0$. Otherwise choose $v$ with $N^2v\ne0$. In a relation $av+bNv+cN^2v=0$, applying $N^2$ first gives $a=0$, then applying $N$ gives $b=0$, and the original relation gives $c=0$. This would give three independent vectors in a two-dimensional space.
+
+Thus $N^2=0$, so $\im N\subseteq\ker N$. The image is nonzero and the kernel is proper. In dimension two these spaces must be the same line $L$.
+
+### Count the maps for each line
+
+Fix $L$, choose $0\ne\ell\in L$, and choose $w$ outside $L$ to complete a basis. A linear map with this kernel and image must send $\ell$ to $0$ and $w$ to either $\ell$ or $-\ell$, the two nonzero vectors of $L$. Either choice works and determines a unique $N$. Conversely, $A=I+N$ then satisfies $A^3=I+N^3=I$ and $A\ne I$, so its order is exactly three.
+
+There are @[four lines]cu:algebra:final-exam-prep:group-theory:s1-4:th:line-count in $V$, since the eight nonzero vectors occur in pairs $\{\ell,-\ell\}$. Each $N$ determines its own line by its image, so there is no double counting. The number of order-three matrices is $\boxed{4\cdot2=8}$.

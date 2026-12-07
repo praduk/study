@@ -1,9 +1,13 @@
-**Strategy.** Find the idempotents in each coordinate and check which of them an automorphism must fix.
+### Identify all the idempotents in the product
 
-**Classify the idempotents.** An idempotent is an element satisfying $u^2=u$. In a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings this gives $u(u-1)=0$, so $u=0$ or $1$. Multiplication in the product is coordinatewise, so $R$ has exactly four idempotents: $0$, $e$, $f$ and $1_R=(1,1)$.
+Look for a property that distinguishes $e$ and $f$ and is preserved by ring automorphisms. Both are @[idempotents]cu:algebra:final-exam-prep:ring-theory:s7-1:df:idempotent, meaning that squaring either leaves it fixed. In the domain $A$, an idempotent $a$ satisfies $a(a-1)=0$, forcing $a=0$ or $a=1$. Since multiplication in a @[product ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:product-ring is coordinatewise, the complete list of idempotents of $R$ is
 
-**Track their images.** A @[ring automorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-automorphism permutes idempotents because it preserves products in both directions. It fixes the additive identity; it also fixes $1_R$, since its image acts as a multiplicative identity on its entire (surjective) image.
+$$
+(0,0),\quad (1,0)=e,\quad(0,1)=f,\quad(1,1).
+$$
 
-The remaining two idempotents must be permuted as a pair.
+### Determine which idempotents an automorphism can exchange
 
-**Definitions and results used** · @[Idempotent]cu:algebra:final-exam-prep:ring-theory:s7-1:df:idempotent · @[Direct product of rings]cu:algebra:final-exam-prep:ring-theory:s7-1:df:product-ring · @[Ring isomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-isomorphism
+If $u^2=u$, then $\phi(u)^2=\phi(u^2)=\phi(u)$. The inverse map has the same property, so a @[ring automorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ring-automorphism permutes this four-element list. It fixes zero because it preserves addition. It also fixes $1_R=(1,1)$: for any $r=\phi(s)$, we have $\phi(1_R)r=\phi(s)=r$ and likewise $r\phi(1_R)=r$. Surjectivity lets $r$ range over all of $R$, so $\phi(1_R)$ is its multiplicative identity.
+
+Only $e$ and $f$ remain. Injectivity forces their images to be distinct, so either both are fixed or they are interchanged.

@@ -1,11 +1,17 @@
-**1. Find a rational quantity attached to each possible root.** The identities $\omega^2=-1-\omega$ and $\bar\omega=\omega^2$ show that expressions $z=a+b\omega$, $a,b\in\mathbb Q$, form a ring closed under complex conjugation. Their norm is
+### Describe the elements of the coefficient field
+
+The complex number $\omega$ satisfies $\omega^3=1$ and $\omega\ne1$, so $\omega^2+\omega+1=0$ and $\bar\omega=\omega^{-1}=\omega^2$. These identities let us multiply expressions $a+b\omega$, $a,b\in\Q$, and reduce the result to another expression of that form. They also show that $\bar z=a+b\omega^2$ has this form when $z=a+b\omega$. In particular,
 
 $$
-z\bar z=a^2-ab+b^2\in\mathbb Q.
+z\bar z
+=a^2+ab(\omega+\omega^2)+b^2\omega^3
+=a^2-ab+b^2\in\Q.
 $$
 
-If $z\ne0$, then $z\bar z>0$ and $z^{-1}=\bar z/(z\bar z)$ has the same form. Thus these expressions form the field $\mathbb Q(\omega)$.
+For $z\ne0$, this number is $|z|^2>0$. Hence $z^{-1}=\bar z/(z\bar z)$ also has the same form. These expressions therefore form a field containing $\Q$ and $\omega$. Conversely, each expression belongs to $\Q(\omega)$, proving that they describe exactly the coefficient field.
 
-**2. Exclude a root using the norm.** If $z^3=2$ in this field, then $(z\bar z)^3=z^3\bar z^3=4$. For a nonzero rational cube the exponent of 2 in its numerator minus the exponent in its denominator is divisible by 3, by @[unique integer factorization]cu:algebra:final-exam-prep:th:prime-factorization. The corresponding exponent of 4 is 2. Thus 4 is not a rational cube.
+### A root would make four a rational cube
 
-**3. Use the degree.** The cubic $x^3-2$ has no root in its coefficient field, so it is irreducible by the @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small.
+If $z^3=2$ for such a $z$, then conjugating gives $\bar z^3=2$. Multiplying yields $(z\bar z)^3=4$. But $z\bar z$ is rational. In the @[prime factorization]cu:algebra:final-exam-prep:th:prime-factorization of a nonzero rational number, the exponent of $2$ is the exponent in its numerator minus that in its denominator. Cubing multiplies this integer by three. The exponent of $2$ in $4$ is two, so no rational cube equals four.
+
+We have ruled out every possible root in $\Q(\omega)$. A reducible cubic over a field would have factors of degrees one and two and hence a root. By this @[cubic root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small, $x^3-2$ is irreducible.

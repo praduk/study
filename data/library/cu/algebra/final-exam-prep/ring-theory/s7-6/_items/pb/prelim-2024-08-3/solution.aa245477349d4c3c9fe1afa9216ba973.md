@@ -1,9 +1,16 @@
-**Strategy.** Use the two square roots of minus one modulo five for the first quotient, and a square-zero class for the second.
+### (a) Obtain two field coordinates from a Gaussian integer
 
-**(a)** Use $I=(5)$. The map $\Z[i]\to\F_5\times\F_5$ sending $a+bi$ to $(a+2b,a-2b)\bmod 5$ is a ring map, since both $2$ and $-2$ square to $-1$ modulo $5$. The two outputs uniquely determine the residues of $a,b$: their sum gives $2a$ and their difference $4b$, both coefficients @[invertible modulo]cu:algebra:final-exam-prep:th:invertible-residue $5$. Every pair occurs, and the kernel consists precisely of $a+bi$ with $5$ dividing both coefficients, i.e. $(5)$. The @[ring first isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso gives the required quotient.
+Choose $I=(5)$. In $\F_5$ there are two choices for the image of $i$, namely $2$ and $-2$, since $2^2=(-2)^2=4=-1$. Use both choices at once:
 
-This map realizes the two evaluation factors in the @[Chinese remainder theorem]cu:algebra:final-exam-prep:ring-theory:s7-6:th:crt.
+$$
+\phi:\Z[i]\longrightarrow\F_5\times\F_5,\qquad
+a+bi\longmapsto(a+2b,\ a-2b)\pmod5.
+$$
 
-**(b)** Take $\Z/4\Z$. The odd classes are units, so every proper ideal is contained in $\{0,2\}$ by the @[unit ideal criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:unit-ideal-test. This ideal is maximal since its quotient is $\F_2$ by @[the maximal quotient criterion]cu:algebra:final-exam-prep:ring-theory:s7-4:th:maximal-quotient-field. It is therefore the unique maximal ideal. The class $2$ is nonzero and has square zero, so the ring cannot be a field.
+Substitution respects addition, and it respects multiplication because the defining relation $i^2=-1$ holds for each substitute. Hence this is a ring homomorphism to the @[product ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:product-ring.
 
-**Definitions and results used** · @[Direct product of rings]cu:algebra:final-exam-prep:ring-theory:s7-1:df:product-ring · @[Local ring]cu:algebra:final-exam-prep:ring-theory:s7-4:df:local-ring
+For a target pair $(s,t)$ we need to solve $a+2b=s$ and $a-2b=t$ in $\F_5$. Adding and subtracting gives $a=(s+t)/2$ and $b=(s-t)/4$. Both divisions are possible in $\F_5$, and choosing integer representatives produces a preimage. Thus the map is onto. The same equations with $s=t=0$ say $a=b=0$ modulo five. The kernel is therefore exactly the Gaussian integers with both coefficients divisible by five, which form $(5)$. The @[first isomorphism theorem]cu:algebra:final-exam-prep:ring-theory:s7-3:th:ring-first-iso now gives $\Z[i]/(5)\cong\F_5\times\F_5$.
+
+### (b) A nonfield with a unique maximal ideal
+
+Use $R=\Z/4\Z$. Its odd classes are units because $1^2=3^2=1$ modulo four. A @[proper ideal cannot contain a unit]cu:algebra:final-exam-prep:ring-theory:s7-4:th:unit-ideal-test, so every proper ideal is contained in $M=\{0,2\}=(2)$. This set is itself a proper ideal: it is closed under addition and multiplication by arbitrary residue classes, and it omits $1$. As it contains every proper ideal, it is the unique maximal one. Finally $2\ne0$ but $2^2=0$ in $R$. A field has no nonzero zero divisors, so $R$ is not a field.

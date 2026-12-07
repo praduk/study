@@ -1,9 +1,11 @@
-**Strategy.** Separate the cases where the formal derivative is zero or nonzero and factor off the characteristic power in the first case.
+### If $a\ne0$, all roots are distinct
 
-**Count with the derivative.** The closure contains a full factorization into linear factors. Counting with multiplicity there are always $2p$ roots. For distinct roots, first compute the @[formal derivative]cu:algebra:final-exam-prep:ring-theory:s9-4:df:polynomial-derivative to obtain $f'=a$. If $a\ne0$, no root is repeated, giving $2p$ distinct roots.
+The polynomial splits in the algebraic closure, so there are $2p$ roots **counting multiplicity**, its degree. To count distinct roots, differentiate. In characteristic $p$ the term $2p x^{2p-1}$ vanishes, so $f'=a$. If $a\ne0$, this nonzero constant cannot vanish at any root. By the @[repeated-root criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:formal-derivative, each root is simple. Hence there are $\boxed{2p}$ distinct roots.
 
-**Separate the remaining cases.** If $a=0$, then $f=(x^2+b)^p$. Indeed in characteristic $p$ the intermediate binomial coefficients vanish and $b^p=b$ for $b\in\F_p$ (for $b\ne0$, use @[Lagrange]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange in $\F_p^\times$). If $p=2$, squaring is injective in a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field, since equal squares have difference $(u-v)^2=0$; there is one distinct root.
+### If $a=0$, reduce to a quadratic
 
-If $p$ is odd and $b=0$, again there is one. If $p$ is odd and $b\ne0$, a square root $r$ of $-b$ exists in the closure, and $r,-r$ are distinct. They are the two roots since a quadratic has @[at most two]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound.
+The @[Frobenius identity]cu:algebra:final-exam-prep:ring-theory:s7-2:th:frobenius-powers gives $(x^2+b)^p=x^{2p}+b^p$. For $b\in\F_p$ one has $b^p=b$ because the $p$th-power map fixes $1$ and preserves sums. Thus $f=(x^2+b)^p$. Raising a polynomial to the $p$th power multiplies its root @[multiplicities]cu:algebra:final-exam-prep:ring-theory:s9-5:df:multiplicity by $p$ while keeping the same set of roots. It suffices to count the solutions to $x^2=-b$.
 
-**Definitions and results used** · @[Repeated roots and the derivative]cu:algebra:final-exam-prep:ring-theory:s9-4:th:formal-derivative · @[Multiplicity of a polynomial root]cu:algebra:final-exam-prep:ring-theory:s9-5:df:multiplicity
+- If $b=0$, the only root is $0$, so there is **one** distinct root.
+- If $p=2$, take a root $r$ of the quadratic in the closure. Then $x^2+b=(x-r)^2$ since $2r=0$ and $r^2=-b=b$. Thus there is **one** distinct root for every $b$.
+- If $p$ is odd and $b\ne0$, choose $r$ with $r^2=-b$ in the closure. Then $r\ne0$ and $2r\ne0$, so $r$ and $-r$ are distinct. The factorization $x^2+b=(x-r)(x+r)$ exhausts the quadratic. There are **two** distinct roots.

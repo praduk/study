@@ -1,5 +1,15 @@
-**1. Find a monic annihilator.** Since $(\alpha^2-2)^2=3$, the polynomial $f=x^4-4x^2+1$ vanishes at $\alpha$.
+### Eliminate the radicals
 
-**2. Rule out linear and quadratic factors separately.** The @[rational-root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:rational-root leaves $\pm1$, both with value $-2$. By the @[primitive polynomial criterion]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility, the remaining possibility is a product of two monic integral quadratics. The zero cubic coefficient gives the form $(x^2+ax+b)(x^2-ax+d)$. Since $bd=1$, we have $b=d=1$ or $b=d=-1$.
+From $\alpha^2=2+\sqrt3$ we get $(\alpha^2-2)^2=3$. Expanding and subtracting three gives $\alpha^4-4\alpha^2+1=0$. Thus $f(x)=x^4-4x^2+1$ is a monic polynomial vanishing at $\alpha$. To establish that it is the @[minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test we need to prove irreducibility.
 
-**3. Finish the coefficient comparison.** Equating the $x^2$ coefficients gives $2b-a^2=-4$. Hence $a^2$ would be 6 or 2, neither an integer square. Thus $f$ is irreducible over $\mathbb Q$, so the @[minimal polynomial test]cu:algebra:final-exam-prep:ring-theory:s9-4:rk:min-polynomial-test identifies the answer as $x^4-4x^2+1$.
+### Rule out linear factors and then quadratic factors
+
+Since $f$ is monic with constant term $1$, the @[rational-root theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:rational-root leaves only $1$ and $-1$. Both give the value $-2$, so neither is a root. The only remaining possible nontrivial factor degrees are $2+2$. By @[Gauss's lemma]cu:algebra:final-exam-prep:ring-theory:s9-3:th:primitive-irreducibility a monic integer polynomial that factors over $\Q$ factors into monic integer polynomials. Write the proposed factorization as
+
+$$
+(x^2+ax+b)(x^2+cx+d),\qquad a,b,c,d\in\Z.
+$$
+
+The missing $x^3$ term gives $a+c=0$. The constant term gives $bd=1$, hence $b=d=1$ or $b=d=-1$. Comparing $x^2$ coefficients now yields $-4=b+d+ac=2b-a^2$. For $b=1$ this requires $a^2=6$, strictly between $4$ and $9$. For $b=-1$ it requires $a^2=2$, strictly between $1$ and $4$. Neither is an integer square.
+
+Thus $f$ is irreducible. The minimal polynomial divides $f$ and is monic and nonconstant, so it equals $\boxed{x^4-4x^2+1}$.

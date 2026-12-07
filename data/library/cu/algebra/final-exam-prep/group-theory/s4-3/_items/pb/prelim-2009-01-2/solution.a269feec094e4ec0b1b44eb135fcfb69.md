@@ -1,7 +1,9 @@
-**Strategy.** Separate the prime-power case. In the other case simplicity would give a faithful action on the Sylow subgroup’s cosets, forcing a divisibility contradicted by the hypothesis.
+### The prime-power case
 
-1. **Treat the prime-power case.** Take $P$ of order $p^e$ by @cu:algebra:final-exam-prep:group-theory:s3-2:th:sylow-existence. If $m=1$, $G$ is a nonabelian $p$-group whose center is nontrivial by @cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p and proper by noncommutativity.
+By @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s3-2:th:sylow-existence, choose $P\le G$ of order $p^e$ and index $|G|/p^e=m$. If $m=1$, then $G$ itself is a nontrivial finite $p$-group. Its @[center is nontrivial]cu:algebra:final-exam-prep:group-theory:s4-3:th:center-p, and the center is proper because $G$ is nonabelian. The center is normal, since conjugation fixes each of its elements. Hence $G$ is not simple.
 
-2. **Build a faithful coset action.** If $m>1$, let $G$ act on the $m$ cosets of $P$. The action is transitive and nontrivial, so simplicity would make it faithful by @cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action and @[simplicity]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series.
+### If $m>1$, look at the stabilizer of one coset
 
-3. **Bound the point stabilizer.** But $P$ fixes the point $P$, so under this embedding it belongs to a point stabilizer of $S_m$, of order $(m-1)!$. By @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange this forces $p^e\mid(m-1)!$, a contradiction.
+Let $G$ act on the $m$ left cosets of $P$ by left multiplication. This gives a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action $\rho:G\to S_m$. Since $m>1$, some $g\notin P$ sends the coset $P$ to the different coset $gP$. Thus the image is nontrivial. Therefore $\ker\rho$ is a proper normal subgroup. If $G$ were @[simple]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series, this kernel would have to be trivial and $\rho$ would be injective.
+
+Every $u\in P$ fixes the coset $P$, since $uP=P$. Hence the subgroup $\rho(P)$ acts by permutations fixing one specified letter. Such permutations can rearrange the remaining $m-1$ letters arbitrarily, so their group has order $(m-1)!$. Injectivity would give $|\rho(P)|=|P|=p^e$. By @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange this forces $p^e\mid(m-1)!$, contrary to the hypothesis. Thus simplicity is impossible.

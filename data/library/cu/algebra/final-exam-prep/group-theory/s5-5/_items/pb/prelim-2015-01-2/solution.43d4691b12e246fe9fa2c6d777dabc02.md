@@ -1,7 +1,11 @@
-**Strategy.** Start with the common Sylow subgroup and conjugate it. For the second claim compare the sizes of the same orbit under two groups of coprime orders.
+### (a) The Sylow subgroups in $G$ and $U$ coincide
 
-1. **Compare the two Sylow sets.** (a) Choose a common $P$. Every Sylow subgroup of $G$ is conjugate to $P$, hence lies in the normal factor $U$ (@[the internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split, @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy). Since $P$ already has the full $p$-part of both orders, every subgroup of this order in either set lies in the other.
+Choose $P$ that is Sylow in both groups, as the hypothesis permits. Every element of $\Syl_p(G)$ is $gPg^{-1}$ for some $g\in G$ by @[Sylow conjugacy]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-conjugacy. Since $P\le U$ and $U$ is normal in $G$, this conjugate lies in $U$. Its order equals $|P|$, the largest power of $p$ dividing $|U|$, so it is Sylow in $U$.
 
-2. **Apply both orbit counts.** (b) By (a) the two Sylow sets coincide, so $Q$ may be viewed in either. Write $n=|\Syl_p(U)|$. The transitive $U$-conjugation action gives $n\mid |U|$. If $H$ also acts transitively, orbit-stabilizer gives $n\mid |H|$ (@[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits), hence $n=1$ by coprimality.
+Conversely, every member of $\Syl_p(U)$ is a subgroup of $G$ of order $|P|$. But $P$ is also Sylow in $G$, so $|P|$ is the full $p$-part of $|G|$. Thus each of those subgroups is Sylow in $G$ by the @[definition of Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language. This proves both inclusions.
 
-3. **Prove the reverse implication.** Its unique member is normal in $U$ by @[the Sylow uniqueness criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal. Conversely, a normal Sylow subgroup of $U$ is the only one; $H$ preserves this singleton by normality of $U$ and conjugation, so its action is transitive.
+### (b) Transitively permuting the subgroups forces there to be just one
+
+Conjugation by $H$ preserves $U$ and preserves subgroup orders, so it gives an action on $\Syl_p(U)$. Put $n=|\Syl_p(U)|$. The conjugation action of $U$ on this same set is always transitive by Sylow conjugacy. Hence $n$ divides $|U|$ by @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits. If $H$ also acts transitively, the orbit of any one Sylow subgroup under $H$ has size $n$, so $n$ also divides $|H|$. Since the two orders are coprime, $n=1$. The unique Sylow subgroup is @[normal in U]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal and belongs to $\Syl_p(G)$ by (a).
+
+Conversely, suppose some $Q\in\Syl_p(G)$ is normal in $U$. By (a) it is Sylow in $U$, and all other Sylow subgroups of $U$ are its $U$-conjugates. Normality means every one of those conjugates equals $Q$. Thus $\Syl_p(U)=\{Q\}$. The action of $H$ on this singleton has one orbit, exactly the claimed transitivity.

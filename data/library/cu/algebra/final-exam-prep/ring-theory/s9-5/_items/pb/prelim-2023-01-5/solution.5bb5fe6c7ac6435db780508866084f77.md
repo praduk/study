@@ -1,14 +1,19 @@
-**Strategy.** Translate the variable to expose the nontrivial fifth roots of unity and list the powers of one translated root.
+### Translate a root to obtain an element of order five
 
-**Identify a fifth-root polynomial.** Translate the variable. In characteristic two,
+The substitution $x=1+t$ turns the equation into one for roots of unity. In characteristic two, $(1+t)^4=1+t^4$ and $(1+t)^3=1+t+t^2+t^3$. Thus
 
 $$
-f(1+t)=t^4+t^3+t^2+t+1,\qquad
-(t-1)f(1+t)=t^5-1.
+f(1+t)=t^4+t^3+t^2+t+1,\qquad (t-1)f(1+t)=t^5-1.
 $$
 
-**Generate the roots.** Take a root $r\in E$ and set $\gamma=1+r$. Since $f(1+\gamma)=0$, we have $\gamma^5=1$; $\gamma\ne1$ since $f(0)=1$. Its @[multiplicative order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order is therefore $5$. For $j=1,2,3,4$, each $\gamma^j$ is a nonidentity fifth root, so the identity above shows $1+\gamma^j$ is a root of $f$. They are distinct because $\gamma$ has order five, and the @[degree bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound exhausts the roots. Besides $1+\gamma$, the answers are $1+\gamma^2$, $1+\gamma^3$, and $\gamma+\gamma^2+\gamma^3$, the last using $1+\gamma^4=\gamma+\gamma^2+\gamma^3$.
+Since $E$ is a splitting field, take any root $r\in E$ of $f$ and put $\gamma=1+r$. Then $1+\gamma=r$, so the displayed identity implies $\gamma^5=1$. If $\gamma=1$, we would have $r=0$, contrary to $f(0)=1$. Its @[order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order therefore divides the prime $5$ and is greater than one, so it is exactly five.
 
-Only arithmetic with the given roots is used.
+### Find all the other roots in the requested form
 
-**Definitions and results used** · @[Translation preserves polynomial irreducibility]cu:algebra:final-exam-prep:ring-theory:s9-4:th:polynomial-translation
+For each $j=1,2,3,4$, the element $\gamma^j$ has fifth power one and is different from one. The latter follows because $5$ does not divide $j$. Substituting $t=\gamma^j$ in the identity and cancelling $t-1\ne0$ gives $f(1+\gamma^j)=0$. These four values are distinct, since equality of two of them would imply equality of two different powers of $\gamma$ with exponents from $1$ through $4$. By the @[root bound]cu:algebra:final-exam-prep:ring-theory:s9-5:th:root-bound they exhaust the quartic.
+
+The powers $j=2,3$ already give degree at most three. For $j=4$, the equation $f(1+\gamma)=0$ reads $\gamma^4+\gamma^3+\gamma^2+\gamma+1=0$, so $1+\gamma^4=\gamma+\gamma^2+\gamma^3$. The other three roots are therefore
+
+$$
+\boxed{1+\gamma^2,\quad 1+\gamma^3,\quad \gamma+\gamma^2+\gamma^3.}
+$$

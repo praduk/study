@@ -1,5 +1,11 @@
-**1. Use the element of order 21.** If $|a|=21$, then $P=\langle a^3\rangle$ has order seven by the @[order of a power]cu:algebra:final-exam-prep:group-theory:s2-3:th:power-orders. It is Sylow, and $\langle a\rangle\le N_G(P)$ because powers of $a$ commute. By the @[Sylow counts]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow, $n_7=[G:N_G(P)]$ divides $72$ and is one modulo seven. Among the divisors of 72 these conditions leave $1,8,36$.
+### Restrict the possible normalizer indices
 
-**2. Test the normalizer.** If $n_7=36$, the @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer has order $504/36=14$, impossible for a group containing $\langle a\rangle$ of order 21 by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. If $n_7=8$, the normalizer itself is the requested subgroup.
+Let $a$ have order $21$. By the @[order-of-a-power formula]cu:algebra:final-exam-prep:group-theory:s2-3:th:power-orders, $a^3$ has order seven. Thus $P=\langle a^3\rangle$ is a Sylow $7$-subgroup, since seven divides $504$ only once. Every power of $a$ commutes with $a^3$, so the @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer $N=N_G(P)$ contains $\langle a\rangle$, of order $21$.
 
-**3. If $n_7=1$, lift from the quotient.** Then $P$ is normal by the @[Sylow normality criterion]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal, and $|G/P|=72$. By @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-existence-local there is an order-nine subgroup $Q$ in $G/P$. Its inverse image under $G\to G/P$ is a subgroup by the @[correspondence theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso. It consists of nine cosets of size seven, so its order is 63 and its index is $504/63=8$.
+The @[Sylow counting conditions]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow give $n_7=[G:N]$, $n_7\mid72$ and $n_7\equiv1\pmod7$. The divisors of $72$ are $1,2,3,4,6,8,9,12,18,24,36,72$. Of these only $1,8,36$ meet the congruence. If $n_7=36$, then $|N|=504/36=14$, too small to contain $\langle a\rangle$. If $n_7=8$, then $N$ itself has the desired index.
+
+### When there is a unique subgroup of order seven
+
+The remaining case is $n_7=1$, so $P$ is @[normal]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal. Form $G/P$, which has order $504/7=72=2^3\cdot3^2$. By @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-existence-local, it has a subgroup $Q$ of order nine. Let $\pi:G\to G/P$ be the quotient map. The @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso yields a subgroup $\pi^{-1}(Q)$ of $G$.
+
+To compute its size, note that each member of $Q$ is a coset of $P$ with seven elements. The nine cosets are disjoint, so their union $\pi^{-1}(Q)$ has $9\cdot7=63$ elements. Its index is $504/63=8$ as required.

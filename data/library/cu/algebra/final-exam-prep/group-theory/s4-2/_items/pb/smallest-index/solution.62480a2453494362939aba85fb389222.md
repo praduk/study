@@ -1,11 +1,21 @@
-**Strategy.** First bound the permutation image of the coset action by its possible prime divisors. Then use simplicity on the intersection of the two normal subgroups.
+### (a) Determine the image of the coset action
 
-1. **Act on the cosets.** **(a)** For an index-$p$ subgroup $H$, the action on its cosets gives a transitive image $T\le S_p$ with order dividing $|G|$ by @cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action and @[the first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso. By transitivity $p\mid |T|$.
+Let $H$ have index $p$. Label its $p$ left cosets, and let $\rho:G\to S_p$ be the @[coset action]cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action. Its image $T$ is transitive because $yx^{-1}$ sends $xH$ to $yH$. By @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits, $p$ divides $|T|$. Also, $|T|$ divides $|G|$ by the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso, and divides $p!$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange applied inside $S_p$.
 
-2. **Determine the permutation image.** Every other prime factor of $p!$ is smaller than $p$, hence cannot divide $|G|$, and $p$ occurs only once in $p!$. Thus $|T|=p$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. The kernel lies in $H$ and has the same index $p$, so it is $H$ and $H$ is normal (@cu:algebra:final-exam-prep:group-theory:s4-2:th:smallest-index).
+Every prime dividing $|G|$ is at least $p$, whereas every prime dividing $p!$ is at most $p$. Moreover $p$ occurs just once in $p!$, because $p$ itself is its only multiple among $1,\ldots,p$. Consequently $|T|=p$. The kernel fixes all cosets, in particular $H$, so $\ker\rho\subseteq H$. Both have index $p$, hence the same finite order. Thus $H=\ker\rho$ is normal.
 
-3. **Intersect the simple subgroups.** **(b)** Both $H,K$ are normal. Their intersection is a proper normal subgroup of the simple group $H$, hence trivial (@[simplicity]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series).
+### (b) Identify the two direct factors
 
-4. **Recover the factors.** The product $HK$ strictly contains $H$ and must be $G$ because $[G:H]$ is prime (multiply indices). Thus $|K|=p$ by the product formula and equality of the indices gives $|H|=p$ as well (@[the subgroup product formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size). The two factors commute: for $h\in H,k\in K$, $hkh^{-1}k^{-1}$ belongs to both normal subgroups, hence is $1$. Therefore multiplication gives an isomorphism $H\times K\to G$, and both are cyclic by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange.
+Both $H$ and $K$ are normal by (a). Their intersection is normal in $H$, because conjugating it by $h\in H$ preserves each of $H$ and $K$. It is proper in $H$ because the two subgroups are distinct and have the same finite order, so neither contains the other. By @[simplicity]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series, $H\cap K=\{1\}$.
 
-5. **Count the subgroups.** Each nonidentity element now has order $p$; each order-$p$ subgroup contains $p-1$ such elements, and distinct ones intersect trivially. There are $(p^2-1)/(p-1)=p+1$ index-$p$ subgroups.
+Since $K$ is normal, $HK$ is a @[subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:subgroup-products. It properly contains $H$, and the prime index $[G:H]$ allows no intermediate subgroup by the @[index formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-tower. Thus $G=HK$. The @[product-size formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:product-size now gives $|G|=|H||K|$. Dividing by $|H|$ shows $|K|=p$ and hence $|H|=p$ as well.
+
+For $h\in H$ and $k\in K$, the element $hkh^{-1}k^{-1}$ lies in $K$ since $K$ is normal, and lies in $H$ since it is $h(kh^{-1}k^{-1})$. Their intersection is trivial, so $hk=kh$. Consequently multiplication $H\times K\to G$ is a homomorphism. It is onto since $G=HK$, and its kernel is trivial since $hk=1$ implies $h=k^{-1}\in H\cap K$. Both factors have @[prime order and are cyclic]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group, giving
+
+$$
+G\cong\Z/p\Z\times\Z/p\Z.
+$$
+
+### Count the index-$p$ subgroups
+
+An index-$p$ subgroup now has order $p$. Each nonidentity element generates one because multiplying both of its coordinates by $p$ gives zero, forcing its order to divide $p$. Two distinct subgroups of order $p$ cannot share a nonidentity element because that element would generate both. The $p^2-1$ nonidentity elements therefore fall into disjoint sets of $p-1$, one for each subgroup. There are $\boxed{(p^2-1)/(p-1)=p+1}$ such subgroups.

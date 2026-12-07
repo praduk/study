@@ -1,5 +1,15 @@
-**Strategy.** Write one as a sum of elements of the two ideals, then look for a shared nonzero element their product misses in a counterexample.
+### (a) Prove the two inclusions
 
-**(a)** Each summand in a sum of products $ij$ lies in both ideals, so $IJ\subseteq I\cap J$ by @[ideal sums and products]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations. Comaximality (@cu:algebra:final-exam-prep:ring-theory:s7-6:df:comaximal-products) gives $1=u+v$ with $u\in I$, $v\in J$. For $z\in I\cap J$, $z=uz+zv\in IJ$. This proves the reverse inclusion and is the two-ideal step in @cu:algebra:final-exam-prep:ring-theory:s7-6:th:crt.
+By definition, a member of the @[ideal product]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations $IJ$ is a finite sum of terms $ij$ with $i\in I$ and $j\in J$. Each term belongs to $I$ because it is a multiple of $i$, and to $J$ because it is a multiple of $j$. Both ideals are closed under addition. This proves $IJ\subseteq I\cap J$ for any two ideals.
 
-**(b)** Take $R=\Z$, $I=J=(2)$. The sum and intersection are both $(2)$, whereas $IJ=(4)$ omits $2$.
+For the reverse inclusion, use exactly what @[comaximality]cu:algebra:final-exam-prep:ring-theory:s7-6:df:comaximal-products gives us: since $1\in I+J$, choose $u\in I$ and $v\in J$ with $u+v=1$. If $z\in I\cap J$, then
+
+$$
+z=z(u+v)=uz+zv.
+$$
+
+In $uz$ we use $u\in I$ and $z\in J$. In $zv$ we use $z\in I$ and $v\in J$. Thus each summand belongs to $IJ$, and so does $z$. The two inclusions give $IJ=I\cap J$.
+
+### (b) An intersection strictly larger than the product
+
+Take $I=J=(2)$ in $\Z$. The sum consists of even integers, so $I+J=(2)\ne\Z$. Their intersection is also $(2)$. Every product of two even integers is divisible by $4$, and every multiple $4k=2(2k)$ is such a product, so $IJ=(4)$. In particular $2$ belongs to the intersection and is missing from the product.
