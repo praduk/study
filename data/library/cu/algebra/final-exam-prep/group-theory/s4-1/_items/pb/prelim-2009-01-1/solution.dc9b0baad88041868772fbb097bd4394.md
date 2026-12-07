@@ -1,7 +1,15 @@
-**Strategy.** Compare the two orbit sizes. Under simplicity the smaller action is faithful, so the larger prime would have to divide the order of a smaller symmetric group.
+Suppose $G$ acts transitively on sets $X$ and $Y$ where $1<|X|<|Y|=p$ and $p$ is prime. Show that $G$ is not simple.
 
-1. **Force faithfulness.** Assume $G$ simple (@[simplicity]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series). Transitivity on at least two points makes $G\to S_X$ nontrivial, so its normal kernel is trivial by @cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation.
+Let $G$ act on $X$ and induce homomorphisms
+$$
+\phi:G\to S_X 
+$$
 
-2. **Bound the group order.** Hence $G$ is finite, even though finiteness was not assumed, and $|G|\mid |X|!$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange and @[the order of a symmetric group]cu:algebra:final-exam-prep:group-theory:s1-3:th:symmetric-order.
+Because the action is transitive, they are not trivial and there is only one orbit. If $G$ is simple, it forces $\phi$ to be injective becauer the kernel has to be trivial or all of $G$, so by first isomorphism theorem $|G| \mid |X|!$.
 
-3. **Use the larger orbit.** Transitivity on $Y$ gives $p=[G:G_y]\mid |G|$ by @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits. A prime exceeding $|X|$ cannot divide $|X|!$, a contradiction.
+By Orbit-Stabilizer for some $y\in Y$.
+$$
+|G| = |Y||\Stab_G(y)| \implies p = |Y| = [G:\Stab_G(y)] \text { and } p \mid |G|
+$$
+
+We $p \mid |G|$ but $|G| \mid |X|!$ so $p \mid |X|!$.  Contradiction because $p$ cannot divide $|X|!$.

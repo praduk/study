@@ -26,8 +26,8 @@
     }
   ],
   "assets": [],
-  "review_enabled": false,
+  "review_enabled": true,
   "proof_review_enabled": true,
   "created_at": "2026-11-29T22:35:34.807140+00:00",
-  "updated_at": "2026-11-29T22:35:34.822327+00:00"
+  "updated_at": "2026-12-07T02:35:01.224793+00:00"
 }
