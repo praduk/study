@@ -1,8 +1,8 @@
 ### Choose an element of minimal factorization length
 
-To prove that $R$ is a @[PID]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh, we need one generator for each ideal, including ideals we do not know to be finitely generated. The zero ideal is already $(0)$, so fix a nonzero ideal $I$.
+To prove that $R$ is a @[PID]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh, we need one generator for each @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal, including ideals we do not know to be finitely generated. The zero ideal is already $(0)$, so fix a nonzero ideal $I$.
 
-For each nonzero $a\in I$, count the irreducible factors in its @[UFD factorization]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition, with repetitions. Units have count zero. Uniqueness makes this count independent of how we write the factorization. Choose $a\in I$ with the smallest count; a least value exists in any nonempty set of nonnegative integers.
+For each nonzero $a\in I$, count the @[irreducible factors]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element in its @[UFD factorization]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition, with repetitions. @[Units]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit have count zero. Uniqueness makes this count independent of how we write the factorization. Choose $a\in I$ with the smallest count; a least value exists in any nonempty set of nonnegative integers.
 
 ### Use the two-generator hypothesis on an arbitrary second element
 

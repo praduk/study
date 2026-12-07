@@ -1,3 +1,3 @@
-For an ideal $I$ of a commutative ring $R$ with $1$, extending $I$ to $R[x]$ gives the ideal $I[x]$ of polynomials with every coefficient in $I$. Then $R[x]/I[x]\cong(R/I)[x]$. A prime $I$ extends to a prime ideal.
+For an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I$ of a @[commutative ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring $R$ with $1$, @[extending]cu:algebra:final-exam-prep:ring-theory:s7-4:df:ideal-extension-contraction $I$ to $R[x]$ gives the ideal $I[x]$ of @[polynomials]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions with every coefficient in $I$. Then $R[x]/I[x]\cong(R/I)[x]$. A prime $I$ extends to a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal.
 
 *Dummit and Foote, 3rd ed., §9.1, Props. 1–2, pp. 295–296.*

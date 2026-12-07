@@ -1,6 +1,6 @@
 ### (i) Surjections for $n=2,3,4$
 
-For $n=2$ the target $S_1$ has just its identity, so the constant map onto it suffices. For $n=3$ the @[sign map]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map takes both values $1,-1$ because the identity is even and a transposition is odd. Identifying the order-two sign group with $S_2$ gives the desired surjection.
+For $n=2$ the target $S_1$ has just its identity, so the constant map onto it suffices. For $n=3$ the @[sign map]cu:algebra:final-exam-prep:group-theory:s3-5:th:sign-map takes both values $1,-1$ because the identity is even and a @[transposition]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation is odd. Identifying the order-two sign group with $S_2$ gives the desired surjection.
 
 For $n=4$, consider the three ways to partition the four letters into pairs:
 

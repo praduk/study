@@ -1,1 +1,1 @@
-If $B=S^{-1}AS$, then $\chi_B=\chi_A$. Thus a linear operator on a finite-dimensional space has a characteristic polynomial $\chi_T$, computed in any basis.
+If $B=S^{-1}AS$, then $\chi_B=\chi_A$. Thus a @[linear operator]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-map on a @[finite-dimensional]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis space has a @[characteristic polynomial]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial $\chi_T$, computed in any basis.

@@ -1,1 +1,1 @@
-Find the least natural number $n$ such that the quaternion group of order eight embeds in $S_n$. Prove minimality.
+Find the least natural number $n$ such that the @[quaternion group]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions of order eight @[embeds]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms in $S_n$. Prove minimality.

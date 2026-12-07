@@ -1,1 +1,1 @@
-Prove that the subring of $\Q[x]$ consisting of all polynomials with integer constant term is not a UFD.
+Prove that the @[subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring of $\Q[x]$ consisting of all polynomials with integer @[constant term]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions is not a @[UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition.

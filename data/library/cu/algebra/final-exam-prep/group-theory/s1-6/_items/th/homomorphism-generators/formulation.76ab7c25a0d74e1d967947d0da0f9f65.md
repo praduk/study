@@ -1,1 +1,1 @@
-Two group homomorphisms $f,g:G\to H$ that agree on a generating set for $G$ agree everywhere.
+Two @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group @[homomorphisms]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms $f,g:G\to H$ that agree on a @[generating set]cu:algebra:final-exam-prep:group-theory:s1-1:df:subgroups-and-generators for $G$ agree everywhere.

@@ -1,1 +1,1 @@
-If $E=(e_1,\ldots,e_n)$ is a basis of $V$, the coordinate functionals $e^i$ defined by $e^i(\sum a_j e_j)=a_i$ form a basis of $V^*$. In particular $\dim V^*=\dim V$.
+If $E=(e_1,\ldots,e_n)$ is a @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis of $V$, the coordinate functionals $e^i$ defined by $e^i(\sum a_j e_j)=a_i$ form a basis of $V^*$. In particular $\dim V^*=\dim V$.

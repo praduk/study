@@ -1,10 +1,10 @@
 ### The largest prime leaves only $pq$ places
 
-Reorder the three distinct primes so $p<q<r$. Assume for contradiction that $G$ is @[simple]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series. For each prime the Sylow subgroup has that prime's order, so it is nontrivial and proper. Its @[Sylow count cannot be one]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal.
+Reorder the three distinct primes so $p<q<r$. Assume for contradiction that $G$ is @[simple]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series. For each prime the @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language has that prime's order, so it is nontrivial and proper. Its @[Sylow count cannot be one]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal.
 
 Consider $n_r$ first. By @[Sylow counting]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow it divides $pq$, so its possible values are $1,p,q,pq$. Both $p$ and $q$ lie strictly between $1$ and $r$ and therefore cannot be congruent to one modulo $r$. The value $1$ is already excluded. Thus $n_r=pq$.
 
-Each of those subgroups contributes $r-1$ distinct elements of order $r$. No two contributions overlap because each nonidentity member @[generates its prime-order subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group. The number of elements that do **not** have order $r$, including the identity, is consequently
+Each of those subgroups contributes $r-1$ distinct @[elements of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $r$. No two contributions overlap because each nonidentity member @[generates its prime-order subgroup]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group. The number of elements that do **not** have order $r$, including the identity, is consequently
 
 $$
 pqr-pq(r-1)=pq.

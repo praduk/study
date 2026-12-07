@@ -6,4 +6,4 @@ $$
 f_d=\sum_j (g_j)_{d-e_{h_j}}\,h_j,
 $$
 
-where components of negative degree mean zero. Indeed multiplication by a homogeneous polynomial of degree $e$ increases the total degree of each surviving monomial by $e$. Every displayed summand belongs to $I$, hence so does each @[component]cu:algebra:final-exam-prep:ring-theory:s9-1:df:homogeneous-component $f_d$.
+where components of negative degree mean zero. Indeed multiplication by a @[homogeneous polynomial]cu:algebra:final-exam-prep:ring-theory:s9-1:df:homogeneous-polynomial of degree $e$ increases the @[total degree]cu:algebra:final-exam-prep:ring-theory:s9-1:df:total-degree of each surviving @[monomial]cu:algebra:final-exam-prep:ring-theory:s9-1:df:monomial by $e$. Every displayed summand belongs to $I$, hence so does each @[component]cu:algebra:final-exam-prep:ring-theory:s9-1:df:homogeneous-component $f_d$.

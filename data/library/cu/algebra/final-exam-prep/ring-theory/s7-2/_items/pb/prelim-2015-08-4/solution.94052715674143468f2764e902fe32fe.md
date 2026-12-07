@@ -1,6 +1,6 @@
 ### Find a candidate polynomial from one vector
 
-The @[one-invariant-factor criterion]cu:algebra:final-exam-prep:ring-theory:s7-2:rk:cyclic-matrix-basis gives a @[cyclic vector]cu:algebra:final-exam-prep:ring-theory:s7-2:df:cyclic-vector $v$. This means that $v,Av,\ldots,A^{n-1}v$ form a basis for $K^n$. If we can predict $B$ on these vectors, then we know $B$ everywhere.
+The @[one-invariant-factor criterion]cu:algebra:final-exam-prep:ring-theory:s7-2:rk:cyclic-matrix-basis gives a @[cyclic vector]cu:algebra:final-exam-prep:ring-theory:s7-2:df:cyclic-vector $v$. This means that $v,Av,\ldots,A^{n-1}v$ form a @[basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis for $K^n$. If we can predict $B$ on these vectors, then we know $B$ everywhere.
 
 First expand $Bv$ in this basis. There are unique coefficients $c_j\in K$ such that
 
@@ -18,4 +18,4 @@ $$
 B(A^jv)=A^jBv=A^jp(A)v=p(A)(A^jv).
 $$
 
-The last equality holds because $A^j$ commutes with every power of $A$ appearing in $p(A)$. Now $B$ and $p(A)$ agree on **every** vector in the basis. By linearity they agree on every linear combination, so $\boxed{B=p(A)}$.
+The last equality holds because $A^j$ commutes with every power of $A$ appearing in $p(A)$. Now $B$ and $p(A)$ agree on **every** vector in the basis. By @[linearity]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-map they agree on every linear combination, so $\boxed{B=p(A)}$.

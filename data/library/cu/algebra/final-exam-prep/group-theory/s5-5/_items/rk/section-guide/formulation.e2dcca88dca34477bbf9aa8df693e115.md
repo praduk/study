@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §5.5, printed pp. 175–187.
 
-Find a normal subgroup and a complement, then identify the conjugation action. When classifying distinct actions, account for changing the generators of either factor before counting isomorphism types.
+Look for a @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality $H$ and a subgroup $K$ with $HK=G$ and $H\cap K=1$. Determine how $K$ @[acts on]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions $H$ by conjugation. When classifying the resulting groups, check how changing the generators of either factor affects this action.
 
 ## Reading order
 

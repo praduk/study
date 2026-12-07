@@ -1,1 +1,1 @@
-Every finite subgroup $A$ of the multiplicative group of a field is cyclic. This lets one choose an element of order $q-1$ when the field of $q$ elements is given.
+Every finite subgroup $A$ of the multiplicative group of a field is @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic. This lets one choose @[an element of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $q-1$ when the field of $q$ elements is given.

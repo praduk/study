@@ -1,1 +1,1 @@
-Let $m,n$ be relatively prime positive integers. Coordinatewise reduction induces a group isomorphism $(\Z/mn\Z)^\times\cong(\Z/m\Z)^\times\times(\Z/n\Z)^\times$.
+Let $m,n$ be @[relatively prime positive integers]cu:algebra:final-exam-prep:df:integer-gcd. Coordinatewise reduction induces a @[group isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism $(\Z/mn\Z)^\times\cong(\Z/m\Z)^\times\times(\Z/n\Z)^\times$.

@@ -1,1 +1,1 @@
-For $N\trianglelefteq G$, $G/N$ is abelian if and only if $[G,G]\le N$. In particular $G/[G,G]$ is abelian and is called the **abelianization** of $G$.
+For $N\trianglelefteq G$, $G/N$ is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group if and only if $[G,G]\le N$. In particular $G/[G,G]$ is abelian and is called the **abelianization** of $G$.

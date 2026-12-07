@@ -1,1 +1,1 @@
-For a finite abelian group $A$, $\widehat A\cong A$. The isomorphism depends on chosen generators.
+For a finite @[abelian group]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group $A$, $\widehat A\cong A$. The @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism depends on chosen generators.

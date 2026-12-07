@@ -4,6 +4,6 @@
 
 **Work a problem.** Read the prompt with its solution closed. Write down the hypotheses, the theorem you plan to apply, and the argument that verifies its hypotheses. Then open the solution and compare the steps. Follow a linked definition or theorem wherever your argument stalled.
 
-**Shared prerequisites.** Use the short entries on @[counting]cu:algebra:final-exam-prep:rk:counting-tools, @[integers]cu:algebra:final-exam-prep:rk:integer-tools and @[maximality]cu:algebra:final-exam-prep:rk:maximality as needed. In a mixed exam question, the original part labels identify the portion covered here. If a printed claim is false, its solution identifies the obstruction.
+**Shared prerequisites.** Start with @[sets]cu:algebra:final-exam-prep:df:set-notation and @[functions]cu:algebra:final-exam-prep:df:maps-and-images. Use the short entries on @[counting]cu:algebra:final-exam-prep:rk:counting-tools, @[integers]cu:algebra:final-exam-prep:rk:integer-tools and @[maximality]cu:algebra:final-exam-prep:rk:maximality as needed. In a mixed exam question, the original part labels identify the portion covered here. If a printed claim is false, its solution identifies the obstruction.
 
 [CU Boulder preliminary examination archive](https://www.colorado.edu/math/graduate-program/graduate-resources/preliminary-exams).

@@ -1,1 +1,1 @@
-Suppose $G=A\rtimes H$ is a finite group and $A$ is abelian. Prove that the size of the conjugacy class of $a\in A$ in $G$ is $|H:C_H(a)|$.
+Suppose $G=A\rtimes H$ is a finite group and $A$ is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group. Prove that the size of the @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy of $a\in A$ in $G$ is $|H:C_H(a)|$.

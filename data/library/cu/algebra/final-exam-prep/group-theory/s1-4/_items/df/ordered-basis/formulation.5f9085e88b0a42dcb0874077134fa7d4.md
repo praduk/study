@@ -1,1 +1,3 @@
-An **ordered basis** of $V$ is an ordered family of vectors that is @[linearly independent]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-independence and whose @[span]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-span equals $V$. A space is **finite-dimensional** if it admits a finite basis. For the zero space the empty list is a basis.
+An **ordered basis** of $V$ is an ordered family of @[vectors]cu:algebra:final-exam-prep:group-theory:s1-4:df:maps-and-coordinates that is @[linearly independent]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-independence and whose @[span]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-span equals $V$. A space is **finite-dimensional** if it admits a finite basis. For the zero space the empty list is a basis.
+
+The **standard basis** of $F^n$ is the list $(e_1,\ldots,e_n)$ of standard coordinate vectors. Each $(a_1,\ldots,a_n)$ is uniquely $\sum_j a_j e_j$ because its $j$-th coordinate fixes $a_j$.

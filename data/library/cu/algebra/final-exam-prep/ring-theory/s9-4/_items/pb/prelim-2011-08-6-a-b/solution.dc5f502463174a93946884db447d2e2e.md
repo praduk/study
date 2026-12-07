@@ -1,6 +1,6 @@
 ### (a) Check irreducibility of the cubic
 
-A reducible cubic over a field has a factor of degree one and hence a root in that field by the @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small. The @[rational-root theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:rational-root says that a rational root of this monic integer polynomial must be an integer dividing its constant term $-1$. The candidates are therefore $1$ and $-1$. Evaluating gives
+A @[reducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element cubic over a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field has a factor of degree one and hence a root in that field by the @[low-degree root test]cu:algebra:final-exam-prep:ring-theory:s9-4:th:roots-small. The @[rational-root theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:rational-root says that a rational root of this @[monic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree integer polynomial must be an integer dividing its @[constant term]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions $-1$. The candidates are therefore $1$ and $-1$. Evaluating gives
 
 $$
 f(1)=1+1-2-1=-1,\qquad f(-1)=-1+1+2-1=1.
@@ -10,7 +10,7 @@ Neither candidate is a root, so $f$ is irreducible in $\Q[x]$.
 
 ### (b) Exhibit the quotient
 
-Substitution gives
+@[Substitution]cu:algebra:final-exam-prep:ring-theory:s7-3:df:evaluation-homomorphism gives
 
 $$
 \begin{aligned}

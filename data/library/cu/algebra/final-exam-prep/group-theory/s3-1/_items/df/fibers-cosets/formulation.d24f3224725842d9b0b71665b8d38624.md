@@ -1,1 +1,1 @@
-For $H\le G$ and $g\in G$, the **left coset** $gH=\{gh:h\in H\}$ and the **right coset** $Hg=\{hg:h\in H\}$. A representative is any element belonging to that coset. Write $G/H$ for the set of left cosets; treating this set as a group needs a separate normality condition.
+For $H\le G$ and $g\in G$, the **left coset** $gH=\{gh:h\in H\}$ and the **right coset** $Hg=\{hg:h\in H\}$. A representative is any element belonging to that coset. Write $G/H$ for the set of left cosets; multiplying these sets by multiplying their representatives requires a separate check.

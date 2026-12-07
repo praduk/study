@@ -1,1 +1,1 @@
-Let $A\in M_n(K)$ for a field $K$. Define $\varphi:M_n(K)\to M_n(K)$ by $X\mapsto AX-XA$. Show that the dimension of the kernel of $\varphi$ over $K$ is at least $n$.
+Let $A\in M_n(K)$ for a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field $K$. Define $\varphi:M_n(K)\to M_n(K)$ by $X\mapsto AX-XA$. Show that the @[dimension]cu:algebra:final-exam-prep:group-theory:s1-4:df:vector-dimension of the kernel of $\varphi$ over $K$ is at least $n$.

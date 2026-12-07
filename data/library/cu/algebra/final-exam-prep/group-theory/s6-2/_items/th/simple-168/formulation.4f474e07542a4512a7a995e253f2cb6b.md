@@ -1,4 +1,4 @@
-In a simple group of order $168$, the six conjugacy classes have the element orders and class sizes shown below. Inversion exchanges the two classes of order seven.
+In a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series of order $168$, the six @[conjugacy classes]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy have the @[element orders]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order and class sizes shown below. Inversion exchanges the two classes of order seven.
 
 $$
 \begin{array}{c|rrrrrr}

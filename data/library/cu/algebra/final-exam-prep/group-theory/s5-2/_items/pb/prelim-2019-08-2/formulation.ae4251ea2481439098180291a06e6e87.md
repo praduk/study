@@ -1,1 +1,1 @@
-Suppose $G$ is finite and $\gcd(|G|,|\Aut(G)|)=1$. (a) Prove that $G$ is abelian. (b) Prove that $G$ is cyclic.
+Suppose $G$ is finite and $\gcd(|G|,|\Aut(G)|)=1$. (a) Prove that $G$ is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group. (b) Prove that $G$ is @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic.

@@ -1,1 +1,1 @@
-Every group $G$ embeds in the permutation group $\Sym(G)$. In particular a group of order $n$ embeds in $S_n$.
+Every group $G$ @[embeds]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms in the @[permutation group]cu:algebra:final-exam-prep:group-theory:s4-1:df:action-language $\Sym(G)$. In particular a @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $n$ embeds in $S_n$.

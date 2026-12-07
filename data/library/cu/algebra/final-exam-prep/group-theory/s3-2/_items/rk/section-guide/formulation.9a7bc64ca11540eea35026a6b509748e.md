@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §3.2, printed pp. 89–96.
 
-List the divisibility constraints first. Lagrange restricts the possible subgroup orders. Cauchy guarantees elements of prime order. It takes another argument to realize a composite order.
+List the @[divisibility]cu:algebra:final-exam-prep:df:divides constraints first. Lagrange restricts the possible @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup orders. Cauchy guarantees elements of @[prime]cu:algebra:final-exam-prep:df:integer-prime order. It takes another argument to realize a composite order.
 
 **Prior material** · @[The coset partition and equality test]cu:algebra:final-exam-prep:group-theory:s3-1:th:coset-equality · @[Tests for normality]cu:algebra:final-exam-prep:group-theory:s3-1:th:normal-criteria.
 

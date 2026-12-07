@@ -1,6 +1,6 @@
 ### Apply Eisenstein at two
 
-The polynomial $f(x)=x^4-2$ is monic with integer coefficients. For @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein we need a prime dividing every coefficient below the leading one, with its square failing to divide the constant term. The prime $2$ works: it does not divide the leading $1$, it divides the three intermediate zeros and the constant $-2$, and $4$ does not divide $-2$. Therefore $x^4-2$ is irreducible over $\Q$.
+The polynomial $f(x)=x^4-2$ is @[monic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree with integer coefficients. For @[Eisenstein's criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:eisenstein we need a prime dividing every coefficient below the leading one, with its square failing to divide the @[constant term]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions. The prime $2$ works: it does not divide the leading $1$, it divides the three intermediate zeros and the constant $-2$, and $4$ does not divide $-2$. Therefore $x^4-2$ is @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element over $\Q$.
 
 ### Why the constant term rules out a factorization
 

@@ -1,1 +1,1 @@
-A commutative ring is Noetherian if each ascending chain $I_1\subseteq I_2\subseteq\cdots$ of @[ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal eventually stabilizes, meaning all ideals from some index onward are equal.
+A @[commutative ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring is Noetherian if each ascending chain $I_1\subseteq I_2\subseteq\cdots$ of @[ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal eventually stabilizes, meaning all ideals from some index onward are equal.

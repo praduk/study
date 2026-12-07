@@ -1,13 +1,13 @@
 ### (iii) Count the ratios by finding the kernel of a map
 
-On $H=\F_{q^m}^{\times}$ define $d(\alpha)=\alpha/\sigma(\alpha)$. All denominators are nonzero because $\sigma$ is a field automorphism. Since multiplication is commutative and $\sigma$ preserves products,
+On $H=\F_{q^m}^{\times}$ define $d(\alpha)=\alpha/\sigma(\alpha)$. All denominators are nonzero because $\sigma$ is a @[field automorphism]cu:algebra:final-exam-prep:group-theory:s4-3:df:field-extension-notation. Since multiplication is commutative and $\sigma$ preserves products,
 
 $$
 d(\alpha\beta)=\frac{\alpha\beta}{\sigma(\alpha)\sigma(\beta)}
 =d(\alpha)d(\beta).
 $$
 
-So $d$ is a homomorphism, and the set $S$ in the question is exactly its image. Its kernel consists of those $\alpha$ satisfying $\alpha/\sigma(\alpha)=1$, or $\alpha=\sigma(\alpha)$. By the supplied fixed-field fact these are precisely the nonzero elements of $\F_q$, of which there are $q-1$.
+So $d$ is a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms, and the set $S$ in the question is exactly its image. Its kernel consists of those $\alpha$ satisfying $\alpha/\sigma(\alpha)=1$, or $\alpha=\sigma(\alpha)$. By the supplied fixed-field fact these are precisely the nonzero elements of $\F_q$, of which there are $q-1$.
 
 The fibers over image elements are cosets of the kernel by the @[first isomorphism theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:first-iso. Thus the $q^m-1$ elements of the domain occur in fibers of size $q-1$, giving
 

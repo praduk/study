@@ -1,14 +1,8 @@
-Let $P:\N\to \text{Prop}$ be a function that maps an integer to a propsition.  Induction is the following:
+Let $P(n)$ be a @[statement]cu:algebra:final-exam-prep:df:proof-language for each @[natural number]cu:algebra:final-exam-prep:df:number-systems $n$. **Strong induction** proves $P(n)$ for every $n$ from two hypotheses.
 
-$$
-( P(0) \land ( \forall n\in N, P(0) \land P(1) \land \cdots P(n)\implies P(n+1) ) ) \implies \forall n\in \N, P(n).
-$$
+1. **Base case.** Prove $P(0)$.
+2. **Inductive step.** For each $n\ge0$, assume $P(k)$ for every $0\le k\le n$ (the **induction hypothesis**) and prove $P(n+1)$.
 
-That is if a base caes $P(0)$ is true and $P(n)\implies P(n+1)$ under the hypothesis for all previous $n$, then $P(n)$ is true for all $n\in \N$.
+In **ordinary induction**, the step uses just $P(n)$ to prove $P(n+1)$. This suffices because the strong induction hypothesis includes $P(n)$.
 
-The contrapositive of induction as a whole simplified is
-$$
-\exists n\in N, \lnot P(n) \implies \lnot P(0) \lor \lnot P(1) \lor \cdots \lnot P(n-1).
-$$
-
-That is, if $P(n)$ is not true for some $n\in N$, then atleast one of the prositions $P(0), P(1), \ldots P(n-1)$ is not true.
+If some $P(m)$ is false, the @[well-ordering principle]cu:algebra:final-exam-prep:df:set-notation gives a least such $m$. Either $m=0$ and the base case fails, or $m>0$ and the step fails at $n=m-1$. In the second case all the earlier statements are true while $P(m)$ is false. This is the @[contrapositive]cu:algebra:final-exam-prep:df:proof-language of the principle.

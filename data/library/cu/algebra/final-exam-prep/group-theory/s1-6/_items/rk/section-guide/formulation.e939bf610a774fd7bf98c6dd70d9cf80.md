@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §1.6, printed pp. 36–41.
 
-Once images of generators have been proposed, check the relations. To prove an isomorphism, also prove the map is bijective. In a finite example of equal orders, surjectivity alone supplies that last step.
+Once images of @[generators]cu:algebra:final-exam-prep:group-theory:s1-1:df:subgroups-and-generators have been proposed, check the relations. To prove an @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-2:th:word-evaluation, also prove the map is @[bijective]cu:algebra:final-exam-prep:df:map-properties. For finite @[groups]cu:algebra:final-exam-prep:group-theory:s1-1:df:group of equal orders, @[surjectivity]cu:algebra:final-exam-prep:df:surjective-map supplies that last step.
 
 **Prior material** · @[Dihedral group of a regular polygon]cu:algebra:final-exam-prep:group-theory:s1-2:df:dihedral · @[Permutation and symmetric group]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations.
 

@@ -8,7 +8,7 @@ $$
 
 Its kernel consists precisely of the elements that commute with every member of $K$, the @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $C_G(K)$.
 
-The group $\Aut(K)$ is abelian even when $K$ is infinite. Indeed, let two automorphisms send $x$ to $x^a$ and $x^b$. Composing in either order sends $x$ to $x^{ab}$ because integer multiplication commutes. The composites agree on the generator, so @[they agree on the whole group]cu:algebra:final-exam-prep:group-theory:s1-6:th:homomorphism-generators. In the finite case this also follows from the @[unit-group description]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut.
+The group $\Aut(K)$ is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group even when $K$ is infinite. Indeed, let two automorphisms send $x$ to $x^a$ and $x^b$. Composing in either order sends $x$ to $x^{ab}$ because integer multiplication commutes. The composites agree on the generator, so @[they agree on the whole group]cu:algebra:final-exam-prep:group-theory:s1-6:th:homomorphism-generators. In the finite case this also follows from the @[unit-group description]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut.
 
 ### Every commutator fixes the chosen generator
 

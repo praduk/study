@@ -1,1 +1,1 @@
-Let $G$ be finite. If $n_p(G)\not\equiv1\pmod{p^2}$, then some two distinct Sylow $p$-subgroups intersect in a subgroup normal of index $p$ in each.
+Let $G$ be finite. If $n_p(G)\not\equiv1\pmod{p^2}$, then some two distinct @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $p$-subgroups intersect in a subgroup normal @[of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index $p$ in each.

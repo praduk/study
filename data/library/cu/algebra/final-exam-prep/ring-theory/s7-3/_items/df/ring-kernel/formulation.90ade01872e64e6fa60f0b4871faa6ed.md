@@ -1,1 +1,1 @@
-For a @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals $f:R\to S$, the kernel is $\ker f=\{r\in R:f(r)=0\}$. Equality $f(a)=f(b)$ holds exactly when $a-b\in\ker f$, by additivity. Thus $f$ is injective exactly when $\ker f=(0)$.
+For a @[ring homomorphism]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals $f:R\to S$, the kernel is $\ker f=\{r\in R:f(r)=0\}$. Equality $f(a)=f(b)$ holds exactly when $a-b\in\ker f$, by additivity. Thus $f$ is @[injective]cu:algebra:final-exam-prep:df:injective-map exactly when $\ker f=\{0\}$.

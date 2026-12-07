@@ -1,1 +1,3 @@
 An integer matrix can be made diagonal by invertible integer row and column operations, with positive nonzero diagonal entries $d_1,\ldots,d_k$ satisfying $d_i\mid d_{i+1}$ and all remaining entries zero.
+
+The **elementary integer row operations** swap two rows, change the sign of one row, or add an integer multiple of one row to a different row. The corresponding column operations act on columns. A **pivot** is a chosen nonzero entry used to clear other entries in its row and column. A @[diagonal matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes has zero entries off its main diagonal.

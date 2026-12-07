@@ -1,1 +1,1 @@
-The multiplication rules in @[quaternion multiplication]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions define an associative group of order eight.
+The multiplication rules in @[quaternion multiplication]cu:algebra:final-exam-prep:group-theory:s1-5:df:quaternions define an @[associative]cu:algebra:final-exam-prep:group-theory:s1-1:df:binary-operation @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group of order eight.

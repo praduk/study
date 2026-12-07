@@ -1,1 +1,3 @@
-For groups $A,B$, the external **direct product** $A\times B$ consists of ordered pairs with $(a,b)(c,d)=(ac,bd)$. The identity is $(1_A,1_B)$ and $(a,b)^{-1}=(a^{-1},b^{-1})$. Associativity holds in each coordinate by @[group axioms]cu:algebra:final-exam-prep:group-theory:s1-1:df:group.
+For groups $A,B$, the external **direct product** $A\times B$ consists of @[ordered pairs]cu:algebra:final-exam-prep:df:products-and-relations with $(a,b)(c,d)=(ac,bd)$. The identity is $(1_A,1_B)$ and $(a,b)^{-1}=(a^{-1},b^{-1})$. @[Associativity]cu:algebra:final-exam-prep:group-theory:s1-1:df:binary-operation holds in each coordinate by @[group axioms]cu:algebra:final-exam-prep:group-theory:s1-1:df:group.
+
+More generally, for a finite family of groups $(G_i)_{i\in J}$, the **direct product** $\prod_{i\in J}G_i$ consists of the tuples $(g_i)_{i\in J}$ with $g_i\in G_i$. Multiplication and inversion act in each coordinate. For $r$ copies of a single group $G$, write $G^r$.

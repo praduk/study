@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §5.4, printed pp. 169–174.
 
-To recognize an internal direct product, check normality, intersection, and generation. If both factors are normal, each mixed commutator lies in their intersection, so trivial intersection gives commutation.
+To recognize an @[internal direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product, check @[normality]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality, intersection, and generation. If both factors are normal, each mixed @[commutator]cu:algebra:final-exam-prep:group-theory:s3-1:df:commutator lies in their intersection, so trivial intersection gives commutation.
 
 ## Reading order
 

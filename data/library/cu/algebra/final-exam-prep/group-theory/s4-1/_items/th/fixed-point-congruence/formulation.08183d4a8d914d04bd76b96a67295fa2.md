@@ -1,1 +1,1 @@
-If $P$ is a finite group of order a power of a prime $p$ and $X$ is a finite $P$-set, then $|X|\equiv |X^P|\pmod p$, where $X^P$ is the @[common fixed-point set]cu:algebra:final-exam-prep:group-theory:s4-1:df:fixed-set.
+If $P$ is a finite @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order a power of a prime $p$ and $X$ is a finite $P$-set, then $|X|\equiv |X^P|\pmod p$, where $X^P$ is the @[common fixed-point set]cu:algebra:final-exam-prep:group-theory:s4-1:df:fixed-set.

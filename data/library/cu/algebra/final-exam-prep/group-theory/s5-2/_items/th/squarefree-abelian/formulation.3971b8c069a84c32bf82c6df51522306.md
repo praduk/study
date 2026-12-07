@@ -1,1 +1,1 @@
-If a finite abelian group $A$ has squarefree order, it is cyclic, including $A=1$.
+If a finite @[abelian group]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group $A$ has @[squarefree]cu:algebra:final-exam-prep:df:integer-prime order, it is @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic, including $A=1$.

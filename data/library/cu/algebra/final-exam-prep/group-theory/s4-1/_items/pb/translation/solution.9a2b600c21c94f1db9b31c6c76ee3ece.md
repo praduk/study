@@ -15,12 +15,12 @@ The remaining $k-1$ coordinates are arbitrary. Hence there are $\boxed{|G|^{k-1}
 
 Fix a tuple $h=(h_1,\ldots,h_k)$. Its cycle under $g$ follows the successive translates of $h$ by powers of $g$. If $g^r\cdot h=h$ for $r>0$, comparing first coordinates gives $g^r h_1=h_1$, hence $g^r=1$ by right cancellation. Conversely, $g^r=1$ fixes every coordinate. Thus the first positive return time equals the @[order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order of $g$, independently of the tuple.
 
-If $|G|=n$ is finite and $d=\operatorname{ord}(g)$, all $n^k$ tuples belong to @[disjoint cycles]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition of length $d$. The cycle type is therefore
+If $|G|=n$ is finite and $d=\operatorname{ord}(g)$, all $n^k$ tuples belong to @[disjoint cycles]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-decomposition of length $d$. The @[cycle type]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation is therefore
 
 $$
 \boxed{d^{\,n^k/d}.}
 $$
 
-The exponent counts how many $d$-cycles occur, including fixed points when $d=1$.
+The exponent counts how many $d$-cycles occur, including @[fixed points]cu:algebra:final-exam-prep:group-theory:s4-1:df:fixed-set when $d=1$.
 
-For infinite $G$, the same return-time argument gives only $d$-cycles if $g$ has finite order $d$, and only infinite cycles, indexed by $\Z$, if $g$ has infinite order. To count them, fix a representative $(1,a_2,\ldots,a_k)$ from (a). Its $G$-orbit consists exactly of $(t,ta_2,\ldots,ta_k)$ for $t\in G$. Within this orbit the first coordinate determines the rest, and successive powers of $g$ send $t$ through the right coset $\langle g\rangle t$. Thus there is one cycle per right coset, or $[G:\langle g\rangle]$ cycles by the @[definition of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index. Multiplying by the number of $G$-orbits gives $[G:\langle g\rangle]\,|G|^{k-1}$ cycles in all.
+For infinite $G$, the same return-time argument gives only $d$-cycles if $g$ has finite order $d$, and only infinite cycles, indexed by $\Z$, if $g$ has infinite order. To count them, fix a representative $(1,a_2,\ldots,a_k)$ from (a). Its $G$-orbit consists exactly of $(t,ta_2,\ldots,ta_k)$ for $t\in G$. Within this orbit the first coordinate determines the rest, and successive powers of $g$ send $t$ through the @[right coset]cu:algebra:final-exam-prep:group-theory:s3-1:df:fibers-cosets $\langle g\rangle t$. Thus there is one cycle per right coset, or $[G:\langle g\rangle]$ cycles by the @[definition of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index. Multiplying by the number of $G$-orbits gives $[G:\langle g\rangle]\,|G|^{k-1}$ cycles in all.

@@ -7,7 +7,7 @@ f(\alpha)=m^2-mn+n^2
 =\left(m-\frac n2\right)^2+\frac{3n^2}{4}.
 $$
 
-The first expression is an integer. The second is nonnegative and vanishes only when $m=n=0$. Also $f(\alpha\beta)=f(\alpha)f(\beta)$ because complex conjugation preserves products.
+The first expression is an integer. The second is nonnegative and vanishes only when $m=n=0$. Also $f(\alpha\beta)=f(\alpha)f(\beta)$ because @[complex conjugation]cu:algebra:final-exam-prep:df:number-systems preserves products.
 
 ### (b) Round the quotient in the two lattice coordinates
 
@@ -18,7 +18,7 @@ $$
 \le u^2+|uv|+v^2\le\tfrac34.
 $$
 
-The remainder $r=\alpha-\beta q$ belongs to $R$. Since $r=\beta(\alpha/\beta-q)$, its squared modulus is at most $3f(\beta)/4<f(\beta)$. We have produced an allowed quotient and remainder for every such pair, proving @[Euclidean division]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.
+The remainder $r=\alpha-\beta q$ belongs to $R$. Since $r=\beta(\alpha/\beta-q)$, its squared @[modulus]cu:algebra:final-exam-prep:df:number-systems is at most $3f(\beta)/4<f(\beta)$. We have produced an allowed quotient and remainder for every such pair, proving @[Euclidean division]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.
 
 ### (c) Solve the norm-one equation
 

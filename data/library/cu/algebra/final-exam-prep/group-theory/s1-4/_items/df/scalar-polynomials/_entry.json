@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "4aa99cdc8bec4214932e156307ace6a2",
+  "title": "Polynomials, factors, roots and splitting over a field",
+  "rank": 15500000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8ab6e0490b7543aca89d8813b0630978",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8ab6e0490b7543aca89d8813b0630978.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-07T04:01:04.004792+00:00",
+  "updated_at": "2026-12-07T04:01:04.004792+00:00"
+}

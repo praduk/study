@@ -1,1 +1,3 @@
-Given a two-sided @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I$ of $R$, $R/I$ consists of additive cosets $r+I$ with $(r+I)+(s+I)=r+s+I$ and $(r+I)(s+I)=rs+I$. Two cosets coincide if and only if the difference of their representatives lies in $I$.
+Given a two-sided @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I$ of $R$, $R/I$ consists of @[additive cosets]cu:algebra:final-exam-prep:group-theory:s3-1:df:fibers-cosets $r+I$ with $(r+I)+(s+I)=r+s+I$ and $(r+I)(s+I)=rs+I$. Two cosets coincide if and only if the difference of their representatives lies in $I$.
+
+The element $r+I$ is the **residue class** of $r$ modulo $I$, and $r$ is a representative (or lift) of the class. A @[ring map]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals $f:R\to S$ **factors through** $R/I$ when $f(r)=g(r+I)$ for some ring map $g:R/I\to S$.

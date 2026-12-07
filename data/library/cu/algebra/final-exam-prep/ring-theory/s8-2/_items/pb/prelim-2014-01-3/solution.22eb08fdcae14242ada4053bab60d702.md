@@ -1,6 +1,6 @@
 ### Construct a proper ideal from a nonunit and the variable
 
-The assertion is true. Choose a nonzero nonunit $a\in R$, which exists because $R$ is a domain but is not a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field. Consider the ideal $I=(a,x)$ in $R[x]$. By the @[definition of a generated ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:generated-prime-max, its elements have the form $au(x)+xv(x)$. If $1$ belonged to $I$, setting $x=0$ in such an expression for $1$ would give $1=au(0)$ in $R$. This would give $a$ an inverse. Hence $I$ is proper.
+The assertion is true. Choose a nonzero @[nonunit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit $a\in R$, which exists because $R$ is a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings but is not a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field. Consider the @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I=(a,x)$ in $R[x]$. By the @[definition of a generated ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:generated-prime-max, its elements have the form $au(x)+xv(x)$. If $1$ belonged to $I$, setting $x=0$ in such an expression for $1$ would give $1=au(0)$ in $R$. This would give $a$ an inverse. Hence $I$ is proper.
 
 ### Show that no polynomial can generate this ideal
 

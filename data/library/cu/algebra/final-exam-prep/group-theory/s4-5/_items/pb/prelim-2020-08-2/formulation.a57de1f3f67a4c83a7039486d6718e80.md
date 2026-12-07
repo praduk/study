@@ -1,1 +1,1 @@
-(a) Give an example of a Sylow $2$-subgroup of $S_5$ and identify its isomorphism type. (b) How many Sylow $2$-subgroups does $S_5$ have?
+(a) Give an example of a @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $2$-subgroup of $S_5$ and identify its @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism type. (b) How many Sylow $2$-subgroups does $S_5$ have?

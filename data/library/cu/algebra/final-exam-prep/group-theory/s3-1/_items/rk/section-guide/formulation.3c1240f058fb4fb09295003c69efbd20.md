@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §3.1, printed pp. 73–89.
 
-A quotient map replaces each element by its coset. Identify the kernel before calculating in the quotient. To recover a condition in the original group, translate equality of cosets back into membership in that kernel.
+For a homomorphism $f$, decide when two elements have the same image. Write out $f(x)=f(y)$ and move the terms to one side.
 
 **Prior material** · @[Group homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms · @[Centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal.
 

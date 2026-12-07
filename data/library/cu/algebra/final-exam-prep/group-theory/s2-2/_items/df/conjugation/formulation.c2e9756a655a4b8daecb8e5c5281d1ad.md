@@ -1,1 +1,3 @@
 For $g,x\in G$, the conjugate of $x$ by $g$ is $gxg^{-1}$. For $A\subseteq G$, write $gAg^{-1}=\{gag^{-1}:a\in A\}$. Since $(gh)^{-1}=h^{-1}g^{-1}$ by @[inverse laws]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws, successive conjugations by $h$ and $g$ equal conjugation by $gh$. Thus conjugation gives a left action on elements and on subsets by @[the action axioms]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions.
+
+The **conjugacy class** of $x$ is its @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit under this action, $\{gxg^{-1}:g\in G\}$. Elements are **conjugate** if they belong to the same class.

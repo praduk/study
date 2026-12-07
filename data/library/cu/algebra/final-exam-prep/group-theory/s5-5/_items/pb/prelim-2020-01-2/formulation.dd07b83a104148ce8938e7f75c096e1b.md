@@ -1,1 +1,1 @@
-Let $p$ be an odd prime and $|G|=2p^2$. (i) Show that $G$ is an internal semidirect product of Sylow subgroups. (ii) Prove that there are at least five isomorphism types of such groups.
+Let $p$ be an odd prime and $|G|=2p^2$. (i) Show that $G$ is an @[internal semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:complement of @[Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language. (ii) Prove that there are at least five @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism types of such groups.

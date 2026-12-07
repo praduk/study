@@ -1,1 +1,1 @@
-Let $F$ be a finite field of odd characteristic. Find the number of elements of $F$ that are squares of elements of $F$.
+Let $F$ be a @[finite field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field of @[odd characteristic]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic. Find the number of elements of $F$ that are squares of elements of $F$.

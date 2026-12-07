@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "f10c81a7852c4876b160e8bd4774831d",
+  "title": "Statements, implications and counterexamples",
+  "rank": 3000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9526f43aed314e60878eb1d5859a74ea",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9526f43aed314e60878eb1d5859a74ea.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-07T04:00:55.936476+00:00",
+  "updated_at": "2026-12-07T04:00:55.936476+00:00"
+}

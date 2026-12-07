@@ -1,1 +1,1 @@
-For $n$ commuting variables $r_1,\ldots,r_n$, the elementary symmetric polynomial $e_k$ is the sum of the products of every $k$ distinct variables, for $1\le k\le n$. For instance $e_1=\sum_i r_i$ and $e_n=\prod_i r_i$.
+For $n$ @[commuting variables]cu:algebra:final-exam-prep:ring-theory:s9-1:df:multivariate $r_1,\ldots,r_n$, the elementary symmetric @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions $e_k$ is the sum of the products of every $k$ distinct variables, for $1\le k\le n$. For instance $e_1=\sum_i r_i$ and $e_n=\prod_i r_i$.

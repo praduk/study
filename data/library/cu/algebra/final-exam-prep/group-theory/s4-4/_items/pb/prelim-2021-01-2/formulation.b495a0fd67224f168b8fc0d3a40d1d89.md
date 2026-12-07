@@ -1,6 +1,6 @@
-Let $G$ be a group, $Z(G)$ its center, and $\Aut(G)$ its automorphism group.
+Let $G$ be a group, $Z(G)$ its @[center]cu:algebra:final-exam-prep:group-theory:s2-2:df:center, and $\Aut(G)$ its automorphism group.
 
-(a) Show that if $G/Z(G)$ is cyclic, then $G$ is abelian.
+(a) Show that if $G/Z(G)$ is @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic, then $G$ is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group.
 
 (b) Show that if $\Aut(G)$ is cyclic, then $G$ is abelian.
 

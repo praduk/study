@@ -1,1 +1,1 @@
-A finite group $G$ is nilpotent exactly when every maximal subgroup is normal.
+A finite group $G$ is @[nilpotent]cu:algebra:final-exam-prep:group-theory:s6-1:df:nilpotent-class exactly when every @[maximal subgroup]cu:algebra:final-exam-prep:group-theory:s2-4:df:maximal-subgroup is normal.

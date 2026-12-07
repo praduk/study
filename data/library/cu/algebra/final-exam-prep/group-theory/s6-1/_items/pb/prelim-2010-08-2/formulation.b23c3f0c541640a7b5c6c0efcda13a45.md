@@ -1,1 +1,1 @@
-Let $G$ be finite, $N\trianglelefteq G$, and $\theta:G\to H$ a group homomorphism into a solvable group. Show that if the commutator subgroup of $G/N$ is itself, then $\theta(G)=\theta(N)$.
+Let $G$ be finite, $N\trianglelefteq G$, and $\theta:G\to H$ a @[group homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms into a @[solvable]cu:algebra:final-exam-prep:group-theory:s3-4:df:solvability group. Show that if the @[commutator subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:derived-subgroup of $G/N$ is itself, then $\theta(G)=\theta(N)$.

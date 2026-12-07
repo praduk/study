@@ -1,1 +1,1 @@
-For a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field $F$, $F[x]$ is Euclidean, hence a principal ideal domain and a unique factorization domain.
+For a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field $F$, $F[x]$ @[is Euclidean]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data, hence a @[principal ideal domain]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh and a @[unique factorization domain]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition.

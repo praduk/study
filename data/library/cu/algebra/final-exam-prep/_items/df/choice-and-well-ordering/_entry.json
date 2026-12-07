@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "aace41f3fb844300aed990afb7349675",
+  "title": "Choice, well-orders and transfinite recursion",
+  "rank": 303500,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "080a68c0e98d4d648d3d42bacef3df8d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.080a68c0e98d4d648d3d42bacef3df8d.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-07T04:00:55.936476+00:00",
+  "updated_at": "2026-12-07T04:00:55.936476+00:00"
+}

@@ -1,1 +1,1 @@
-Prove that in a group of order $12$, any two elements of order $6$ must commute.
+Prove that in a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group of order $12$, any two elements of order $6$ must @[commute]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group.

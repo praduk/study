@@ -1,6 +1,6 @@
 ### Decompose the space into three eigenspaces
 
-Let $\omega=e^{2\pi i/3}$. If $Av=\lambda v$ for $v\ne0$, then $A^3v=\lambda^3v=v$, so the only possible eigenvalues are $1,\omega,\omega^2$. We must also show there are enough eigenvectors to form a basis.
+Let $\omega=e^{2\pi i/3}$. If $Av=\lambda v$ for $v\ne0$, then $A^3v=\lambda^3v=v$, so the only possible @[eigenvalues]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue are $1,\omega,\omega^2$. We must also show there are enough eigenvectors to form a basis.
 
 For each $\lambda\in\Lambda=\{1,\omega,\omega^2\}$ and any vector $v$, form
 
@@ -20,6 +20,6 @@ This equals $w$ if $\mu=\lambda$ and zero otherwise, since either nonidentity cu
 
 ### Classify the matrices by multiplicities
 
-Choose a basis of each eigenspace. The @[direct-sum basis theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-basis gives a basis of $\C^3$ by joining them. In that basis the matrix is diagonal with $a$ entries $1$, $b$ entries $\omega$, and $c$ entries $\omega^2$, where $a,b,c\ge0$ and $a+b+c=3$. Every such diagonal matrix cubes to $I$, so all these triples occur.
+Choose a basis of each eigenspace. The @[direct-sum basis theorem]cu:algebra:final-exam-prep:group-theory:s1-4:th:direct-sum-basis gives a basis of $\C^3$ by joining them. In that basis the matrix is diagonal with $a$ entries $1$, $b$ entries $\omega$, and $c$ entries $\omega^2$, where $a,b,c\ge0$ and $a+b+c=3$. Every such @[diagonal matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes cubes to $I$, so all these triples occur.
 
 Matrices with the same triple have the same diagonal representative by ordering their bases this way. Conversely, if $B=SAS^{-1}$, then $S$ maps $E_\lambda(A)$ bijectively onto $E_\lambda(B)$ since $B(Sv)=S(Av)$. Thus different triples give different similarity classes. For $a=0,1,2,3$ there are respectively $4,3,2,1$ choices for $b$ (and $c$ is determined), giving $\boxed{10}$ classes.

@@ -1,1 +1,1 @@
-How many conjugacy classes in $\mathrm{GL}(2,\F_5)$ contain matrices whose eigenvalues lie in $\F_5$?
+How many @[conjugacy classes]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy in $\mathrm{GL}(2,\F_5)$ contain matrices whose @[eigenvalues]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue lie in $\F_5$?

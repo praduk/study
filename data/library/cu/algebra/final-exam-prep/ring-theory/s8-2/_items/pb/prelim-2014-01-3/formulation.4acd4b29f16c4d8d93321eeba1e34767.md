@@ -1,1 +1,1 @@
-Prove or disprove with full justification. If $R$ is an integral domain that is not a field, then $R[x]$ can never be a principal ideal domain.
+Prove or disprove with full justification. If $R$ is an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings that is not a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field, then $R[x]$ can never be a @[principal ideal domain]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh.

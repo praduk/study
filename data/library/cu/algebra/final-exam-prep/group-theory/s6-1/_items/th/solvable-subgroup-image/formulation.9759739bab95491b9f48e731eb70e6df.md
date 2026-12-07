@@ -1,1 +1,1 @@
-If $G$ is solvable, then every subgroup of $G$ and every homomorphic image of $G$ is solvable.
+If $G$ is @[solvable]cu:algebra:final-exam-prep:group-theory:s3-4:df:solvability, then every subgroup of $G$ and every @[homomorphic image]cu:algebra:final-exam-prep:group-theory:s3-1:df:group-kernel-image of $G$ is solvable.

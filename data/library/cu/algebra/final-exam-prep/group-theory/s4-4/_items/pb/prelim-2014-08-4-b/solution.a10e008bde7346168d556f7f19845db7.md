@@ -1,6 +1,6 @@
 ### Reduce the cubic equation to a quadratic one
 
-If $A$ were singular, its rational kernel would contain a nonzero vector $v$. The relation $Av=0$ would then make $v$ a rational eigenvector with eigenvalue zero, contrary to the hypothesis. Hence $A$ is invertible. Multiplying $A^3=-A$ by $A^{-1}$ gives $A^2=-I$.
+If $A$ were singular, its rational kernel would contain a nonzero vector $v$. The relation $Av=0$ would then make $v$ a rational @[eigenvector]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue with eigenvalue zero, contrary to the hypothesis. Hence $A$ is invertible. Multiplying $A^3=-A$ by $A^{-1}$ gives $A^2=-I$.
 
 ### Choose a basis in which the action is explicit
 

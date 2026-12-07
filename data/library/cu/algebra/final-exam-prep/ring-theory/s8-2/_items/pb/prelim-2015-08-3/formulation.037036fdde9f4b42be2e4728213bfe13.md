@@ -1,1 +1,1 @@
-Show that if $R$ is a PID and $S$ is an integral domain containing no subfield, then any homomorphism $\varphi:R\to S$ is injective.
+Show that if $R$ is a @[PID]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh and $S$ is an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings containing no @[subfield]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subfields-extensions, then any homomorphism $\varphi:R\to S$ is @[injective]cu:algebra:final-exam-prep:df:injective-map.

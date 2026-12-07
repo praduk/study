@@ -1,1 +1,1 @@
-Let $f(x)=x^2+3x+1$ and $g(x)=f(x^2)=x^4+3x^2+1$. Show that $g$ is irreducible over $\Q$. The exam suggests considering the roots of $f$ and $g$.
+Let $f(x)=x^2+3x+1$ and $g(x)=f(x^2)=x^4+3x^2+1$. Show that $g$ is @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element over $\Q$. The exam suggests considering the @[roots]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree of $f$ and $g$.

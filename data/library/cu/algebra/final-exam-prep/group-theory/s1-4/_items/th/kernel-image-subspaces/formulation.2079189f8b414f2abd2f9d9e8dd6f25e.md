@@ -1,1 +1,1 @@
-For a linear map $T:V\to W$, its kernel is a subspace of $V$ and its image is a subspace of $W$.
+For a @[linear map]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-map $T:V\to W$, its @[kernel]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-kernel-image is a @[subspace]cu:algebra:final-exam-prep:group-theory:s1-4:df:vector-subspace of $V$ and its image is a subspace of $W$.

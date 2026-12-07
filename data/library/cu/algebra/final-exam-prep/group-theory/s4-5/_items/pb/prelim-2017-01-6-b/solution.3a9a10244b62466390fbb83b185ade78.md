@@ -1,6 +1,6 @@
 ### (b) The Sylow subgroups for the supplied splitting field
 
-We are given $G=\langle s\rangle$ cyclic of order $12$. The factorization $12=2^2\cdot3$ tells us that a @[Sylow 2-subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language must have order four, and a Sylow $3$-subgroup must have order three.
+We are given $G=\langle s\rangle$ @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic of order $12$. The factorization $12=2^2\cdot3$ tells us that a @[Sylow 2-subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language must have order four, and a Sylow $3$-subgroup must have order three.
 
 To find the one of order four, take every third power of $s$. The elements are
 
@@ -14,7 +14,7 @@ $$
 \langle s^4\rangle=\{1,s^4,s^8\}.
 $$
 
-These computations also follow from the @[order-of-a-power formula]cu:algebra:final-exam-prep:group-theory:s2-3:th:power-orders. Each displayed subgroup is cyclic because we have exhibited its generator. Their isomorphism types are therefore $C_4$ and $C_3$, respectively. A @[cyclic group has a unique subgroup of each divisor order]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-subgroups, so these are all the Sylow subgroups.
+These computations also follow from the @[order-of-a-power formula]cu:algebra:final-exam-prep:group-theory:s2-3:th:power-orders. Each displayed subgroup is cyclic because we have exhibited its generator. Their @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism types are therefore $C_4$ and $C_3$, respectively. A @[cyclic group has a unique subgroup of each divisor order]cu:algebra:final-exam-prep:group-theory:s2-3:th:cyclic-subgroups, so these are all the Sylow subgroups.
 
 ### Why the choice in (a) matters
 

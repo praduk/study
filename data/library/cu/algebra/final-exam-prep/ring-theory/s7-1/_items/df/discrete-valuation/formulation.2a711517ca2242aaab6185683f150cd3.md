@@ -1,1 +1,1 @@
-A discrete valuation on a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field $K$ is a surjection $v:K^\times\to\Z$ with $v(ab)=v(a)+v(b)$ and $v(a+b)\ge\min(v(a),v(b))$ when $a,b,a+b\ne0$. One can set $v(0)=+\infty$.
+A discrete valuation on a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field $K$ is a @[surjection]cu:algebra:final-exam-prep:df:surjective-map $v:K^\times\to\Z$ with $v(ab)=v(a)+v(b)$ and $v(a+b)\ge\min(v(a),v(b))$ when $a,b,a+b\ne0$. One can set $v(0)=+\infty$.

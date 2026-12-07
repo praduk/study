@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §2.2, printed pp. 49–53.
 
-Choose the correct stabilizer for conjugation. Fixing an element gives its centralizer. Fixing a subgroup as a set gives its normalizer. Normalizing a subgroup permits nontrivial permutations of its elements.
+Distinguish fixing $x$ from preserving a whole subset $A$. A map may send $A$ @[onto]cu:algebra:final-exam-prep:df:surjective-map itself while moving each of its elements.
 
 **Prior material** · @[Left group action]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions · @[One-step subgroup test]cu:algebra:final-exam-prep:group-theory:s2-1:th:subgroup-criterion.
 

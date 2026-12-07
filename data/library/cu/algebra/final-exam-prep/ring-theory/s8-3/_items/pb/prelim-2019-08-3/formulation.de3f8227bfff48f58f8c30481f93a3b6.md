@@ -1,1 +1,1 @@
-Show that in a unique factorization domain every irreducible element generates a prime ideal.
+Show that in a @[unique factorization domain]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition every @[irreducible element]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element generates a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal.

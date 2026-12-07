@@ -1,6 +1,6 @@
 ### (a) A five-element group of matrices
 
-An invertible matrix has two linearly independent columns. Over $\F_5$ there are $25-1$ choices for the first column and $25-5$ choices outside its span for the second. Thus the @[general linear group order formula]cu:algebra:final-exam-prep:group-theory:s1-4:th:linear-group-laws gives $|G|=24\cdot20=480$. Its largest power of five is $5$, so this is the order we need.
+An invertible matrix has two @[linearly independent]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-independence columns. Over $\F_5$ there are $25-1$ choices for the first column and $25-5$ choices outside its span for the second. Thus the @[general linear group order formula]cu:algebra:final-exam-prep:group-theory:s1-4:th:linear-group-laws gives $|G|=24\cdot20=480$. Its largest power of five is $5$, so this is the order we need.
 
 For $t\in\F_5$ put
 
@@ -8,7 +8,7 @@ $$
 u_t=\begin{pmatrix}1&t\\0&1\end{pmatrix}.
 $$
 
-Each determinant is one. Multiplying gives $u_tu_s=u_{t+s}$, with identity $u_0$ and inverse $u_{-t}$. The upper-right entry recovers $t$, so $t\mapsto u_t$ is an isomorphism from $(\F_5,+)$ to $U=\{u_t:t\in\F_5\}$. In particular $U=\langle u_1\rangle\cong C_5$ is a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language.
+Each @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace is one. Multiplying gives $u_tu_s=u_{t+s}$, with identity $u_0$ and inverse $u_{-t}$. The upper-right entry recovers $t$, so $t\mapsto u_t$ is an @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism from $(\F_5,+)$ to $U=\{u_t:t\in\F_5\}$. In particular $U=\langle u_1\rangle\cong C_5$ is a @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language.
 
 ### (b) Identify and count its normalizer
 

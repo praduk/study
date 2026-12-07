@@ -1,1 +1,1 @@
-The determinant of an upper or lower triangular matrix equals the product of its diagonal entries.
+The @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace of an upper or @[lower triangular]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes matrix equals the product of its diagonal entries.

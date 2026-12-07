@@ -1,1 +1,1 @@
-Show that every nontrivial free group $F$ has a proper subgroup of finite index.
+Show that every nontrivial @[free group]cu:algebra:final-exam-prep:group-theory:s6-3:df:free-language $F$ has a @[proper subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup of @[finite index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index.

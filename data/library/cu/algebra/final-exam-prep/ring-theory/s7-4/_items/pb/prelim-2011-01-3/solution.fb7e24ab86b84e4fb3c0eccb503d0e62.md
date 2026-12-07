@@ -1,6 +1,6 @@
 ### Choose a counterexample that cannot be enlarged
 
-Call a proper ideal *good* if it satisfies the conclusion. In particular, any prime ideal $P$ is good: take the one-term list $P$, whose product is $P\subseteq P$.
+Call a @[proper ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal *good* if it satisfies the conclusion. In particular, any prime ideal $P$ is good: take the one-term list $P$, whose product is $P\subseteq P$.
 
 Suppose some proper ideal fails. The @[ascending chain condition]cu:algebra:final-exam-prep:ring-theory:s7-4:rk:early-acc-ideals lets us choose a failing ideal $I$ that is maximal **among the failing ideals**. Otherwise, starting at one failure, we could repeatedly choose a strictly larger failure, producing an infinite strictly increasing chain. Our choice means that every strictly larger proper ideal is good.
 
@@ -14,7 +14,7 @@ $$
 
 where $i,j\in I$ and $r,s\in R$. The first three terms involve $i$ or $j$, and the fourth involves $ab\in I$. Finite sums stay in $I$ by the @[ideal product rule]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations.
 
-Neither larger ideal is the whole ring. For instance, if $J=R$, then $K=RK=JK\subseteq I$, contradicting $b\in K\setminus I$. Interchanging the two ideals proves that $K$ is proper as well.
+Neither larger ideal is the whole @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms. For instance, if $J=R$, then $K=RK=JK\subseteq I$, contradicting $b\in K\setminus I$. Interchanging the two ideals proves that $K$ is proper as well.
 
 ### Combine the prime ideals from the two lists
 

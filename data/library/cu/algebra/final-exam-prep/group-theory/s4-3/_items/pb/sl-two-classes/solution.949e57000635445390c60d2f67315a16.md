@@ -1,16 +1,16 @@
 ### First classify the matrices under arbitrary invertible changes of basis
 
-Put $F=\F_p$, $L=\GL_2(F)$ and $H=\mathrm{SL}_2(F)$. The scalar matrices in $H$ are $I$ and $-I$, since $\det(aI)=a^2$ and $p$ is odd. They commute with every matrix, so they give two singleton classes.
+Put $F=\F_p$, $L=\GL_2(F)$ and $H=\mathrm{SL}_2(F)$. The @[scalar matrices]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes in $H$ are $I$ and $-I$, since $\det(aI)=a^2$ and $p$ is odd. They commute with every matrix, so they give two singleton classes.
 
-Now take a nonscalar $A\in H$ and let $t=\operatorname{tr}(A)$. There is a vector $v$ for which $v,Av$ form a basis. Otherwise every nonzero vector would be an eigenvector. Applying that observation to a basis $e_1,e_2$ and to $e_1+e_2$ forces the eigenvalues of $e_1,e_2$ to be equal, making $A$ scalar.
+Now take a nonscalar $A\in H$ and let $t=\operatorname{tr}(A)$. There is a vector $v$ for which $v,Av$ form a basis. Otherwise every nonzero vector would be an @[eigenvector]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue. Applying that observation to a basis $e_1,e_2$ and to $e_1+e_2$ forces the eigenvalues of $e_1,e_2$ to be equal, making $A$ scalar.
 
-The characteristic polynomial is $X^2-tX+1$. By @[Cayley–Hamilton]cu:algebra:final-exam-prep:group-theory:s1-4:th:cayley-hamilton, $A^2v=-v+tAv$. Thus on the basis $(v,Av)$ the columns of $A$ give
+The @[characteristic polynomial]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial is $X^2-tX+1$. By @[Cayley–Hamilton]cu:algebra:final-exam-prep:group-theory:s1-4:th:cayley-hamilton, $A^2v=-v+tAv$. Thus on the basis $(v,Av)$ the columns of $A$ give
 
 $$
 A_t=\begin{pmatrix}0&-1\\1&t\end{pmatrix}.
 $$
 
-This nonscalar matrix has determinant $1$ for every $t\in F$. The @[characteristic polynomial is invariant under similarity]cu:algebra:final-exam-prep:group-theory:s1-4:th:characteristic-similarity, so its coefficient $-t$ distinguishes different traces. We have exactly one nonscalar $L$-class for every trace. We next determine when this class splits into several $H$-classes.
+This nonscalar matrix has @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace $1$ for every $t\in F$. The @[characteristic polynomial is invariant under similarity]cu:algebra:final-exam-prep:group-theory:s1-4:th:characteristic-similarity, so its coefficient $-t$ distinguishes different @[traces]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-trace. We have exactly one nonscalar $L$-class for every trace. We next determine when this class splits into several $H$-classes.
 
 ### Which changes of basis can be made with determinant one?
 
@@ -20,7 +20,7 @@ Thus the $H$-class depends exactly on the coset of $\det(g)$ modulo $\det(C)$ in
 
 ### Compute the determinants in the centralizer
 
-A linear map $B$ commuting with $A$ is determined by $Bv=xv+yAv$ because the image of the other basis vector must be $B(Av)=A(Bv)$. The map $xI+yA$ has these very images and commutes with $A$, so these are all the possibilities. Using $A_t$ above gives
+A @[linear map]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-map $B$ commuting with $A$ is determined by $Bv=xv+yAv$ because the image of the other basis vector must be $B(Av)=A(Bv)$. The map $xI+yA$ has these very images and commutes with $A$, so these are all the possibilities. Using $A_t$ above gives
 
 $$
 \det(xI+yA_t)=

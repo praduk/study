@@ -1,1 +1,1 @@
-For $A,B\in M_n(F)$ one has $\det(AB)=\det(A)\det(B)$. A square matrix over a field is invertible exactly when its determinant is nonzero.
+For matrices $A,B\in M_n(R)$ over a @[commutative ring with identity]cu:algebra:final-exam-prep:group-theory:s1-4:df:scalar-rings $R$, one has $\det(AB)=\det(A)\det(B)$. A @[square matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-notation over @[a field]cu:algebra:final-exam-prep:group-theory:s1-4:df:field is invertible exactly when its @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace is nonzero.

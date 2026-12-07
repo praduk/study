@@ -1,1 +1,1 @@
-For $S\le G$, a normal complement is a normal subgroup $N\trianglelefteq G$ with $N\cap S=\{1\}$ and $NS=G$. Show that a finite group in which every subgroup has a normal complement is nilpotent.
+For $S\le G$, a @[normal complement]cu:algebra:final-exam-prep:group-theory:s5-5:df:complement is a @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality $N\trianglelefteq G$ with $N\cap S=\{1\}$ and $NS=G$. Show that a finite group in which every subgroup has a normal complement is @[nilpotent]cu:algebra:final-exam-prep:group-theory:s6-1:df:nilpotent-class.

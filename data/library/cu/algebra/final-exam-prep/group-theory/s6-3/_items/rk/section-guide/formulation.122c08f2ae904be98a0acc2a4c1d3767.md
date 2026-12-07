@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §6.3, printed pp. 215–221.
 
-To build a map out of a free group, choose images of the free generators. To build a map out of a presented group, also verify the relators. A map onto a finite group gives a finite-index kernel.
+To construct a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms from generators and relations, assign an image to each generator and check that each @[relator]cu:algebra:final-exam-prep:group-theory:s1-2:df:defining-relation evaluates to the identity. A surjection onto a finite group gives a kernel of @[finite index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index.
 
 ## Reading order
 

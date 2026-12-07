@@ -1,1 +1,1 @@
-Prove that, up to isomorphism, there is a unique group of order $1001=7\cdot11\cdot13$.
+Prove that, @[up to isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism, there is a unique @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $1001=7\cdot11\cdot13$.

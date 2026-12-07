@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §6.2, printed pp. 201–214.
 
-When several Sylow counts survive, compare the induced permutation actions and their kernels. Keep separate the order of the image, the number of points in an orbit, and the order of a point stabilizer.
+When several @[Sylow counts]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language survive, compare the induced permutation actions and their kernels. Keep separate the order of the image, the number of points in an @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit, and the order of a @[point stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer.
 
 ## Reading order
 

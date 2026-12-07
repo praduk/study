@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §5.2, printed pp. 158–167.
 
-For a finite abelian group, split by prime first. Among several possible primary decompositions, count the elements killed by successive powers of the prime. The differences between those counts on a logarithmic scale recover the cyclic factors.
+To distinguish finite @[abelian groups]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group, fix a prime $p$ and count the solutions of $x^{p^k}=1$ for successive $k$. When a count is $p^b$, record $b$. The changes in these exponents reveal the orders of the @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic factors.
 
 ## Reading order
 

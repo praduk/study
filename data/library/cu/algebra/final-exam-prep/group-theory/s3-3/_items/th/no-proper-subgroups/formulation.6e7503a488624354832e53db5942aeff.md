@@ -1,1 +1,1 @@
-Let $G$ be a group with no non-trivial proper subgroups.  Then $G$ is finite and has prime order.
+Let $G$ be a @[nontrivial group]cu:algebra:final-exam-prep:group-theory:s1-1:df:subgroups-and-generators with no nontrivial @[proper subgroups]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup.  Then $G$ is finite and has @[prime]cu:algebra:final-exam-prep:df:integer-prime order.

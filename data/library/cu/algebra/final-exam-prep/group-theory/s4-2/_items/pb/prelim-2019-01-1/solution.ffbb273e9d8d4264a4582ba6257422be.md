@@ -4,10 +4,10 @@ In the @[quaternion group]cu:algebra:final-exam-prep:group-theory:s1-5:df:quater
 
 ### A faithful action needs at least eight points
 
-An embedding $Q_8\hookrightarrow S_n$ gives a @[faithful action]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation on $n$ letters. In particular, the permutation representing $-1$ cannot fix all $n$ letters, since only the identity does that. Choose a letter $x$ moved by $-1$. Its stabilizer cannot contain $-1$, so the observation above forces the stabilizer to be trivial.
+An @[embedding]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms $Q_8\hookrightarrow S_n$ gives a @[faithful action]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation on $n$ letters. In particular, the permutation representing $-1$ cannot fix all $n$ letters, since only the identity does that. Choose a letter $x$ moved by $-1$. Its @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer cannot contain $-1$, so the observation above forces the stabilizer to be trivial.
 
-Now @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits gives $|Q_8x|=8/1=8$. This orbit lies inside the $n$ letters, proving $n\ge8$.
+Now @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits gives $|Q_8x|=8/1=8$. This @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit lies inside the $n$ letters, proving $n\ge8$.
 
 ### An embedding that attains the bound
 
-Let $Q_8$ act on its own eight elements by left multiplication. The permutation for $g$ sends the identity to $g$, so different group elements induce different permutations. Their compositions respect group multiplication. This is @[Cayley’s embedding]cu:algebra:final-exam-prep:group-theory:s4-2:th:cayley in $S_8$, and proves that the minimum is $\boxed{8}$.
+Let $Q_8$ @[act on]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions its own eight elements by left multiplication. The permutation for $g$ sends the identity to $g$, so different group elements induce different permutations. Their compositions respect group multiplication. This is @[Cayley’s embedding]cu:algebra:final-exam-prep:group-theory:s4-2:th:cayley in $S_8$, and proves that the minimum is $\boxed{8}$.

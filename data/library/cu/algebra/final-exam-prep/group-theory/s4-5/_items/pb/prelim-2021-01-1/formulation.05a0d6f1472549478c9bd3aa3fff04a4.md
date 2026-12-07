@@ -1,1 +1,1 @@
-Let $p$ be a prime and $n\in\N$. Prove that a Sylow $p$-subgroup of $S_n$ is elementary abelian if $n<p^2$ and nonabelian otherwise.
+Let $p$ be a prime and $n\in\N$. Prove that a @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $p$-subgroup of $S_n$ is @[elementary abelian]cu:algebra:final-exam-prep:group-theory:s4-4:df:elementary-abelian if $n<p^2$ and @[nonabelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group otherwise.

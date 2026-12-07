@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §1.7, printed pp. 41–45.
 
-Specify the set being acted on and the rule for the action. An element of the kernel fixes every point. A stabilizer only has to fix the selected point.
+Which moves fix a particular point? Which fix every point? Keep track of the set of points when applying these two tests.
 
 **Prior material** · @[Permutation and symmetric group]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations · @[Group homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms.
 

@@ -1,1 +1,1 @@
-Let $p$ be prime and $G$ a group of order $p^e$, where $e>1$. Can $G$ have a conjugacy class of size $p^{e-1}$? Give an example or a proof of impossibility.
+Let $p$ be prime and $G$ a @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $p^e$, where $e>1$. Can $G$ have a @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy of size $p^{e-1}$? Give an example or a proof of impossibility.

@@ -1,1 +1,1 @@
-Find explicit generators for subgroups of $S_7$ isomorphic to (a) $\Z/4\Z\times\Z/2\Z$, (b) $(\Z/2\Z)^3$, and (c) $D_8$, the dihedral group of order eight. Show also that $S_7$ has no subgroup isomorphic to $\Z/8\Z$ or $Q_8$.
+Find explicit generators for subgroups of $S_7$ @[isomorphic]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism to (a) $\Z/4\Z\times\Z/2\Z$, (b) $(\Z/2\Z)^3$, and (c) $D_8$, the @[dihedral group]cu:algebra:final-exam-prep:group-theory:s1-2:df:dihedral of order eight. Show also that $S_7$ has no subgroup isomorphic to $\Z/8\Z$ or $Q_8$.

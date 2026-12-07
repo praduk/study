@@ -1,1 +1,1 @@
-Let $Z(G)$ be the center of $G$. Show that if $|G:Z(G)|=n>1$, then any conjugacy class of $G$ has at most $n/2$ elements.
+Let $Z(G)$ be the @[center]cu:algebra:final-exam-prep:group-theory:s2-2:df:center of $G$. Show that if $|G:Z(G)|=n>1$, then any @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy of $G$ has at most $n/2$ elements.

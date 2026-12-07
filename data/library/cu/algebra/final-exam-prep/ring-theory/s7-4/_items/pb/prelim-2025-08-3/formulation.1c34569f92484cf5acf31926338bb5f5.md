@@ -1,1 +1,1 @@
-Let $R$ be an integral domain that is not a field. Show every nonzero ideal of $R$ contains a proper nonzero subideal.
+Let $R$ be an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings that is not a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field. Show every nonzero @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal of $R$ contains a proper nonzero subideal.

@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §4.5, printed pp. 139–149.
 
-Write down both restrictions on each Sylow count. If they leave more than one possibility, try counting elements, acting on the Sylow subgroups, or bounding intersections. Distinct Sylow subgroups can share nonidentity elements.
+Write down both restrictions on each Sylow count. If they leave more than one possibility, try counting elements, acting on the @[Sylow subgroups]cu:algebra:final-exam-prep:group-theory:s3-2:df:sylow-order, or bounding intersections. Distinct Sylow subgroups can share nonidentity elements.
 
 ## Reading order
 

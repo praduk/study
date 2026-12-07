@@ -1,3 +1,3 @@
-The maximal subgroups of a simple group $G$ of order $168$ consist of two conjugacy classes of copies of $S_4$ (the normalizers of the two Klein four-subgroup types) and one class of nonabelian groups of order $21$ (the Sylow $7$-normalizers).
+The @[maximal subgroups]cu:algebra:final-exam-prep:group-theory:s2-4:df:maximal-subgroup of a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series $G$ of order $168$ consist of two @[conjugacy classes]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy of copies of $S_4$ (the @[normalizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer of the two @[Klein four-subgroup]cu:algebra:final-exam-prep:group-theory:s2-5:df:lattice-examples types) and one class of @[nonabelian groups]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group of order $21$ (the Sylow $7$-normalizers).
 
 Dummit and Foote, §6.2, p. 209.

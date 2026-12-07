@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §8.3, printed pp. 283–294.
 
-Use valuations at irreducibles to compare factorizations, divisors and greatest common divisors. Outside a unique factorization domain, irreducibility alone does not allow a factor to be removed from one factor of a product.
+In a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings where irreducible factorizations are unique up to order and @[associates]cu:algebra:final-exam-prep:ring-theory:s8-1:df:associates, compare the exponents of @[irreducible factors]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element. Outside this setting, check whether an irreducible that divides a product must divide either factor.
 
 ## Reading order
 

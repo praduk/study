@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §7.6, printed pp. 265–269.
 
-Before splitting a quotient into factors, exhibit a sum of elements from the two ideals that equals one. Then the residue map is onto and its kernel is the intersection, which in this case equals the product.
+Before splitting a quotient into factors, exhibit a sum of elements from the two @[ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal that equals one. Then the residue map is onto and its kernel is the intersection, which in this case equals the product.
 
 ## Reading order
 
@@ -16,6 +16,7 @@ Before splitting a quotient into factors, exhibit a sum of elements from the two
 - @[Direct system]cu:algebra:final-exam-prep:ring-theory:s7-6:df:direct-system
 - @[Direct limit]cu:algebra:final-exam-prep:ring-theory:s7-6:df:directed-limits
 - @[Ring operations on a direct limit]cu:algebra:final-exam-prep:ring-theory:s7-6:th:direct-limit-ring
+- @[Neighborhood and restriction of a function]cu:algebra:final-exam-prep:ring-theory:s7-6:df:neighborhood-restriction
 - @[Germ of a function]cu:algebra:final-exam-prep:ring-theory:s7-6:df:germ
 - @[Inverse system]cu:algebra:final-exam-prep:ring-theory:s7-6:df:inverse-system
 - @[Inverse limit]cu:algebra:final-exam-prep:ring-theory:s7-6:df:inverse-limit

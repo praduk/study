@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §9.3, printed pp. 303–307.
 
-Over the integers, remove the content first. Gauss’s lemma lets you test a primitive polynomial over the rationals by testing factorizations into integral polynomials. It also explains when reduction preserves a proposed factorization.
+Over the integers, first extract a @[greatest common divisor]cu:algebra:final-exam-prep:ring-theory:s8-1:df:ring-gcd of the coefficients. For the remaining polynomial, the section compares factorizations over the integers and over the rationals. Track @[leading coefficients]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree when reducing coefficients modulo a prime.
 
 ## Reading order
 

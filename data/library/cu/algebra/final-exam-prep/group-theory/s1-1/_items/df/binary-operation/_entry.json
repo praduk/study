@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "4774f35f72964b0d86e24b9752e3241b",
+  "title": "Binary operation, identity and inverse",
+  "rank": 1500000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "16f4667b1f5e4b478dd8baf9bd851319",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.16f4667b1f5e4b478dd8baf9bd851319.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-07T04:01:04.004792+00:00",
+  "updated_at": "2026-12-07T04:01:04.004792+00:00"
+}

@@ -1,0 +1,5 @@
+The **axiom of choice** says that for any family $(A_i)_{i\in I}$ of nonempty @[sets]cu:algebra:final-exam-prep:df:set-notation there is a @[function]cu:algebra:final-exam-prep:df:maps-and-images $c$ with $c(i)\in A_i$ for every $i\in I$. Such a function makes one choice from each set.
+
+A **total order** is a @[partial order]cu:algebra:final-exam-prep:df:partial-order in which every two elements are comparable. A **least element** of a subset belongs to it and is at most every element of the subset. A **well-order** is a total order in which every nonempty subset has a least element. The @[well-ordering theorem]math:set:axiom-choice:th:well-ordering-choice gives a well-order on any given set if choice is assumed.
+
+**Transfinite recursion** along a well-ordered set defines a value at each position by a rule that determines it uniquely from the values at all earlier positions. This allows the rule to refer to an entire earlier sequence even when there is no immediately preceding position. The @[transfinite recursion theorem]math:set:ordinals:th:transfinite-recursion justifies this construction.

@@ -4,7 +4,7 @@ Since $385=5\cdot7\cdot11$, the @[Sylow counting theorem]cu:algebra:final-exam-p
 
 ### (b) The Sylow subgroup of order seven
 
-This time $n_7$ divides $55$ and is one modulo $7$. The divisors $1,5,11,55$ have residues $1,5,4,6$, respectively. Thus we again have uniqueness. Write $P$ for this normal subgroup of order seven.
+This time $n_7$ divides $55$ and is one modulo $7$. The divisors $1,5,11,55$ have residues $1,5,4,6$, respectively. Thus we again have uniqueness. Write $P$ for this @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality of order seven.
 
 Normality means that conjugation preserves $P$ as a set. To prove that it fixes every member of $P$, consider the @[conjugation homomorphism]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action
 

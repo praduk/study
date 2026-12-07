@@ -1,1 +1,1 @@
-Let $G=C_{p^2}$ for an odd prime $p$. Classify all semidirect products $G\rtimes G$ up to isomorphism.
+Let $G=C_{p^2}$ for an odd prime $p$. Classify all @[semidirect products]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect $G\rtimes G$ @[up to isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism.

@@ -4,8 +4,8 @@
 
 Zero is $0/d$, negatives negate numerators, and $d/d$ is the same identity for every denominator.
 
-**Embed the ring and invert denominators.** Fix $t\in D$. The map $r\mapsto rt/t$ preserves both operations and is injective since $t^2$ cancels. The image of $d$ has inverse $t/(td)$. These formulas also work when $R$ has no $1$.
+**Embed the @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms and invert denominators.** Fix $t\in D$. The map $r\mapsto rt/t$ preserves both operations and is @[injective]cu:algebra:final-exam-prep:df:injective-map since $t^2$ cancels. The image of $d$ has inverse $t/(td)$. These formulas also work when $R$ has no $1$.
 
-**Extend the embedding.** The only possible extension sends $a/d$ to $f(a)f(d)^{-1}$: an extension sends the identity to $1_S$ because it fixes a unit $f(d)$ in $S$. Cross multiplication verifies the formula and injectivity follows from that of $f$.
+**Extend the @[embedding]cu:algebra:final-exam-prep:ring-theory:s7-3:df:maps-ideals.** The only possible extension sends $a/d$ to $f(a)f(d)^{-1}$: an extension sends the identity to $1_S$ because it fixes a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit $f(d)$ in $S$. Cross multiplication verifies the formula and injectivity follows from that of $f$.
 
-**Specialize to a domain.** With all nonzero denominators, any nonzero fraction $a/d$ has inverse $d/a$. Its image in a field consists precisely of ratios of elements of the embedded domain, so is its smallest containing subfield.
+**Specialize to a @[domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings.** With all nonzero denominators, any nonzero fraction $a/d$ has inverse $d/a$. Its image in a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field consists precisely of ratios of elements of the embedded domain, so is its smallest containing @[subfield]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subfields-extensions.

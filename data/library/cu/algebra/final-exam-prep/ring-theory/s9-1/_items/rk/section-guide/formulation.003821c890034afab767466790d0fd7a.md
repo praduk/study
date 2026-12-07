@@ -11,6 +11,7 @@ To identify a polynomial quotient, decide what the variables become, then comput
 - @[Homogeneous polynomial]cu:algebra:final-exam-prep:ring-theory:s9-1:df:homogeneous-polynomial
 - @[Homogeneous component]cu:algebra:final-exam-prep:ring-theory:s9-1:df:homogeneous-component
 - @[Elementary symmetric polynomials]cu:algebra:final-exam-prep:ring-theory:s9-1:df:elementary-symmetric
+- @[Splitting fields and multiplicity of roots]cu:algebra:final-exam-prep:ring-theory:s9-1:df:root-factorization
 - @[Applying a ring map to polynomial coefficients]cu:algebra:final-exam-prep:ring-theory:s9-1:th:polynomial-coefficient-map
 - @[Coefficient reduction modulo an ideal]cu:algebra:final-exam-prep:ring-theory:s9-1:th:coefficient-reduction
 - @[August 2016 · 3 · Expressing an ideal as a product]cu:algebra:final-exam-prep:ring-theory:s9-1:pb:prelim-2016-08-3

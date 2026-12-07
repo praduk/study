@@ -1,1 +1,1 @@
-Every finite group has a composition series. For the trivial group the series has length zero.
+Every finite @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group has a @[composition series]cu:algebra:final-exam-prep:group-theory:s3-4:df:composition-series. For the @[trivial group]cu:algebra:final-exam-prep:group-theory:s1-1:df:subgroups-and-generators the series has length zero.

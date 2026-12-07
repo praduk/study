@@ -1,6 +1,6 @@
 ### What the proposed size would force
 
-Suppose a class of $x$ had size $p^{e-1}$. Since $e>1$, this size exceeds one, so $x$ would be noncentral. Its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $C_G(x)$ is the subgroup fixing $x$ under conjugation. The @[class-size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-size would give
+Suppose a class of $x$ had size $p^{e-1}$. Since $e>1$, this size exceeds one, so $x$ would be noncentral. Its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $C_G(x)$ is the subgroup fixing $x$ @[under conjugation]cu:algebra:final-exam-prep:group-theory:s2-2:df:conjugation. The @[class-size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-size would give
 
 $$
 |C_G(x)|=\frac{|G|}{|\operatorname{Cl}_G(x)|}

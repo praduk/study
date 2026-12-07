@@ -1,4 +1,4 @@
-Fix a prime $p$. Take the union of the groups of complex @[roots of unity]cu:algebra:final-exam-prep:group-theory:s1-1:df:roots-of-unity of orders dividing $p^m$, over all $m\ge0$. The groups are nested, so any two elements and their product and inverses lie in a common group. The union is a nontrivial abelian group.
+Fix a @[prime]cu:algebra:final-exam-prep:df:integer-prime $p$. Take the union of the @[groups]cu:algebra:final-exam-prep:group-theory:s1-1:df:group of complex @[roots of unity]cu:algebra:final-exam-prep:group-theory:s1-1:df:roots-of-unity of orders dividing $p^m$, over all $m\ge0$. The groups are nested, so any two elements and their product and inverses lie in a common group. The union is a nontrivial @[abelian group]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group.
 
 **Extract a root.** Given an element $a$ of order $p^m$ and $k>0$, write $k=p^t u$ with $p\nmid u$. First choose $b$ of $p$-power order with $b^{p^t}=a$: if $a=e^{2\pi i j/p^m}$, take $b=e^{2\pi i j/p^{m+t}}$.
 

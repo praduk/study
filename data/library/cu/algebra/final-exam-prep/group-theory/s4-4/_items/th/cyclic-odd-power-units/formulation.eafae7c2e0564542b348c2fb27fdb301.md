@@ -1,1 +1,1 @@
-For an odd prime $p$ and $a\ge1$, the unit group $(\Z/p^a\Z)^\times$ is cyclic of order $(p-1)p^{a-1}$.
+For an odd prime $p$ and $a\ge1$, the @[unit group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group-examples $(\Z/p^a\Z)^\times$ is @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic of order $(p-1)p^{a-1}$.

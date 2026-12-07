@@ -1,1 +1,1 @@
-Let $n\ge2$. Among involutions of $S_n$, the class of a single transposition is the only class of its size, except at $n=6$, where the product of three disjoint transpositions gives one other class of that size.
+Let $n\ge2$. Among @[involutions]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order of $S_n$, the class of a single @[transposition]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation is the only class of its size, except at $n=6$, where the product of three disjoint transpositions gives one other class of that size.

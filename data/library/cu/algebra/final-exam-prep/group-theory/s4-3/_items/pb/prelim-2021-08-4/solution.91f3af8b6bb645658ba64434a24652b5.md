@@ -12,6 +12,6 @@ $$
 \Phi_p(A)v=(A^p-I)u=0.
 $$
 
-By the @[cyclotomic cyclic-basis theorem]cu:algebra:final-exam-prep:group-theory:s4-3:th:cyclotomic-cyclic-basis, the $p-1$ vectors $v,Av,\ldots,A^{p-2}v$ are linearly independent. To see why the degree matters, any dependence would give a nonzero polynomial $h$ of degree at most $p-2$ with $h(A)v=0$. The @[irreducible polynomial]cu:algebra:final-exam-prep:group-theory:s4-3:th:prime-cyclotomic-irreducibility $\Phi_p$ has degree $p-1$, so it is coprime to $h$. A polynomial Bézout identity $b h+c\Phi_p=1$, evaluated at $A$ and applied to $v$, would then give $v=0$, a contradiction.
+By the @[cyclotomic cyclic-basis theorem]cu:algebra:final-exam-prep:group-theory:s4-3:th:cyclotomic-cyclic-basis, the $p-1$ vectors $v,Av,\ldots,A^{p-2}v$ are @[linearly independent]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-independence. To see why the degree matters, any dependence would give a nonzero polynomial $h$ of degree at most $p-2$ with $h(A)v=0$. The @[irreducible polynomial]cu:algebra:final-exam-prep:group-theory:s4-3:th:prime-cyclotomic-irreducibility $\Phi_p$ has degree $p-1$, so it is coprime to $h$. A polynomial Bézout identity $b h+c\Phi_p=1$, evaluated at $A$ and applied to $v$, would then give $v=0$, a contradiction.
 
 A $k$-dimensional space cannot contain $p-1$ independent vectors unless $k\ge p-1$. This proves the lower bound, attained in (a).

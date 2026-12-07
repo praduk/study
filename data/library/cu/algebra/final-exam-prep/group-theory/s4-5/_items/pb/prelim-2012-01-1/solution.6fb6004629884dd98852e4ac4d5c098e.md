@@ -6,7 +6,7 @@ $$
 H=\{1,(1\,2)\},\qquad P=\{1,(2\,3)\}.
 $$
 
-A @[Sylow 2-subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language of $G$ has order two because $|S_3|=6$. Thus $P$ qualifies. But the transpositions differ, so $P\cap H=\{1\}$. The subgroup $H$ is itself a $2$-group, and its unique Sylow $2$-subgroup is all of $H$, of order two. The intersection is too small.
+A @[Sylow 2-subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language of $G$ has order two because $|S_3|=6$. Thus $P$ qualifies. But the @[transpositions]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation differ, so $P\cap H=\{1\}$. The subgroup $H$ is itself a $2$-group, and its unique Sylow $2$-subgroup is all of $H$, of order two. The intersection is too small.
 
 ### (b) Every Sylow subgroup of $H$ has a distinct extension
 

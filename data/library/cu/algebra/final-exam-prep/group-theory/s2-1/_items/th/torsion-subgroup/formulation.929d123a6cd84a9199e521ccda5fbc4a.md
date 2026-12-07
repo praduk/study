@@ -1,1 +1,1 @@
-In an abelian group $A$, the elements of finite order form a subgroup. It is called the torsion subgroup.
+In an @[abelian group]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group $A$, the elements of @[finite order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order form a @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup. It is called the torsion subgroup.

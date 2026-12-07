@@ -1,6 +1,6 @@
 ### Express the coefficients in terms of the four original roots
 
-By @[Vieta's formulas]cu:algebra:final-exam-prep:ring-theory:s9-1:rk:symmetric-expansion, the elementary symmetric sums $e_1,e_2,e_3,e_4$ in $r_1,\ldots,r_4$ are $-A,B,-C,D$. For example, $e_2$ is the sum of all six pair products and $e_4=r_1r_2r_3r_4$. We can prove rationality by expressing the coefficients of $g$ in these four known numbers. Expanding the three factors gives
+By @[Vieta's formulas]cu:algebra:final-exam-prep:ring-theory:s9-1:rk:symmetric-expansion, the @[elementary symmetric sums]cu:algebra:final-exam-prep:ring-theory:s9-1:df:elementary-symmetric $e_1,e_2,e_3,e_4$ in $r_1,\ldots,r_4$ are $-A,B,-C,D$. For example, $e_2$ is the sum of all six pair products and $e_4=r_1r_2r_3r_4$. We can prove rationality by expressing the coefficients of $g$ in these four known numbers. Expanding the three factors gives
 
 $$
 g(x)=x^3-(s_1+s_2+s_3)x^2+(s_1s_2+s_1s_3+s_2s_3)x-s_1s_2s_3.
@@ -24,4 +24,4 @@ $$
 \boxed{g(x)=x^3-Bx^2+(AC-4D)x+4BD-A^2D-C^2.}
 $$
 
-Each coefficient is rational. The expansion counts indexed terms, so it also applies when some root values coincide.
+Each coefficient is rational. The expansion counts indexed terms, so it also applies when some @[root]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree values coincide.

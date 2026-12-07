@@ -6,6 +6,6 @@ The @[Sylow counting conditions]cu:algebra:final-exam-prep:group-theory:s4-5:th:
 
 ### When there is a unique subgroup of order seven
 
-The remaining case is $n_7=1$, so $P$ is @[normal]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal. Form $G/P$, which has order $504/7=72=2^3\cdot3^2$. By @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-existence-local, it has a subgroup $Q$ of order nine. Let $\pi:G\to G/P$ be the quotient map. The @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso yields a subgroup $\pi^{-1}(Q)$ of $G$.
+The remaining case is $n_7=1$, so $P$ is @[normal]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-normal. Form $G/P$, which has order $504/7=72=2^3\cdot3^2$. By @[Sylow existence]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow-existence-local, it has a subgroup $Q$ of order nine. Let $\pi:G\to G/P$ be the @[quotient map]cu:algebra:final-exam-prep:group-theory:s3-1:df:quotient-projection. The @[subgroup correspondence]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso yields a subgroup $\pi^{-1}(Q)$ of $G$.
 
 To compute its size, note that each member of $Q$ is a coset of $P$ with seven elements. The nine cosets are disjoint, so their union $\pi^{-1}(Q)$ has $9\cdot7=63$ elements. Its index is $504/63=8$ as required.

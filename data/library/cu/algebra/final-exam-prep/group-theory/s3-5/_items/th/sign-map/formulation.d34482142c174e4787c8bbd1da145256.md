@@ -1,1 +1,1 @@
-For permutations $\sigma,\tau\in S_n$, $\varepsilon(\sigma\tau)=\varepsilon(\sigma)\varepsilon(\tau)$. A transposition has sign $-1$.
+For @[permutations]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations $\sigma,\tau\in S_n$, $\varepsilon(\sigma\tau)=\varepsilon(\sigma)\varepsilon(\tau)$. A @[transposition]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation has sign $-1$.

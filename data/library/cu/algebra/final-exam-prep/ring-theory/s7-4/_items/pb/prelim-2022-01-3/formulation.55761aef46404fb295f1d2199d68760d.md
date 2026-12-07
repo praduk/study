@@ -1,1 +1,1 @@
-Let $R$ be a ring with identity, possibly noncommutative, having no proper nontrivial two-sided ideals. Show that its center $Z(R)$ is a field.
+Let $R$ be a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms with identity, possibly noncommutative, having no proper nontrivial @[two-sided ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal. Show that its center $Z(R)$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field.

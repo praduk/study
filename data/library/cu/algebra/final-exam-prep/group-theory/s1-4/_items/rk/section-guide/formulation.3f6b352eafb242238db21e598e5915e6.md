@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §1.4, printed pp. 34–36.
 
-An invertible matrix is an ordered basis written in columns. When counting matrices, choose each column outside the span of its predecessors. When testing conjugacy, ask whether two matrices describe the same transformation in different bases.
+Work through the definitions in the order listed below. The section ends with the August 2013 problem about a matrix whose square is the identity.
 
 **Prior material** · @[Group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group.
 
@@ -8,8 +8,11 @@ An invertible matrix is an ordered basis written in columns. When counting matri
 
 **Scalars, vectors and bases**
 
+- @[Rings with identity and their units]cu:algebra:final-exam-prep:group-theory:s1-4:df:scalar-rings
 - @[Field]cu:algebra:final-exam-prep:group-theory:s1-4:df:field
 - @[Characteristic of a field]cu:algebra:final-exam-prep:group-theory:s1-4:df:field-characteristic
+- @[Matrix entries, multiplication and inverses]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-notation
+- @[Transpose, diagonal, triangular and block matrices]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes
 - @[Vector space over a field]cu:algebra:final-exam-prep:group-theory:s1-4:df:maps-and-coordinates
 - @[Vector subspace]cu:algebra:final-exam-prep:group-theory:s1-4:df:vector-subspace
 - @[Span of a family of vectors]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-span
@@ -55,10 +58,12 @@ An invertible matrix is an ordered basis written in columns. When counting matri
 **Determinants and polynomial evaluation**
 
 - @[Determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace
+- @[Minors, cofactors and adjugate]cu:algebra:final-exam-prep:group-theory:s1-4:df:cofactor-adjugate
 - @[The determinant is the normalized alternating multilinear form]cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-columns
 - @[Trace of a matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-trace
 - @[Determinant of a triangular matrix]cu:algebra:final-exam-prep:group-theory:s1-4:th:triangular-determinant
 - @[Multiplicativity of the determinant]cu:algebra:final-exam-prep:group-theory:s1-4:th:determinant-product
+- @[Polynomials, factors, roots and splitting over a field]cu:algebra:final-exam-prep:group-theory:s1-4:df:scalar-polynomials
 - @[Polynomial evaluation at a linear operator]cu:algebra:final-exam-prep:group-theory:s1-4:df:operator-polynomials
 - @[Polynomial evaluation preserves sums and products]cu:algebra:final-exam-prep:group-theory:s1-4:th:operator-evaluation-laws
 - @[Minimal polynomial of an operator]cu:algebra:final-exam-prep:group-theory:s1-4:df:minimal-polynomial

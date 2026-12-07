@@ -1,6 +1,6 @@
 ### Why properness is needed
 
-Take $I=R$. If $R=I_1\cap I_2$, both ideals contain $R$ and must equal $R$, so (a) holds. Condition (b) holds because every element is already in $R$. Yet a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal is required to be proper. Hence the unrestricted equivalence fails. Assume for the rest of the proof that $I$ is proper.
+Take $I=R$. If $R=I_1\cap I_2$, both @[ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal contain $R$ and must equal $R$, so (a) holds. Condition (b) holds because every element is already in $R$. Yet a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal is required to be proper. Hence the unrestricted equivalence fails. Assume for the rest of the proof that $I$ is proper.
 
 ### A prime ideal satisfies (a) and (b)
 

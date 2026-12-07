@@ -1,1 +1,1 @@
-Let $R$ be a ring with unity $1\ne0$. If every nonzero element in $R$ has a left inverse, show that $R$ is a division ring.
+Let $R$ be a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms with unity $1\ne0$. If every nonzero element in $R$ has a @[left inverse]cu:algebra:final-exam-prep:ring-theory:s7-1:df:one-sided-inverse, show that $R$ is a @[division ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:division-ring.

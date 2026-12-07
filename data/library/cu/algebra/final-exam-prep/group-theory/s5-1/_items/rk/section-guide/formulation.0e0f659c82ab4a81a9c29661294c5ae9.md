@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §5.1, printed pp. 152–158.
 
-In a direct product, powers are coordinatewise. Compute element orders using a least common multiple. Counting elements killed by a chosen power can distinguish groups of the same order.
+In a @[direct product]cu:algebra:final-exam-prep:group-theory:s1-1:df:coordinate-product, powers are coordinatewise. Compute @[element orders]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order using a @[least common multiple]cu:algebra:final-exam-prep:th:gcd-lcm-exponents. Counting elements killed by a chosen power can distinguish groups of the same order.
 
 ## Reading order
 

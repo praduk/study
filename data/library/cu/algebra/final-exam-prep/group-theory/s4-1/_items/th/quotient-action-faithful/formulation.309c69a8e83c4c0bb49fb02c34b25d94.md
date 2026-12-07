@@ -1,1 +1,1 @@
-Let $K$ be the kernel of an action of $G$ on $X$. Then $(gK)\cdot x=g\cdot x$ gives a faithful action of $G/K$ with the same orbits.
+Let $K$ be the @[kernel of an action]cu:algebra:final-exam-prep:group-theory:s1-7:df:action-kernel of $G$ on $X$. Then $(gK)\cdot x=g\cdot x$ gives a @[faithful action]cu:algebra:final-exam-prep:group-theory:s1-7:df:faithful-action of $G/K$ with the same @[orbits]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit.

@@ -1,1 +1,1 @@
-Suppose $n=pq$ where $p,q$ are primes with $p\not\equiv1\pmod q$ and $q\not\equiv1\pmod p$. Show that there is only one group of order $n$ up to isomorphism.
+Suppose $n=pq$ where $p,q$ are primes with $p\not\equiv1\pmod q$ and $q\not\equiv1\pmod p$. Show that there is only one @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $n$ @[up to isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism.

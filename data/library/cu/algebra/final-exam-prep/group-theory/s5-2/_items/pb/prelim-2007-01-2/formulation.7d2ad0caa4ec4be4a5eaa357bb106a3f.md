@@ -1,1 +1,1 @@
-Classify up to isomorphism all groups of order $8$. Give full proofs. General theorems may be used if stated clearly.
+Classify @[up to isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism all @[groups of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $8$. Give full proofs. General theorems may be used if stated clearly.

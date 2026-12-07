@@ -1,1 +1,1 @@
-For an eigenvalue $\lambda$ of an operator on a finite-dimensional space, $\dim E_\lambda$ is at most the multiplicity of $t-\lambda$ in the characteristic polynomial.
+For an @[eigenvalue]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenvalue $\lambda$ of an operator on a @[finite-dimensional]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis space, $\dim E_\lambda$ is at most the multiplicity of $t-\lambda$ in the @[characteristic polynomial]cu:algebra:final-exam-prep:group-theory:s1-4:df:characteristic-polynomial.

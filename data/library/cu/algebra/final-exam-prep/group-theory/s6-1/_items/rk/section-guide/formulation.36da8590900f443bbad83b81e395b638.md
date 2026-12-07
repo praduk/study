@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §6.1, printed pp. 188–201.
 
-In a finite prime-power group, the center supplies a smaller quotient for induction. In more general groups, distinguish the derived series, which tests solvability, from the central series, which tests nilpotence.
+In a finite @[prime-power group]cu:algebra:final-exam-prep:group-theory:s3-2:df:sylow-order, taking the quotient by its @[center]cu:algebra:final-exam-prep:group-theory:s2-2:df:center allows induction on the order. Two other constructions in this section repeatedly take centers of quotients or form @[commutator subgroups]cu:algebra:final-exam-prep:group-theory:s3-1:df:derived-subgroup. Track where each sequence ends.
 
 ## Reading order
 
@@ -14,8 +14,6 @@ In a finite prime-power group, the center supplies a smaller quotient for induct
 
 - @[Lower central series]cu:algebra:final-exam-prep:group-theory:s6-1:df:lower-central-series
 
-- @[August 2009 · 1 · Three existence questions for finite groups]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2009-08-1
-
 - @[A nontrivial normal subgroup meets the center of a p-group]cu:algebra:final-exam-prep:group-theory:s6-1:th:p-group-structure
 
 - @[Normal subgroups of prescribed order inside a p-group]cu:algebra:final-exam-prep:group-theory:s6-1:th:p-normal-chain
@@ -27,6 +25,8 @@ In a finite prime-power group, the center supplies a smaller quotient for induct
 - @[Nilpotent groups satisfy the normalizer condition]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-normalizer-condition
 
 - @[A finite group is nilpotent exactly when its Sylow subgroups are normal]cu:algebra:final-exam-prep:group-theory:s6-1:th:nilpotent-finite
+
+- @[August 2009 · 1 · Three existence questions for finite groups]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2009-08-1
 
 - @[January 2013 · 2 · Sylow intersections and a product of nilpotent normal subgroups]cu:algebra:final-exam-prep:group-theory:s6-1:pb:prelim-2013-01-2
 

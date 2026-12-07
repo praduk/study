@@ -1,1 +1,1 @@
-Let $T=\prod_j C_{p^{e_j}}$ for a prime $p$ and positive integers $e_j$. For $k\ge0$, the number of elements $x$ satisfying $p^kx=0$ is $p^{b_k}$, where $b_k=\sum_j\min(k,e_j)$. These counts determine the multiset of exponents $e_j$.
+Let $T=\prod_j C_{p^{e_j}}$ for a prime $p$ and positive integers $e_j$. For $k\ge0$, the number of elements $x$ satisfying $p^kx=0$ is $p^{b_k}$, where $b_k=\sum_j\min(k,e_j)$. These counts determine the @[multiset]cu:algebra:final-exam-prep:df:set-notation of exponents $e_j$.

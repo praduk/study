@@ -1,1 +1,1 @@
-Let $f(x)=x^4-2\in\Q[x]$. Show that $f(x)$ is irreducible over $\Q$. This is the polynomial assertion in part (a).
+Let $f(x)=x^4-2\in\Q[x]$. Show that $f(x)$ is @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element over $\Q$. This is the @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions assertion in part (a).

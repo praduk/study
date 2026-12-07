@@ -1,6 +1,6 @@
 ### Show that the ideal is proper
 
-By the definition of a @[generated ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:generated-prime-max, the elements of $(x,y)$ are precisely the polynomials $xu+yv$ with $u,v\in\Q[x,y]$. Every such polynomial takes the value zero at $(0,0)$. The constant polynomial $1$ takes the value one, so $1\notin(x,y)$.
+By the definition of a @[generated ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:generated-prime-max, the elements of $(x,y)$ are precisely the @[polynomials]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions $xu+yv$ with $u,v\in\Q[x,y]$. Every such polynomial takes the value zero at $(0,0)$. The constant polynomial $1$ takes the value one, so $1\notin(x,y)$.
 
 ### Determine what a single generator would have to divide
 

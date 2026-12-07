@@ -1,1 +1,1 @@
-Every @[maximal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:maximal-ideal in a nonzero commutative unital ring is a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal.
+Every @[maximal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:maximal-ideal in a nonzero @[commutative]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring @[unital ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:multiplicative-identity is a @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal.

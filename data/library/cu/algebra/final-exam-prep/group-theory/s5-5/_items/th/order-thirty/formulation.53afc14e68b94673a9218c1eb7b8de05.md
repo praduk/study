@@ -1,1 +1,1 @@
-The groups of order thirty up to isomorphism are $C_{30}$, $C_5\times S_3$, $C_3\times D_{10}$ and $D_{30}$, where $D_n$ denotes the dihedral group of order $n$.
+The @[groups of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order thirty @[up to isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism are $C_{30}$, $C_5\times S_3$, $C_3\times D_{10}$ and $D_{30}$, where $D_n$ denotes the @[dihedral group]cu:algebra:final-exam-prep:group-theory:s1-2:df:dihedral of order $n$.

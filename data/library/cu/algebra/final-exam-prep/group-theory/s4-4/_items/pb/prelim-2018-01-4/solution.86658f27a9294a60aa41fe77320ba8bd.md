@@ -6,9 +6,9 @@ $$
 v=\frac{v+Av}{2}+\frac{v-Av}{2}.
 $$
 
-Applying $A$ and using $A^2v=v$ shows that the first summand is fixed and the second is negated. The two @[eigenspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace intersect only at zero, since $w=-w$ forces $2w=0$. Joining bases of the two spaces therefore gives an eigenbasis with diagonal entries in $\{1,-1\}$.
+Applying $A$ and using $A^2v=v$ shows that the first summand is fixed and the second is negated. The two @[eigenspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:eigenspace intersect only at zero, since $w=-w$ forces $2w=0$. Joining bases of the two spaces therefore gives an @[eigenbasis]cu:algebra:final-exam-prep:group-theory:s1-4:df:diagonalizable with diagonal entries in $\{1,-1\}$.
 
-The two entries have product $1$, so they are both $1$ or both $-1$. A scalar matrix gives the same scalar operator in every basis. The first case would give $A=I$, contrary to order two, leaving $A=-I$. This matrix really has order two and determinant one because $-1\ne1$. Uniqueness implies the requested conjugacy here.
+The two entries have product $1$, so they are both $1$ or both $-1$. A @[scalar matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes gives the same scalar operator in every basis. The first case would give $A=I$, contrary to order two, leaving $A=-I$. This matrix really has order two and @[determinant]cu:algebra:final-exam-prep:group-theory:s1-4:df:det-trace one because $-1\ne1$. Uniqueness implies the requested conjugacy here.
 
 ### In characteristic two, all involutions have the same matrix in a suitable basis
 
@@ -18,6 +18,6 @@ $$
 J=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
 $$
 
-Thus any two involutions are conjugate by an invertible change of basis over $F$, as required by @[matrix similarity]cu:algebra:final-exam-prep:group-theory:s4-4:rk:matrix-conjugation-basis.
+Thus any two @[involutions]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order are conjugate by an invertible @[change of basis]cu:algebra:final-exam-prep:group-theory:s1-4:th:change-of-basis over $F$, as required by @[matrix similarity]cu:algebra:final-exam-prep:group-theory:s4-4:rk:matrix-conjugation-basis.
 
 $J$ and its transpose are distinct because their nonzero off-diagonal entries are in different positions. Each has determinant one, is nonidentity, and squares to $I$ because $1+1=0$. This works even over $\F_2$. Therefore the necessary and sufficient condition for a **unique** order-two element is $\boxed{\operatorname{char}F\ne2}$.

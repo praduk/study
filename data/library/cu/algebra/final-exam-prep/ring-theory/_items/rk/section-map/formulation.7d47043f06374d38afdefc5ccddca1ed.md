@@ -1,6 +1,6 @@
 **75 prelim problems · §§7.1–9.5.** Choose a section below. Each section lists its definitions, theorems and prelim problems in reading order.
 
-For a polynomial problem, write down the coefficient ring first. The ring determines which elements are units, when division with remainder is available, and which irreducibility criteria apply.
+For a polynomial problem, first identify where the coefficients lie. Changing the allowed coefficients can change which factorizations are possible.
 
 ### Chapter 7
 

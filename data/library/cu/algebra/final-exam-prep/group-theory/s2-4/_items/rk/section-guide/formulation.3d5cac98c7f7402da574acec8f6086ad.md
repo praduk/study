@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §2.4, printed pp. 61–66.
 
-To prove that a set generates the group, give a method for writing every element as a word in it. To show a proposed endomorphism is determined, check what it does on that generating set.
+To prove that a set generates the @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group, give a method for writing every element as a word in it. To show a proposed @[endomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms is determined, check what it does on that @[generating set]cu:algebra:final-exam-prep:group-theory:s1-1:df:subgroups-and-generators.
 
 **Prior material** · @[One-step subgroup test]cu:algebra:final-exam-prep:group-theory:s2-1:th:subgroup-criterion · @[Cyclic group and generator]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic.
 

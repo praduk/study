@@ -1,1 +1,3 @@
 In an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings, an irreducible element is a nonzero nonunit $r$ for which every $r=ab$ has a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit factor. A nonzero nonunit that admits a product of two nonunits is reducible.
+
+In a @[polynomial ring]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions over a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field, these are precisely the nonconstant polynomials which cannot be expressed as a product of two polynomials of positive degree. Thus **irreducible over $F$** refers to factorization with coefficients in $F$.

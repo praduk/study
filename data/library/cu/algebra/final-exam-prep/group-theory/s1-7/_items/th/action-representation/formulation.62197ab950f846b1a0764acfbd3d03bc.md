@@ -1,3 +1,3 @@
-Actions of $G$ on $X$ correspond bijectively to homomorphisms $G\to S_X$. The kernel is trivial exactly when the action is faithful. In particular, the left regular action is faithful.
+A **permutation representation** of $G$ on $X$ is a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms from $G$ into the @[symmetric group]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations $S_X$. Actions of $G$ on $X$ correspond @[bijectively]cu:algebra:final-exam-prep:df:map-properties to homomorphisms $G\to S_X$. The @[kernel]cu:algebra:final-exam-prep:group-theory:s1-7:df:action-kernel is trivial exactly when the action is @[faithful]cu:algebra:final-exam-prep:group-theory:s1-7:df:faithful-action. In particular, the @[left regular action]cu:algebra:final-exam-prep:group-theory:s1-7:df:actions is faithful.
 
 Dummit and Foote, third edition, §1.7, pp. 42–44.

@@ -1,1 +1,1 @@
-If $T$ has matrix $A=(a_{ij})$ in ordered bases, its dual map has matrix $A^{\mathsf T}$ in the corresponding dual bases.
+If $T$ has matrix $A=(a_{ij})$ in @[ordered bases]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis, its @[dual map]cu:algebra:final-exam-prep:group-theory:s1-4:df:dual-map has matrix $A^{\mathsf T}$ in the corresponding @[dual bases]cu:algebra:final-exam-prep:group-theory:s1-4:th:dual-basis.

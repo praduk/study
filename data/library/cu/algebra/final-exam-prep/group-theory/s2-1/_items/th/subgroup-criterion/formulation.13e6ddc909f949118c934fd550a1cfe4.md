@@ -1,1 +1,1 @@
-A subset $H$ of a group is a @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup exactly when $H\ne\varnothing$ and $xy^{-1}\in H$ for every $x,y\in H$.
+A subset $H$ of a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group is a @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup exactly when $H\ne\varnothing$ and $xy^{-1}\in H$ for every $x,y\in H$.

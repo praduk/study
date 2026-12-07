@@ -1,1 +1,1 @@
-Suppose there exist a surjective homomorphism $\alpha:\Z^n\to G$ and an injective homomorphism $\beta:\Z^n\to G$. What are the possible isomorphism types of $G$?
+Suppose there exist a surjective @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms $\alpha:\Z^n\to G$ and an injective homomorphism $\beta:\Z^n\to G$. What are the possible @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism types of $G$?

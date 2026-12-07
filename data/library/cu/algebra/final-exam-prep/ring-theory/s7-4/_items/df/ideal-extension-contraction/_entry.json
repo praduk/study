@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "22dbdfb333234f72ae3e68eda4515746",
+  "title": "Extension and contraction of ideals",
+  "rank": 3500000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "156be1f42cbd4b42b975766c6dfbb448",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.156be1f42cbd4b42b975766c6dfbb448.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-07T04:01:34.329766+00:00",
+  "updated_at": "2026-12-07T04:01:34.329766+00:00"
+}

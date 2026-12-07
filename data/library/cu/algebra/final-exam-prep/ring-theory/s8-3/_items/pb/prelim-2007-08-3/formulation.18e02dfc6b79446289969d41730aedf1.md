@@ -1,1 +1,3 @@
-Let $R$ be an integral domain in which every nonzero element factors into finitely many irreducibles up to a unit. For nonzero $a,b\in R$ define the ideal $I_{a,b}=\{x\in R: ax\in(b)\}$. Show that $R$ is a UFD if and only if $I_{a,b}$ is principal for any nonzero $a,b$.
+Let $R$ be an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings in which every nonzero element factors into finitely many @[irreducibles]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element up to a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit. For nonzero $a,b\in R$ define the @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I_{a,b}=\{x\in R: ax\in(b)\}$. Show that $R$ is a @[UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition if and only if $I_{a,b}$ is principal for any nonzero $a,b$.
+
+In @[colon ideal notation]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations, $I_{a,b}=((b):a)$.

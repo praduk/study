@@ -1,0 +1,3 @@
+An **ordered pair** $(a,b)$ records two values in order. Two ordered pairs are equal exactly when their first values agree and their second values agree. For @[sets]cu:algebra:final-exam-prep:df:set-notation $A,B$, their **Cartesian product** $A\times B$ consists of pairs $(a,b)$ with $a\in A$ and $b\in B$. More generally, an element of $A_1\times\cdots\times A_n$ is an **ordered tuple** $(a_1,\ldots,a_n)$ with coordinate $a_i\in A_i$. We write $A^n$ when all $A_i=A$.
+
+A **binary relation** from $A$ to $B$ is a subset $R\subseteq A\times B$. Write $aRb$ when $(a,b)\in R$. A relation **on** $A$ takes $B=A$.

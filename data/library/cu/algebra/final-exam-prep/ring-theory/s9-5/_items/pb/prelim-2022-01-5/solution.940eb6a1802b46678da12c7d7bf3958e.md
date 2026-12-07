@@ -1,6 +1,6 @@
 ### If $a\ne0$, all roots are distinct
 
-The polynomial splits in the algebraic closure, so there are $2p$ roots **counting multiplicity**, its degree. To count distinct roots, differentiate. In characteristic $p$ the term $2p x^{2p-1}$ vanishes, so $f'=a$. If $a\ne0$, this nonzero constant cannot vanish at any root. By the @[repeated-root criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:formal-derivative, each root is simple. Hence there are $\boxed{2p}$ distinct roots.
+The @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions @[splits]cu:algebra:final-exam-prep:ring-theory:s9-1:df:root-factorization in the @[algebraic closure]cu:algebra:final-exam-prep:ring-theory:s9-5:df:algebraic-closure, so there are $2p$ @[roots]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree **counting multiplicity**, its degree. To count distinct roots, differentiate. In characteristic $p$ the term $2p x^{2p-1}$ vanishes, so $f'=a$. If $a\ne0$, this nonzero constant cannot vanish at any root. By the @[repeated-root criterion]cu:algebra:final-exam-prep:ring-theory:s9-4:th:formal-derivative, each root is simple. Hence there are $\boxed{2p}$ distinct roots.
 
 ### If $a=0$, reduce to a quadratic
 

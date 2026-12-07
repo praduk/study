@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §7.1, printed pp. 223–233.
 
-State the ring conventions before using an identity, commutativity or cancellation. In a domain, multiplication by a nonzero element is injective. In a finite domain this map is also surjective, which produces an inverse.
+Start with the ring axioms and the conventions for multiplication. For the finite case, follow the argument from multiplication by a nonzero element to an @[injective]cu:algebra:final-exam-prep:df:injective-map map, then use finiteness to prove it is @[surjective]cu:algebra:final-exam-prep:df:surjective-map.
 
 ## Reading order
 
@@ -16,6 +16,7 @@ State the ring conventions before using an identity, commutativity or cancellati
 - @[Zero and sign identities in a ring]cu:algebra:final-exam-prep:ring-theory:s7-1:th:ring-signs
 - @[Integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings
 - @[Subring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subring
+- @[Subfields, extensions and the prime field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:subfields-extensions
 - @[Quadratic integer ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:quadratic-integers
 - @[Norm and units in a quadratic integer ring]cu:algebra:final-exam-prep:ring-theory:s7-1:th:quadratic-norm
 - @[Cancellation in a ring]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite

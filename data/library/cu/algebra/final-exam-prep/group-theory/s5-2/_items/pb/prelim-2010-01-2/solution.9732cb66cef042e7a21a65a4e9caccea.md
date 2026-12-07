@@ -1,6 +1,6 @@
 ### Two automorphisms force commutativity
 
-Suppose $|\Aut(G)|=2$. The @[conjugation homomorphism]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action identifies $G/Z(G)$ with the subgroup of inner automorphisms. Its order divides two by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, so it is cyclic (possibly trivial). Choose $gZ(G)$ generating this quotient. Every element of $G$ is then $g^i z$ for some integer $i$ and some central $z$. Two such elements commute because the powers of $g$ commute with one another and both central factors commute with everything. Hence $G$ is abelian.
+Suppose $|\Aut(G)|=2$. The @[conjugation homomorphism]cu:algebra:final-exam-prep:group-theory:s4-4:th:automorphism-action identifies $G/Z(G)$ with the subgroup of @[inner automorphisms]cu:algebra:final-exam-prep:group-theory:s4-4:df:inner-automorphism. Its order divides two by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange, so it is @[cyclic]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic (possibly trivial). Choose $gZ(G)$ generating this quotient. Every element of $G$ is then $g^i z$ for some integer $i$ and some central $z$. Two such elements commute because the powers of $g$ commute with one another and both central factors commute with everything. Hence $G$ is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group.
 
 ### A noncyclic abelian group would have at least three automorphisms
 
@@ -12,7 +12,7 @@ $$
 
 on these factors, leaving any other factors fixed. The formula is well-defined because changing $y$ by $n$ does not change its residue modulo $m$. It is additive, and subtracting $y$ in the first coordinate gives its inverse. It differs from the identity because it takes $(0,1)$ to $(1,1)$.
 
-If $G$ has an element of order greater than two, inversion $g\mapsto-g$ is another automorphism since $G$ is abelian. Inversion moves that element, and it differs from $T$ because it keeps the first coordinate of $(0,1)$ zero. If every element has order at most two, the two selected factors both equal $C_2$. Now exchanging the coordinates sends $(0,1)$ to $(1,0)$, different from both earlier images. Each case gives a contradiction. Thus $G=C_n$ is cyclic.
+If $G$ has @[an element of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order greater than two, inversion $g\mapsto-g$ is another automorphism since $G$ is abelian. Inversion moves that element, and it differs from $T$ because it keeps the first coordinate of $(0,1)$ zero. If every element has order at most two, the two selected factors both equal $C_2$. Now exchanging the coordinates sends $(0,1)$ to $(1,0)$, different from both earlier images. Each case gives a contradiction. Thus $G=C_n$ is cyclic.
 
 ### Which cyclic groups work?
 

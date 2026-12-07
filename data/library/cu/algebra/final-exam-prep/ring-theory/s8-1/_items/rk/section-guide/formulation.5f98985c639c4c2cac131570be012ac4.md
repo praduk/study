@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §8.1, printed pp. 270–279.
 
-A divisibility algorithm needs a quotient in the ring and a remainder that is zero or has strictly smaller Euclidean value. For Gaussian integers, rounding real and imaginary parts supplies both at once.
+In a division argument, seek a quotient in the given @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms and a remainder that is zero or smaller under the proposed function. For the @[Gaussian integers]cu:algebra:final-exam-prep:ring-theory:s7-1:df:quadratic-integers, try rounding the real and imaginary parts of a complex quotient.
 
 ## Reading order
 

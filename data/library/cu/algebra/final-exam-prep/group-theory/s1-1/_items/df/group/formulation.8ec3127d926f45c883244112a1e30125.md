@@ -1,4 +1,4 @@
-A **group** is a set $G$ with a binary operation $G\times G\to G$, written $(a,b)\mapsto ab$, satisfying three axioms.
+A **group** is a set $G$ with a @[binary operation]cu:algebra:final-exam-prep:group-theory:s1-1:df:binary-operation $G\times G\to G$, written $(a,b)\mapsto ab$, satisfying three axioms.
 
 1. For all $a,b,c\in G$, $(ab)c=a(bc)$.
 2. There is an element $1\in G$ such that $1a=a1=a$ for every $a\in G$.

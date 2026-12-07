@@ -1,1 +1,1 @@
-Any two bases of a finite-dimensional vector space have the same cardinality.
+Any two @[bases]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis of a finite-dimensional @[vector space]cu:algebra:final-exam-prep:group-theory:s1-4:df:maps-and-coordinates have the same @[cardinality]cu:algebra:final-exam-prep:df:set-notation.

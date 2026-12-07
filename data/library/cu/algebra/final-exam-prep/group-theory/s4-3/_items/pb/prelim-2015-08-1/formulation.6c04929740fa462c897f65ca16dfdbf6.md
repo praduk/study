@@ -1,1 +1,1 @@
-Show that if every conjugacy class of a finite group $G$ has size at most four, then $G$ is solvable.
+Show that if every @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy of a finite group $G$ has size at most four, then $G$ is @[solvable]cu:algebra:final-exam-prep:group-theory:s3-4:df:solvability.

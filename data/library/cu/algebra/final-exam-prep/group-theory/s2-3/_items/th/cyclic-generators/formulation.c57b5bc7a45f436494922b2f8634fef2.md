@@ -1,1 +1,1 @@
-For a finite cyclic group $\langle x\rangle$ of order $n$, $x^a$ generates exactly when $\gcd(a,n)=1$. Thus there are $\varphi(n)$ generators. An infinite cyclic group has exactly two generators, $x$ and $x^{-1}$.
+For a finite @[cyclic group]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic $\langle x\rangle$ of order $n$, $x^a$ generates exactly when $\gcd(a,n)=1$. Thus there are $\varphi(n)$ generators. An infinite cyclic group has exactly two generators, $x$ and $x^{-1}$.

@@ -1,1 +1,1 @@
-For fields $F\subseteq E$, an element $\alpha\in E$ is algebraic over $F$ if some nonzero $f\in F[x]$ satisfies $f(\alpha)=0$. Such an $f$ is an annihilating polynomial for $\alpha$.
+For @[fields]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field $F\subseteq E$, an element $\alpha\in E$ is algebraic over $F$ if some nonzero $f\in F[x]$ satisfies $f(\alpha)=0$. Such an $f$ is an annihilating @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions for $\alpha$.

@@ -1,1 +1,1 @@
-The set $R^\times$ of all units in a ring $R$ with identity forms a group under multiplication.
+The set $R^\times$ of all @[units]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit in a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms $R$ with identity forms a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group under multiplication.

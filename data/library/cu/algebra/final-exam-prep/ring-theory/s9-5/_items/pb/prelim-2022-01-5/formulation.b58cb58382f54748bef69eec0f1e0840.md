@@ -1,1 +1,1 @@
-For $a,b\in\F_p$, how many roots does $f(x)=x^{2p}+ax+b$ have in an algebraic closure of $\F_p$?
+For $a,b\in\F_p$, how many @[roots]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree does $f(x)=x^{2p}+ax+b$ have in an @[algebraic closure]cu:algebra:final-exam-prep:ring-theory:s9-5:df:algebraic-closure of $\F_p$?

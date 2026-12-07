@@ -1,1 +1,1 @@
-Suppose $f\in\Z[x]$ is monic and irreducible of degree four. Suppose $\alpha$ and $\alpha^2$ are both roots for some $\alpha\in\C$. What is $f$?
+Suppose $f\in\Z[x]$ is @[monic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree and @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element of degree four. Suppose $\alpha$ and $\alpha^2$ are both roots for some $\alpha\in\C$. What is $f$?

@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §4.3, printed pp. 122–132.
 
-For conjugacy classes, calculate the index of a centralizer. For a union of classes proposed as a normal subgroup, include the identity and check whether the total could divide the group order.
+For @[conjugacy classes]cu:algebra:final-exam-prep:group-theory:s2-2:df:conjugation, calculate the index of a @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal. For a union of classes proposed as a @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality, include the identity and check whether the total could divide the group order.
 
 ## Reading order
 
@@ -41,6 +41,8 @@ For conjugacy classes, calculate the index of a centralizer. For a union of clas
 - @[January 2014 · 6(a) · Transpositions and equal-sized equivalence classes]cu:algebra:final-exam-prep:group-theory:s4-3:pb:prelim-2014-01-6-a
 
 - @[August 2015 · 1 · Solvability from small conjugacy classes]cu:algebra:final-exam-prep:group-theory:s4-3:pb:prelim-2015-08-1
+
+- @[Field extensions and the group acting on polynomial roots]cu:algebra:final-exam-prep:group-theory:s4-3:df:field-extension-notation
 
 - @[August 2018 · 3(d) · Generating the symmetric group from two cycle types]cu:algebra:final-exam-prep:group-theory:s4-3:pb:prelim-2018-08-3-d
 

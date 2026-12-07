@@ -1,1 +1,1 @@
-For $f:G\to H$ a homomorphism with kernel $K$, the fiber of $f(g)$ is both $gK$ and $Kg$, for every $g\in G$.
+For $f:G\to H$ a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms with @[kernel]cu:algebra:final-exam-prep:group-theory:s3-1:df:group-kernel-image $K$, the fiber of $f(g)$ is both $gK$ and $Kg$, for every $g\in G$.

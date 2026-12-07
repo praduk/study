@@ -1,1 +1,1 @@
-Let $p,q$ be distinct prime integers such that neither $x^2\equiv p\pmod q$ nor $x^2\equiv -p\pmod q$ has an integer solution. Show that $\Z[\sqrt{pq}]$ is not a UFD. The suggested norm is $N(x+y\sqrt{pq})=x^2-pqy^2$.
+Let $p,q$ be distinct @[prime integers]cu:algebra:final-exam-prep:df:integer-prime such that neither $x^2\equiv p\pmod q$ nor $x^2\equiv -p\pmod q$ has an integer solution. Show that $\Z[\sqrt{pq}]$ is not a @[UFD]cu:algebra:final-exam-prep:ring-theory:s8-3:df:ufd-definition. The suggested norm is $N(x+y\sqrt{pq})=x^2-pqy^2$.

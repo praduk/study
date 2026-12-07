@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "f5a587de86aa4dcf8f7ca8a1845cd412",
-  "title": "Every nontrivial group with no proper subgroups has prime order",
+  "title": "A nontrivial group with no nontrivial proper subgroups has prime order",
   "rank": 6500000,
   "header": "",
   "problem_family": "",
@@ -29,5 +29,5 @@
   "review_enabled": true,
   "proof_review_enabled": true,
   "created_at": "2026-12-07T00:31:20.398044+00:00",
-  "updated_at": "2026-12-07T00:40:04.294621+00:00"
+  "updated_at": "2026-12-07T04:01:04.004792+00:00"
 }

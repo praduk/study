@@ -1,1 +1,1 @@
-In a finite-dimensional vector space, any linearly independent family extends to a finite basis.
+In a @[finite-dimensional]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis @[vector space]cu:algebra:final-exam-prep:group-theory:s1-4:df:maps-and-coordinates, any @[linearly independent]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-independence family extends to a finite basis.

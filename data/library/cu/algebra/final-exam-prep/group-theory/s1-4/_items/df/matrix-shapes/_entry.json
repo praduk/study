@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "80fe905979a0408ca51c812129b8bbef",
+  "title": "Transpose, diagonal, triangular and block matrices",
+  "rank": 2600000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "65ed72ffa8aa404ab669ed4f694c093e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.65ed72ffa8aa404ab669ed4f694c093e.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-07T04:01:04.004792+00:00",
+  "updated_at": "2026-12-07T04:01:04.004792+00:00"
+}

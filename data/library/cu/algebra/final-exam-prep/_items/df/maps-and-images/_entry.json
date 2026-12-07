@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "c002d11e1ae745e486ceeb77f8b9e8f8",
+  "title": "Functions, images, fibers and composition",
+  "rank": 7000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d01a0cce02b24fff861095b8444f8e93",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d01a0cce02b24fff861095b8444f8e93.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-07T04:00:55.936476+00:00",
+  "updated_at": "2026-12-07T04:00:55.936476+00:00"
+}

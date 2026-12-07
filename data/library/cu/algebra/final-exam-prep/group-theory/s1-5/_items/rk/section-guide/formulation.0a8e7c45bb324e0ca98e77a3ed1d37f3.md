@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §1.5, printed p. 36.
 
-Keep track of element orders. In the quaternion group every element outside the center has order four and the central element $-1$ is the unique involution. This distinguishes two nonabelian groups of the same size.
+Keep track of which elements square to the identity and which @[commute]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group with every element. These two tests can distinguish @[groups]cu:algebra:final-exam-prep:group-theory:s1-1:df:group of the same size.
 
 **Prior material** · @[Identity, inverses and the inverse of a product]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws · @[General linear group]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-groups.
 

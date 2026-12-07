@@ -1,1 +1,1 @@
-Let $R$ be a commutative unital ring with $1\ne0$. Show that if every proper principal ideal of $R$ is prime, then $R$ is a field.
+Let $R$ be a @[commutative]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring @[unital ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:multiplicative-identity with $1\ne0$. Show that if every proper @[principal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal of $R$ is prime, then $R$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field.

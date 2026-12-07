@@ -1,1 +1,1 @@
-Let $p,q$ be distinct primes. Show that $\sqrt[q]{p}+\sqrt[p]{q}$ is irrational.
+Let $p,q$ be distinct @[primes]cu:algebra:final-exam-prep:df:integer-prime. Using the @[positive real roots]cu:algebra:final-exam-prep:df:number-systems, show that $\sqrt[q]{p}+\sqrt[p]{q}$ is @[irrational]cu:algebra:final-exam-prep:df:number-systems.

@@ -1,1 +1,1 @@
-A proper ideal $I$ is irreducible if $I=J\cap K$ for ideals $J,K$ implies $I=J$ or $I=K$. This is the intersection condition in the characterization of prime ideals as irreducible radical ideals.
+A @[proper ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal $I$ is irreducible if $I=J\cap K$ for ideals $J,K$ implies $I=J$ or $I=K$. This is the intersection condition in the characterization of @[prime ideals]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal as irreducible @[radical ideals]cu:algebra:final-exam-prep:ring-theory:s7-4:df:radical-terms.

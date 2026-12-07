@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §9.2, printed pp. 299–303.
 
-In a quotient by a monic polynomial, reduce to degree below the modulus. To invert a residue over a field, apply the Euclidean algorithm to it and the modulus. A Bézout identity supplies the inverse exactly when the gcd is one.
+In a quotient by a @[monic polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree, reduce to degree below the modulus. To invert a residue over a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field, apply the Euclidean algorithm to it and the modulus. A Bézout identity supplies the inverse exactly when the @[gcd]cu:algebra:final-exam-prep:ring-theory:s8-1:df:ring-gcd is one.
 
 ## Reading order
 

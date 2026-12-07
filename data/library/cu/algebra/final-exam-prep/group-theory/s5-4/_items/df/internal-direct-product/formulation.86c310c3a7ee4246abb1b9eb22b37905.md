@@ -1,1 +1,1 @@
-Let $H,K\trianglelefteq G$. The group $G$ is the **internal direct product** of $H$ and $K$ if $H\cap K=1$ and $G=HK$. Unlike an external tuple construction, these factors are specified subgroups of one group.
+Let $H,K\trianglelefteq G$. The group $G$ is the **@[internal direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product** of $H$ and $K$ if $H\cap K=1$ and $G=HK$. Unlike an external tuple construction, these factors are specified subgroups of one group.

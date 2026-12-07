@@ -1,12 +1,12 @@
 ### Count the irreducibles that can contribute at degree six
 
-Let $N_d$ count monic irreducibles of degree $d$ over $\F_7$. The @[monic factorization count]cu:algebra:final-exam-prep:ring-theory:s9-3:rk:monic-count says
+Let $N_d$ count @[monic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree @[irreducibles]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element of degree $d$ over $\F_7$. The @[monic factorization count]cu:algebra:final-exam-prep:ring-theory:s9-3:rk:monic-count says
 
 $$
 7^m=\sum_{d\mid m}dN_d.
 $$
 
-Here is how the divisors enter. There are $7^m$ monic polynomials of degree $m$. By @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean, we can specify each one by choosing the multiplicity of each monic irreducible. An irreducible of degree $d$ contributes the series $1+t^d+t^{2d}+\cdots$ recording its possible total degrees. Thus
+Here is how the divisors enter. There are $7^m$ monic @[polynomials]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions of degree $m$. By @[unique factorization]cu:algebra:final-exam-prep:ring-theory:s9-2:th:polynomial-field-euclidean, we can specify each one by choosing the multiplicity of each monic irreducible. An irreducible of degree $d$ contributes the series $1+t^d+t^{2d}+\cdots$ recording its possible total degrees. Thus
 
 $$
 A(t)=\sum_{m\ge0}7^m t^m=\prod_{d\ge1}(1-t^d)^{-N_d}.

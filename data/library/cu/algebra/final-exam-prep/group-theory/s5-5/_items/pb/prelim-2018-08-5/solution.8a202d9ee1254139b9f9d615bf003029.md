@@ -1,12 +1,12 @@
 ### Determine the possible conjugation actions
 
-Choose generators $a$ of the normal copy of $C_{p^2}$ and $b$ of the acting copy. By the @[definition of a semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect, we must choose a homomorphism from $\langle b\rangle$ to $\Aut(\langle a\rangle)$. By @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut, the image of $b$ has the form $a\mapsto a^u$ for a unit $u$ modulo $p^2$. Conjugating $j$ times sends $a$ to $a^{u^j}$. Consequently the relation $b^{p^2}=1$ holds for this action exactly when
+Choose generators $a$ of the normal copy of $C_{p^2}$ and $b$ of the acting copy. By the @[definition of a semidirect product]cu:algebra:final-exam-prep:group-theory:s5-5:df:semidirect, we must choose a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms from $\langle b\rangle$ to $\Aut(\langle a\rangle)$. By @[automorphisms of a cyclic group]cu:algebra:final-exam-prep:group-theory:s4-4:th:cyclic-aut, the image of $b$ has the form $a\mapsto a^u$ for a unit $u$ modulo $p^2$. Conjugating $j$ times sends $a$ to $a^{u^j}$. Consequently the relation $b^{p^2}=1$ holds for this action exactly when
 
 $$
 u^{p^2}\equiv1\pmod{p^2}.
 $$
 
-Reduce modulo $p$. The residue of $u$ in $\F_p^\times$ now has order dividing $p^2$ and dividing $|\F_p^\times|=p-1$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. These integers are coprime, so $u\equiv1\pmod p$. Write $u=1+kp$ modulo $p^2$, where $0\le k<p$. Conversely the binomial expansion gives $(1+kp)^j\equiv1+jkp\pmod{p^2}$ for $j\ge1$, because all higher terms contain at least $p^2$. In particular $j=p$ gives one, so every listed $u$ defines a valid action.
+Reduce modulo $p$. The residue of $u$ in $\F_p^\times$ now has order dividing $p^2$ and dividing $|\F_p^\times|=p-1$ by @[Lagrange’s theorem]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange. These integers are coprime, so $u\equiv1\pmod p$. Write $u=1+kp$ modulo $p^2$, where $0\le k<p$. Conversely $(1+jkp)(1+kp)=1+(j+1)kp+jk^2p^2$. The last term vanishes modulo $p^2$. Starting at $j=0$, @[induction]cu:algebra:final-exam-prep:th:induction gives $(1+kp)^j\equiv1+jkp\pmod{p^2}$ for every $j\ge0$. In particular $j=p$ gives one, so every listed $u$ defines a valid action.
 
 ### Compare the resulting products
 
@@ -18,4 +18,4 @@ $$
 u^j\equiv 1+jkp\equiv 1+p\pmod{p^2}.
 $$
 
-Thus, in suitable generators, **every** nontrivial action is $bab^{-1}=a^{1+p}$. This determines the multiplication because every element is uniquely $a^i b^k$, and the displayed relation tells how to move $b$ past $a$. The action occurs by the construction above and is nontrivial since $a^p\ne1$. Its group is therefore nonabelian. We get exactly two isomorphism types, the direct product and this one nonabelian semidirect product.
+Thus, in suitable generators, **every** nontrivial action is $bab^{-1}=a^{1+p}$. This determines the multiplication because every element is uniquely $a^i b^k$, and the displayed relation tells how to move $b$ past $a$. The action occurs by the construction above and is nontrivial since $a^p\ne1$. Its group is therefore @[nonabelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group. We get exactly two @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism types, the @[direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product and this one nonabelian semidirect product.

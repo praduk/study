@@ -1,1 +1,1 @@
-Let $H$ be a normal subgroup of prime index $p$ in a group $G$. Let $a\in H$. Its conjugacy class inside $G$ has size $m$. Show that its conjugacy class inside $H$ has size either $m$ or $m/p$.
+Let $H$ be a @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality of prime index $p$ in a group $G$. Let $a\in H$. Its @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy inside $G$ has size $m$. Show that its conjugacy class inside $H$ has size either $m$ or $m/p$.

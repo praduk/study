@@ -1,1 +1,1 @@
-Every integer $n>1$ is a product of positive primes. The multiset of prime factors, with multiplicity, is unique.
+Every integer $n>1$ is a product of positive @[primes]cu:algebra:final-exam-prep:df:integer-prime. The @[multiset]cu:algebra:final-exam-prep:df:set-notation of prime factors, with multiplicity, is unique.

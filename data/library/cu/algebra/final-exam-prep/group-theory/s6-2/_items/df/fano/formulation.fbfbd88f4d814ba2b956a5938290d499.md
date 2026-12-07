@@ -1,3 +1,5 @@
+A point–line **incidence structure** specifies a set of points, a set of lines and a @[relation]cu:algebra:final-exam-prep:df:products-and-relations indicating which points lie on which lines. Points are **collinear** if one line contains them all. An **@[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism** of two such structures is a pair of bijections, one on points and one on lines, preserving incidence in both directions.
+
 The **Fano plane** is the following finite incidence structure.
 
 - Its points are the seven nonzero vectors of $\mathbb F_2^3$.

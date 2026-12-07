@@ -1,1 +1,1 @@
-A nonempty finite subset $H$ of a group $G$ is a subgroup if and only if it is closed under multiplication.
+A nonempty finite subset $H$ of a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group $G$ is a @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup if and only if it is @[closed under]cu:algebra:final-exam-prep:group-theory:s1-1:df:binary-operation multiplication.

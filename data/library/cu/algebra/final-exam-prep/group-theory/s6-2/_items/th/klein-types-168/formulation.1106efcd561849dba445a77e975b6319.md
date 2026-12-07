@@ -1,3 +1,3 @@
-In a simple group $G$ of order $168$, the Klein four-subgroups form two conjugacy classes of size seven. Each Sylow $2$-subgroup contains one of each type; both Klein normalizers are isomorphic to $S_4$.
+In a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series $G$ of order $168$, the @[Klein four-subgroups]cu:algebra:final-exam-prep:group-theory:s2-5:df:lattice-examples form two @[conjugacy classes]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy of size seven. Each @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $2$-subgroup contains one of each type; both Klein @[normalizers]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer are @[isomorphic]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism to $S_4$.
 
 Dummit and Foote, §6.2, p. 209.

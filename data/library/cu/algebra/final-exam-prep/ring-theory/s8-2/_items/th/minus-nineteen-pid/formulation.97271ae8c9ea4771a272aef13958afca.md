@@ -1,1 +1,1 @@
-The quadratic integer ring $\mathcal O=\Z[(1+\sqrt{-19})/2]$ is a principal ideal domain with no Euclidean norm.
+The @[quadratic integer ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:quadratic-integers $\mathcal O=\Z[(1+\sqrt{-19})/2]$ is a @[principal ideal domain]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh with no @[Euclidean norm]cu:algebra:final-exam-prep:ring-theory:s8-1:df:euclidean-data.

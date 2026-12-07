@@ -1,1 +1,1 @@
-A local ring is a commutative unital ring having exactly one @[maximal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:maximal-ideal.
+A local ring is a @[commutative]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring @[unital ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:multiplicative-identity having exactly one @[maximal ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:maximal-ideal.

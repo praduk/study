@@ -1,1 +1,1 @@
-In the ring $\R[[x]]$ of formal power series $\sum_{k\ge0}a_kx^k$ over $\R$, (a) determine the units and (b) show that the ring is a principal ideal domain.
+In the @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms $\R[[x]]$ of @[formal power series]cu:algebra:final-exam-prep:ring-theory:s7-2:df:series-definitions $\sum_{k\ge0}a_kx^k$ over $\R$, (a) determine the @[units]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit and (b) show that the ring is a @[principal ideal domain]cu:algebra:final-exam-prep:ring-theory:s8-2:df:pid-dh.

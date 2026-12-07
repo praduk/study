@@ -1,1 +1,1 @@
-Every permutation is a product of transpositions. The parity of their number is the same for every such factorization.
+Every @[permutation]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations is a product of @[transpositions]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation. The parity of their number is the same for every such factorization.

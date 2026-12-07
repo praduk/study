@@ -1,1 +1,1 @@
-Find the minimal polynomial over $\Q$ of $\sqrt{2+\sqrt2}$. This is the polynomial request in part (a).
+Find the @[minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:df:minimal-polynomial over $\Q$ of the @[nested radical]cu:algebra:final-exam-prep:df:number-systems $\sqrt{2+\sqrt2}$. This is the @[polynomial]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions request in part (a).

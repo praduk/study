@@ -1,1 +1,1 @@
-In dimension $d$ over a field of $q$ elements, there are $(q^d-1)/(q-1)$ one-dimensional subspaces and equally many hyperplanes (subspaces of codimension one).
+In @[dimension]cu:algebra:final-exam-prep:group-theory:s1-4:df:vector-dimension $d$ over @[a field]cu:algebra:final-exam-prep:group-theory:s1-4:df:field of $q$ elements, there are $(q^d-1)/(q-1)$ one-dimensional @[subspaces]cu:algebra:final-exam-prep:group-theory:s1-4:df:vector-subspace and equally many hyperplanes (subspaces of codimension one).

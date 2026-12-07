@@ -1,1 +1,1 @@
-Let $p$ be prime. The polynomial $\Phi_p(t)=1+t+\cdots+t^{p-1}$ has no factorization in $\Q[t]$ into two polynomials of positive degree.
+Let $p$ be prime. The **prime cyclotomic polynomial** $\Phi_p(t)=1+t+\cdots+t^{p-1}$ has no factorization in $\Q[t]$ into two polynomials of positive degree, so it is @[irreducible]cu:algebra:final-exam-prep:group-theory:s1-4:df:scalar-polynomials.

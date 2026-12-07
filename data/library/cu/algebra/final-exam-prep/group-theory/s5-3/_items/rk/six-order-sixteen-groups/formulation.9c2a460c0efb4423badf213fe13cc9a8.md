@@ -1,4 +1,4 @@
-First compare the largest element order. Then count nonidentity solutions of $x^2=1$ within each row of candidates.
+First compare the largest @[element order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order. Then count nonidentity solutions of $x^2=1$ within each row of candidates.
 
 1. **An element of order eight.** For $D_{16},QD_{16},M_{16}$ take $r$ of order eight, $s^2=1$ and $srs=r^a$ with $a=-1,3,5$, respectively. The rotation subgroup has one involution. Since $(r^i s)^2=r^{(1+a)i}$, there are respectively $8,4,2$ involutions outside it. The totals are $9,5,3$.
 

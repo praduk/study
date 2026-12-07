@@ -1,1 +1,1 @@
-If $g=u\prod_{i=1}^r h_i^{e_i}\in F[x]$ is nonconstant over a field, with $u\in F^\times$, $e_i\ge1$ and distinct monic irreducibles $h_i$, then $F[x]/(g)\cong\prod_{i=1}^r F[x]/(h_i^{e_i})$.
+If $g=u\prod_{i=1}^r h_i^{e_i}\in F[x]$ is nonconstant over a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field, with $u\in F^\times$, $e_i\ge1$ and distinct @[monic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree @[irreducibles]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element $h_i$, then $F[x]/(g)\cong\prod_{i=1}^r F[x]/(h_i^{e_i})$.

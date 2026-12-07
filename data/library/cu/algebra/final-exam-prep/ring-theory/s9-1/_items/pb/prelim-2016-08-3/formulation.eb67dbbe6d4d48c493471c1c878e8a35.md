@@ -1,1 +1,1 @@
-Let $R$ be a commutative ring with identity. (i) Suppose $I$ is an ideal contained in $(a)$. Show that $I=(a)J$ for some ideal $J$. (ii) In $R=\C[x,y]$ give ideals $I\subseteq A$ such that no ideal $J$ satisfies $I=AJ$.
+Let $R$ be a @[commutative ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring with identity. (i) Suppose $I$ is an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal contained in $(a)$. Show that $I=(a)J$ for some ideal $J$. (ii) In $R=\C[x,y]$ give ideals $I\subseteq A$ such that no ideal $J$ satisfies $I=AJ$.

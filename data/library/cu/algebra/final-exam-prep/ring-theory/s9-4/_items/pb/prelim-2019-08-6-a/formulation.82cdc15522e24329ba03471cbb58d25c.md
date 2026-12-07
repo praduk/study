@@ -1,1 +1,1 @@
-Let $\alpha=\sqrt{2+\sqrt3}$. What is its minimal polynomial over $\Q$?
+Let the @[nested radical]cu:algebra:final-exam-prep:df:number-systems be $\alpha=\sqrt{2+\sqrt3}$. What is its @[minimal polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:df:minimal-polynomial over $\Q$?

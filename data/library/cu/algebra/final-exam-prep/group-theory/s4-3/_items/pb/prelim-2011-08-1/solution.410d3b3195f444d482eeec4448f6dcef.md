@@ -1,6 +1,6 @@
 ### Express the class size as an index
 
-For $x\in G$, its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $C_G(x)$ consists of the elements that commute with $x$. Equivalently it is the stabilizer of $x$ for the conjugation action. The @[class-size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-size therefore gives
+For $x\in G$, its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $C_G(x)$ consists of the elements that commute with $x$. Equivalently it is the @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer of $x$ for the conjugation action. The @[class-size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-size therefore gives
 
 $$
 |\operatorname{Cl}_G(x)|=[G:C_G(x)].

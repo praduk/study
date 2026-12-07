@@ -1,1 +1,1 @@
-Let $N\trianglelefteq G$. If $G/N$ has derived length $a$ and $N$ has derived length $b$, then $G$ is solvable of derived length at most $a+b$.
+Let $N\trianglelefteq G$. If $G/N$ has @[derived length]cu:algebra:final-exam-prep:group-theory:s6-1:df:derived $a$ and $N$ has derived length $b$, then $G$ is @[solvable]cu:algebra:final-exam-prep:group-theory:s3-4:df:solvability of derived length at most $a+b$.

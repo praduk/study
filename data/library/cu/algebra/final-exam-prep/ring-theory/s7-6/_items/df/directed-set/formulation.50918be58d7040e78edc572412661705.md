@@ -1,1 +1,1 @@
-A directed set is a nonempty @[partially ordered set]cu:algebra:final-exam-prep:df:partial-order $(D,\le)$ such that for each $i,j\in D$ there is $k\in D$ with $i\le k$ and $j\le k$. Repeatedly choosing a common upper bound gives one for every nonempty finite family.
+A directed set is a nonempty @[partially ordered set]cu:algebra:final-exam-prep:df:partial-order $(D,\le)$ such that for each $i,j\in D$ there is $k\in D$ with $i\le k$ and $j\le k$. Repeatedly choosing a common @[upper bound]cu:algebra:final-exam-prep:df:chain-bound gives one for every nonempty finite family.

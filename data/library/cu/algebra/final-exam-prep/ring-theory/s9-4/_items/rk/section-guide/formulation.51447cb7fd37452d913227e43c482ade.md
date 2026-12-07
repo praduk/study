@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §9.4, printed pp. 307–313.
 
-Choose a test matched to the polynomial. Absence of a root suffices in degrees two and three. For a quartic also rule out two quadratic factors. A translation can reveal an Eisenstein prime that is invisible in the original coefficients.
+Choose a test matched to the polynomial. A polynomial of degree two or three over a field is irreducible exactly when it has no root in that field. For a @[quartic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree also rule out two quadratic factors. Replacing $x$ by $x+a$ can make divisibility of the coefficients by a single prime easier to see.
 
 ## Reading order
 

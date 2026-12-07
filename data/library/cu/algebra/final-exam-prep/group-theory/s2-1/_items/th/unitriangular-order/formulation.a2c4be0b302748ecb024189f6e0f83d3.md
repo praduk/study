@@ -1,1 +1,1 @@
-If $F$ has $q$ elements and $n\ge1$, the upper and lower unitriangular groups in size $n$ each have order $q^{n(n-1)/2}$.
+If $F$ has $q$ elements and $n\ge1$, the upper and @[lower unitriangular]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes @[groups]cu:algebra:final-exam-prep:group-theory:s1-1:df:group in size $n$ each have order $q^{n(n-1)/2}$.

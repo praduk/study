@@ -1,4 +1,4 @@
-For integers $0\le k\le n$, an $n$-element set has
+For @[integers]cu:algebra:final-exam-prep:df:number-systems $0\le k\le n$, an $n$-element set has
 
 $$
 \binom{n}{k}=\frac{n!}{k!(n-k)!}

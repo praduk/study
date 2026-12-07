@@ -1,6 +1,6 @@
 ### Rule out the linear factors
 
-In $\F_2$ the only possible roots are $0$ and $1$. We have $f(0)=1$ and $f(1)=1+1+1=1$. The @[factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem therefore excludes all linear factors. A nontrivial factorization of a quartic must have degrees $1+3$ or $2+2$. Only the latter can remain, and its quadratic factors must both be irreducible, since a reducible quadratic would give a linear divisor of $f$.
+In $\F_2$ the only possible roots are $0$ and $1$. We have $f(0)=1$ and $f(1)=1+1+1=1$. The @[factor theorem]cu:algebra:final-exam-prep:ring-theory:s9-4:th:factor-theorem therefore excludes all @[linear factors]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree. A nontrivial factorization of a quartic must have degrees $1+3$ or $2+2$. Only the latter can remain, and its quadratic factors must both be @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element, since a reducible quadratic would give a linear divisor of $f$.
 
 ### Test the only irreducible quadratic
 

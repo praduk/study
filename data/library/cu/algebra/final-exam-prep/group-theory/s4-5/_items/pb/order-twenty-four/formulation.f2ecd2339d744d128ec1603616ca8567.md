@@ -1,1 +1,1 @@
-Prove that every group of order $24$ has a normal subgroup of order $4$ or a normal subgroup of order $8$ (or both).
+Prove that every @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $24$ has a @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality of order $4$ or a normal subgroup of order $8$ (or both).

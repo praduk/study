@@ -1,1 +1,1 @@
-If $G$ is a finite group and $H\le G$, then $|G|=[G:H]|H|$. Consequently the order of $H$ divides the order of $G$.
+If $G$ is a finite @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group and $H\le G$, then $|G|=[G:H]|H|$. Consequently the order of $H$ @[divides]cu:algebra:final-exam-prep:df:divides the order of $G$.

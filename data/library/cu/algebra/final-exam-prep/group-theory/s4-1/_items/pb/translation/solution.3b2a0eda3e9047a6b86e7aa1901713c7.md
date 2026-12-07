@@ -1,6 +1,6 @@
 ### (a) Number of orbits
 
-Every tuple $(h_1,\ldots,h_k)$ lies in the same orbit as
+Every tuple $(h_1,\ldots,h_k)$ lies in the same @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit as
 $$
 h_1^{-1}\cdot(h_1,\ldots,h_k)
 =
@@ -31,7 +31,7 @@ g^r\cdot(h_1,\ldots,h_k)=(h_1,\ldots,h_k)
 $$
 Hence, if $g$ has finite order $d$, every cycle has length exactly $d$.
 
-In particular, if $|G|=n$ is finite, the $n^k$ tuples split into $n^k/d$ disjoint cycles of length $d$. Thus
+In particular, if $|G|=n$ is finite, the $n^k$ tuples split into $n^k/d$ @[disjoint cycles]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation of length $d$. Thus
 $$
 \boxed{\text{Cycle type of }g=d^{\,n^k/d},\qquad d=\operatorname{ord}(g).}
 $$
@@ -41,4 +41,4 @@ If $G$ is infinite, the same cycle-length argument applies: elements of finite o
 $$
 [G:\langle g\rangle]\,|G|^{k-1}.
 $$
-Indeed, the ratios $h_1^{-1}h_2,\ldots,h_1^{-1}h_k$ remain fixed, while the first coordinate runs through a right coset $\langle g\rangle h_1$.
+Indeed, the ratios $h_1^{-1}h_2,\ldots,h_1^{-1}h_k$ remain fixed, while the first coordinate runs through a @[right coset]cu:algebra:final-exam-prep:group-theory:s3-1:df:fibers-cosets $\langle g\rangle h_1$.

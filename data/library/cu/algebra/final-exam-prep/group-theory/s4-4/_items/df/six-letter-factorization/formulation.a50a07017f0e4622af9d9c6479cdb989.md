@@ -1,1 +1,1 @@
-On a set of six letters, a **matching** partitions the letters into three unordered pairs. A **factorization** partitions all fifteen pairs into five matchings. A relabeling sends each matching and factorization to another one.
+On a set of six letters, a **matching** partitions the letters into three unordered pairs (two-element @[subsets]cu:algebra:final-exam-prep:df:set-notation). A **factorization** partitions all fifteen pairs into five matchings. A relabeling sends each matching and factorization to another one.

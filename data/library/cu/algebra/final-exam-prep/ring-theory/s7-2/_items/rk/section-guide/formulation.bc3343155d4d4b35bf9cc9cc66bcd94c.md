@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §7.2, printed pp. 233–239.
 
-Choose a description in which multiplication is explicit. For a matrix ring, matrix units isolate a single entry. For a group ring, compare coefficients in the group basis. For polynomials over a domain, start with the leading term.
+Track how to multiply the basic terms in each construction. For matrices the individual positions matter. For formal sums indexed by @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group elements, compare coefficients at the same group element. For polynomials over an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings, start with the highest nonzero term.
 
 ## Reading order
 

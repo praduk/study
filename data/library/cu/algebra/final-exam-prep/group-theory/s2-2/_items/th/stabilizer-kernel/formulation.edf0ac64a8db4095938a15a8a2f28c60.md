@@ -1,1 +1,1 @@
-For a $G$-action on $X$, $G_x$ is a subgroup for every $x\in X$, and the kernel of the action is a subgroup of $G$.
+For a $G$-action on $X$, $G_x$ is a @[subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup for every $x\in X$, and the @[kernel of the action]cu:algebra:final-exam-prep:group-theory:s1-7:df:action-kernel is a subgroup of $G$.

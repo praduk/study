@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §1.2, printed pp. 23–28.
 
-Write a symmetry uniquely as a rotation or a rotation followed by a reflection. Conjugating a rotation by a reflection reverses its exponent. This one rule computes orders and detects which subgroups a reflection preserves.
+Label the vertices around a @[regular polygon]cu:algebra:final-exam-prep:group-theory:s1-1:df:roots-of-unity. Track where two neighboring vertices go to determine how the entire polygon moves.
 
 **Prior material** · @[Identity, inverses and the inverse of a product]cu:algebra:final-exam-prep:group-theory:s1-1:th:basic-laws.
 

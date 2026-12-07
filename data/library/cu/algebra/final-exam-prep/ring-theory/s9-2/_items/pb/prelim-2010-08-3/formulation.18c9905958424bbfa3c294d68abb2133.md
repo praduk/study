@@ -1,1 +1,1 @@
-Show that $x,y,z$ are irreducible and prime in $k[x,y,z]$, where $k$ is a field. Prove that $k[x,y,z]/(xy-z^2)$ is an integral domain.
+Show that $x,y,z$ are @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element and prime in $k[x,y,z]$, where $k$ is a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field. Prove that $k[x,y,z]/(xy-z^2)$ is an @[integral domain]cu:algebra:final-exam-prep:ring-theory:s7-1:df:domains-subrings.

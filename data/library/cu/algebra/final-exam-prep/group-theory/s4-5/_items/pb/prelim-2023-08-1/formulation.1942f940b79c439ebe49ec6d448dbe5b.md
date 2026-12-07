@@ -1,1 +1,1 @@
-Suppose $|G|=504=2^3\cdot3^2\cdot7$. If $G$ has an element of order $21$, show that $G$ has a subgroup of index $8$. Hint from the exam: examine the possible numbers of Sylow $7$-subgroups.
+Suppose $|G|=504=2^3\cdot3^2\cdot7$. If $G$ has @[an element of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $21$, show that $G$ has a @[subgroup of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index $8$. Hint from the exam: examine the possible numbers of @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $7$-subgroups.

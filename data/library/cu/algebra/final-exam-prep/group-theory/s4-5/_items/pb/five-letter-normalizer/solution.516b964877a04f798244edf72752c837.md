@@ -2,7 +2,7 @@
 
 Since $5!=120=5\cdot24$, a @[Sylow 5-subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language of $S_5$ has order five. To count these subgroups, first count their generators. A permutation of five letters has order five exactly when it is a $5$-cycle, by the @[cycle-order formula]cu:algebra:final-exam-prep:group-theory:s1-3:th:cycle-order. Write each such cycle starting at $1$. The other four letters can occur in any order, so there are $4!=24$ choices, with no repetitions.
 
-Every nonidentity element of a @[group of prime order]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group generates it. Thus each subgroup contributes four generators, and no generator can count for two different subgroups. There are $24/4=6$ Sylow $5$-subgroups. They are all conjugate, and the stabilizer of $P$ under conjugation is its @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer. The @[Sylow normalizer-index formula]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow therefore gives
+Every nonidentity element of a @[group of prime order]cu:algebra:final-exam-prep:group-theory:s3-2:th:prime-order-group generates it. Thus each subgroup contributes four generators, and no generator can count for two different subgroups. There are $24/4=6$ Sylow $5$-subgroups. They are all conjugate, and the @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer of $P$ @[under conjugation]cu:algebra:final-exam-prep:group-theory:s2-2:df:conjugation is its @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer. The @[Sylow normalizer-index formula]cu:algebra:final-exam-prep:group-theory:s4-5:th:sylow therefore gives
 
 $$
 [S_5:N_{S_5}(P)]=6,\qquad |N_{S_5}(P)|=120/6=20.

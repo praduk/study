@@ -2,11 +2,11 @@
 
 ### 1. A normal maximal subgroup has prime index
 
-Since $H\trianglelefteq G$, the quotient $G/H$ is a group. By the **subgroup correspondence theorem**, its subgroups correspond to subgroups $K$ satisfying
+Since $H\trianglelefteq G$, the @[quotient]cu:algebra:final-exam-prep:group-theory:s3-1:th:quotient-law $G/H$ is a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group. By the @[subgroup correspondence theorem]cu:algebra:final-exam-prep:group-theory:s3-3:th:fourth-iso, its subgroups correspond to subgroups $K$ satisfying
 $$
 H\le K\le G.
 $$
-Because $H$ is maximal, the only possibilities are $K=H$ and $K=G$. Thus $G/H$ is nontrivial and has no nontrivial proper subgroups.  @[So,]no-proper-subgroups $[G:H]$ has prime order.
+Because $H$ is maximal, the only possibilities are $K=H$ and $K=G$. Thus $G/H$ is nontrivial and has no nontrivial proper subgroups.  The quotient therefore has @[prime]cu:algebra:final-exam-prep:df:integer-prime order by @[the prime-order criterion]cu:algebra:final-exam-prep:group-theory:s3-3:th:no-proper-subgroups. Its order is $[G:H]$, so this @[index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index is prime.
 
 ### 2. A non-normal maximal subgroup with composite index
 
@@ -20,14 +20,14 @@ $$
 $$
 which is composite.
 
-**$H$ is maximal.** Let $A=\set{1,2,3,4}$.  Suppose $H<K\le S_4$. Some element of $K$ moves $4$ to one of $1,2,3$. Since $H$ permutes $1,2,3$ arbitrarily, the orbit of $4$ under $K$ contains all four points. The stabilizer of $4$ in $K$ is exactly $H$, so the orbit–stabilizer theorem gives
+**$H$ is maximal.** Let $A=\set{1,2,3,4}$.  Suppose $H<K\le S_4$. Some element of $K$ moves $4$ to one of $1,2,3$. Since $H$ permutes $1,2,3$ arbitrarily, the @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit of $4$ under $K$ contains all four points. The @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer of $4$ in $K$ is exactly $H$, so the map $kH\mapsto k(4)$ sends the @[left cosets]cu:algebra:final-exam-prep:group-theory:s3-1:df:fibers-cosets of $H$ @[bijectively]cu:algebra:final-exam-prep:df:map-properties to the four points: two elements have the same image of $4$ exactly when their quotient $k_2^{-1}k_1$ fixes $4$. Counting these cosets gives
 $$
 \aligned{
 |K| &= |\Orb_K(4)||\Stab_K(4)| \\
 |K| &= 4|H| = 24.
 }
 $$
-Thus $K=S_4$, proving maximality.
+Thus $K=S_4$, proving @[maximality]cu:algebra:final-exam-prep:group-theory:s2-4:df:maximal-subgroup.
 
 **$H$ is not normal.** We have $(12)\in H$, but
 $$
@@ -44,7 +44,7 @@ Let
 $$
 G=\langle r,s\mid r^p=s^2=1,\ srs=r^{-1}\rangle,
 $$
-where $p$ is an odd prime. Every element of $G$ is either a rotation $r^i$ or a reflection $r^is$, with $0\le i<p$.
+where $p$ is an odd prime. Every element of $G$ is either a @[rotation]cu:algebra:final-exam-prep:group-theory:s1-2:df:dihedral $r^i$ or a reflection $r^is$, with $0\le i<p$.
 
 The maximal subgroups are:
 - The rotation subgroup $\langle r\rangle$, of order $p$ and index $2$.

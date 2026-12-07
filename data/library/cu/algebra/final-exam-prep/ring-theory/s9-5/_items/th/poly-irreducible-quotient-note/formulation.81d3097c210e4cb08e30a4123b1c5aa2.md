@@ -1,1 +1,1 @@
-For a field $F$ and nonconstant $h\in F[x]$, $F[x]/(h)$ is a field exactly when $h$ is irreducible.
+For a @[field]cu:algebra:final-exam-prep:ring-theory:s7-1:df:field $F$ and nonconstant $h\in F[x]$, $F[x]/(h)$ is a field exactly when $h$ is @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element.

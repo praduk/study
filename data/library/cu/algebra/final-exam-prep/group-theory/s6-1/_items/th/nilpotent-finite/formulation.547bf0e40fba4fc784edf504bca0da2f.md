@@ -1,3 +1,3 @@
-For a finite group $G$, nilpotence is equivalent to every Sylow subgroup being normal. In that case $G$ is the internal direct product of its Sylow subgroups. The normalizer condition $H<N_G(H)$ for every proper subgroup is another equivalent test.
+For a finite group $G$, @[nilpotence]cu:algebra:final-exam-prep:group-theory:s6-1:df:nilpotent-class is equivalent to every @[Sylow subgroup]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language being normal. In that case $G$ is the @[internal direct product]cu:algebra:final-exam-prep:group-theory:s5-1:df:direct-product of its Sylow subgroups. The @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer condition $H<N_G(H)$ for every @[proper subgroup]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup is another equivalent test.
 
 Dummit and Foote, §6.1, pp. 191–192, Thm. 3 and Cor. 4.

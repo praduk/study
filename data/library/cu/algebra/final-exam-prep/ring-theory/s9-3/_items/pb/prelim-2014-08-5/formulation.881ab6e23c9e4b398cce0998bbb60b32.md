@@ -1,1 +1,1 @@
-Find the number of monic irreducible sextic polynomials in $\F_3[x]$.
+Find the number of @[monic]cu:algebra:final-exam-prep:ring-theory:s7-2:df:polynomial-degree @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element sextic @[polynomials]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions in $\F_3[x]$.

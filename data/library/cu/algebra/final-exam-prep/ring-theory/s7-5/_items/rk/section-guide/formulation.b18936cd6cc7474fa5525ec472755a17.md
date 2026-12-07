@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §7.5, printed pp. 260–265.
 
-Keep track of the denominators that are allowed. To test a unit, check whether its reciprocal belongs to the same ring. With denominators that are non-zero-divisors, equality of two fractions reduces to cross multiplication.
+Keep track of the denominators that are allowed. To test a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit, check whether its reciprocal belongs to the same @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms. With denominators that are @[non-zero-divisors]cu:algebra:final-exam-prep:ring-theory:s7-1:df:zero-divisor, equality of two fractions reduces to cross multiplication.
 
 ## Reading order
 

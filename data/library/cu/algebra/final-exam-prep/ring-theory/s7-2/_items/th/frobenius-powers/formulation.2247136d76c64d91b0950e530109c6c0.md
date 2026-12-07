@@ -1,1 +1,3 @@
-If $a,b$ commute in a ring of prime @[characteristic]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic $p$, then $(a+b)^{p^k}=a^{p^k}+b^{p^k}$ for $k\ge1$.
+If $a,b$ commute in a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms of prime @[characteristic]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-characteristic $p$, then $(a+b)^{p^k}=a^{p^k}+b^{p^k}$ for $k\ge1$.
+
+In a @[commutative]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring @[unital ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:multiplicative-identity of prime characteristic $p$, the map $a\mapsto a^p$ is the **Frobenius map**. The identity above shows it preserves addition, and @[commutativity]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring gives $(ab)^p=a^pb^p$.

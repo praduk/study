@@ -1,1 +1,1 @@
-For $H\le K\le G$, $[G:H]=[G:K][K:H]$, with cardinal multiplication if an index is infinite. In particular if $[G:H]$ is prime, $H$ is maximal.
+For $H\le K\le G$, $[G:H]=[G:K][K:H]$, where multiplication of @[cardinalities]cu:algebra:final-exam-prep:df:set-notation means the cardinality of a @[Cartesian product]cu:algebra:final-exam-prep:df:products-and-relations, also for infinite sets. In particular if $[G:H]$ is @[prime]cu:algebra:final-exam-prep:df:integer-prime, $H$ is maximal.

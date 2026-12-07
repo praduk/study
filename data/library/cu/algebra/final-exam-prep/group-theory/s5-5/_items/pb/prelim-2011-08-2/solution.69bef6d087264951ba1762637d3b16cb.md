@@ -1,6 +1,6 @@
 ### (a) Split a triangular matrix into its two factors
 
-Write $T,D,U$ for the groups in the question. For $t\in T$ let $\pi(t)$ be the diagonal matrix with the same diagonal entries as $t$. The $i$th diagonal entry of a product of upper triangular matrices is $t_{ii}s_{ii}$. In the sum $\sum_jt_{ij}s_{ji}$ all terms with $j<i$ or $j>i$ vanish by triangularity. Thus $\pi:T\to D$ is a homomorphism. Its restriction to $D$ is the identity, so it is onto.
+Write $T,D,U$ for the groups in the question. For $t\in T$ let $\pi(t)$ be the @[diagonal matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes with the same diagonal entries as $t$. The $i$th diagonal entry of a product of upper triangular matrices is $t_{ii}s_{ii}$. In the sum $\sum_jt_{ij}s_{ji}$ all terms with $j<i$ or $j>i$ vanish by triangularity. Thus $\pi:T\to D$ is a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms. Its restriction to $D$ is the identity, so it is onto.
 
 Its kernel is $U$, hence $U$ is normal. If $d=\pi(t)$, then $\pi(td^{-1})=1$, so $t=(td^{-1})d$ is a product of a member of $U$ and a member of $D$. Also $U\cap D=\{I\}$ because a diagonal matrix with every diagonal entry one is $I$. These are the hypotheses of the @[internal semidirect product theorem]cu:algebra:final-exam-prep:group-theory:s5-5:th:split, giving $T=U\rtimes D$ with $D$ acting by conjugation.
 

@@ -1,1 +1,1 @@
-Show that any group of order $104=2^3\cdot13$ is solvable without using Burnside's $p^aq^b$ theorem.
+Show that any @[group of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $104=2^3\cdot13$ is @[solvable]cu:algebra:final-exam-prep:group-theory:s3-4:df:solvability without using Burnside's $p^aq^b$ theorem.

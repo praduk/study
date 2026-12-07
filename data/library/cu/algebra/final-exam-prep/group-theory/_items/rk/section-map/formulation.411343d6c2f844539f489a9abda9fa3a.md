@@ -1,6 +1,6 @@
 **97 prelim problems · Chapters 1–6.** Choose a section below. Each section lists its definitions, theorems and prelim problems in reading order.
 
-For a matrix-group problem, identify the underlying operation first. Counting matrices by their columns, finding a conjugation stabilizer, and recognizing a presentation are different tasks. The section introducing each method gives the precise criterion before the problem uses it.
+For problems about arrays of numbers, begin by identifying how two arrays are multiplied. The chapter links below lead to the definitions and counting methods used in each problem.
 
 ### Chapter 1
 

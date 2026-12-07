@@ -1,1 +1,1 @@
-Prove that the cyclotomic polynomial $\Phi_{19}(x)$ is irreducible over $\Q(i)$. You may assume $\Phi_n(x)$ is irreducible over $\Q$ for every $n\ge1$.
+Prove that the @[cyclotomic polynomial]cu:algebra:final-exam-prep:ring-theory:s9-4:df:cyclotomic-polynomial $\Phi_{19}(x)$ is @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element over $\Q(i)$. You may assume $\Phi_n(x)$ is irreducible over $\Q$ for every $n\ge1$.

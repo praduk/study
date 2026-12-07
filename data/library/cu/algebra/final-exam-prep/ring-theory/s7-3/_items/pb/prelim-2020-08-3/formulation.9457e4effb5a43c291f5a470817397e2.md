@@ -1,1 +1,1 @@
-For a ring $R$ put $N=\{x\in R:x^n=0\text{ for some }n\ge1\}$. (a) Prove that $N$ is an ideal when $R$ is commutative. (b) Give a noncommutative ring in which $N$ is not an ideal and verify the failure.
+For a @[ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:ring-axioms $R$ put $N=\{x\in R:x^n=0\text{ for some }n\ge1\}$. (a) Prove that $N$ is an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal when $R$ is commutative. (b) Give a noncommutative ring in which $N$ is not an ideal and verify the failure.

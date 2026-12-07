@@ -1,1 +1,1 @@
-Let $R$ be a commutative ring with unity. Suppose that for each $r\in R$ there exists an integer $n_r>1$ such that $r^{n_r}=r$. Show that every prime ideal in $R$ is maximal.
+Let $R$ be a @[commutative ring]cu:algebra:final-exam-prep:ring-theory:s7-1:df:commutative-ring with unity. Suppose that for each $r\in R$ there exists an integer $n_r>1$ such that $r^{n_r}=r$. Show that every @[prime ideal]cu:algebra:final-exam-prep:ring-theory:s7-4:df:prime-ideal in $R$ is maximal.

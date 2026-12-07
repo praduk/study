@@ -1,10 +1,10 @@
 ### Nonzero scalar matrices give singleton classes
 
-If $A=\lambda I_n$ with $\lambda\ne0$, then $A$ is invertible and commutes with every invertible matrix. Thus its @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy is exactly $\{\lambda I_n\}$. For $n=1$ this already accounts for every invertible matrix. Suppose henceforth that $n\ge2$ and $A$ has a finite conjugacy class.
+If $A=\lambda I_n$ is a @[scalar matrix]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes with $\lambda\ne0$, then $A$ is invertible and commutes with every invertible matrix. Thus its @[conjugacy class]cu:algebra:final-exam-prep:group-theory:s4-3:df:conjugacy is exactly $\{\lambda I_n\}$. For $n=1$ this already accounts for every invertible matrix. Suppose henceforth that $n\ge2$ and $A$ has a finite conjugacy class.
 
 ### Use infinitely many changes of basis to force commutation
 
-Fix indices $i\ne j$ and let $E=E_{ij}$ denote the matrix with just one nonzero entry, a $1$ in position $(i,j)$. It sends $e_j$ to $e_i$ and kills every other standard basis vector. Hence $E^2=0$, so $S_t=I+tE$ is invertible with inverse $I-tE$ for every $t\in\C$.
+Fix indices $i\ne j$ and let $E=E_{ij}$ denote the matrix with just one nonzero entry, a $1$ in position $(i,j)$. It sends $e_j$ to $e_i$ and kills every other @[standard basis]cu:algebra:final-exam-prep:group-theory:s1-4:df:ordered-basis vector. Hence $E^2=0$, so $S_t=I+tE$ is invertible with inverse $I-tE$ for every $t\in\C$.
 
 The matrices $S_t A S_t^{-1}$ lie in a finite set, while $t$ ranges over infinitely many values. Thus two distinct $s,t$ give the same conjugate. Multiplying this equality on the left by $S_s^{-1}$ and on the right by $S_t$ shows that $S_s^{-1}S_t$ commutes with $A$. But
 

@@ -1,1 +1,1 @@
-The composition series of a finite group $G$ have the same length and the same multiset of composition factors up to isomorphism.
+The @[composition series]cu:algebra:final-exam-prep:group-theory:s3-4:df:composition-series of a finite @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group $G$ have the same length and the same multiset of composition factors up to @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism.

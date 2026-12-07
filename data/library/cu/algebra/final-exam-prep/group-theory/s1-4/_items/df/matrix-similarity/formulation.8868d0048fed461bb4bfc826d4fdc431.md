@@ -1,1 +1,1 @@
-Square matrices $A,B$ of the same size over $F$ are **similar over $F$** if there exists an invertible matrix $S$ over $F$ such that $B=S^{-1}AS$.
+@[Square matrices]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-notation $A,B$ of the same size over $F$ are **similar over $F$** if there exists an invertible matrix $S$ over $F$ such that $B=S^{-1}AS$.

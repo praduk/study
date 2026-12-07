@@ -1,16 +1,16 @@
 ### If the group is abelian
 
-The family contains every normal subgroup whose quotient is abelian. If $G$ itself is abelian, then $G/\{1\}\cong G$ is abelian, so $\{1\}$ is one of the subgroups in the intersection. The intersection contains the identity, as every subgroup does, and is contained in this particular member. Hence it equals $\{1\}$.
+The family contains every @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality whose @[quotient]cu:algebra:final-exam-prep:group-theory:s3-1:th:quotient-law is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group. If $G$ itself is abelian, then $G/\{1\}\cong G$ is abelian, so $\{1\}$ is one of the @[subgroups]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup in the intersection. The intersection contains the identity, as every subgroup does, and is contained in this particular member. Hence it equals $\{1\}$.
 
 ### If the intersection is trivial
 
-Take any $x,y\in G$. We must show $xy=yx$. For each $i$, the cosets $xN_i$ and $yN_i$ commute in $G/N_i$. Thus the @[commutator]cu:algebra:final-exam-prep:group-theory:s3-1:df:commutator $[x,y]=x^{-1}y^{-1}xy$ maps to the identity coset under the quotient map. Explicitly, its image is
+Take any $x,y\in G$. We must show $xy=yx$. For each $i$, the @[cosets]cu:algebra:final-exam-prep:group-theory:s3-1:df:fibers-cosets $xN_i$ and $yN_i$ commute in $G/N_i$. Thus the @[commutator]cu:algebra:final-exam-prep:group-theory:s3-1:df:commutator $[x,y]=x^{-1}y^{-1}xy$ maps to the identity coset under the @[quotient map]cu:algebra:final-exam-prep:group-theory:s3-1:df:quotient-projection. Explicitly, its image is
 
 $$
 (xN_i)^{-1}(yN_i)^{-1}(xN_i)(yN_i)=N_i,
 $$
 
-because the two middle factors can be reordered in this abelian quotient. The kernel of the quotient map is $N_i$, so $[x,y]\in N_i$ for every $i$. This is the underlying calculation in the @[abelian quotient criterion]cu:algebra:final-exam-prep:group-theory:s3-1:th:abelianization.
+because the two middle factors can be reordered in this abelian quotient. The @[kernel]cu:algebra:final-exam-prep:group-theory:s3-1:df:group-kernel-image of the quotient map is $N_i$, so $[x,y]\in N_i$ for every $i$. This is the underlying calculation in the @[abelian quotient criterion]cu:algebra:final-exam-prep:group-theory:s3-1:th:abelianization.
 
 By hypothesis the only element common to every $N_i$ is $1$, hence $[x,y]=1$. Multiplying this equation on the left by $yx$ gives $xy=yx$. This holds for every pair, which proves that $G$ is abelian.
 

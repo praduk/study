@@ -1,4 +1,4 @@
-Let $Z_A\le Z(A)$, $Z_B\le Z(B)$ and let $\theta:Z_A\to Z_B$ be an isomorphism. A **central product** identifying these two subgroups is
+Let $Z_A\le Z(A)$, $Z_B\le Z(B)$ and let $\theta:Z_A\to Z_B$ be an @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism. A **central product** identifying these two subgroups is
 
 $$
 (A\times B)/\{(z,\theta(z)^{-1}):z\in Z_A\}.

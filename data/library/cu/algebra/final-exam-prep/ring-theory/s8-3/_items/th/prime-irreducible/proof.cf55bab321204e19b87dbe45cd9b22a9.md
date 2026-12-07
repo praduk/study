@@ -1,1 +1,1 @@
-If $p=ab$, primality gives $p\mid a$ or $p\mid b$. In the first case write $a=pc$ and cancel $p$ from $p=pcb$ by @[cancellation]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite, giving $cb=1$. Thus $b$ is a unit. The second case is symmetric.
+If $p=ab$, primality gives $p\mid a$ or $p\mid b$. In the first case write $a=pc$ and cancel $p$ from $p=pcb$ by @[cancellation]cu:algebra:final-exam-prep:ring-theory:s7-1:th:cancel-finite, giving $cb=1$. Thus $b$ is a @[unit]cu:algebra:final-exam-prep:ring-theory:s7-1:df:unit. The second case is symmetric.

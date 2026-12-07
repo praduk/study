@@ -1,1 +1,1 @@
-A finite cyclic group of order $n$ is isomorphic to $(\Z/n\Z,+)$. An infinite cyclic group is isomorphic to $(\Z,+)$.
+A finite @[cyclic group]cu:algebra:final-exam-prep:group-theory:s2-3:df:cyclic of order $n$ is @[isomorphic]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism to $(\Z/n\Z,+)$. An infinite cyclic group is isomorphic to $(\Z,+)$.

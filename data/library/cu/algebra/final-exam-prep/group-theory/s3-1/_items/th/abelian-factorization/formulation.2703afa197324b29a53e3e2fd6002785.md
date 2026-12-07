@@ -1,1 +1,1 @@
-If $f:G\to A$ is a homomorphism and $A$ is abelian, there is a unique homomorphism $\bar f:G/[G,G]\to A$ such that $f=\bar f\circ\pi$ for the natural projection $\pi$.
+If $f:G\to A$ is a @[homomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms and $A$ is @[abelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group, there is a unique homomorphism $\bar f:G/[G,G]\to A$ such that $f=\bar f\circ\pi$ for the @[natural projection]cu:algebra:final-exam-prep:group-theory:s3-1:df:quotient-projection $\pi$.

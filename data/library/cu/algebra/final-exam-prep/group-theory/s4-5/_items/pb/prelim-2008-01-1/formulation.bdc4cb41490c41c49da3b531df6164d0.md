@@ -1,1 +1,1 @@
-Let $G$ be a nonabelian finite simple group and $p$ a prime divisor of $|G|$. Show that if the number of Sylow $p$-subgroups of $G$ is $n$, then $|G|$ divides $n!$.
+Let $G$ be a @[nonabelian]cu:algebra:final-exam-prep:group-theory:s1-1:df:abelian-group finite @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series and $p$ a prime divisor of $|G|$. Show that if the number of @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $p$-subgroups of $G$ is $n$, then $|G|$ divides $n!$.

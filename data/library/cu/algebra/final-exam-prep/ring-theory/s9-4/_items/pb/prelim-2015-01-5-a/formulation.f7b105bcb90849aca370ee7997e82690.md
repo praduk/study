@@ -1,1 +1,1 @@
-Let $p$ be prime, let $t$ be an indeterminate, and let $F=\F_p(t)$. Prove that $x^p-t$ is irreducible over $F$. The exam suggests working in $\F_p[t]$ and using Gauss’s lemma.
+Let $p$ be prime, let $t$ be an @[indeterminate]cu:algebra:final-exam-prep:ring-theory:s7-2:df:ring-constructions, and let $F=\F_p(t)$. Prove that $x^p-t$ is @[irreducible]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element over $F$. The exam suggests working in $\F_p[t]$ and using Gauss’s lemma.

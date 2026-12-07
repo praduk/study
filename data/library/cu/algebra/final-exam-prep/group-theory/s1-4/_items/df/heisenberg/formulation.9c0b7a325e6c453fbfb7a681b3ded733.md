@@ -1,4 +1,4 @@
-$H(F)$ consists of the upper unitriangular $3\times3$ matrices over a field $F$ under multiplication. Writing the entries in positions $(1,2),(1,3),(2,3)$ as $a,b,c$, the element is
+$H(F)$ consists of the @[upper unitriangular]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-shapes $3\times3$ @[matrices]cu:algebra:final-exam-prep:group-theory:s1-4:df:matrix-notation over @[a field]cu:algebra:final-exam-prep:group-theory:s1-4:df:field $F$ under multiplication. Writing the entries in positions $(1,2),(1,3),(2,3)$ as $a,b,c$, the element is
 
 $$
 X(a,b,c)=\begin{pmatrix}1&a&b\\0&1&c\\0&0&1\end{pmatrix}.

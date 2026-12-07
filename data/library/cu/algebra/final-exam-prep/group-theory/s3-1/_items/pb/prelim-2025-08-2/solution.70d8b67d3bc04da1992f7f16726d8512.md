@@ -1,12 +1,12 @@
 
-Let $G$ be a group and let $\{N_i:i\in I\}$ be all subgroups for which the quotient $G/N_i$ is abelian. Prove that $G$ is abelian if and only if $\bigcap_{i\in I}N_i=\{1\}$.
+Let $G$ be a @[group]cu:algebra:final-exam-prep:group-theory:s1-1:df:group and let $\{N_i:i\in I\}$ be all @[subgroups]cu:algebra:final-exam-prep:group-theory:s2-1:df:subgroup for which the quotient $G/N_i$ is abelian. Prove that $G$ is abelian if and only if $\bigcap_{i\in I}N_i=\{1\}$.
 
 # $\implies$
 Because $G$ is abelian, $G/\set{1}$ is abelian, and so $\set{1}=N_i$ for some $i\in I$.  Therefore $\cap_{i\in I} N_i = \set{1}$.
 
 
 # $\impliedby$
-Suppose $\cap_{i\in I} N_i=\set{1}$.  In particular $[G,G]\subseteq N_i$ for each $i\in I$ because the commutator subgroup is the smallest normal subgroup that makes $G/[G,G]$ abelian.  Because the intersection is trivial, $[G,G]=\set{1}$.  But if $[G,G]=\set{1}$, then $G$ is abelian because $G\isoto G/[G,G]$.
+Suppose $\cap_{i\in I} N_i=\set{1}$.  In particular $[G,G]\subseteq N_i$ for each $i\in I$ because the commutator subgroup is the smallest @[normal subgroup]cu:algebra:final-exam-prep:group-theory:s3-1:df:normality that makes $G/[G,G]$ abelian.  Because the intersection is trivial, $[G,G]=\set{1}$.  But if $[G,G]=\set{1}$, then $G$ is abelian because $G\isoto G/[G,G]$.
 
 $$
 \blacksquare

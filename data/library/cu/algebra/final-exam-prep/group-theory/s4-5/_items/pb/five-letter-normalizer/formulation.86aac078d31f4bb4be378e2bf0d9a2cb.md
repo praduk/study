@@ -1,1 +1,1 @@
-Let $P$ be a Sylow $5$-subgroup of $S_5$. (i) Show $|N_{S_5}(P)|=20$. (ii) If $P$ contains $(12345)$, find generators for its normalizer.
+Let $P$ be a @[Sylow]cu:algebra:final-exam-prep:group-theory:s4-5:df:sylow-language $5$-subgroup of $S_5$. (i) Show $|N_{S_5}(P)|=20$. (ii) If $P$ contains $(12345)$, find generators for its @[normalizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:normalizer.

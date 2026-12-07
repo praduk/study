@@ -1,1 +1,1 @@
-The action of $S_6$ on the six @[factorizations]cu:algebra:final-exam-prep:group-theory:s4-4:df:six-letter-factorization gives an automorphism that interchanges the transposition class with the class of three disjoint transpositions.
+The action of $S_6$ on the six @[factorizations]cu:algebra:final-exam-prep:group-theory:s4-4:df:six-letter-factorization gives an automorphism that interchanges the @[transposition]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation class with the class of three disjoint transpositions.

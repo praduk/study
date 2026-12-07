@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §4.6, printed pp. 149–151.
 
-For a map from a simple group, its kernel is either trivial or the whole group. A nontrivial action on a small set therefore forces an embedding in a symmetric group and a divisibility constraint.
+For a map from a @[simple group]cu:algebra:final-exam-prep:group-theory:s3-4:df:simple-series, its kernel is either trivial or the whole group. A nontrivial action on a small set therefore forces an @[embedding]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms in a @[symmetric group]cu:algebra:final-exam-prep:group-theory:s1-3:df:permutations and a divisibility constraint.
 
 ## Reading order
 

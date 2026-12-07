@@ -1,3 +1,3 @@
-An isomorphism $f:G\to G'$ induces an inclusion-preserving bijection between the two subgroup lattices, preserving meets, joins and cover relations. The converse fails.
+An @[isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism $f:G\to G'$ induces an @[inclusion-preserving]cu:algebra:final-exam-prep:df:set-notation @[bijection]cu:algebra:final-exam-prep:df:map-properties between the two @[subgroup lattices]cu:algebra:final-exam-prep:group-theory:s2-5:df:lattice, preserving @[meets]cu:algebra:final-exam-prep:group-theory:s2-5:df:meet-join, joins and @[cover relations]cu:algebra:final-exam-prep:group-theory:s2-5:df:subgroup-cover. The @[converse]cu:algebra:final-exam-prep:df:proof-language fails.
 
 Dummit and Foote, third edition, §2.5, pp. 66–67.

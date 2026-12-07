@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §8.2, printed pp. 279–283.
 
-In a principal ideal domain, containment reverses divisibility. Translate an ideal argument into a statement about generators. In particular, a greatest common divisor generates the sum of two principal ideals.
+In a @[principal ideal domain]cu:algebra:final-exam-prep:ring-theory:s7-4:df:principal-ideal, containment reverses @[divisibility]cu:algebra:final-exam-prep:ring-theory:s8-1:df:divisibility. Translate an @[ideal]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal argument into a statement about generators. In particular, a @[greatest common divisor]cu:algebra:final-exam-prep:ring-theory:s8-1:df:ring-gcd generates the sum of two principal ideals.
 
 ## Reading order
 

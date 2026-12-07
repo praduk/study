@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §9.5, printed pp. 313–315.
 
-Factor the modulus before discussing a polynomial quotient. Distinct irreducible factors give separate components, while a repeated factor may leave a nonzero nilpotent residue. Keep multiplicities when differentiating or counting roots.
+Factor the modulus before discussing a polynomial quotient. Distinct @[irreducible factors]cu:algebra:final-exam-prep:ring-theory:s8-1:df:irreducible-element give separate components, while a repeated factor may leave a nonzero @[nilpotent]cu:algebra:final-exam-prep:ring-theory:s7-1:df:nilpotent residue. Keep multiplicities when differentiating or counting roots.
 
 ## Reading order
 
@@ -20,11 +20,11 @@ Factor the modulus before discussing a polynomial quotient. Distinct irreducible
 - @[January 2023 · 5 · Shifting a quartic to a fifth-root polynomial]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2023-01-5
 - @[Finite multiplicative subgroups of a field are cyclic]cu:algebra:final-exam-prep:ring-theory:s9-5:th:finite-field-units
 - @[January 2013 · 5 · Count the 2013th roots of unity modulo 67]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2013-01-5
+- @[Discriminant of a polynomial]cu:algebra:final-exam-prep:ring-theory:s9-5:df:polynomial-discriminant
 - @[August 2018 · 4 · Counting isomorphisms from a cubic quotient onto a product]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2018-08-4
 - @[August 2020 · 5(a,b) · Roots of power-of-two order and an irreducible quadratic]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2020-08-5-a-b
 - @[Structure of the units modulo an integer]cu:algebra:final-exam-prep:ring-theory:s9-5:th:modular-units
 - @[Polynomial expressions in an algebraic element]cu:algebra:final-exam-prep:ring-theory:s9-5:df:early-quotient-roots
-- @[Discriminant of a polynomial]cu:algebra:final-exam-prep:ring-theory:s9-5:df:polynomial-discriminant
 - @[January 2007 · 5 · Inverse and roots in a cubic polynomial quotient]cu:algebra:final-exam-prep:ring-theory:s9-5:pb:prelim-2007-01-5
 - @[Counting a finite division ring over a division subring]cu:algebra:final-exam-prep:ring-theory:s9-5:th:division-subring-count
 - @[Every finite division ring is a field]cu:algebra:final-exam-prep:ring-theory:s9-5:th:finite-division-rings

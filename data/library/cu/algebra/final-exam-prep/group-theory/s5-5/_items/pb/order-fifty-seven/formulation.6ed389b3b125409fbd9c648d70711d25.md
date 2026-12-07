@@ -1,1 +1,1 @@
-Classify, up to isomorphism and with justification, the groups of order $57=3\cdot19$.
+Classify, @[up to isomorphism]cu:algebra:final-exam-prep:group-theory:s1-6:df:isomorphism and with justification, the @[groups of order]cu:algebra:final-exam-prep:group-theory:s1-1:df:element-order $57=3\cdot19$.

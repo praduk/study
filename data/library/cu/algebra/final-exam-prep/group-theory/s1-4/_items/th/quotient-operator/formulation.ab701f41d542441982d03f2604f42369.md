@@ -1,1 +1,1 @@
-For a subspace $W\le V$ and a linear map $T:V\to V$, the rule $v+W\mapsto Tv+W$ gives a well-defined linear operator on $V/W$ exactly when $W$ is invariant under $T$.
+For a @[subspace]cu:algebra:final-exam-prep:group-theory:s1-4:df:vector-subspace $W\le V$ and a @[linear map]cu:algebra:final-exam-prep:group-theory:s1-4:df:linear-map $T:V\to V$, the rule $v+W\mapsto Tv+W$ gives a @[well-defined]cu:algebra:final-exam-prep:df:maps-and-images linear operator on $V/W$ exactly when $W$ is @[invariant under]cu:algebra:final-exam-prep:group-theory:s1-4:df:invariant-subspace $T$.

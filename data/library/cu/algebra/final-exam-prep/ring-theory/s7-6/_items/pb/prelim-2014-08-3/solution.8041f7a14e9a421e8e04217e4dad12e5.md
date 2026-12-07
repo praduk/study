@@ -1,6 +1,6 @@
 ### (a) Prove the two inclusions
 
-By definition, a member of the @[ideal product]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations $IJ$ is a finite sum of terms $ij$ with $i\in I$ and $j\in J$. Each term belongs to $I$ because it is a multiple of $i$, and to $J$ because it is a multiple of $j$. Both ideals are closed under addition. This proves $IJ\subseteq I\cap J$ for any two ideals.
+By definition, a member of the @[ideal product]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal-operations $IJ$ is a finite sum of terms $ij$ with $i\in I$ and $j\in J$. Each term belongs to $I$ because it is a multiple of $i$, and to $J$ because it is a multiple of $j$. Both @[ideals]cu:algebra:final-exam-prep:ring-theory:s7-3:df:ideal are closed under addition. This proves $IJ\subseteq I\cap J$ for any two ideals.
 
 For the reverse inclusion, use exactly what @[comaximality]cu:algebra:final-exam-prep:ring-theory:s7-6:df:comaximal-products gives us: since $1\in I+J$, choose $u\in I$ and $v\in J$ with $u+v=1$. If $z\in I\cap J$, then
 

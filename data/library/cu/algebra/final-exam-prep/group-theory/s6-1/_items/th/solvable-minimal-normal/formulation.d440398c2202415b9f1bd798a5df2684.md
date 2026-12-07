@@ -1,1 +1,1 @@
-Every minimal normal subgroup $N$ of a finite solvable group $G$ is elementary abelian.
+Every @[minimal normal subgroup]cu:algebra:final-exam-prep:group-theory:s6-1:df:minimal-normal $N$ of a finite @[solvable]cu:algebra:final-exam-prep:group-theory:s3-4:df:solvability group $G$ is @[elementary abelian]cu:algebra:final-exam-prep:group-theory:s4-4:df:elementary-abelian.

@@ -1,6 +1,6 @@
 Dummit and Foote, third edition, §4.1, printed pp. 112–117.
 
-When a problem asks for a count, choose the objects to be counted and compute one stabilizer per orbit. For a fixed-point average, count the pairs consisting of a group element and a point it fixes in two orders.
+When a problem asks for a count, choose the objects to be counted and compute one @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer per @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit. For a fixed-point average, count the pairs consisting of a group element and a point it fixes in two orders.
 
 ## Reading order
 
@@ -25,6 +25,8 @@ When a problem asks for a count, choose the objects to be counted and compute on
 - @[August 2009 · 2 · Diagonal orbits for an abelian action]cu:algebra:final-exam-prep:group-theory:s4-1:pb:prelim-2009-08-2
 
 - @[August 2020 · 1 · Diagonal left translation on tuples]cu:algebra:final-exam-prep:group-theory:s4-1:pb:translation
+
+- @[Graphs and their symmetries]cu:algebra:final-exam-prep:group-theory:s4-1:df:graphs-and-symmetries
 
 - @[August 2021 · 2 · Vertex and edge stabilizers in a hypercube]cu:algebra:final-exam-prep:group-theory:s4-1:pb:prelim-2021-08-2
 

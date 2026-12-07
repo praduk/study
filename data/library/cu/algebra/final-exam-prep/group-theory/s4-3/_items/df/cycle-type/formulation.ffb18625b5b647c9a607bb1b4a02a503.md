@@ -1,1 +1,1 @@
-For $\sigma\in S_n$, its **cycle type** is the partition of $n$ given by the lengths of its disjoint cycles, including one length $1$ for each fixed letter. A partition here is an unordered list of positive integers whose sum is $n$.
+For $\sigma\in S_n$, its **@[cycle type]cu:algebra:final-exam-prep:group-theory:s1-3:df:cycle-notation** is the partition of $n$ given by the lengths of its disjoint cycles, including one length $1$ for each fixed letter. A partition here is an unordered list of positive integers whose sum is $n$.
