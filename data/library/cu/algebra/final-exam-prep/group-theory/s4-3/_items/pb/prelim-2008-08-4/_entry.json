@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "a9fbb6c323614d7393952da4ad6079c7",
+  "title": "August 2008 · 4 · Matrices of odd order in the rational general linear group",
   "rank": 3000000,
   "header": "[CU Boulder algebra prelim, August 2008, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2008.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2008 · 4 · Matrices of odd order in the rational general linear group",
   "updated_at": "2026-12-05T06:59:59.022527+00:00"
 }

@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "93a1dcc370ed421babe062bc10e296df",
+  "title": "August 2010 · 3 · Primality of variables and a quadratic quotient",
   "rank": 5000000,
   "header": "[CU Boulder algebra prelim, August 2010, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2010.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2010 · 3 · Primality of variables and a quadratic quotient",
   "updated_at": "2026-12-05T07:00:00+00:00"
 }

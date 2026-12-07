@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "26bcfab8695f4c7fad0e5c6a332c92c5",
+  "title": "January 2016 · 1 · Counting finite-index subgroups without assuming a finite group",
   "rank": 6000000,
   "header": "[CU Boulder algebra prelim, January 2016, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2016 · 1 · Counting finite-index subgroups without assuming a finite group",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "b0517247fb3b42a6aa3f54d6a542a917",
+  "title": "Ring Theory · section map",
   "rank": 100000,
   "header": "",
   "problem_family": "",
@@ -18,6 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "Ring Theory · section map",
   "updated_at": "2026-12-05T06:45:39.759111+00:00"
 }

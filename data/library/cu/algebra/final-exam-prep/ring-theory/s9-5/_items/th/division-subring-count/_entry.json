@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "f8d107b8aa8d4acabc2b787ef040cd0c",
+  "title": "Counting a finite division ring over a division subring",
   "rank": 24000000,
   "header": "",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T06:48:57.220826+00:00",
-  "title": "Counting a finite division ring over a division subring",
   "updated_at": "2026-12-05T07:00:00+00:00"
 }

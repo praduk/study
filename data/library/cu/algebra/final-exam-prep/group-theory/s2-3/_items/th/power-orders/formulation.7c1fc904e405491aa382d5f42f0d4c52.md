@@ -1,1 +1,6 @@
-If $|x|=n<\infty$ and $a\in\Z$, then $|x^a|=n/\gcd(n,a)$. If $x$ has infinite order, $x^a$ has infinite order for $a\ne0$, and $x^0=1$.
+If $|x|<\infty$ and $a\in\Z$, then 
+$$
+|x^n|=\frac{|x|}{\gcd(|x|,n)}.
+$$
+
+If $x$ has infinite order, $x^a$ has infinite order for $n\ne0$, and $x^0=1$.

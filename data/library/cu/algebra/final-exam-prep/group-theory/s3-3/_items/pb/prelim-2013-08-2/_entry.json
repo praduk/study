@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "6fbb6fb920314e609d8597f6a0c7e0e6",
+  "title": "August 2013 · 2 · Orders of general linear groups over prime-power residue rings",
   "rank": 3000000,
   "header": "[CU Boulder algebra prelim, August 2013, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2013.pdf#page=1).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2013 · 2 · Orders of general linear groups over prime-power residue rings",
   "updated_at": "2026-12-05T06:50:46.239328+00:00"
 }

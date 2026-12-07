@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "084b836ce8c24140989413ff1b34c3aa",
+  "title": "January 2019 · 4 · Finite conjugacy classes in a complex general linear group",
   "rank": 20000000,
   "header": "[CU Boulder algebra prelim, January 2019, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2019.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2019 · 4 · Finite conjugacy classes in a complex general linear group",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

@@ -1,1 +1,6 @@
-The commutator subgroup (derived subgroup) is $[G,G]=\langle[x,y]:x,y\in G\rangle$. Every finite product of these generators and their inverses belongs to the subgroup by @[word description and the generating-set test]cu:algebra:final-exam-prep:group-theory:s2-4:th:generated-words. It is normal since $g[x,y]g^{-1}=[gxg^{-1},gyg^{-1}]$, so conjugation preserves the generators and hence their subgroup by @[word description and the generating-set test]cu:algebra:final-exam-prep:group-theory:s2-4:th:generated-words and @[tests for normality]cu:algebra:final-exam-prep:group-theory:s3-1:th:normal-criteria.
+The commutator subgroup (derived subgroup) is $[G,G]=\langle[x,y]:x,y\in G\rangle$. 
+
+The commutator subgroup is exactly what you must collapse to the identity to make the group abelian.  That is $[G,G]$ is the smallest normal subgroup that makes $G/[G,G]$ abelian.  In particular,
+$$
+G/N \text{ abelian} \iff [G,G] \subseteq N.
+$$

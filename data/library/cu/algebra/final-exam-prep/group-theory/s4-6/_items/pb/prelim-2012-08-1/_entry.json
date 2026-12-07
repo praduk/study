@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "ed11e7f45152420dad7ba51790e119bf",
+  "title": "August 2012 · 1 · Rule out a simple group of order 120",
   "rank": 4000000,
   "header": "[CU Boulder algebra prelim, August 2012, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2012.pdf#page=1).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2012 · 1 · Rule out a simple group of order 120",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

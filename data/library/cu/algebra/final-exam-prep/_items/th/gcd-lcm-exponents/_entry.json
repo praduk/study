@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "b32475058a604501bd83f0e45e652949",
+  "title": "Gcd and lcm from prime exponents",
   "rank": 211000,
   "header": "",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T06:38:08.262318+00:00",
-  "title": "Gcd and lcm from prime exponents",
   "updated_at": "2026-12-05T06:50:46.220317+00:00"
 }

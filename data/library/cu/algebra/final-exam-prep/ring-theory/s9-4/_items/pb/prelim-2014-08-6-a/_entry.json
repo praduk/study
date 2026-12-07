@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "7a51cbfbc5a44e0fa1cae5d6b2686938",
+  "title": "August 2014 · 6(a) · The polynomial of a nested radical",
   "rank": 27000000,
   "header": "[CU Boulder algebra prelim, August 2014, problem 6(a)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2014.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2014 · 6(a) · The polynomial of a nested radical",
   "updated_at": "2026-12-05T06:50:46.205194+00:00"
 }

@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "512f665994324ba68d8deffea3c49634",
+  "title": "August 2015 · 4 · The centralizer ring of a matrix with one invariant factor",
   "rank": 18000000,
   "header": "[CU Boulder algebra prelim, August 2015, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2015.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2015 · 4 · The centralizer ring of a matrix with one invariant factor",
   "updated_at": "2026-12-05T07:00:00+00:00"
 }

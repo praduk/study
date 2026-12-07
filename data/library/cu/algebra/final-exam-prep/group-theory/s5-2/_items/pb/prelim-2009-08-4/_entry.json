@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "2cee066f613c40a49bfcc475cdfc7b10",
+  "title": "August 2009 · 4 · Embed finite multiplicative groups in general linear groups",
   "rank": 11000000,
   "header": "[CU Boulder algebra prelim, August 2009, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2009.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2009 · 4 · Embed finite multiplicative groups in general linear groups",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "8205e05109f24bc7bf6000da82a34259",
+  "title": "Prime factorization of positive integers",
   "rank": 210000,
   "header": "",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T06:38:08.262318+00:00",
-  "title": "Prime factorization of positive integers",
   "updated_at": "2026-12-05T06:45:39.606448+00:00"
 }

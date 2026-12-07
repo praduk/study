@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "d4a8e13c90cc446c988fe69a673385ee",
+  "title": "August 2022 · 3 · Reduction modulo two in a quadratic integer ring",
   "rank": 14000000,
   "header": "[CU Boulder algebra prelim, August 2022, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2022.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2022 · 3 · Reduction modulo two in a quadratic integer ring",
   "updated_at": "2026-12-05T07:00:00+00:00"
 }

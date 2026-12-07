@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "9fd8304960a947139b3efe719e3c6382",
+  "title": "Counting a disjoint union",
   "rank": 105000,
   "header": "",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T06:38:08.262318+00:00",
-  "title": "Counting a disjoint union",
   "updated_at": "2026-12-05T06:50:46.219327+00:00"
 }

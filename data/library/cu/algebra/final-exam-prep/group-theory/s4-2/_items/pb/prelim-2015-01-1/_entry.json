@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "b9c78f6ead074639a2fa42c28c3d0fc9",
+  "title": "January 2015 · 1 · Products of subgroups and faithful matrix actions",
   "rank": 5000000,
   "header": "[CU Boulder algebra prelim, January 2015, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2015.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2015 · 1 · Products of subgroups and faithful matrix actions",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

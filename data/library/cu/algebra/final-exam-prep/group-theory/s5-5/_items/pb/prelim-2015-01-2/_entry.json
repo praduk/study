@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "ebb3dd09f0a742ec856b2e3e9793ef46",
+  "title": "January 2015 · 2 · Sylow conjugacy under a complement",
   "rank": 9000000,
   "header": "[CU Boulder algebra prelim, January 2015, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2015.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2015 · 2 · Sylow conjugacy under a complement",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

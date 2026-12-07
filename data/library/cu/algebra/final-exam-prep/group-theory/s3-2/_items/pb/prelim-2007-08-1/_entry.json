@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "1ec4aaec0c3844c69a3b526ab678b3fe",
+  "title": "August 2007 · 1 · Elements of order six in a group of order twelve",
   "rank": 16000000,
   "header": "[CU Boulder algebra prelim, August 2007, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2007.pdf#page=2).",
   "problem_family": "",
@@ -18,15 +19,22 @@
     {
       "id": "04f002e235d84987b56613a644e8aba1",
       "label": "Solution",
-      "subtag": null,
+      "subtag": "standard",
       "file": "solution.04f002e235d84987b56613a644e8aba1.md",
-      "main": true,
+      "main": false,
       "kind": "sl"
+    },
+    {
+      "id": "04b4d9e85da94952a44589f5e3044957",
+      "kind": "sl",
+      "label": "Main",
+      "subtag": null,
+      "file": "solution.04b4d9e85da94952a44589f5e3044957.md",
+      "main": true
     }
   ],
   "assets": [],
-  "review_enabled": false,
+  "review_enabled": true,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2007 · 1 · Elements of order six in a group of order twelve",
-  "updated_at": "2026-12-05T06:44:23.379289+00:00"
+  "updated_at": "2026-12-07T00:15:10.447843+00:00"
 }

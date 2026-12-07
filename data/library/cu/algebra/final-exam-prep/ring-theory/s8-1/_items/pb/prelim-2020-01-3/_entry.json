@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "58e183f2e1b7440c9e8c276f4ea74238",
+  "title": "January 2020 · 3 · Division in the rationals with odd denominators",
   "rank": 23000000,
   "header": "[CU Boulder algebra prelim, January 2020, problem 3](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2020.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2020 · 3 · Division in the rationals with odd denominators",
   "updated_at": "2026-12-05T07:00:00+00:00"
 }

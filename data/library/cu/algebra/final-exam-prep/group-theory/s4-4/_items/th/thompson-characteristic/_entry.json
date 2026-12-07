@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "a57a267d5abc4aed88ae4a32287d0dcd",
+  "title": "The Thompson subgroup is characteristic",
   "rank": 11100000,
   "header": "",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T06:58:03.538856+00:00",
-  "title": "The Thompson subgroup is characteristic",
   "updated_at": "2026-12-05T06:58:03.538856+00:00"
 }

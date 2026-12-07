@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "6654e2ac97c44a34a554ef9f6ef6010c",
+  "title": "January 2022 · 1 · What an automorphism of the symmetric group can do to a transposition",
   "rank": 5000000,
   "header": "[CU Boulder algebra prelim, January 2022, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2022.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2022 · 1 · What an automorphism of the symmetric group can do to a transposition",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

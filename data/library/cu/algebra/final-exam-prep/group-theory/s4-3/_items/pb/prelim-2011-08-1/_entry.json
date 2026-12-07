@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "a4cb72b9438041b19dc322cd812bcd85",
+  "title": "August 2011 · 1 · Bound a conjugacy class using the center",
   "rank": 7000000,
   "header": "[CU Boulder algebra prelim, August 2011, problem 1](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2011.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2011 · 1 · Bound a conjugacy class using the center",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

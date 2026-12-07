@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "6c1ca45374c343d5a7c480140eac135d",
+  "title": "January 2022 · 2 · Comparing the Sylow subgroups of two matrix and permutation groups",
   "rank": 10000000,
   "header": "[CU Boulder algebra prelim, January 2022, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2022.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2022 · 2 · Comparing the Sylow subgroups of two matrix and permutation groups",
   "updated_at": "2026-12-05T06:43:34.040776+00:00"
 }

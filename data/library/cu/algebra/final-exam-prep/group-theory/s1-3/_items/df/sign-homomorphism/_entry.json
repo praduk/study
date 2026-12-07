@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "0a9ef1f878ff441f869c3544149bed94",
+  "title": "Sign Homomorphism, Even/Odd Permutations, Cycle Rule",
+  "rank": 4611686018430387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f90df68735d9435e950b3189b1e6963e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f90df68735d9435e950b3189b1e6963e.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": true,
+  "created_at": "2026-12-06T21:59:12.254455+00:00",
+  "updated_at": "2026-12-06T22:02:37.786969+00:00"
+}

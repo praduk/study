@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "84835db6cf004981ba2167848e304fc3",
+  "title": "A finite multiplicative group in a field has a generator",
   "rank": 10000000,
   "header": "",
   "problem_family": "",
@@ -26,8 +27,7 @@
   ],
   "assets": [],
   "review_enabled": false,
-  "created_at": "2026-12-05T05:26:35.877324+00:00",
   "proof_review_enabled": true,
-  "title": "A finite multiplicative group in a field has a generator",
+  "created_at": "2026-12-05T05:26:35.877324+00:00",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

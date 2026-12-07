@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "aab02c3cbd96495ea8e00522064cc2b5",
+  "title": "January 2016 · 2 · Testing uniqueness for an order that is a product of primes",
   "rank": 7000000,
   "header": "[CU Boulder algebra prelim, January 2016, problem 2](https://math.colorado.edu/documents/graduate/prelim/Algebra_Jan_2016.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "January 2016 · 2 · Testing uniqueness for an order that is a product of primes",
   "updated_at": "2026-12-05T06:43:34.039000+00:00"
 }

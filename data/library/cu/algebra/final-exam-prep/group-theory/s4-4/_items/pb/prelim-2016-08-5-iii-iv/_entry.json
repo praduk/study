@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "0e4157ed560c4788a134008e89a155c1",
+  "title": "August 2016 · 5(iii,iv) · Counting ratios in the kernel of the norm",
   "rank": 3000000,
   "header": "[CU Boulder algebra prelim, August 2016, problem 5(iii,iv)](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2016.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2016 · 5(iii,iv) · Counting ratios in the kernel of the norm",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

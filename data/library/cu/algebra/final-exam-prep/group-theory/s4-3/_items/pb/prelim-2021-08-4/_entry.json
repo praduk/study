@@ -1,6 +1,7 @@
 {
   "version": 1,
   "id": "95372f490d184f088e401b7e4938d972",
+  "title": "August 2021 · 4 · The least dimension for a rational matrix of prime order",
   "rank": 22000000,
   "header": "[CU Boulder algebra prelim, August 2021, problem 4](https://math.colorado.edu/documents/graduate/prelim/Algebra_Aug_2021.pdf#page=2).",
   "problem_family": "",
@@ -27,6 +28,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-05T05:26:35.877324+00:00",
-  "title": "August 2021 · 4 · The least dimension for a rational matrix of prime order",
   "updated_at": "2026-12-05T05:26:35.877324+00:00"
 }

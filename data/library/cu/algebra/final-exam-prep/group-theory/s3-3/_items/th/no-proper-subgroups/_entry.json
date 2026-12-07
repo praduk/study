@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "f5a587de86aa4dcf8f7ca8a1845cd412",
+  "title": "Every nontrivial group with no proper subgroups has prime order",
+  "rank": 6500000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6e7503a488624354832e53db5942aeff",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6e7503a488624354832e53db5942aeff.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e689223797894aaa8ac3909b8cc6d68b",
+      "kind": "pf",
+      "label": "Main",
+      "subtag": null,
+      "file": "proof.e689223797894aaa8ac3909b8cc6d68b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": true,
+  "proof_review_enabled": true,
+  "created_at": "2026-12-07T00:31:20.398044+00:00",
+  "updated_at": "2026-12-07T00:40:04.294621+00:00"
+}
