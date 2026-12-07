@@ -1,6 +1,6 @@
 ### (a) Count pairs that fix $s$
 
-Let $G\times G$ act by $(g,h)\cdot s=gsh^{-1}$, using the commuting left and @[right actions]cu:algebra:final-exam-prep:group-theory:s4-1:df:double-actions as in the question. Put $L=G\times\{1\}$ and $R=\{1\}\times G$. A pair fixes $s$ precisely when $gsh^{-1}=s$, or equivalently $gs=sh$. Thus the common value $z$ must lie in $\Orb_L(s)\cap\Orb_R(s)$.
+Let $G\times G$ act by $(g,h)\cdot s=gsh^{-1}$, using the commuting left and @[right actions]cu:algebra:final-exam-prep:group-theory:s4-1:df:double-actions as in the question. Put $L=G\times\{1\}$ and $R=\{1\}\times G$. A pair fixes $s$ precisely when $gsh^{-1}=s$, or equivalently $gs=sh$. Thus the common value $z=gs=sh$ must lie in $\Orb_L(s)\cap\Orb_R(s)$.
 
 For any such $z$, choose $g_0,h_0$ with $g_0s=z=sh_0$. Then $gs=z$ precisely when $g_0^{-1}g$ fixes $s$ on the left. The number of such $g$ is therefore the size of the left @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer, $|\Stab_L(s)|=|G|/|\Orb_L(s)|$ by @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits. Similarly, $sh=z$ precisely when $hh_0^{-1}$ fixes $s$ on the right, giving $|\Stab_R(s)|=|G|/|\Orb_R(s)|$ choices of $h$. For this fixed $z$, any choice of $g$ can be paired with any choice of $h$. Summing over $z$ gives
 
