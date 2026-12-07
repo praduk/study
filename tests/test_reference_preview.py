@@ -13,30 +13,33 @@ from study_app.app import create_app
 
 @pytest.mark.parametrize("theme", ["light", "dark"])
 @pytest.mark.parametrize("phone", [False, True], ids=["hover", "phone-tap"])
-def test_packaged_reference_preview_preserves_numbered_and_nested_lists(
+def test_packaged_reference_preview_renders_lists_and_scoped_links(
     settings_factory, theme, phone
 ):
-    """Exercise the portaled preview, where missing Markdown styling hid list markers."""
+    """Exercise list layout and scoped references inside the portaled preview."""
     playwright_api = pytest.importorskip("playwright.async_api")
     settings = settings_factory()
     app = create_app(settings, local_mode=True)
     store = app.state.store
     folder = store.create_folder("Reference previews", "reference-previews", None)
+    source = store.create_folder("Source", "source", None)
+    store.create_entry(source["id"], "df", "Source term", "term", "", "Source definition.")
+    store.create_entry(folder["id"], "df", "Local term", "term", "", "The local definition.")
     store.create_entry(
         folder["id"],
         "df",
         "Numbered instructions",
         "numbered-instructions",
-        "",
+        "See @term and the literal `@term`.",
         "3. First numbered item\n"
         "   1. Nested numbered item\n"
         "   2. Second nested item\n"
-        "4. Second numbered item\n"
+        "4. Use @[the term]term and @[absent]missing.\n"
         "   - Nested bullet\n"
         "   - Another bullet\n",
     )
     store.create_entry(
-        folder["id"],
+        source["id"],
         "rk",
         "Read the instructions",
         "read-instructions",
@@ -72,7 +75,7 @@ def test_packaged_reference_preview_preserves_numbered_and_nested_lists(
             await page.add_init_script(f"localStorage.setItem('study-theme', '{theme}')")
             try:
                 await page.goto(
-                    f"http://127.0.0.1:{port}/library/reference-previews/rk/read-instructions"
+                    f"http://127.0.0.1:{port}/library/source/rk/read-instructions"
                 )
                 trigger = page.locator(
                     '.reading-pane [data-study-reference-status="resolved"]'
@@ -86,6 +89,12 @@ def test_packaged_reference_preview_preserves_numbered_and_nested_lists(
                 expect = playwright_api.expect
                 await expect(preview).to_be_visible()
                 await expect(preview).to_have_css("opacity", "1")
+                resolved = preview.locator('[data-study-reference-status="resolved"]')
+                await expect(resolved).to_have_text(["Local term", "the term"])
+                await expect(preview.locator(".reference-preview-content code")).to_have_text("@term")
+                await expect(preview.locator('[data-study-reference-status="missing"]')).to_have_text(
+                    "@[absent]missing"
+                )
                 await expect(preview.locator("ol")).to_have_count(2)
                 await expect(preview.locator("ul")).to_have_count(1)
                 await expect(preview.locator("li")).to_have_count(6)
@@ -147,6 +156,15 @@ def test_packaged_reference_preview_preserves_numbered_and_nested_lists(
                     assert item["right"] <= metrics["clip"]["right"] + 1
                     assert item["top"] >= metrics["clip"]["top"] - 1
                     assert item["bottom"] <= metrics["clip"]["bottom"] + 1
+                nested_link = preview.get_by_role("button", name="Preview reference Local term, displayed as the term")
+                if phone:
+                    await nested_link.tap()
+                else:
+                    await nested_link.hover()
+                nested = page.locator(".reference-preview-popover").filter(has_text="The local definition.")
+                await expect(nested.locator('[data-slot="popover-title"]')).to_have_text("Local term")
+                await nested.get_by_role("button", name="Open entry").click()
+                await expect(page.locator(".reading-pane h1")).to_have_text("Local term")
                 assert errors == []
             finally:
                 await browser.close()

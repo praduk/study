@@ -182,11 +182,11 @@ export function ReviewView({ initialDue, isMobile, onExit }: Props) {
       <main className="review-stage">
         <div className="review-context"><span className={`type-chip type-${card.kind}`}>{card.kind}</span><code>{card.canonical_tag}</code><span>{card.mode_label}</span>{card.new && <em>new</em>}</div>
         <h1>{card.title}</h1>
-        {card.header && <MathMarkdown content={card.header} className="review-header-markdown" folderId={card.folder_id} interactive={revealed !== null} />}
+        {card.header && <MathMarkdown content={card.header} className="review-header-markdown" folderId={card.folder_id} linkMode={revealed ? 'all' : 'none'} />}
         <section className="review-prompt">
           <div className="prompt-eyebrow"><Brain size={15} /> Retrieve before you reveal</div>
           <h2>{card.prompt}</h2>
-          {card.prompt_body && <MathMarkdown content={card.prompt_body} folderId={card.folder_id} interactive={revealed !== null} />}
+          {card.prompt_body && <MathMarkdown content={card.prompt_body} folderId={card.folder_id} linkMode={revealed ? 'all' : 'none'} />}
         </section>
 
         {!revealed ? (
@@ -200,7 +200,7 @@ export function ReviewView({ initialDue, isMobile, onExit }: Props) {
             {isMobile ? (
               <p className="think-only-guidance">Think through the complete answer before revealing it.</p>
             ) : attemptPreview ? (
-              <div className="attempt-preview"><MathMarkdown content={attempt} folderId={card.folder_id} interactive={false} /></div>
+              <div className="attempt-preview"><MathMarkdown content={attempt} folderId={card.folder_id} linkMode="none" /></div>
             ) : (
               <textarea id="review-attempt" value={attempt} onChange={(event) => setAttempt(event.target.value)} placeholder="Write your statement, proof, or solution in Markdown—or leave this empty for think-only review…" disabled={pendingAction !== null} />
             )}
@@ -216,7 +216,7 @@ export function ReviewView({ initialDue, isMobile, onExit }: Props) {
         ) : (
           <section className="feedback-panel">
             <div className="comparison-grid">
-              <div><div className="answer-label">Your attempt</div>{submittedAttempt?.overt ? <MathMarkdown content={submittedAttempt.attempt} folderId={card.folder_id} interactive={false} /> : <em>Think-only attempt</em>}</div>
+              <div><div className="answer-label">Your attempt</div>{submittedAttempt?.overt ? <MathMarkdown content={submittedAttempt.attempt} folderId={card.folder_id} linkMode="none" /> : <em>Think-only attempt</em>}</div>
               <div><div className="answer-label">Canonical answer</div><MathMarkdown content={revealed.answer.primary.content || ''} folderId={card.folder_id} /></div>
             </div>
             {revealed.answer.alternatives.map((item) => <DeferredDetails key={item.id} className="review-supplement"

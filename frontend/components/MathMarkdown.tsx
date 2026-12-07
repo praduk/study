@@ -24,22 +24,22 @@ import { remarkStudyReferences } from '@/lib/remark-study-references';
 
 type OpenReference = (entryId: string, variantId?: string) => void;
 
-interface MarkdownBlockProps {
+interface MathMarkdownProps {
   content: string;
   className?: string;
   folderId?: string;
   onOpenEntry?: OpenReference;
-  interactive?: boolean;
+  linkMode?: 'all' | 'references' | 'none';
 }
 
-function MarkdownBlock({ content, className = '', folderId = '', onOpenEntry, interactive = true }: MarkdownBlockProps) {
+function MarkdownBlock({ content, folderId = '', onOpenEntry, linkMode = 'all' }: MathMarkdownProps) {
   const container = useRef<HTMLDivElement>(null);
   const normalizedContent = useMemo(() => normalizeMathJaxDelimiters(content), [content]);
   const remarkPlugins = useMemo(
-    () => interactive
+    () => linkMode !== 'none'
       ? [remarkGfm, remarkMath, remarkStudyMath, remarkStudyReferences, remarkStudyDiagrams]
       : [remarkGfm, remarkMath, remarkStudyMath, remarkStudyDiagrams],
-    [interactive],
+    [linkMode],
   );
   useEffect(() => {
     const element = container.current;
@@ -48,20 +48,19 @@ function MarkdownBlock({ content, className = '', folderId = '', onOpenEntry, in
     if (!element || !/[$\\]/.test(element.textContent ?? '')) return;
     void typesetWithMathJax(element).catch(() => undefined);
     return () => { void clearMathJax(element).catch(() => undefined); };
-  }, [normalizedContent, folderId, interactive, onOpenEntry]);
+  }, [normalizedContent, folderId, linkMode, onOpenEntry]);
 
   return (
     <div
-      key={`${interactive ? 'interactive' : 'static'}:${folderId}:${normalizedContent}`}
+      key={`${linkMode}:${folderId}:${normalizedContent}`}
       ref={container}
-      className={className}
     >
       <ReactMarkdown
         remarkPlugins={remarkPlugins}
         remarkRehypeOptions={{ handlers: mathJaxMarkdownHandlers }}
         components={{
           a({ children, href, title }) {
-            if (!interactive) return <span className="markdown-link-disabled">{children}</span>;
+            if (linkMode !== 'all') return <span className="markdown-link-disabled">{children}</span>;
             return <a href={href} title={title}>{children}</a>;
           },
           div({ node: _node, children, ...props }) {
@@ -111,7 +110,8 @@ function MarkdownBlock({ content, className = '', folderId = '', onOpenEntry, in
                   content={previewContent}
                   className="markdown-body reference-preview-markdown"
                   folderId={target.folderId || folderId}
-                  interactive={false}
+                  linkMode="references"
+                  onOpenEntry={onOpenEntry}
                 />
               )}
             />;
@@ -124,18 +124,10 @@ function MarkdownBlock({ content, className = '', folderId = '', onOpenEntry, in
   );
 }
 
-interface MathMarkdownProps {
-  content: string;
-  className?: string;
-  folderId?: string;
-  onOpenEntry?: OpenReference;
-  interactive?: boolean;
-}
-
-function MathMarkdownComponent({ content, className = 'markdown-body', folderId = '', onOpenEntry, interactive = true }: MathMarkdownProps) {
+function MathMarkdownComponent({ className = 'markdown-body', ...props }: MathMarkdownProps) {
   return (
     <div className={className}>
-      <MarkdownBlock content={content} folderId={folderId} onOpenEntry={onOpenEntry} interactive={interactive} />
+      <MarkdownBlock {...props} />
     </div>
   );
 }
