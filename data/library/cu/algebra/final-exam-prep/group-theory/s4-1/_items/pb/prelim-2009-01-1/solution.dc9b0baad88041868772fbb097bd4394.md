@@ -6,10 +6,10 @@ It follows that $\rho$ identifies $G$ with a subgroup of $S_X$. In particular $G
 
 ### What the larger action forces to divide $|G|$
 
-Choose $y\in Y$. Transitivity gives $Gy=Y$, so @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits yields
+Choose $y\in Y$. Transitivity gives $\Orb_G(y)=Y$, so @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits yields
 
 $$
-|G|=|Gy|\,|G_y|=p\,|G_y|.
+|G|=|\Orb_G(y)|\,|\Stab_G(y)|=p\,|\Stab_G(y)|.
 $$
 
 Now $p$ divides $|G|$ and $|G|$ divides $m!$, so $p$ divides $m!$. But every factor of $m!=1\cdot2\cdots m$ is smaller than $p$, and a prime dividing a product must divide a factor. This contradiction proves that $G$ is not simple.

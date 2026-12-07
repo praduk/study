@@ -6,7 +6,7 @@ In the @[quaternion group]cu:algebra:final-exam-prep:group-theory:s1-5:df:quater
 
 An @[embedding]cu:algebra:final-exam-prep:group-theory:s1-6:df:homomorphisms $Q_8\hookrightarrow S_n$ gives a @[faithful action]cu:algebra:final-exam-prep:group-theory:s1-7:th:action-representation on $n$ letters. In particular, the permutation representing $-1$ cannot fix all $n$ letters, since only the identity does that. Choose a letter $x$ moved by $-1$. Its @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer cannot contain $-1$, so the observation above forces the stabilizer to be trivial.
 
-Now @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits gives $|Q_8x|=8/1=8$. This @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit lies inside the $n$ letters, proving $n\ge8$.
+Now @[orbit–stabilizer]cu:algebra:final-exam-prep:group-theory:s4-1:th:actions-and-orbits gives $|\Orb_{Q_8}(x)|=8/1=8$. This @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit lies inside the $n$ letters, proving $n\ge8$.
 
 ### An embedding that attains the bound
 

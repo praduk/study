@@ -12,6 +12,6 @@ So the $|X|$ pairs $(x_0,y)$ give exactly one representative each. There are **e
 
 ### (b) Apply the count separately inside each orbit
 
-For an arbitrary action, write $X$ as the disjoint union of its @[orbits]cu:algebra:final-exam-prep:group-theory:s4-1:th:orbit-partition $O_i$. Each action on $O_i$ is transitive. Moreover $O_i\times O_i$ is invariant under $G$, because both coordinates stay in $O_i$. By (a) this square contains exactly $|O_i|$ diagonal orbits. Squares belonging to different $i$ are disjoint, so their orbits are distinct.
+For an arbitrary action, choose one representative $x_i$ from each of the @[orbits]cu:algebra:final-exam-prep:group-theory:s4-1:th:orbit-partition. Then $X$ is the disjoint union of the sets $O_i=\Orb_G(x_i)$. Each action on $O_i$ is transitive. Moreover $O_i\times O_i$ is invariant under $G$, because both coordinates stay in $O_i$. By (a) this square contains exactly $|O_i|$ diagonal orbits. Squares belonging to different $i$ are disjoint, so their orbits are distinct.
 
 These squares alone contribute $\sum_i |O_i|=|X|$ orbits. Pairs whose two coordinates lie in different $O_i$ can only increase the total. If $X$ is empty, both $X\times X$ and its set of orbits are empty, so the bound holds there as well.

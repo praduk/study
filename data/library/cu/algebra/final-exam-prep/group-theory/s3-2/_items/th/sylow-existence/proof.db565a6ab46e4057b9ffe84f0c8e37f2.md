@@ -8,7 +8,7 @@ If $p^e$ is the exact power dividing $j<k$, both $km-j$ and $k-j$ have exactly t
 
 @[Partition]cu:algebra:final-exam-prep:df:set-notation $\mathcal S$ by left translation. Some @[orbit]cu:algebra:final-exam-prep:group-theory:s1-7:df:orbit has size prime to $p$, since otherwise the total would be divisible by $p$.
 
-For a subset $A$ in it put $H=\{g:gA=A\}$. This is a subgroup, and $gA=hA$ exactly when $h^{-1}g\in H$. Thus the orbit has $[G:H]$ elements. @[Lagrange]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange now gives $p^a\mid |H|$.
+For a subset $A$ in it put $H=\Stab_G(A)=\{g\in G:gA=A\}$. This is a subgroup, and $gA=hA$ exactly when $h^{-1}g\in H$. Thus $|\Orb_G(A)|=[G:H]$. @[Lagrange]cu:algebra:final-exam-prep:group-theory:s3-2:th:lagrange now gives $p^a\mid |H|$.
 
 For any fixed $x\in A$, the map $h\mapsto hx$ embeds $H$ into $A$, so $|H|\le k$. It follows that $|H|=p^a$.
 

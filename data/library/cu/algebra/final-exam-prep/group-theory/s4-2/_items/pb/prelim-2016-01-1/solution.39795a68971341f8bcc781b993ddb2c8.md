@@ -1,6 +1,6 @@
 ### (a) The stabilizer of the identity coset
 
-Under left multiplication, $g$ fixes the point $H=1H$ exactly when $gH=H$. If $gH=H$, then $g=g\cdot1$ lies in $H$. Conversely, if $g\in H$, left multiplication by $g$ permutes the elements of $H$, so $gH=H$. Thus the @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer of this point is $H$ itself.
+Under left multiplication, $g$ fixes the point $H=1H$ exactly when $gH=H$. If $gH=H$, then $g=g\cdot1$ lies in $H$. Conversely, if $g\in H$, left multiplication by $g$ permutes the elements of $H$, so $gH=H$. Thus the @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer $\Stab_G(H)$ is $H$ itself.
 
 ### (b) Bound the number of homomorphisms
 
@@ -8,7 +8,7 @@ Choose a finite @[generating set]cu:algebra:final-exam-prep:group-theory:s2-4:df
 
 ### (c) Recover an index-$n$ subgroup from an action
 
-Fix the subgroup $P=\{\sigma\in S_n:\sigma(1)=1\}$. For any $H\le G$ @[of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index $n$, label its cosets by $1,\ldots,n$, giving $H$ the label $1$. The @[coset action]cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action gives a homomorphism $\rho_H:G\to S_n$. Part (a) now says precisely
+Fix the subgroup $P=\Stab_{S_n}(1)=\{\sigma\in S_n:\sigma(1)=1\}$. For any $H\le G$ @[of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index $n$, label its cosets by $1,\ldots,n$, giving $H$ the label $1$. The @[coset action]cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action gives a homomorphism $\rho_H:G\to S_n$. Part (a) now says precisely
 
 $$
 g\in H\iff\rho_H(g)(1)=1\iff\rho_H(g)\in P.
