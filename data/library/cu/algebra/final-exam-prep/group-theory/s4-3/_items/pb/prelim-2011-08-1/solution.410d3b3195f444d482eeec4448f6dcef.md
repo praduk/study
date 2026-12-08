@@ -1,19 +1,20 @@
-### Express the class size as an index
+If $G$ was abelian it'd have $n$ conjugacy classes, but we have that $G$ is not abelian.
 
-For $x\in G$, its @[centralizer]cu:algebra:final-exam-prep:group-theory:s2-2:df:central-normal $C_G(x)$ consists of the elements that commute with $x$. Equivalently it is the @[stabilizer]cu:algebra:final-exam-prep:group-theory:s1-7:df:stabilizer of $x$ for the conjugation action. The @[class-size formula]cu:algebra:final-exam-prep:group-theory:s4-3:th:class-size therefore gives
-
+We have that
 $$
-|\operatorname{Cl}_G(x)|=[G:C_G(x)].
+|G| = |Z(G)| + \sum_{x} [G:C_G(x)]
+$$
+where the sum is performed over representatives $x$ of conjugacy classes that are not central.
+
+Let $x$ be one of the representatives of one of the conjugacy classes that are not central (for central conjugacy classes, they're already central so the number of elements in them is at most $n/2$).  $Z(G)$ is a subgroup of $C_G(x)$ because if $g\in Z(G)$ then $g\in C_G(g)$ so $Z(G)\subseteq C_G(x)$.  However, $x$ commutes with itself and is not in $Z(G)$.  So $[C_G(x):Z(G)] \ge 2$.
+
+We have
+$$
+n [G:Z(G)] = [G:C_G(x)][C_G(x):Z(G)] \ge 2[G:C_G(x)],
+$$
+and upon further simplification
+$$
+\frac{n}{2} \ge [G:C_G(x)].
 $$
 
-If $x\in Z(G)$, every conjugation fixes it. Its class has size $1$, which is at most $n/2$ because the integer $n$ is greater than $1$.
-
-### A noncentral element enlarges its centralizer beyond the center
-
-Let $x\notin Z(G)$. Every central element commutes with $x$, so $Z(G)\le C_G(x)$. Also $x$ commutes with itself. Hence $C_G(x)$ contains both the coset $Z(G)$ and the distinct coset $xZ(G)$, giving $[C_G(x):Z(G)]\ge2$. By the @[index multiplication formula]cu:algebra:final-exam-prep:group-theory:s3-2:th:index-tower,
-
-$$
-n=[G:Z(G)]=[G:C_G(x)]\,[C_G(x):Z(G)].
-$$
-
-Dividing by the positive integer $[C_G(x):Z(G)]$ gives $[G:C_G(x)]=n/[C_G(x):Z(G)]\le n/2$, since this denominator is at least two. Together with the central case, this proves the desired bound on every class. The indices in this calculation are finite because $[G:Z(G)]=n$, even if the group itself is infinite.
+So the number of elements in each conjugacy class $[G:C_G(x)]$ is at most $n/2$.

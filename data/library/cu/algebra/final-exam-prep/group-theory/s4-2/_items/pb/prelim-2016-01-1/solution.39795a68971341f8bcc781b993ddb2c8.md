@@ -8,10 +8,12 @@ Choose a finite @[generating set]cu:algebra:final-exam-prep:group-theory:s2-4:df
 
 ### (c) Recover an index-$n$ subgroup from an action
 
-Fix the subgroup $P=\Stab_{S_n}(1)=\{\sigma\in S_n:\sigma(1)=1\}$. For any $H\le G$ @[of index]cu:algebra:final-exam-prep:group-theory:s3-2:df:index $n$, label its cosets by $1,\ldots,n$, giving $H$ the label $1$. The @[coset action]cu:algebra:final-exam-prep:group-theory:s4-2:th:coset-action gives a homomorphism $\rho_H:G\to S_n$. Part (a) now says precisely
+Let $H$ be a subgroup of $G$. Let $G$ act on $G/H$ by left multiplication which gives rise to a homomorphism $\rho_H:G\to S_{G/H}$.
+
+Part (a) now says precisely
 
 $$
-g\in H\iff\rho_H(g)(1)=1\iff\rho_H(g)\in P.
+g\in H\iff\rho_H(g)(1)=1\iff\rho_H(g) = \id_{S_{G/H}}.
 $$
 
-Hence $H=\rho_H^{-1}(P)$. Every subgroup of index $n$ occurs as the @[inverse image]cu:algebra:final-exam-prep:df:maps-and-images of this *same* $P$ under some homomorphism from (b). Different ways to label the cosets may give several homomorphisms for the same $H$. Nevertheless each homomorphism has just one inverse image of $P$. Thus the number of index-$n$ subgroups is at most the number of homomorphisms, which is at most $(n!)^d$ even for infinite $G$.
+Hence $H=\rho_H^{-1}(P)$. Every subgroup of index $n$ occurs as the @[inverse image]cu:algebra:final-exam-prep:df:maps-and-images under some homomorphism from (b). Different ways to label the cosets may give several homomorphisms for the same $H$. Nevertheless each homomorphism has just one inverse image of $P$. Thus the number of index-$n$ subgroups is at most the number of homomorphisms, which is at most $(n!)^d$ even for infinite $G$.

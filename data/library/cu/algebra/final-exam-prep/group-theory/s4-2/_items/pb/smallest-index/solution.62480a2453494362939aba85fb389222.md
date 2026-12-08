@@ -18,4 +18,7 @@ $$
 
 ### Count the index-$p$ subgroups
 
-An index-$p$ subgroup now has order $p$. Each nonidentity element generates one because multiplying both of its coordinates by $p$ gives zero, forcing its order to divide $p$. Two distinct subgroups of order $p$ cannot share a nonidentity element because that element would generate both. The $p^2-1$ nonidentity elements therefore fall into disjoint sets of $p-1$, one for each subgroup. There are $\boxed{(p^2-1)/(p-1)=p+1}$ such subgroups.
+The group has order $p^2$ and every index $p$ subgroup has order $p$.  Any non-zero element of $\Z_p\times \Z_p$ generates a group of order $p$.  Each of those groups have $p-1$ possible generators.  So the total number of index-$p$ subgroups is
+$$
+\frac{p^2-1}{p-1} = p+1.
+$$
