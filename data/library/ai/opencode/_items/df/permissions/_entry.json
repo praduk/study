@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a47fe0840d344a388d43367b7960cd9c",
+  "title": "OpenCode Permissions",
+  "rank": 9151314442816847872,
+  "header": "OpenCode V2 permission rule format, matching, and evaluation order.",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3c3b5f424c5345cd9fe06503ffafae5e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3c3b5f424c5345cd9fe06503ffafae5e.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T11:54:01.619450+00:00",
+  "updated_at": "2026-12-13T11:54:01.619457+00:00"
+}

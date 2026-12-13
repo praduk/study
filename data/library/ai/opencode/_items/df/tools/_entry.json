@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "02e0714bff974ab19ef42247a4c7554c",
+  "title": "OpenCode Built-in Tools",
+  "rank": 9079256848778919936,
+  "header": "OpenCode V2 built-in tool catalog and their permission resources.",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cca165b8927e47a59ebac82ecfc7c387",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cca165b8927e47a59ebac82ecfc7c387.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T11:54:01.265949+00:00",
+  "updated_at": "2026-12-13T11:54:01.265956+00:00"
+}

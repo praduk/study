@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "68ef383e2bd54d6fb3e29cad0d12f545",
+  "title": "OpenCode Providers and Models",
+  "rank": 9205357638345293824,
+  "header": "OpenCode V2 model selection, provider connections, and custom providers.",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ebd5cf2f3fc34a48a937fbf3cdce520b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ebd5cf2f3fc34a48a937fbf3cdce520b.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T11:54:02.231876+00:00",
+  "updated_at": "2026-12-13T11:54:02.231882+00:00"
+}

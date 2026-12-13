@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "a69256c8876549f694984a1a23084e52",
+  "title": "OpenCode CLI and Keybinds",
+  "rank": 9214364837600034816,
+  "header": "OpenCode V2 terminal client: cli.json, keybind forms, leader key, run in CI.",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9930c116cb474de09286a5663c237538",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9930c116cb474de09286a5663c237538.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T11:54:02.582873+00:00",
+  "updated_at": "2026-12-13T11:54:02.582882+00:00"
+}
