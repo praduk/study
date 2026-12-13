@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "47800bf3ca794e0fac7b4b89d104bde5",
+  "title": "Recovering after side effects",
+  "rank": 8301034833169298220,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c494a78d394e4347952ab66e1785641b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c494a78d394e4347952ab66e1785641b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "970c412d0bb3480a8c455313c597ab57",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.970c412d0bb3480a8c455313c597ab57.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.376436+00:00",
+  "updated_at": "2026-12-13T12:42:05.381820+00:00"
+}

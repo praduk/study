@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c43afcf2bb4e42c3b33bea9aa858f53f",
+  "title": "Writing a multiline prompt",
+  "rank": 614891469123651720,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "71b20caf5b934b6dbf080a7d59d0b2e8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.71b20caf5b934b6dbf080a7d59d0b2e8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b42f27023a3f4f3183f2cdae717b692d",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b42f27023a3f4f3183f2cdae717b692d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.151385+00:00",
+  "updated_at": "2026-12-13T12:42:05.154129+00:00"
+}

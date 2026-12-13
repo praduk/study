@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0acdec8f9e1e407c8c4c32a56eadd79e",
+  "title": "Substituting environment variables and files",
+  "rank": 2049638230412172400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f9244cb2ebad4297bd0c8eef1ef8513b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f9244cb2ebad4297bd0c8eef1ef8513b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ec64484503ab4c4a9c2e4c9e24b38ebd",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.ec64484503ab4c4a9c2e4c9e24b38ebd.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.984172+00:00",
+  "updated_at": "2026-12-13T12:42:05.992800+00:00"
+}

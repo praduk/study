@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "86412b886696488bb91d136229f3adaf",
+  "title": "Diagnosing a changed slash command",
+  "rank": 4304240283865562040,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bfb40a1c83be434ea84c1a40a201168d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bfb40a1c83be434ea84c1a40a201168d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7f13710b91d84a3b95fa1499eda4d079",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.7f13710b91d84a3b95fa1499eda4d079.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.267905+00:00",
+  "updated_at": "2026-12-13T12:42:06.277959+00:00"
+}

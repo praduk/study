@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b407f08c3c6a4117a9dc85d494976071",
+  "title": "Hiding versus disabling an agent",
+  "rank": 7546395302881180200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0ae86c5120b84e8989edd89106e3b98e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0ae86c5120b84e8989edd89106e3b98e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a71612025ffc41e2b73081f37019b891",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.a71612025ffc41e2b73081f37019b891.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.726981+00:00",
+  "updated_at": "2026-12-13T12:42:05.734637+00:00"
+}

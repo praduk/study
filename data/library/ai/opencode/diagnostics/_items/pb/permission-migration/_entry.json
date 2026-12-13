@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "107b1b52c0f64254acf8b7500de56269",
+  "title": "Translating older permission examples",
+  "rank": 6588122883467697000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eaffdaaae4904c92bc1e5524d022bc34",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eaffdaaae4904c92bc1e5524d022bc34.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "83f92347bd4843f6b82080f5a1933ade",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.83f92347bd4843f6b82080f5a1933ade.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.442248+00:00",
+  "updated_at": "2026-12-13T12:42:07.455957+00:00"
+}

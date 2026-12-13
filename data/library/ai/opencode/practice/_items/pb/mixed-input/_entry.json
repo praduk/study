@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2c04ab913a1644b1ae0af59d339434f9",
+  "title": "Handle an interruption without losing the task",
+  "rank": 5124095576030431000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "59b3767cb4964b5987db08854ab43fd1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.59b3767cb4964b5987db08854ab43fd1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "22854253d2614401bc99ca58f5a624f0",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.22854253d2614401bc99ca58f5a624f0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.644021+00:00",
+  "updated_at": "2026-12-13T12:42:07.659208+00:00"
+}

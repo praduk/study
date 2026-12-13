@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "7b8d81ffea2842b3977dafaa44dc08a2",
+  "title": "Finding a skill source",
+  "rank": 6148914691236517200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d5b1283b65814b9ea729b670ac324cc0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d5b1283b65814b9ea729b670ac324cc0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0d6ea5287ebd451f836be40178d8c81e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.0d6ea5287ebd451f836be40178d8c81e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.311759+00:00",
+  "updated_at": "2026-12-13T12:42:06.321789+00:00"
+}

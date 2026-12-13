@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "774aed4517b9429b9866660e4484716a",
+  "title": "Changing models after native compaction",
+  "rank": 7246935171814466700,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "82c4f31a5dab4c94ae46d2a064e9da9a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.82c4f31a5dab4c94ae46d2a064e9da9a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fcd36e485ea349b880bbb200b15205a9",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fcd36e485ea349b880bbb200b15205a9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.290780+00:00",
+  "updated_at": "2026-12-13T12:42:05.294841+00:00"
+}

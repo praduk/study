@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "509de988bde1431ab8d88dc01c7cfdb4",
+  "title": "Predicting unattended approvals",
+  "rank": 7378697629483820640,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fc10cf1370bd40cfa57dd3e6af55ab24",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fc10cf1370bd40cfa57dd3e6af55ab24.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d822c5c8bf0c48a0a2dc0c3052194f4a",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d822c5c8bf0c48a0a2dc0c3052194f4a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.485351+00:00",
+  "updated_at": "2026-12-13T12:42:05.490981+00:00"
+}

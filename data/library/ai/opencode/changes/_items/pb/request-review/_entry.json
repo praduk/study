@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a6271c88b5ad4cafa4edca1c3de28c43",
+  "title": "Inspecting versus requesting a review",
+  "rank": 4611686018427387900,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e7e53b5bf65f45edbef53851537ed5a6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e7e53b5bf65f45edbef53851537ed5a6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3642e33b9c124de8b1fbb804ed1a533f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.3642e33b9c124de8b1fbb804ed1a533f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.345543+00:00",
+  "updated_at": "2026-12-13T12:42:05.351182+00:00"
+}

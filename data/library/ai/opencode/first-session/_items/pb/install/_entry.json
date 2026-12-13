@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d8c3b09add1149289660aa5ce7251f1c",
+  "title": "Installing and checking V2",
+  "rank": 1676976733973595600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a1e81cfad990448294bdf81f489c2626",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a1e81cfad990448294bdf81f489c2626.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "cf55cac7decd4702ab2cc0cb3c8b9f1e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.cf55cac7decd4702ab2cc0cb3c8b9f1e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.109892+00:00",
+  "updated_at": "2026-12-13T12:42:05.111858+00:00"
+}

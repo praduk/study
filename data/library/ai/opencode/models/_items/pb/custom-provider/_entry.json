@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b6bbbbf986df4320a334d09b298f17fc",
+  "title": "Adding an OpenAI-compatible endpoint",
+  "rank": 4966431096767956200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c35b030383994226ba31903bb462eac3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c35b030383994226ba31903bb462eac3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "106bef10c2b44a139aff806fc9e56c6c",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.106bef10c2b44a139aff806fc9e56c6c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.574692+00:00",
+  "updated_at": "2026-12-13T12:42:05.581517+00:00"
+}

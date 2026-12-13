@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0bba4c544bf2465bbae59f448ce046b8",
+  "title": "Controlling access to MCP resources",
+  "rank": 5188146770730811392,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "568f707e87764aa48fffa0a6ced49c9b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.568f707e87764aa48fffa0a6ced49c9b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "01dbc6b9f3b048b295cfcd5660738ce5",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.01dbc6b9f3b048b295cfcd5660738ce5.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.526658+00:00",
+  "updated_at": "2026-12-13T12:42:06.539360+00:00"
+}

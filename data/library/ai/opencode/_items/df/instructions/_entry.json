@@ -3,7 +3,7 @@
   "id": "7dc355021b86406ab36f86fa382c2a6d",
   "title": "OpenCode Instruction Files (AGENTS.md)",
   "rank": 8935141660703064064,
-  "header": "OpenCode V2 AGENTS.md discovery, layering, and CLAUDE.md fallback.",
+  "header": "Which guidance belongs in an instruction file, and how are multiple files combined?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:00.912887+00:00",
-  "updated_at": "2026-12-13T11:54:00.912895+00:00"
+  "updated_at": "2026-12-13T12:44:09.298532+00:00"
 }

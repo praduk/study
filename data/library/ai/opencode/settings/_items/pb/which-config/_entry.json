@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "e92593b7be5a46efa0095866fb3c2c5c",
+  "title": "Choosing the right settings file",
+  "rank": 512409557603043100,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e35c7a7bc2fe4ed8ad62b5a765bd9fa8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e35c7a7bc2fe4ed8ad62b5a765bd9fa8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "798ce9c8fbb645c8b12f7c861e70e509",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.798ce9c8fbb645c8b12f7c861e70e509.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.946719+00:00",
+  "updated_at": "2026-12-13T12:42:05.955111+00:00"
+}

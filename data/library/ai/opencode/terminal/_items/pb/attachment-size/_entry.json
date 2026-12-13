@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0d3e7a326dc74c9ca804018e2607de78",
+  "title": "Diagnosing a rejected attachment",
+  "rank": 3689348814741910320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9e5e1f5bd6534f2796f29d0dd5bea9a5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9e5e1f5bd6534f2796f29d0dd5bea9a5.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f13a071c0e3646cab37439eeb66545f3",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.f13a071c0e3646cab37439eeb66545f3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.175395+00:00",
+  "updated_at": "2026-12-13T12:42:05.178900+00:00"
+}

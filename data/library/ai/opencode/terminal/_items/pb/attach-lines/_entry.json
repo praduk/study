@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "8f8b56a0b99048b6a004dc5926c2a3ad",
+  "title": "Pointing to exact lines",
+  "rank": 2459565876494606880,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "419e2792558b4e8abfcdc37c6ad819d8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.419e2792558b4e8abfcdc37c6ad819d8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1e2dfa4af53b4412bc94c4485b279fbc",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.1e2dfa4af53b4412bc94c4485b279fbc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.165788+00:00",
+  "updated_at": "2026-12-13T12:42:05.168472+00:00"
+}

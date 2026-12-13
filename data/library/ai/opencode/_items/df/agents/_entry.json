@@ -3,7 +3,7 @@
   "id": "cc77ad59ee6e42c6b6c96f9483a7ba71",
   "title": "OpenCode Agents",
   "rank": 4611686018427387904,
-  "header": "OpenCode V2 agent model: modes, built-ins, and configuration.",
+  "header": "What does selecting an agent change? Does it also switch the session’s model?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:53:59.604753+00:00",
-  "updated_at": "2026-12-13T11:53:59.604759+00:00"
+  "updated_at": "2026-12-13T12:44:08.711724+00:00"
 }

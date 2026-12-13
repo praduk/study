@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "758c79e43e93442baadf19ff72fbef29",
+  "title": "Calling the running API",
+  "rank": 1418980313362273200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7670325a56e349d091d755d10c3db30e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7670325a56e349d091d755d10c3db30e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "80888a3c0a2b430bbbf8e46182552385",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.80888a3c0a2b430bbbf8e46182552385.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.858233+00:00",
+  "updated_at": "2026-12-13T12:42:06.870311+00:00"
+}

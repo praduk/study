@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "4903c51935d8482f8340d1130f5c17dc",
+  "title": "Understanding a background summary",
+  "rank": 6588122883467697000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bf45cecd3f44466aae4f69c5f2e5f825",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bf45cecd3f44466aae4f69c5f2e5f825.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1e9c3647424c46ed934207ba20618360",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.1e9c3647424c46ed934207ba20618360.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.284163+00:00",
+  "updated_at": "2026-12-13T12:42:05.288229+00:00"
+}

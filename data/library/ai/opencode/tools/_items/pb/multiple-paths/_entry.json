@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "40ab31557bd74b11ac05271f9fa2f7e3",
+  "title": "Checking a multi-file operation",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eee19c566bbe4478957ac0486906454e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eee19c566bbe4478957ac0486906454e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4f574dd024414f2ba0c161331eabcada",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.4f574dd024414f2ba0c161331eabcada.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.886083+00:00",
+  "updated_at": "2026-12-13T12:42:05.893982+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "32620e177a914621b5f4d56302439323",
+  "title": "Restricting a tool without disconnecting",
+  "rank": 4611686018427387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0456150c3673490d8f4620fde78e1c67",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0456150c3673490d8f4620fde78e1c67.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "730a267a6d8f4e4881c5e08deb104494",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.730a267a6d8f4e4881c5e08deb104494.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.510855+00:00",
+  "updated_at": "2026-12-13T12:42:06.521599+00:00"
+}

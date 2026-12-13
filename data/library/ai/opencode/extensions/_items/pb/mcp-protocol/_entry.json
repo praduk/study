@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f5850f1966134f249c990572428bdb7f",
+  "title": "Choosing a protocol and sharing connections",
+  "rank": 6341068275337658368,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "08b16e5b43b441f4a6f63b74dac3f469",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.08b16e5b43b441f4a6f63b74dac3f469.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3b2623fcb4274a0fb2871d1fe26f8fbc",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.3b2623fcb4274a0fb2871d1fe26f8fbc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.560131+00:00",
+  "updated_at": "2026-12-13T12:42:06.570912+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "678555c478994148946e214c5aa961d3",
+  "title": "Following background work",
+  "rank": 2515465100960393400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "69f8a908bd8243b0aa27b016ecb1fc77",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.69f8a908bd8243b0aa27b016ecb1fc77.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d23f2f8a2d23475bbf9d016ee470be67",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d23f2f8a2d23475bbf9d016ee470be67.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.664337+00:00",
+  "updated_at": "2026-12-13T12:42:05.670978+00:00"
+}

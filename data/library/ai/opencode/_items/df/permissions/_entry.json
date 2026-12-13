@@ -3,7 +3,7 @@
   "id": "a47fe0840d344a388d43367b7960cd9c",
   "title": "OpenCode Permissions",
   "rank": 9151314442816847872,
-  "header": "OpenCode V2 permission rule format, matching, and evaluation order.",
+  "header": "What makes up a permission rule, and which rule decides a single resource?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:01.619450+00:00",
-  "updated_at": "2026-12-13T11:54:01.619457+00:00"
+  "updated_at": "2026-12-13T12:44:09.594494+00:00"
 }

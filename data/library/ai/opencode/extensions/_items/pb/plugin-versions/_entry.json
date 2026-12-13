@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f42d9eb7033746368b79d3a6f0927b37",
+  "title": "Predicting plugin updates",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f934a421afba410eac081bc19ac1a624",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f934a421afba410eac081bc19ac1a624.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e6b90a94def44d7f9b636cbe8f51572e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e6b90a94def44d7f9b636cbe8f51572e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.624274+00:00",
+  "updated_at": "2026-12-13T12:42:06.635581+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "de4ca60d63fc437e9c4a12f3f93ad731",
+  "title": "Finding a forgotten command",
+  "rank": 4192441834933989000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9d4b080c609b4d40b6a823c6a3c40d2b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9d4b080c609b4d40b6a823c6a3c40d2b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "79182ff65eac4bdaafc41360cc0e3552",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.79182ff65eac4bdaafc41360cc0e3552.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.122048+00:00",
+  "updated_at": "2026-12-13T12:42:05.124309+00:00"
+}

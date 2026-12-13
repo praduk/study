@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "035ab6096ff7439db7c02f508067fcea",
+  "title": "Reusing existing project documentation",
+  "rank": 8198552921648689600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "54bd5c902f0046dbaee2b6f0abd2930b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.54bd5c902f0046dbaee2b6f0abd2930b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "faaba4e224c841cdb619ac4319439302",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.faaba4e224c841cdb619ac4319439302.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.144916+00:00",
+  "updated_at": "2026-12-13T12:42:06.154148+00:00"
+}

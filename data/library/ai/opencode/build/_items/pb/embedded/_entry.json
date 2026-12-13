@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a7b8213176644283beab2b34b7311b94",
+  "title": "Hosting without an HTTP listener",
+  "rank": 4256940940086819600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "aa1cb96928c946afa56eb9981e5d428d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.aa1cb96928c946afa56eb9981e5d428d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9370f44dfc6c4568bb3dfa3f6627b713",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.9370f44dfc6c4568bb3dfa3f6627b713.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.929751+00:00",
+  "updated_at": "2026-12-13T12:42:06.942127+00:00"
+}

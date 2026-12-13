@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3f5aeed1be884996be002b9b2c16c7b6",
+  "title": "Remapping or disabling shortcuts",
+  "rank": 3074457345618258600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "df071cc347a046eca80566b6c0963755",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.df071cc347a046eca80566b6c0963755.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6409584bd2dc4fa0921eb69d43fb3320",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.6409584bd2dc4fa0921eb69d43fb3320.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.009485+00:00",
+  "updated_at": "2026-12-13T12:42:06.017811+00:00"
+}

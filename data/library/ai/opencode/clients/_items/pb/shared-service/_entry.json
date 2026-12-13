@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3b68e057518f4c84b1aa4b8eae66733e",
+  "title": "Understanding the background service",
+  "rank": 838488366986797800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7ada28fbe28344f1b3819efa2c3bd0cc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7ada28fbe28344f1b3819efa2c3bd0cc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "f1c6adf574304a10b67cc1c76ac646f8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.f1c6adf574304a10b67cc1c76ac646f8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.653267+00:00",
+  "updated_at": "2026-12-13T12:42:06.664194+00:00"
+}

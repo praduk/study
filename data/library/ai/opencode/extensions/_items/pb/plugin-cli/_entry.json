@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f2818e008b0d490e83a63262aa96993f",
+  "title": "Managing package plugins",
+  "rank": 7493989779944505344,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4c9a96c94fc14347a202f5c4f6684ffe",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4c9a96c94fc14347a202f5c4f6684ffe.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8bf2c579529c4101a847591db5a09a3b",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.8bf2c579529c4101a847591db5a09a3b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.592216+00:00",
+  "updated_at": "2026-12-13T12:42:06.603322+00:00"
+}

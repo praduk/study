@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c3ebc3d8f88e44dc969de869d22ba051",
+  "title": "Sharing a catalog of skills",
+  "rank": 6763806160360168920,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a2f440ace07a4ecc903a1b90f3a3a1ac",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a2f440ace07a4ecc903a1b90f3a3a1ac.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "32c92958c8a5458e817e375c9ded369e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.32c92958c8a5458e817e375c9ded369e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.326456+00:00",
+  "updated_at": "2026-12-13T12:42:06.337252+00:00"
+}

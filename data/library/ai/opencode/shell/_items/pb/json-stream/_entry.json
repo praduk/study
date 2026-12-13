@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "83aa2583bcfc41658c23e9941eb10495",
+  "title": "Reading output from a scripted run",
+  "rank": 4304240283865562040,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "148e6e1d611c41ecaa333ffde27c8ded",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.148e6e1d611c41ecaa333ffde27c8ded.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "731c5649931e4ce0a9067b624e1292ba",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.731c5649931e4ce0a9067b624e1292ba.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.440869+00:00",
+  "updated_at": "2026-12-13T12:42:05.446124+00:00"
+}

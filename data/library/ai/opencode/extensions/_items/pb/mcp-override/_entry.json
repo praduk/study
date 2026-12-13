@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d3357b93503640669635898ac5dca8a2",
+  "title": "Debugging a project-specific MCP override",
+  "rank": 2305843009213693952,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "aa4b4c0e78c5472bb110e5cc232ea303",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.aa4b4c0e78c5472bb110e5cc232ea303.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2c8ae450633248b6a10141d7ac8e9ad2",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2c8ae450633248b6a10141d7ac8e9ad2.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.449892+00:00",
+  "updated_at": "2026-12-13T12:42:06.460100+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "6762f0ad3696413dbf1e487ac2878cae",
+  "title": "Opening a project",
+  "rank": 838488366986797800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b537dab3539f4ee58d9b14127b5fd67b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b537dab3539f4ee58d9b14127b5fd67b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "87e9e8be25e941b68f35d22515fdf41b",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.87e9e8be25e941b68f35d22515fdf41b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.105982+00:00",
+  "updated_at": "2026-12-13T12:42:05.107963+00:00"
+}

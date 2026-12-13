@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "507fc915b36e42a984f1077753960819",
+  "title": "Continuing a long conversation",
+  "rank": 5270498306774157600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a7766aa2bedd4a0fb36ad14ae0043272",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a7766aa2bedd4a0fb36ad14ae0043272.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e4a6cb2ac45f422a817f3d628e0eeb53",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e4a6cb2ac45f422a817f3d628e0eeb53.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.270897+00:00",
+  "updated_at": "2026-12-13T12:42:05.274977+00:00"
+}

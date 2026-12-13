@@ -3,7 +3,7 @@
   "id": "1f16b68c778d4d2b826c7c7ea7a751e8",
   "title": "OpenCode MCP Servers",
   "rank": 9187343239835811840,
-  "header": "OpenCode V2 MCP configuration: local/remote servers, OAuth, naming, Code Mode.",
+  "header": "What can a Model Context Protocol server contribute to a session?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:01.967181+00:00",
-  "updated_at": "2026-12-13T11:54:01.967191+00:00"
+  "updated_at": "2026-12-13T12:44:09.448442+00:00"
 }

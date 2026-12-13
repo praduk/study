@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0a027fae8d5943f9a6ce8f06cff0be18",
+  "title": "Automating a workspace report",
+  "rank": 5534023222112865480,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "5b6a9f9b4b06434b9ec6d381aaf725a8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.5b6a9f9b4b06434b9ec6d381aaf725a8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "76b4fd1b3702457a807df00e0e63375e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.76b4fd1b3702457a807df00e0e63375e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.167948+00:00",
+  "updated_at": "2026-12-13T12:42:07.180975+00:00"
+}

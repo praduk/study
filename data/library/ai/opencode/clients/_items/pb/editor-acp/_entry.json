@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "5c187fc241b44fedb91f1f2a8a7e40a8",
+  "title": "Connecting an editor such as Zed",
+  "rank": 6707906935894382400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c4312f9058c34df0ba6459be4b0e4969",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c4312f9058c34df0ba6459be4b0e4969.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e2c221cef6d14725ac77cc003b6d81e4",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e2c221cef6d14725ac77cc003b6d81e4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.771681+00:00",
+  "updated_at": "2026-12-13T12:42:06.783346+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "05338b00d55e4e01930cf121df3a687b",
+  "title": "Starting a scripted task in a new checkout",
+  "rank": 8608480567731124080,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "038ab98af42747e5852eb9a3923b3744",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.038ab98af42747e5852eb9a3923b3744.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "591bd9c0ebc742b28f969f6308e823e3",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.591bd9c0ebc742b28f969f6308e823e3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.502847+00:00",
+  "updated_at": "2026-12-13T12:42:05.508496+00:00"
+}

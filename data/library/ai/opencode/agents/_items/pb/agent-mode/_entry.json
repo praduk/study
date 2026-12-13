@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "00b2cb6e36c44e20b7d2cb7d01dd54c2",
+  "title": "Choosing where an agent can run",
+  "rank": 838488366986797800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "21e429e9e8aa4cc39366f755f5511f31",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.21e429e9e8aa4cc39366f755f5511f31.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d17684f9f877493b92567ca58bacf39e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d17684f9f877493b92567ca58bacf39e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.641491+00:00",
+  "updated_at": "2026-12-13T12:42:05.650522+00:00"
+}

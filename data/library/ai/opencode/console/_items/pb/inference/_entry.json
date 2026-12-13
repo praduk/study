@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a0005a21cec64c038acdabd6299df650",
+  "title": "Choosing immediate or batch inference",
+  "rank": 6456360425798343060,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cfe5d648181f4257b7cc19cecdbbc16a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cfe5d648181f4257b7cc19cecdbbc16a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ddb206ade4074b9db528e406b8f6a4e8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.ddb206ade4074b9db528e406b8f6a4e8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.186821+00:00",
+  "updated_at": "2026-12-13T12:42:07.203792+00:00"
+}

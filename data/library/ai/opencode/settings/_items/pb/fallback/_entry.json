@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "85ec86c18b35414c8978ee0cad2ed0a3",
+  "title": "Recognizing an instruction fallback",
+  "rank": 7686143364045646500,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "98bb50674c304259858839bd82f4ca15",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.98bb50674c304259858839bd82f4ca15.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a09219fe1a0e47ceade5d0a9f0a52e43",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.a09219fe1a0e47ceade5d0a9f0a52e43.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.131144+00:00",
+  "updated_at": "2026-12-13T12:42:06.140603+00:00"
+}

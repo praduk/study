@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a8608228419b484996eaa0f4b2bc2692",
+  "title": "Checking command options",
+  "rank": 614891469123651720,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c20ac26fed5942cc8bd4068737b6372f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c20ac26fed5942cc8bd4068737b6372f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "819c7d00891940e9ace489a0edcab9c8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.819c7d00891940e9ace489a0edcab9c8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.392546+00:00",
+  "updated_at": "2026-12-13T12:42:05.397700+00:00"
+}

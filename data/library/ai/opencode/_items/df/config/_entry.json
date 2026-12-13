@@ -3,7 +3,7 @@
   "id": "05a98c15b1ac446b9c929852e79ceffd",
   "title": "OpenCode Configuration Files and Precedence",
   "rank": 6917529027641081856,
-  "header": "OpenCode V2 project and global configuration: locations, merge order, schema.",
+  "header": "Where are application settings defined, and which project file wins a conflict?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:53:59.949407+00:00",
-  "updated_at": "2026-12-13T11:53:59.949415+00:00"
+  "updated_at": "2026-12-13T12:44:09.152563+00:00"
 }

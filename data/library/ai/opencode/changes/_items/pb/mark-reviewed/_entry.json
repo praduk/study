@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "11cb36c8bfb84a8d89a199c89a93219c",
+  "title": "Tracking which files you inspected",
+  "rank": 3689348814741910320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "91fe72220c63432fa17d703b06c29605",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.91fe72220c63432fa17d703b06c29605.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9796f6a9b71b4a14abbf61676b103f1f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.9796f6a9b71b4a14abbf61676b103f1f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.338524+00:00",
+  "updated_at": "2026-12-13T12:42:05.342942+00:00"
+}

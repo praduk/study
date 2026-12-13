@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "99f2ebe2eca344d2b51dee622e506dbc",
+  "title": "Controlling what the composer shows",
+  "rank": 4099276460824344800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d42e5008c6d3452f90e7cdc7947df696",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d42e5008c6d3452f90e7cdc7947df696.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "322b283d883343978b9c0100116914cb",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.322b283d883343978b9c0100116914cb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.035272+00:00",
+  "updated_at": "2026-12-13T12:42:06.046236+00:00"
+}

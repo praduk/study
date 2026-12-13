@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "095616c59c93453d8b6f7bacd104ddbe",
+  "title": "Understanding an account that survives logout",
+  "rank": 1418980313362273200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "59be45bfff414359bd754bd50f0162c1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.59be45bfff414359bd754bd50f0162c1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d03268f94d2b43a6bfce2dbfa54b768c",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d03268f94d2b43a6bfce2dbfa54b768c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.527218+00:00",
+  "updated_at": "2026-12-13T12:42:05.533887+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "66ff83cec3a84f99b6d7db3db9e0055a",
+  "title": "Packaging a reusable checklist",
+  "rank": 4919131752989213760,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "07f74a5f7646484b8a59cae37d615a73",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.07f74a5f7646484b8a59cae37d615a73.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8bf6cda388054716a20a9ad6bf3133cf",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.8bf6cda388054716a20a9ad6bf3133cf.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.282579+00:00",
+  "updated_at": "2026-12-13T12:42:06.292802+00:00"
+}

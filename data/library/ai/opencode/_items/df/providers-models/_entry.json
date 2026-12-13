@@ -3,7 +3,7 @@
   "id": "68ef383e2bd54d6fb3e29cad0d12f545",
   "title": "OpenCode Providers and Models",
   "rank": 9205357638345293824,
-  "header": "OpenCode V2 model selection, provider connections, and custom providers.",
+  "header": "How do a provider, a model and a variant differ?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:02.231876+00:00",
-  "updated_at": "2026-12-13T11:54:02.231882+00:00"
+  "updated_at": "2026-12-13T12:44:09.742366+00:00"
 }

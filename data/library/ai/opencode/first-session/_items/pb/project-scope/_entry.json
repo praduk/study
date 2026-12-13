@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "4507680785bb43c9a128538d22be8fb7",
+  "title": "Project versus working directory",
+  "rank": 7546395302881180200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dd18282655ba4f999afcc59493c34c24",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dd18282655ba4f999afcc59493c34c24.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0f29fc16c88948d989467fe465d9e8a3",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.0f29fc16c88948d989467fe465d9e8a3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.139550+00:00",
+  "updated_at": "2026-12-13T12:42:05.141927+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0b6dbbfb3913437ea5d2fb5b92bdd0bc",
+  "title": "Asking one question from a shell",
+  "rank": 1229782938247303440,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3ccef57f60f449c59e93a43a251db7d1",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3ccef57f60f449c59e93a43a251db7d1.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b17418169e4c4b9c8bf8b3bbd13622c8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b17418169e4c4b9c8bf8b3bbd13622c8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.400519+00:00",
+  "updated_at": "2026-12-13T12:42:05.405481+00:00"
+}

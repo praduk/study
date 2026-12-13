@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "623c243db7ed4f72aa552ec32a9480da",
+  "title": "Applying configuration changes",
+  "rank": 2562047788015215500,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a24fb9736a604a5db3647261765fafc3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a24fb9736a604a5db3647261765fafc3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "38984ea4b4fc4b39bc2dcbbaa4aad9e4",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.38984ea4b4fc4b39bc2dcbbaa4aad9e4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.997086+00:00",
+  "updated_at": "2026-12-13T12:42:06.005413+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d5985fea409142a2975550fc6006bb4a",
+  "title": "Resolving a nested configuration conflict",
+  "rank": 1024819115206086200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "489c6ad7bf4b4b85bc3651cd6089ca1f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.489c6ad7bf4b4b85bc3651cd6089ca1f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e2dac98b4dd04060942c3271bb908c96",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e2dac98b4dd04060942c3271bb908c96.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.959385+00:00",
+  "updated_at": "2026-12-13T12:42:05.967523+00:00"
+}

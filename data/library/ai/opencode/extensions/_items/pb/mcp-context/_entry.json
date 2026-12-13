@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "467690145e334f30a20eeb145354a9b4",
+  "title": "Understanding what crosses an MCP boundary",
+  "rank": 6917529027641081856,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6c0a62a9a7b04204a1a37e45855a184e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6c0a62a9a7b04204a1a37e45855a184e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "06bd4d953cac498b80471a4d1cb3e0aa",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.06bd4d953cac498b80471a4d1cb3e0aa.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.575974+00:00",
+  "updated_at": "2026-12-13T12:42:06.586715+00:00"
+}

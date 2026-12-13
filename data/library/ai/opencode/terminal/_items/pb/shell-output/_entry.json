@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "806b54dc60764988851321ca51e1cacb",
+  "title": "Viewing a running command",
+  "rank": 7993589098607472360,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8d2d31b3e1e442c481afda756f70e39a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8d2d31b3e1e442c481afda756f70e39a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d04654dcc8f54cfa88bd84803b4a0aef",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d04654dcc8f54cfa88bd84803b4a0aef.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.213495+00:00",
+  "updated_at": "2026-12-13T12:42:05.216627+00:00"
+}

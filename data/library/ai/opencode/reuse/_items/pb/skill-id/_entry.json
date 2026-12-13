@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "bfe94f0c63894a619516454abbcbe068",
+  "title": "Invoking a skill by its ID",
+  "rank": 5534023222112865480,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eaf418fdc2e340d2a68da9aaf5e9a3f2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eaf418fdc2e340d2a68da9aaf5e9a3f2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0a215ceea50c4789982ed7eef9afbaa5",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.0a215ceea50c4789982ed7eef9afbaa5.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.297503+00:00",
+  "updated_at": "2026-12-13T12:42:06.307107+00:00"
+}

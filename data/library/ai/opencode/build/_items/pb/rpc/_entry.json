@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "74647a0649a14db991e35423e8d78549",
+  "title": "Sharing a typed extension API",
+  "rank": 8513881880173639200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "41d9aa8024ac43d78e1ad780275f3933",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.41d9aa8024ac43d78e1ad780275f3933.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c4000448d125494b842844ad3eb6adde",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.c4000448d125494b842844ad3eb6adde.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.039678+00:00",
+  "updated_at": "2026-12-13T12:42:07.052738+00:00"
+}

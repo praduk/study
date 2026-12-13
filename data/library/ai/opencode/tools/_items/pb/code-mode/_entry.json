@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "16add1ef6e004f10a93c0784d3c23580",
+  "title": "Combining tool results in Code Mode",
+  "rank": 5188146770730811392,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "657befc4c7db4cee9c0934ad652273bf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.657befc4c7db4cee9c0934ad652273bf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "381d48ba74cf4c23bdbc616dc471fc61",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.381d48ba74cf4c23bdbc616dc471fc61.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.848714+00:00",
+  "updated_at": "2026-12-13T12:42:05.856383+00:00"
+}

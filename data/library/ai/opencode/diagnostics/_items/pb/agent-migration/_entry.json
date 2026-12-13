@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "38102091e23f4d8e8a6ca97ea07dfc61",
+  "title": "Translating an old agent profile",
+  "rank": 7246935171814466700,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "53d572cea38842b3a332f120cfd04874",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.53d572cea38842b3a332f120cfd04874.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "80dbd3d0a6e04e4da800ab5806d9706b",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.80dbd3d0a6e04e4da800ab5806d9706b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.462037+00:00",
+  "updated_at": "2026-12-13T12:42:07.476463+00:00"
+}

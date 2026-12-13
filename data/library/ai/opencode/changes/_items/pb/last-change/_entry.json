@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "4d80fec26f43464284b83414147fdd75",
+  "title": "Inspecting only the last turn",
+  "rank": 922337203685477580,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9690457a7104438699814c8890bd5576",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9690457a7104438699814c8890bd5576.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2de20672b4df4f33b114d5f39de98881",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2de20672b4df4f33b114d5f39de98881.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.316464+00:00",
+  "updated_at": "2026-12-13T12:42:05.320911+00:00"
+}

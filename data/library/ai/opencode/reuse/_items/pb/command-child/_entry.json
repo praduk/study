@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d3a530d713184c3984527f1ddf9fbfae",
+  "title": "Keeping a command out of the main session",
+  "rank": 3689348814741910320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7fc4397f1e6b4cfdb63031419b8ecae7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7fc4397f1e6b4cfdb63031419b8ecae7.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fec39178071b4825807467e096c3e604",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fec39178071b4825807467e096c3e604.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.253923+00:00",
+  "updated_at": "2026-12-13T12:42:06.263367+00:00"
+}

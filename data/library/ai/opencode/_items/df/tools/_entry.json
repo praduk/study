@@ -3,7 +3,7 @@
   "id": "02e0714bff974ab19ef42247a4c7554c",
   "title": "OpenCode Built-in Tools",
   "rank": 9079256848778919936,
-  "header": "OpenCode V2 built-in tool catalog and their permission resources.",
+  "header": "How does an agent act on the project rather than just describe a change?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:01.265949+00:00",
-  "updated_at": "2026-12-13T11:54:01.265956+00:00"
+  "updated_at": "2026-12-13T12:44:10.180513+00:00"
 }

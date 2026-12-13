@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b31fbe509ba94eb390d186d8d712a5f6",
+  "title": "Creating versus inspecting images",
+  "rank": 4611686018427387904,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d1e07b50ebef4f2399e83424e0824558",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d1e07b50ebef4f2399e83424e0824558.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "09689a6eb2c745d3bd8c4dae19b6ddb0",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.09689a6eb2c745d3bd8c4dae19b6ddb0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.837170+00:00",
+  "updated_at": "2026-12-13T12:42:05.844873+00:00"
+}

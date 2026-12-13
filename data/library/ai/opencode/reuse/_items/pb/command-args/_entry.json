@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f04678c183fa4d05bb5973e8fb503011",
+  "title": "Expanding positional arguments",
+  "rank": 1229782938247303440,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "57c512732e05424da641f98d302047bf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.57c512732e05424da641f98d302047bf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6f448c2ccdfd4246b1c7f016537a4275",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.6f448c2ccdfd4246b1c7f016537a4275.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.197500+00:00",
+  "updated_at": "2026-12-13T12:42:06.206809+00:00"
+}

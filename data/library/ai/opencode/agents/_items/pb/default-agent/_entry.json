@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "01aa108d0ab8426285a6038f9ffa1c11",
+  "title": "Starting new sessions in Plan",
+  "rank": 5869418568907584600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f275fa1b000a4248a272050a369d89a6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f275fa1b000a4248a272050a369d89a6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "91e2052f96194418a2e7f12eea99cc70",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.91e2052f96194418a2e7f12eea99cc70.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.705663+00:00",
+  "updated_at": "2026-12-13T12:42:05.712528+00:00"
+}

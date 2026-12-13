@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "9b2b28d3429e4e4eb8809d532b4e0b81",
+  "title": "Using an existing Claude Code login",
+  "rank": 6385411410130229400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4ac4588eec4b4ea497b4b202e2624536",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4ac4588eec4b4ea497b4b202e2624536.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "689646c1dc52467e8fa881c93fc54809",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.689646c1dc52467e8fa881c93fc54809.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.594546+00:00",
+  "updated_at": "2026-12-13T12:42:05.600892+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "bada8c499a794aad9da6f784a033b0b9",
+  "title": "Hand off a long investigation",
+  "rank": 8198552921648689600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f647243771304f56a7bc92c89cdfb612",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f647243771304f56a7bc92c89cdfb612.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2e66fdf6d1c242708eb1988aab014c0f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2e66fdf6d1c242708eb1988aab014c0f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.708968+00:00",
+  "updated_at": "2026-12-13T12:42:07.723851+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cfc3842156684591acf852282bd90989",
+  "title": "Editing an unsent request",
+  "rank": 1229782938247303440,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "785710f418754fb49020d8aed2d89a3a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.785710f418754fb49020d8aed2d89a3a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "401ab5d5df114159a4b9e11b206a8be9",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.401ab5d5df114159a4b9e11b206a8be9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.156263+00:00",
+  "updated_at": "2026-12-13T12:42:05.159012+00:00"
+}

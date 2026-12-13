@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "dfcde5e53a8f4cbf9704ebab4712f27a",
+  "title": "Resolving conflicting model settings",
+  "rank": 4256940940086819600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3c4c3ae4206a4451830e299e34dad811",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3c4c3ae4206a4451830e299e34dad811.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fabd0d66a8dc417785692c5bac9686d3",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fabd0d66a8dc417785692c5bac9686d3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.565107+00:00",
+  "updated_at": "2026-12-13T12:42:05.571286+00:00"
+}

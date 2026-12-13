@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b4d8a7c674ac4679a6cc41499595c54a",
+  "title": "Discovering remote machine commands",
+  "rank": 8384883669867978000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ab2fd0f6b4d84662acb065938a647153",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ab2fd0f6b4d84662acb065938a647153.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fcf4d5e1cab84ca1948d76ccaa7285a8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fcf4d5e1cab84ca1948d76ccaa7285a8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.809555+00:00",
+  "updated_at": "2026-12-13T12:42:06.821127+00:00"
+}

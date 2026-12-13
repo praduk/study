@@ -3,7 +3,7 @@
   "id": "4c7b6f62a3d64b1f894aa62f2ca4f2cf",
   "title": "OpenCode V1 to V2: Renamed Fields and Behavior Changes",
   "rank": 9221120237041090560,
-  "header": "Pitfalls when reading V1 material or migrating V1 configuration.",
+  "header": "When reading an older guide, which changes need attention first?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:03.290473+00:00",
-  "updated_at": "2026-12-13T11:54:03.290480+00:00"
+  "updated_at": "2026-12-13T12:44:10.320574+00:00"
 }

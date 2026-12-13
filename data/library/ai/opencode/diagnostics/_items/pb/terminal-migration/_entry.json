@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cdf630c0ad2f4ba1b7da03d402c8328a",
+  "title": "Understanding ignored terminal preferences",
+  "rank": 5929310595120927300,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a06853be4eeb47d88c733c704ea06542",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a06853be4eeb47d88c733c704ea06542.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3d07da1160bc4524a1413ef478a43824",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.3d07da1160bc4524a1413ef478a43824.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.421636+00:00",
+  "updated_at": "2026-12-13T12:42:07.435825+00:00"
+}

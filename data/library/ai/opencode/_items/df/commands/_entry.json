@@ -3,7 +3,7 @@
   "id": "0b51cf7f1f254a5e914b873ac6c67b92",
   "title": "OpenCode Custom Commands",
   "rank": 8070450532247928832,
-  "header": "OpenCode V2 custom slash commands: locations, arguments, and shell injection.",
+  "header": "How does a reusable prompt become a slash command?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:00.211988+00:00",
-  "updated_at": "2026-12-13T11:54:00.211995+00:00"
+  "updated_at": "2026-12-13T12:44:09.006983+00:00"
 }

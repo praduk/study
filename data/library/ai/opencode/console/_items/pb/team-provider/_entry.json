@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "1575ef7e5ecf4de7bd868544ca9050d2",
+  "title": "Sharing provider access with a team",
+  "rank": 2767011611056432740,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3506f173c3de4b80be7a3d8d6d51dd0e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3506f173c3de4b80be7a3d8d6d51dd0e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a7b1e65b67e44ca0bdc3acddbaffde5e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.a7b1e65b67e44ca0bdc3acddbaffde5e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.111323+00:00",
+  "updated_at": "2026-12-13T12:42:07.124464+00:00"
+}

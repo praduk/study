@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "58e75fe76c1d47578e6b7e3ec3ee48a4",
+  "title": "Using Console models from another coding client",
+  "rank": 8301034833169298220,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ca4db57b313f49eab29c2a8ceb427105",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ca4db57b313f49eab29c2a8ceb427105.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a75d139618014f30b483013607e05504",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.a75d139618014f30b483013607e05504.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.228361+00:00",
+  "updated_at": "2026-12-13T12:42:07.241869+00:00"
+}

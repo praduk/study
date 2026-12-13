@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ce7a451e803a41ac91a4ee8e1b4c99fb",
+  "title": "Sending a prompt with the network client",
+  "rank": 2837960626724546400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1f4868741b5d44cfb91d84b0d0f43d2e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1f4868741b5d44cfb91d84b0d0f43d2e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "bf8008d946cd451daeabb02bd2c89b90",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.bf8008d946cd451daeabb02bd2c89b90.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.894064+00:00",
+  "updated_at": "2026-12-13T12:42:06.906759+00:00"
+}

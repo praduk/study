@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "bcaa80209192441e97d865033d8f1e02",
+  "title": "Checking a page in the desktop browser",
+  "rank": 7546395302881180200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "55eb4d63ef3541a0a637996573623acc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.55eb4d63ef3541a0a637996573623acc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b5582ae561214c1089c60c1583c9c631",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b5582ae561214c1089c60c1583c9c631.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.788643+00:00",
+  "updated_at": "2026-12-13T12:42:06.804224+00:00"
+}

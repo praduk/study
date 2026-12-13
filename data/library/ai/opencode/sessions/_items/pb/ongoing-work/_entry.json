@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "31d9e4403e58422985efd76291aa0159",
+  "title": "Continuing toward an objective",
+  "rank": 8564559748508006100,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "401878b2ecdf42a8aa41c24296ce2638",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.401878b2ecdf42a8aa41c24296ce2638.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "df42a3bee0034a2dac0be872d59950a0",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.df42a3bee0034a2dac0be872d59950a0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.304360+00:00",
+  "updated_at": "2026-12-13T12:42:05.309193+00:00"
+}

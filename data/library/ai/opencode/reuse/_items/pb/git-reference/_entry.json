@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "44d36d072c9a4c0cbc21e22c14cbbcd7",
+  "title": "Using another repository as reference material",
+  "rank": 8608480567731124080,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "777a9e79a67e4588b736a147772a0042",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.777a9e79a67e4588b736a147772a0042.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "efe45dd7fa83487abaf9ca0e3d60d9a0",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.efe45dd7fa83487abaf9ca0e3d60d9a0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.374913+00:00",
+  "updated_at": "2026-12-13T12:42:06.384976+00:00"
+}

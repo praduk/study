@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c4c4065d79c7447199b359f180c52e0e",
+  "title": "Referring to a neighboring library",
+  "rank": 7993589098607472360,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cb8ab3d4202f4c42a637611ac41bc02b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cb8ab3d4202f4c42a637611ac41bc02b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3c03382d54874e989e6c896c7ed04c9f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.3c03382d54874e989e6c896c7ed04c9f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.357057+00:00",
+  "updated_at": "2026-12-13T12:42:06.370035+00:00"
+}

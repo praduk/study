@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "465b7432ce684c5698b9979df60e6e82",
+  "title": "Distinguishing enforced policy from a prompt",
+  "rank": 8646911284551352320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0cbaac234f99424d910c6f4627b76138",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0cbaac234f99424d910c6f4627b76138.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "38961be185c446d1b5e99c638f8a9635",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.38961be185c446d1b5e99c638f8a9635.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.925076+00:00",
+  "updated_at": "2026-12-13T12:42:05.933366+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "1569115fafa5428892079169fb1709eb",
+  "title": "Switching models quickly",
+  "rank": 6763806160360168920,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e63624e2e85741959eb4f30be9a42f19",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e63624e2e85741959eb4f30be9a42f19.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "5d56e448cff44b00b340924bee397197",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.5d56e448cff44b00b340924bee397197.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.202854+00:00",
+  "updated_at": "2026-12-13T12:42:05.205958+00:00"
+}

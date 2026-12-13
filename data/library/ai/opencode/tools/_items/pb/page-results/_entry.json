@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0a6f4767046f40368bf077ea445984f3",
+  "title": "Reading past a truncated result",
+  "rank": 1152921504606846976,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dff8bd84f93a49e6a108d46a8ade17f4",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dff8bd84f93a49e6a108d46a8ade17f4.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "cb718f3482ff44149dd2cfb312912acd",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.cb718f3482ff44149dd2cfb312912acd.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.768259+00:00",
+  "updated_at": "2026-12-13T12:42:05.775663+00:00"
+}

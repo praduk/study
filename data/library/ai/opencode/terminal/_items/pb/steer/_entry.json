@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f350f9bf038f456497ac447c4fa48ee9",
+  "title": "Steering now or queuing for later",
+  "rank": 4919131752989213760,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "47bee5bca9f445fe8a19e4f228b4a555",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.47bee5bca9f445fe8a19e4f228b4a555.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3e1ffe69d9664cd383d5a7c0369bf656",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.3e1ffe69d9664cd383d5a7c0369bf656.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.186467+00:00",
+  "updated_at": "2026-12-13T12:43:59.403694+00:00"
+}

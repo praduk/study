@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b3c77747b8234570b92abf358a7ef529",
+  "title": "Listing recent sessions for a script",
+  "rank": 3689348814741910320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "55a20f084e1c40e7bd234952dda0b96b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.55a20f084e1c40e7bd234952dda0b96b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "62d09b3c4aa645c0a11d251278e21e18",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.62d09b3c4aa645c0a11d251278e21e18.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.432663+00:00",
+  "updated_at": "2026-12-13T12:42:05.437982+00:00"
+}

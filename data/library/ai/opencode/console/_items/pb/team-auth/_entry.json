@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b554e88c956d4379861fc1d35e14d926",
+  "title": "Choosing between SSO and directory sync",
+  "rank": 4611686018427387900,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d4228f5ece1745d58eba766fbdb83bbb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d4228f5ece1745d58eba766fbdb83bbb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "5059be62113a4a30bddcf948008ca396",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.5059be62113a4a30bddcf948008ca396.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.148965+00:00",
+  "updated_at": "2026-12-13T12:42:07.162203+00:00"
+}

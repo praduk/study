@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "33c78c2c37654258af0930dbb972dbe7",
+  "title": "Revising the previous turn",
+  "rank": 5534023222112865480,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "2711cead792d4430bb0bdcece26d7b45",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.2711cead792d4430bb0bdcece26d7b45.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a154b90047a8433cb9a60777b632e676",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.a154b90047a8433cb9a60777b632e676.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.353988+00:00",
+  "updated_at": "2026-12-13T12:42:05.358582+00:00"
+}

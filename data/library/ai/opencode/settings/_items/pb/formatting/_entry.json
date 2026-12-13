@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0e14a7a469ee43c7af41be83850cc0a5",
+  "title": "Formatting after edits",
+  "rank": 8710962479251732700,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c29f4c23de9046b7a74453cd440b9afe",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c29f4c23de9046b7a74453cd440b9afe.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a5716dbde74b4a9db30deb6eb266462f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.a5716dbde74b4a9db30deb6eb266462f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.158636+00:00",
+  "updated_at": "2026-12-13T12:42:06.167786+00:00"
+}

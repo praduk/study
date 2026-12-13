@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "40589525a3254bec8462e3cfd16ab477",
+  "title": "Writing a testable request",
+  "rank": 5869418568907584600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6b22e0738e234a50834ca2e92cce6f9e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6b22e0738e234a50834ca2e92cce6f9e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8ce493d8c4e247f18044a24bdbf6007a",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.8ce493d8c4e247f18044a24bdbf6007a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.131132+00:00",
+  "updated_at": "2026-12-13T12:42:05.133453+00:00"
+}

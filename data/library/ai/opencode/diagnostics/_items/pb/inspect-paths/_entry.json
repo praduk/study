@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a72841fd9e5d49f4a37cd885ffbed5e5",
+  "title": "Finding the active configuration and logs",
+  "rank": 1976436865040309100,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7a9a93e3307344fda01354cf874fbc73",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7a9a93e3307344fda01354cf874fbc73.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fd386a7e63cf48c48bb91e40fb5397c7",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fd386a7e63cf48c48bb91e40fb5397c7.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.303002+00:00",
+  "updated_at": "2026-12-13T12:42:07.316640+00:00"
+}

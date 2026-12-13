@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "6aa1630758b243c0adbf40276f999663",
+  "title": "Installing a project palette",
+  "rank": 5636505133633474100,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c35de5c0b48c413e8e61ab508297968c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c35de5c0b48c413e8e61ab508297968c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "55c220e7c23540eca00e3af5d5bab21e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.55c220e7c23540eca00e3af5d5bab21e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.076633+00:00",
+  "updated_at": "2026-12-13T12:42:06.085510+00:00"
+}

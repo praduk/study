@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "0a785ac5f6ac46d79a08e3baf82d2a01",
+  "title": "Getting notified while another app has focus",
+  "rank": 4611686018427387900,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "077077f637ef4c72b674624368b09c5d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.077077f637ef4c72b674624368b09c5d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "81c488154d394d2d84b7d599ff12a46d",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.81c488154d394d2d84b7d599ff12a46d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.050367+00:00",
+  "updated_at": "2026-12-13T12:42:06.059023+00:00"
+}

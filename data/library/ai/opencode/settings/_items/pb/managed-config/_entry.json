@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "babf897d13f849c4a482381ef4ffa244",
+  "title": "Locating machine-wide settings",
+  "rank": 1537228672809129300,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "eddeb970aae749a099e3b92666ac6860",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.eddeb970aae749a099e3b92666ac6860.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2d48d51db5f3437c83b9cdda08eb4bd0",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2d48d51db5f3437c83b9cdda08eb4bd0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.971610+00:00",
+  "updated_at": "2026-12-13T12:42:05.979958+00:00"
+}

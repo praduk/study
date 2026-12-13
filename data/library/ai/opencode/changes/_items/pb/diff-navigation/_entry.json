@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ff173db3230c4de3afd28b2406f0ca3d",
+  "title": "Moving through a large diff",
+  "rank": 2767011611056432740,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4df1614877a64969920d07d4800ba07d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4df1614877a64969920d07d4800ba07d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1d0f7c30c5d742669c239bb6e8b5e2c0",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.1d0f7c30c5d742669c239bb6e8b5e2c0.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.331399+00:00",
+  "updated_at": "2026-12-13T12:42:05.335811+00:00"
+}

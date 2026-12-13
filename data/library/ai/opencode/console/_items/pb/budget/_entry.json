@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "85ddc422c9cd433c95fb795cd70b280a",
+  "title": "Resolving overlapping spending caps",
+  "rank": 3689348814741910320,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0fb1414c9e8b405b9e5eb3b939cb556e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0fb1414c9e8b405b9e5eb3b939cb556e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0dcb2b0dff694014913ed6fa4f25ba75",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.0dcb2b0dff694014913ed6fa4f25ba75.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.130205+00:00",
+  "updated_at": "2026-12-13T12:42:07.143153+00:00"
+}

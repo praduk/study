@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "48b8a6f94de94c3d805d7b8e42b0935c",
+  "title": "Changing a managed service setting",
+  "rank": 5030930201920786800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e8a81081e26e40609b07ffeafa2e875b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e8a81081e26e40609b07ffeafa2e875b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "56628224a01c4816967b9f69e84b52b8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.56628224a01c4816967b9f69e84b52b8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.736649+00:00",
+  "updated_at": "2026-12-13T12:42:06.749678+00:00"
+}

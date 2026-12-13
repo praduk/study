@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "427bcedffb934b49a419654bf29d67c2",
+  "title": "Bounding an agent’s work",
+  "rank": 6707906935894382400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e979ce88e0d547d68c5104267e244c62",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e979ce88e0d547d68c5104267e244c62.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1784ccabd81b4eae833d6c7061dc534f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.1784ccabd81b4eae833d6c7061dc534f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.716252+00:00",
+  "updated_at": "2026-12-13T12:42:05.723237+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "97ebc72cdc5a4192995e092e9c663b5a",
+  "title": "Hosting inside a Durable Object",
+  "rank": 4966431096767956200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "af12ef3f767b432f9fdc4321203215ac",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.af12ef3f767b432f9fdc4321203215ac.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "195322eaef5c4029ace228f31ba2ec68",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.195322eaef5c4029ace228f31ba2ec68.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.948138+00:00",
+  "updated_at": "2026-12-13T12:42:06.960404+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "5726b385e4a94831bc037c788fecc8fa",
+  "title": "Receiving live events",
+  "rank": 3547450783405683000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6988aeb60a0946d499b25ead66709855",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6988aeb60a0946d499b25ead66709855.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ad6a23fcccbf47e1b5d25a2603d07744",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.ad6a23fcccbf47e1b5d25a2603d07744.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.912113+00:00",
+  "updated_at": "2026-12-13T12:42:06.924230+00:00"
+}

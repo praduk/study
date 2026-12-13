@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a4deea263c474bb8afeee4de5b570af7",
+  "title": "Moving between open sessions",
+  "rank": 1976436865040309100,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1e269bda72544d8bb1878f896330c9a7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1e269bda72544d8bb1878f896330c9a7.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2404be4d20f64a5dbe01159771754c4a",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2404be4d20f64a5dbe01159771754c4a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.240089+00:00",
+  "updated_at": "2026-12-13T12:42:05.243630+00:00"
+}

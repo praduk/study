@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "8029460360934fb4b48282b4003d7e06",
+  "title": "Moving an existing conversation",
+  "rank": 4611686018427387900,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c12e8be1c6bc434bac94dad6af51b981",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c12e8be1c6bc434bac94dad6af51b981.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8525e28437414f139df7f89922c4ee2e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.8525e28437414f139df7f89922c4ee2e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.264626+00:00",
+  "updated_at": "2026-12-13T12:42:05.268371+00:00"
+}

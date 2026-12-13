@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "adb057bcadd046eeaf03161b6dc314ae",
+  "title": "Choosing an agent and model for one run",
+  "rank": 2459565876494606880,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0b4e6e8c70de426fbc90ccc508414984",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0b4e6e8c70de426fbc90ccc508414984.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "68c804f7b3674026b53f31b4b2afca18",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.68c804f7b3674026b53f31b4b2afca18.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.416046+00:00",
+  "updated_at": "2026-12-13T12:42:05.421070+00:00"
+}

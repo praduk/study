@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "922d795375e044789e309a4c3bfda580",
+  "title": "Choosing a comparison",
+  "rank": 1844674407370955160,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "badd39f87426402583337790e769beba",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.badd39f87426402583337790e769beba.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0c4b66eb18804cd5b870663764015f65",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.0c4b66eb18804cd5b870663764015f65.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.323683+00:00",
+  "updated_at": "2026-12-13T12:42:05.328656+00:00"
+}

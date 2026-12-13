@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c69196632b814be1b37a438521ac7cad",
+  "title": "Keeping automated runs out of the inbox",
+  "rank": 4919131752989213760,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "39be17c47b324144968a14033d0f5925",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.39be17c47b324144968a14033d0f5925.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "869b6189408d48b5bcee6867acd28edc",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.869b6189408d48b5bcee6867acd28edc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.449129+00:00",
+  "updated_at": "2026-12-13T12:42:05.454451+00:00"
+}

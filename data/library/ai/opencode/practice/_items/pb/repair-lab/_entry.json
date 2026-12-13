@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "9da01bea5b9c464c97864827562fe6ef",
+  "title": "Take one bug from reproduction to review",
+  "rank": 4099276460824344800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "789cd8efd8f449908eb8f7711c388eb2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.789cd8efd8f449908eb8f7711c388eb2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d78bcf9222084e27b442b4176708c5f6",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d78bcf9222084e27b442b4176708c5f6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.615188+00:00",
+  "updated_at": "2026-12-13T12:42:07.636684+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "1dfff4c9d30c425a8d60232180d69703",
+  "title": "Choosing search failover",
+  "rank": 3458764513820540928,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "605e41902ea0416c8a8d9bd304ea4cff",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.605e41902ea0416c8a8d9bd304ea4cff.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fb8ad7b4c0894df8bd9e698d13f4eb66",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fb8ad7b4c0894df8bd9e698d13f4eb66.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.813797+00:00",
+  "updated_at": "2026-12-13T12:42:05.821262+00:00"
+}

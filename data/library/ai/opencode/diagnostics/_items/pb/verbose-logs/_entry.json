@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "da217a5470614f989e324e389f974c47",
+  "title": "Collecting a more detailed reproduction",
+  "rank": 3294061441733848500,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "01c6fed25aa948aabb019e886e56dc6a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.01c6fed25aa948aabb019e886e56dc6a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "020e17fd8b7f40ab817e9e91e29b5d13",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.020e17fd8b7f40ab817e9e91e29b5d13.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.342100+00:00",
+  "updated_at": "2026-12-13T12:42:07.356210+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "7d1608a20f8f4e488b1386589ecc56b4",
+  "title": "Signing in to a provider",
+  "rank": 3353953467947191200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "0672cabc2bd4421d9cabdb2dbdd8bd7e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.0672cabc2bd4421d9cabdb2dbdd8bd7e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "a821d81b43a843d390e2971d67eedc75",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.a821d81b43a843d390e2971d67eedc75.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.118044+00:00",
+  "updated_at": "2026-12-13T12:42:05.120133+00:00"
+}

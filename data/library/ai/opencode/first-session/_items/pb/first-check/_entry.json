@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ed1272ee92b34b9a8a1fe12872aafe2f",
+  "title": "Checking an agent’s answer",
+  "rank": 6707906935894382400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d7e7cdaeee7b47abad5f6d04a2ec0a50",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d7e7cdaeee7b47abad5f6d04a2ec0a50.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d7eab5b4fd994493a0114f8646a8c584",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d7eab5b4fd994493a0114f8646a8c584.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.135381+00:00",
+  "updated_at": "2026-12-13T12:42:05.137633+00:00"
+}

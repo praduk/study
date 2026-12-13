@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c7bbd4d735f649ca8b374b264453ba48",
+  "title": "Understanding plan-based usage",
+  "rank": 5675921253449092800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c1356356143548caba017c71770a265e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c1356356143548caba017c71770a265e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9f8416e2b6a74e0f9ac983aeef26b752",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.9f8416e2b6a74e0f9ac983aeef26b752.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.584845+00:00",
+  "updated_at": "2026-12-13T12:42:05.591078+00:00"
+}

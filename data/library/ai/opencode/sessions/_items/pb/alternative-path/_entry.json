@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "253aa2852cae4d0c990002deafce1c6d",
+  "title": "Trying a different answer path",
+  "rank": 3294061441733848500,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "4f7d438fe4d741ce8190b7728a56d88a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.4f7d438fe4d741ce8190b7728a56d88a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2573084cf02e46cf80948fb28b54458f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2573084cf02e46cf80948fb28b54458f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.252439+00:00",
+  "updated_at": "2026-12-13T12:42:05.256221+00:00"
+}

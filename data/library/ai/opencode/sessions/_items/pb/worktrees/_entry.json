@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "03f57f5274414d41870e22428d1ba52c",
+  "title": "Keeping two sets of file changes apart",
+  "rank": 3952873730080618200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "122c4f60226e4aa2bd8c046a8f31d96e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.122c4f60226e4aa2bd8c046a8f31d96e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "db5b2cf40e014663b3ab960385f00b2d",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.db5b2cf40e014663b3ab960385f00b2d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.258592+00:00",
+  "updated_at": "2026-12-13T12:42:05.262269+00:00"
+}

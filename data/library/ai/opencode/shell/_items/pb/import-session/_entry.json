@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a810cd849fef47c68a46a491a30156ae",
+  "title": "Opening exported session data",
+  "rank": 6148914691236517200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b538a14a5a1a4bd7af52c8a78ff716a8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b538a14a5a1a4bd7af52c8a78ff716a8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4d5a2afded694e61be2a082f7cc129c8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.4d5a2afded694e61be2a082f7cc129c8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.467395+00:00",
+  "updated_at": "2026-12-13T12:42:05.472979+00:00"
+}

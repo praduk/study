@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ccea8e23e7e74587935225affb419cd8",
+  "title": "Migrating incrementally",
+  "rank": 8564559748508006100,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "09e695632d17454595691964ecb6069e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.09e695632d17454595691964ecb6069e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c68a5bfeb29f46ecbbefbf906c7baf5a",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.c68a5bfeb29f46ecbbefbf906c7baf5a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.504753+00:00",
+  "updated_at": "2026-12-13T12:42:07.518947+00:00"
+}

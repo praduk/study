@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a828db3aba72499484ab385b73457a47",
+  "title": "Choosing a compaction threshold",
+  "rank": 5929310595120927300,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9153c1247b524de6ad8bc4075f6af036",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9153c1247b524de6ad8bc4075f6af036.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d0e72997854c44f68a96dff3de21075e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d0e72997854c44f68a96dff3de21075e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.277413+00:00",
+  "updated_at": "2026-12-13T12:42:05.281707+00:00"
+}

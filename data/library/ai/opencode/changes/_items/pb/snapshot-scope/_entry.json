@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "bc56d4af5a024c92a7941c2b2a1dca5d",
+  "title": "Predicting which files can be restored",
+  "rank": 7378697629483820640,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d14461d804cb4ad5bbd33220907320da",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d14461d804cb4ad5bbd33220907320da.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "0a86e750a89b4c21ada027cf5e81de68",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.0a86e750a89b4c21ada027cf5e81de68.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.368766+00:00",
+  "updated_at": "2026-12-13T12:42:05.373451+00:00"
+}

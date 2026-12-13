@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "89f5305742d8468ab101206df2371c55",
+  "title": "Tracing instruction discovery",
+  "rank": 6661324248839560300,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c913aebb326e474daedf9e7c2c823aa6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c913aebb326e474daedf9e7c2c823aa6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "d1d2fd125b7a47cd93311fcc9742ab46",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.d1d2fd125b7a47cd93311fcc9742ab46.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.102777+00:00",
+  "updated_at": "2026-12-13T12:42:06.111748+00:00"
+}

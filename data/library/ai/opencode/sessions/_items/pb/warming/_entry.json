@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "8714f7d6e75d41cd8a58b1e304f9f56c",
+  "title": "Keeping a prompt cache warm",
+  "rank": 7905747460161236400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7b0699277a474ac396e2a0ddc8f11611",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7b0699277a474ac396e2a0ddc8f11611.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c7c4f31979954b158eb4f09c47328736",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.c7c4f31979954b158eb4f09c47328736.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.297328+00:00",
+  "updated_at": "2026-12-13T12:42:05.301310+00:00"
+}

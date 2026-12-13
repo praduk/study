@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "83e9d0650730483fb06aa796c3563e55",
+  "title": "Diagnosing a network failure limited to the service",
+  "rank": 3952873730080618200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dc883cdd4f4c4947a328b12edae15893",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dc883cdd4f4c4947a328b12edae15893.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b45525971b8943f8be55f91f59c5c755",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b45525971b8943f8be55f91f59c5c755.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.362176+00:00",
+  "updated_at": "2026-12-13T12:42:07.375807+00:00"
+}

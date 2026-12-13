@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "684b3207d89e45ad95b6177ca9b9be63",
+  "title": "Keeping a server configured but inactive",
+  "rank": 1729382256910270464,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c202acd89d0745f49f1a5a9675430353",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c202acd89d0745f49f1a5a9675430353.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e0c8014f0b1e4ccea4aa869119caa30f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e0c8014f0b1e4ccea4aa869119caa30f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.434075+00:00",
+  "updated_at": "2026-12-13T12:42:06.444983+00:00"
+}

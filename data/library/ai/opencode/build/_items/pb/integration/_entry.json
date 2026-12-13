@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fe2074df24134e398e233c176843a635",
+  "title": "Choosing an integration approach",
+  "rank": 709490156681136600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "43583c9cab9d45e7b9cc62f9c44b21c5",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.43583c9cab9d45e7b9cc62f9c44b21c5.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "c70a28a811154df1bedd38e619d681de",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.c70a28a811154df1bedd38e619d681de.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.840494+00:00",
+  "updated_at": "2026-12-13T12:42:06.852823+00:00"
+}

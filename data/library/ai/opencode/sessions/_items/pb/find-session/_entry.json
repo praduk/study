@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "8e4a6011a38b4bb0a9aa821584e826d9",
+  "title": "Finding a conversation in another project",
+  "rank": 1317624576693539400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1f4cbb94615f48caace1302538fff541",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1f4cbb94615f48caace1302538fff541.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "663c6e6890324501bc25f08ea914a716",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.663c6e6890324501bc25f08ea914a716.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.234263+00:00",
+  "updated_at": "2026-12-13T12:42:05.237757+00:00"
+}

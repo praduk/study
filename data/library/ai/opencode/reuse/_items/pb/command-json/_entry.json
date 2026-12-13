@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f727e3dc98a1427ca2139a7c04001018",
+  "title": "Choosing a command’s model and agent",
+  "rank": 3074457345618258600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8fbff200657c4a4d9ad27e6ff5da99c2",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8fbff200657c4a4d9ad27e6ff5da99c2.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "98c3849a05f0469a8de1beb9f0952b1a",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.98c3849a05f0469a8de1beb9f0952b1a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.239825+00:00",
+  "updated_at": "2026-12-13T12:42:06.249344+00:00"
+}

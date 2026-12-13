@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cc61b5b041b64afd967eebfb0c50a3c0",
+  "title": "Placing extension code in the right process",
+  "rank": 6385411410130229400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "b18a857a095a4863920ea4e8f7d9bbe6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.b18a857a095a4863920ea4e8f7d9bbe6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2390ff2e550a42e0b3dec0bc8f6849bc",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2390ff2e550a42e0b3dec0bc8f6849bc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.984030+00:00",
+  "updated_at": "2026-12-13T12:42:06.997056+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "11baefccfd554506892cc55baa150e8e",
+  "title": "Predicting a child’s model and access",
+  "rank": 3353953467947191200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "599e1bbc44aa49db99fcf441fed54e82",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.599e1bbc44aa49db99fcf441fed54e82.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6867db64f7c04b5fa779c23da691345a",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.6867db64f7c04b5fa779c23da691345a.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.674757+00:00",
+  "updated_at": "2026-12-13T12:42:05.681708+00:00"
+}

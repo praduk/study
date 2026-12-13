@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "7daad24c2b4a409c836cb8d3be79ad2c",
+  "title": "Registering a custom operation",
+  "rank": 7804391723492502600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "bd457f549c3e42e9973e7a48d0d4c95c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.bd457f549c3e42e9973e7a48d0d4c95c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "944d0d8c03f04c4caaed4324432b05a8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.944d0d8c03f04c4caaed4324432b05a8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.021237+00:00",
+  "updated_at": "2026-12-13T12:42:07.034042+00:00"
+}

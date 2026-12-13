@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "1069847c72914bc3a58772d86e53ac4f",
+  "title": "Giving a CI job its provider environment",
+  "rank": 6763806160360168920,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1cc1c21a1a664818929e89e3e54d8601",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1cc1c21a1a664818929e89e3e54d8601.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7e2b07069a234be495b5d19791407118",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.7e2b07069a234be495b5d19791407118.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.476241+00:00",
+  "updated_at": "2026-12-13T12:42:05.482273+00:00"
+}

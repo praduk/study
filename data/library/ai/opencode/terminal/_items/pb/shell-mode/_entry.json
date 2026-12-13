@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c56e1411d439475f8c9866a3f0d90df8",
+  "title": "Running a command yourself",
+  "rank": 4304240283865562040,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c73e8688034d452280ed1af2700aa9d3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c73e8688034d452280ed1af2700aa9d3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e9ce0ee9c9ae46859b9e6fcf3103fbcc",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e9ce0ee9c9ae46859b9e6fcf3103fbcc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.181030+00:00",
+  "updated_at": "2026-12-13T12:42:05.183929+00:00"
+}

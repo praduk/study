@@ -3,7 +3,7 @@
   "id": "511912fb1de0464890ec0649d81ddc32",
   "title": "OpenCode Skills",
   "rank": 8646911284551352320,
-  "header": "OpenCode V2 skills: SKILL.md format, discovery locations, and loading.",
+  "header": "What does a skill add, and when does the model receive its contents?",
   "problem_family": "",
   "confusable_with": [],
   "formulations": [
@@ -19,5 +19,5 @@
   "assets": [],
   "review_enabled": false,
   "created_at": "2026-12-13T11:54:00.559740+00:00",
-  "updated_at": "2026-12-13T11:54:00.559746+00:00"
+  "updated_at": "2026-12-13T12:44:09.890446+00:00"
 }

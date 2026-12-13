@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "019759222a4943eb9eb248d08d766423",
+  "title": "Attaching an image or document",
+  "rank": 3074457345618258600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "ba32b1b9058949f7b1d4ec0d926f4211",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.ba32b1b9058949f7b1d4ec0d926f4211.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "46be25ba61254594a4d54d1e60e86a4c",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.46be25ba61254594a4d54d1e60e86a4c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.170512+00:00",
+  "updated_at": "2026-12-13T12:42:05.173323+00:00"
+}

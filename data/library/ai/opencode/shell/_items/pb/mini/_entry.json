@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c21afe634edc487e92f07c297ccb0cb9",
+  "title": "Resuming in a small terminal",
+  "rank": 7993589098607472360,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "9bfbda6d1141442683c44582c5257d17",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.9bfbda6d1141442683c44582c5257d17.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "45e1d7ab96c7435ca518a34d8a421382",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.45e1d7ab96c7435ca518a34d8a421382.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.494061+00:00",
+  "updated_at": "2026-12-13T12:42:05.499617+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "9907d489817a4a02a1569b356382e0ab",
+  "title": "Copying an answer or a transcript",
+  "rank": 8608480567731124080,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "08426f7ff0944e01b69461944feaf4a0",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.08426f7ff0944e01b69461944feaf4a0.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fd0d38b7e6cd4f4b843988beb2d21fa7",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fd0d38b7e6cd4f4b843988beb2d21fa7.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.218901+00:00",
+  "updated_at": "2026-12-13T12:42:05.222162+00:00"
+}

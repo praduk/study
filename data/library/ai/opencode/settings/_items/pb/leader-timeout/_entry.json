@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fb78968e2d85406692fc994f59a25674",
+  "title": "Changing the prefix and its timeout",
+  "rank": 3586866903221301700,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7afb99eb22b64c968365f9017825a350",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7afb99eb22b64c968365f9017825a350.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "fc0b9102753643428d2f0d17f341029f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.fc0b9102753643428d2f0d17f341029f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.021958+00:00",
+  "updated_at": "2026-12-13T12:42:06.030687+00:00"
+}

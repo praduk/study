@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "a5995e938a75476ca25dcdf1bb74b7a0",
+  "title": "Choosing which server runs the work",
+  "rank": 1676976733973595600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3715842361bb4bb0b9c7c510ceed1b17",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3715842361bb4bb0b9c7c510ceed1b17.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e600da48626a473b9e252e19646b6fb8",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e600da48626a473b9e252e19646b6fb8.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.669429+00:00",
+  "updated_at": "2026-12-13T12:42:06.680728+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "8ec7094c08f541658dedba0d41fbf23b",
+  "title": "Trace a request in an unfamiliar repository",
+  "rank": 3074457345618258600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "f86f5666d7544949aa8584ae107bba8a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.f86f5666d7544949aa8584ae107bba8a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "830014bd5b8b4ae887fcfa95c035f875",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.830014bd5b8b4ae887fcfa95c035f875.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.584930+00:00",
+  "updated_at": "2026-12-13T12:42:07.605635+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b5ca9085358945908ad40e23c6edab02",
+  "title": "Writing the first project instructions",
+  "rank": 6148914691236517200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "704b9cb83ca047ad8f897e453ab032c3",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.704b9cb83ca047ad8f897e453ab032c3.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3bed2c929e19412baf00b2875b541a93",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.3bed2c929e19412baf00b2875b541a93.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.089808+00:00",
+  "updated_at": "2026-12-13T12:42:06.098543+00:00"
+}

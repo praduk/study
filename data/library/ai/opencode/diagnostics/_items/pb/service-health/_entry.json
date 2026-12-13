@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "5714759a5fd6477ab036fb53c045d3a0",
+  "title": "Checking whether the service is healthy",
+  "rank": 658812288346769700,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c7d32fa629ed4810a6c331db26ba9d37",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c7d32fa629ed4810a6c331db26ba9d37.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "df53383deb534aef928c86b9a85463d9",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.df53383deb534aef928c86b9a85463d9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.263084+00:00",
+  "updated_at": "2026-12-13T12:42:07.277022+00:00"
+}

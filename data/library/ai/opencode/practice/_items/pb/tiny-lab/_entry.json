@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "4ee14be856984db19fae47ecc185ee2b",
+  "title": "Check a small change with a predictable result",
+  "rank": 2049638230412172400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fa4cecad61c74325b4597e1c45ed82f6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fa4cecad61c74325b4597e1c45ed82f6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "374406f21a4d4ca5888f31e4eb1ea176",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.374406f21a4d4ca5888f31e4eb1ea176.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.563203+00:00",
+  "updated_at": "2026-12-13T12:42:07.578041+00:00"
+}

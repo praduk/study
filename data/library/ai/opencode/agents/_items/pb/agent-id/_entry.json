@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ee990649577046adab4c4a6ad70d05cd",
+  "title": "Resolving an agent’s name",
+  "rank": 5030930201920786800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fbe4b4241a7740bd94fd9696e7f7c3bc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fbe4b4241a7740bd94fd9696e7f7c3bc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "1f7df9dc039246b689a06cb719094396",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.1f7df9dc039246b689a06cb719094396.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.695386+00:00",
+  "updated_at": "2026-12-13T12:42:05.702107+00:00"
+}

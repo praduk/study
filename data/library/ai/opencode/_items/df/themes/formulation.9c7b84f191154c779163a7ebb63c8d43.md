@@ -1,22 +1,12 @@
-Choose a theme in the TUI with `Ctrl+P` → **Open settings** → **Theme**, or set it directly in the global CLI config:
+The **name** selects a palette; the **mode** selects its light or dark version. `/themes` opens the picker. For example, in `cli.json`:
 
-```json title="~/.config/opencode/cli.json"
+```json
 {
-  "theme": {
-    "name": "tokyonight",
-    "mode": "system"
-  }
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": { "name": "tokyonight", "mode": "system" }
 }
 ```
 
-**Themes belong to the terminal client: put theme selection in `cli.json`, not `opencode.json`.**
+Here `system` follows the terminal’s appearance. Use `dark` or `light` to fix the mode. The separate theme **name** `system`, when available, derives colors from the terminal.
 
-Modes:
-
-| Value | Behavior |
-| --- | --- |
-| `system` | Follows the terminal's light/dark appearance. |
-| `dark` | Always the dark theme. |
-| `light` | Always the light theme. |
-
-OpenCode V2 official documentation (opencode.ai/docs), inspected 2026-12-13.
+*OpenCode V2 · [Terminal themes](https://opencode.ai/docs/cli/theme/) · [CLI settings](https://opencode.ai/docs/cli/config/)*

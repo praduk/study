@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d8e35f0b02974711b38e0aff4d5a7e17",
+  "title": "Changing provider accounts",
+  "rank": 709490156681136600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "faaecd0ed683422bb469963fdf45c358",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.faaecd0ed683422bb469963fdf45c358.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7168db5ba2eb42a9aaa404e0aaccc752",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.7168db5ba2eb42a9aaa404e0aaccc752.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.518002+00:00",
+  "updated_at": "2026-12-13T12:42:05.523878+00:00"
+}

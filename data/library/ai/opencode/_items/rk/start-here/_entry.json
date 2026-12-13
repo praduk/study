@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "7e4d0bd84b3f45c89ea930aac9a54603",
+  "title": "Start here: OpenCode V2",
+  "rank": 1152921504606846976,
+  "header": "From a first conversation to configuring and extending OpenCode.",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "1e65bf9b0f904a7fa4acd8e6103414a9",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.1e65bf9b0f904a7fa4acd8e6103414a9.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.058762+00:00",
+  "updated_at": "2026-12-13T12:42:05.058883+00:00"
+}

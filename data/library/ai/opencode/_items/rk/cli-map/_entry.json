@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "b10fe5a53df04ae1a218503e9563c090",
+  "title": "Quick reference: from the shell",
+  "rank": 3458764513820540928,
+  "header": "Command-line interface (CLI) · Run these at your operating system’s shell prompt.",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "7dc9ecbba57f40da863580c7de71a119",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.7dc9ecbba57f40da863580c7de71a119.md",
+      "main": true
+    }
+  ],
+  "supplements": [],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.062908+00:00",
+  "updated_at": "2026-12-13T12:42:05.062910+00:00"
+}

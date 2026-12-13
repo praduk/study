@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "98b2cb8b2be44659bcc9f8d1c8f9b8db",
+  "title": "Choosing a file modification tool",
+  "rank": 1729382256910270464,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "dc02564db9234879a7863de88a88973b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.dc02564db9234879a7863de88a88973b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "7e9dc8b6dc8a47be87d0d36ddbbf4070",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.7e9dc8b6dc8a47be87d0d36ddbbf4070.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.779450+00:00",
+  "updated_at": "2026-12-13T12:42:05.787350+00:00"
+}

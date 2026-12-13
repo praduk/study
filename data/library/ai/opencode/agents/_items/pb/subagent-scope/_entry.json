@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "42e0dcf118e74d388665194f9bbfd096",
+  "title": "Restricting delegation to one helper",
+  "rank": 8384883669867978000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3e974b55b6a14331a377ad44040ef2b6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3e974b55b6a14331a377ad44040ef2b6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ad9d117eaf614432b8bb4cf148c97c90",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.ad9d117eaf614432b8bb4cf148c97c90.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.738419+00:00",
+  "updated_at": "2026-12-13T12:42:05.745440+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "8e5de73832bf431998e697e747f9a6ef",
+  "title": "Asking before access outside the project",
+  "rank": 7493989779944505344,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "51a68f57384c4b6da002fdfe3eb81c46",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.51a68f57384c4b6da002fdfe3eb81c46.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "256aec0d239d4430956047a624bea069",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.256aec0d239d4430956047a624bea069.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.897904+00:00",
+  "updated_at": "2026-12-13T12:42:05.908768+00:00"
+}

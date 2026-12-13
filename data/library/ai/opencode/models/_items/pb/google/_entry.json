@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "be7b0e6fbf004bb385b6ac82a364271a",
+  "title": "Choosing between Google connection methods",
+  "rank": 7094901566811366000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e89d9c81de5141fe8ef9f8860cb63c17",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e89d9c81de5141fe8ef9f8860cb63c17.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b7d0cc71567740ccb3918cc458695dfb",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b7d0cc71567740ccb3918cc458695dfb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.604330+00:00",
+  "updated_at": "2026-12-13T12:42:05.610645+00:00"
+}

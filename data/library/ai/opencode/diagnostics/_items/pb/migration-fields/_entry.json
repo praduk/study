@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ceacfe9729634266b58530ca14dc5e52",
+  "title": "Recognizing renamed project fields",
+  "rank": 7905747460161236400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d8eef47b559d4420be93137d8f61fe9a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d8eef47b559d4420be93137d8f61fe9a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "dc9eddd1f47c406fb8a5ba2b49c5f605",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.dc9eddd1f47c406fb8a5ba2b49c5f605.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.482661+00:00",
+  "updated_at": "2026-12-13T12:42:07.498200+00:00"
+}

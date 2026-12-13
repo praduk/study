@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "b10849c044024431a0e77d9c51f536e5",
+  "title": "Recognizing MCP tools and prompts",
+  "rank": 4035225266123964416,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a9e8f0ca447040a792ff9ab5922496bf",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a9e8f0ca447040a792ff9ab5922496bf.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "92e79154d60a4b5fb44296aa0a403bd9",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.92e79154d60a4b5fb44296aa0a403bd9.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.495687+00:00",
+  "updated_at": "2026-12-13T12:42:06.505988+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ac15e4a91a7742dfa0c1a0e5a14588d0",
+  "title": "Giving the team a reusable command",
+  "rank": 614891469123651720,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "603b31b7c2c145d598fa58367862ddfb",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.603b31b7c2c145d598fa58367862ddfb.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ef860cbedb914579bdde8dcbe5e362b6",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.ef860cbedb914579bdde8dcbe5e362b6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.182957+00:00",
+  "updated_at": "2026-12-13T12:42:06.192963+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "c8cd51ae43b5439ba1ba0c450a4fa6fb",
+  "title": "Signing in from another machine",
+  "rank": 2882303761517117440,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "e9363c4d5f2d4a5f971a8eb8d1701772",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.e9363c4d5f2d4a5f971a8eb8d1701772.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "ddb9dd1e5daa49539064a338924b111b",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.ddb9dd1e5daa49539064a338924b111b.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.464865+00:00",
+  "updated_at": "2026-12-13T12:42:06.475383+00:00"
+}

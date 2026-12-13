@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "f477623f01414d01891e1c87e352e2ce",
+  "title": "Checking release changes and updating",
+  "rank": 5270498306774157600,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "3b5c64870fbd4401b1bd71131ef968e8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.3b5c64870fbd4401b1bd71131ef968e8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "3997bc879ee84848b80544187ad4f853",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.3997bc879ee84848b80544187ad4f853.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.401979+00:00",
+  "updated_at": "2026-12-13T12:42:07.415600+00:00"
+}

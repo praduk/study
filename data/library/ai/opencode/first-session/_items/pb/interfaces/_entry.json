@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3bfc836355694cbdb34a786a53cdafd1",
+  "title": "Choosing an interface",
+  "rank": 2515465100960393400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "a108b2e8482e4d66a7be63b9fac3a96b",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.a108b2e8482e4d66a7be63b9fac3a96b.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "29d761b13c084f27a75477a424ff5a8d",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.29d761b13c084f27a75477a424ff5a8d.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.113948+00:00",
+  "updated_at": "2026-12-13T12:42:05.116139+00:00"
+}

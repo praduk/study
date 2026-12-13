@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "628c28ff45414ed18065ce6d85135056",
+  "title": "Supplying multiple files",
+  "rank": 1844674407370955160,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "209eaec8cd644234a626b10df1ab7d29",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.209eaec8cd644234a626b10df1ab7d29.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "e1ae8a2879e441dbadb05accb2791825",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.e1ae8a2879e441dbadb05accb2791825.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.408296+00:00",
+  "updated_at": "2026-12-13T12:42:05.413187+00:00"
+}

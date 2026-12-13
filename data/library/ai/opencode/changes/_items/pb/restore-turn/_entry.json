@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "4d74a21636e8405e9120f800d8e194ea",
+  "title": "Canceling a rollback",
+  "rank": 6456360425798343060,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d8f9a9a0967a4f3bb13ed91c188e319d",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d8f9a9a0967a4f3bb13ed91c188e319d.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "6ec46445eeea49aba4a93dbe08c59a86",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.6ec46445eeea49aba4a93dbe08c59a86.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.361370+00:00",
+  "updated_at": "2026-12-13T12:42:05.365971+00:00"
+}

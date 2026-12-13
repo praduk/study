@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "9bf170c689af424b869e762139c14acc",
+  "title": "Leaving and returning",
+  "rank": 8384883669867978000,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fc494586085546bbb2ab9df1003232a8",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fc494586085546bbb2ab9df1003232a8.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2a8919ade9fa493a97088f246bc8dded",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2a8919ade9fa493a97088f246bc8dded.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.143828+00:00",
+  "updated_at": "2026-12-13T12:42:05.146192+00:00"
+}

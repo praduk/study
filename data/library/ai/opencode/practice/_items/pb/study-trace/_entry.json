@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "49b0747937194f3287bb3c5e3cdb967c",
+  "title": "Follow Study’s launcher to the data check",
+  "rank": 1024819115206086200,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "fd0c16faa7084843a04c86a77cf69600",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.fd0c16faa7084843a04c86a77cf69600.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "50c0ca64e0764dd3b71fa047d1014c44",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.50c0ca64e0764dd3b71fa047d1014c44.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.542649+00:00",
+  "updated_at": "2026-12-13T12:42:07.556839+00:00"
+}

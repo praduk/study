@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cbcc365789db48e6b7df1c084d6943ad",
+  "title": "Preparing a useful bug report",
+  "rank": 2635249153387078800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "52dd0d24e78a40deb5c0a202d7457535",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.52dd0d24e78a40deb5c0a202d7457535.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b93a1befd28c45919af6f8c72c8507fb",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b93a1befd28c45919af6f8c72c8507fb.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.322619+00:00",
+  "updated_at": "2026-12-13T12:42:07.336119+00:00"
+}

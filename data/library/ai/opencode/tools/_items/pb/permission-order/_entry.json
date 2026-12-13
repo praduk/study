@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "06972d2d906f4ba59fb3c130bc9d1a23",
+  "title": "Predicting the result of ordered rules",
+  "rank": 5764607523034234880,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "cc26b0cd8ef84359ae210916d6d497e6",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.cc26b0cd8ef84359ae210916d6d497e6.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "8188ed07ee0545a5a26a0ea9fda5b09f",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.8188ed07ee0545a5a26a0ea9fda5b09f.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.860236+00:00",
+  "updated_at": "2026-12-13T12:42:05.867874+00:00"
+}

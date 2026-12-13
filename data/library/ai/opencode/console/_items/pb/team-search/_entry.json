@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "da5f29f5400f4441b498ac8e1273814e",
+  "title": "Enabling team web search",
+  "rank": 7378697629483820640,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8c3470a336e24e8f901ff74a8b716b51",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8c3470a336e24e8f901ff74a8b716b51.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "af5c8e584e804979a49b8dba5779010e",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.af5c8e584e804979a49b8dba5779010e.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:07.209598+00:00",
+  "updated_at": "2026-12-13T12:42:07.222466+00:00"
+}

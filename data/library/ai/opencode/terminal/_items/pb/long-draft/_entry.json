@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "6515746c1c294d83b9e18df00af56da5",
+  "title": "Composing a longer request",
+  "rank": 1844674407370955160,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "d5a69d70d58749d2892941b788f7866e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.d5a69d70d58749d2892941b788f7866e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "34a1bedd191e42a0b578c4f2a328a2f6",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.34a1bedd191e42a0b578c4f2a328a2f6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.161113+00:00",
+  "updated_at": "2026-12-13T12:42:05.163813+00:00"
+}

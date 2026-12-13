@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "6b3642b12e76434a81633490ca00c6e9",
+  "title": "Stopping work in progress",
+  "rank": 5534023222112865480,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "10b5d1688e7344d0b38c01eee0a1013e",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.10b5d1688e7344d0b38c01eee0a1013e.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "4e9fcb89573a4e89a8042caeeaeeb0d3",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.4e9fcb89573a4e89a8042caeeaeeb0d3.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.192311+00:00",
+  "updated_at": "2026-12-13T12:42:05.195513+00:00"
+}

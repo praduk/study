@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2f722a558bc24b7f84603b443937ee8f",
+  "title": "Adding a remote MCP server",
+  "rank": 576460752303423488,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8495678e6e3d474882267e67834923bc",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8495678e6e3d474882267e67834923bc.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "2572d73d1b134393b5ea1a33fb7f801c",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.2572d73d1b134393b5ea1a33fb7f801c.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.401808+00:00",
+  "updated_at": "2026-12-13T12:42:06.411855+00:00"
+}

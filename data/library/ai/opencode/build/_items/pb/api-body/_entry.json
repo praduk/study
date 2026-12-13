@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "d0531000f113499ca41b8e1817623ea7",
+  "title": "Creating a session through the API",
+  "rank": 2128470470043409800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "8a9d2019f80f4d3eb48ecf5770e1557c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.8a9d2019f80f4d3eb48ecf5770e1557c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b343172df1c84036807e8c99fbb22bbc",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b343172df1c84036807e8c99fbb22bbc.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:06.876074+00:00",
+  "updated_at": "2026-12-13T12:42:06.888356+00:00"
+}

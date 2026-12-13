@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "3d5bb0de472e4dbf9021b7dc9a94f5a5",
+  "title": "Starting a separate task",
+  "rank": 658812288346769700,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "af48cee6e61a4da5ac4ece078f5f151c",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.af48cee6e61a4da5ac4ece078f5f151c.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "75aa40a315ad4e12b44ed92737a5c0b4",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.75aa40a315ad4e12b44ed92737a5c0b4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.228207+00:00",
+  "updated_at": "2026-12-13T12:42:05.231939+00:00"
+}

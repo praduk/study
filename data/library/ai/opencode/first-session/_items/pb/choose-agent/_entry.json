@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2cdcf038b8204f1b99e0f8211b6e23f6",
+  "title": "Planning before editing",
+  "rank": 5030930201920786800,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "6e9ad83e4ea54c788c7e64bfac863fa7",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.6e9ad83e4ea54c788c7e64bfac863fa7.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "b712318d30dc41b0aedd843c071700e6",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.b712318d30dc41b0aedd843c071700e6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.126227+00:00",
+  "updated_at": "2026-12-13T12:42:05.129038+00:00"
+}

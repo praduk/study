@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "82cc46a80e444329babaf219682ebea3",
+  "title": "Exporting a redacted session",
+  "rank": 5534023222112865480,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "85ed057837d34cb38a9937f15a1cf47a",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.85ed057837d34cb38a9937f15a1cf47a.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "9d112e64da7a44e8b1894fdeab6165c6",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.9d112e64da7a44e8b1894fdeab6165c6.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.457408+00:00",
+  "updated_at": "2026-12-13T12:42:05.463696+00:00"
+}

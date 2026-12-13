@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "abc3d16f302d41df94010eecc8f49a8a",
+  "title": "Setting a model for new work",
+  "rank": 2837960626724546400,
+  "header": "",
+  "problem_family": "",
+  "confusable_with": [],
+  "formulations": [
+    {
+      "id": "c74a99a4742e4bf5b04c9f055485d72f",
+      "label": "Main",
+      "subtag": null,
+      "file": "formulation.c74a99a4742e4bf5b04c9f055485d72f.md",
+      "main": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "cdebc0f3761d4acb8b040a7542c0e5d4",
+      "kind": "sl",
+      "label": "Answer",
+      "subtag": null,
+      "file": "solution.cdebc0f3761d4acb8b040a7542c0e5d4.md",
+      "main": true
+    }
+  ],
+  "assets": [],
+  "review_enabled": false,
+  "created_at": "2026-12-13T12:42:05.546316+00:00",
+  "updated_at": "2026-12-13T12:42:05.552377+00:00"
+}
