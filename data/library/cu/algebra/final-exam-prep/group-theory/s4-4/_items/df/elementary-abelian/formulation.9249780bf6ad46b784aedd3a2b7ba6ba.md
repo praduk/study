@@ -3,3 +3,5 @@ Let $p$ be prime. An **elementary @[abelian]cu:algebra:final-exam-prep:group-the
 The **exponent** of a group is the least positive integer $m$ such that $x^m=1$ for every element $x$, or infinity if no such integer exists. The trivial group has exponent one; a nontrivial elementary abelian $p$-group has exponent $p$.
 
 @[Groups of prime-power order]cu:algebra:final-exam-prep:group-theory:s3-2:df:sylow-order.
+
+Every elementary abelian $p$-group is isomorphic to $(\Z/p\Z)^k$ for some $k\in \N$.
